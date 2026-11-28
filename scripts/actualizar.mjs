@@ -4,7 +4,7 @@
 //   MODO=aplicar: escribe los cambios de Estado en Notion.
 // Siempre genera dist/ (la web) con las vacantes publicables.
 
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 
 const DB_ID = 'f3819c15afe2437e9245d2cd28e8b622';
 const TOKEN = process.env.NOTION_TOKEN;
@@ -107,5 +107,27 @@ const ahora = new Intl.DateTimeFormat('es-CL', { timeZone: 'America/Santiago', d
 await mkdir('dist', { recursive: true });
 await writeFile('dist/vacantes.json', JSON.stringify({ actualizado: `${ahora} (hora de Chile)`, vacantes: unicas }));
 const pagina = await readFile('site/index.html', 'utf8');
-await writeFile('dist/index.html', `<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n</head>\n<body>\n${pagina}\n</body>\n</html>\n`);
+// Íconos e imagen para compartir (carpeta marca/)
+const SITIO = 'https://empleosconimpacto.com';
+for (const f of ['favicon.svg', 'apple-touch-icon.png', 'imagen-redes.png']) {
+  try { await copyFile(`marca/${f}`, `dist/${f}`); }
+  catch (e) { console.warn(`Aviso: no encontré marca/${f}; la web se publica sin ese archivo.`); }
+}
+const cabecera = [
+  '<meta charset="utf-8">',
+  '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
+  '<link rel="icon" href="favicon.svg" type="image/svg+xml">',
+  '<link rel="apple-touch-icon" href="apple-touch-icon.png">',
+  '<meta name="theme-color" content="#0E6655">',
+  '<meta property="og:type" content="website">',
+  '<meta property="og:site_name" content="Empleos con Impacto LATAM">',
+  '<meta property="og:title" content="Empleos con Impacto LATAM · Trabajo con propósito en América Latina">',
+  '<meta property="og:description" content="Vacantes en ONG, organismos internacionales, fundaciones y empresas de impacto en América Latina. Actualizadas dos veces al día.">',
+  `<meta property="og:url" content="${SITIO}/">`,
+  `<meta property="og:image" content="${SITIO}/imagen-redes.png">`,
+  '<meta property="og:image:width" content="1200">',
+  '<meta property="og:image:height" content="630">',
+  '<meta name="twitter:card" content="summary_large_image">',
+].join('\n');
+await writeFile('dist/index.html', `<!doctype html>\n<html lang="es">\n<head>\n${cabecera}\n</head>\n<body>\n${pagina}\n</body>\n</html>\n`);
 console.log(`\nWeb generada en dist/ con ${unicas.length} vacantes publicables.`);

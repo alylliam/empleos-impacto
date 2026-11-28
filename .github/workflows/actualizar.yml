@@ -40,12 +40,12 @@ jobs:
           else
             echo "Hora de Chile $h: esta es la entrada del horario que no corresponde hoy; se omite."
           fi
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         if: steps.gate.outputs.run == 'true'
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         if: steps.gate.outputs.run == 'true'
         with:
-          node-version: 20
+          node-version: 24
       - name: Calcular estados y generar web
         if: steps.gate.outputs.run == 'true'
         env:
@@ -53,7 +53,7 @@ jobs:
           # Programado: usa la variable del repositorio MODO (simulacion hasta que la cambies a aplicar).
           MODO: ${{ github.event.inputs.modo || vars.MODO || 'simulacion' }}
         run: node scripts/actualizar.mjs
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         if: steps.gate.outputs.run == 'true'
         with:
           path: dist

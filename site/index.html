@@ -104,8 +104,17 @@ ol.jobs{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .apply{display:inline-block;margin-top:2px;font-size:14px;font-weight:600;text-decoration:none;background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:7px 14px}
 .apply:hover{filter:brightness(1.08)}
 .empty{background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius);padding:32px;text-align:center;color:var(--muted)}
-.more{display:flex;justify-content:center;margin-top:16px}
-.more button{font:inherit;font-weight:600;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:8px;padding:10px 18px;cursor:pointer}
+.pager{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);margin-top:16px;padding-top:16px;font-size:14px}
+.pinfo{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--muted)}
+.pinfo select{font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:5px 8px}
+.rango{margin-left:8px;font-variant-numeric:tabular-nums}
+.pnums,.nums{display:flex;align-items:center;gap:4px}
+.pg{font:inherit;min-width:34px;height:34px;padding:0 8px;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:8px;cursor:pointer;font-variant-numeric:tabular-nums}
+.pg:hover:not(:disabled){border-color:var(--accent)}
+.pg.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+.pg:disabled{opacity:.4;cursor:default}
+.pg .lbl{display:none}
+.gap{padding:0 4px;color:var(--muted)}
 
 /* Sobre nosotros */
 section.about{border-top:1px solid var(--line);background:var(--surface)}
@@ -126,6 +135,12 @@ footer .wrap{padding-block:22px;display:flex;flex-wrap:wrap;gap:8px 24px;justify
   .side{grid-column:1 / -1;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;text-align:left;min-width:0}
   .pills{justify-content:flex-start}
   section.about .wrap{grid-template-columns:minmax(0,1fr)}
+  .pager{flex-direction:column;align-items:stretch}
+  .pinfo{justify-content:space-between}
+  .nums{display:none}
+  .pnums{gap:8px}
+  .pg.arrow{flex:1;height:42px}
+  .pg .lbl{display:inline}
   nav.main{gap:14px}
 }
 @media (max-width:480px){ nav.main a.hide-sm{display:none} }
@@ -173,7 +188,7 @@ footer .wrap{padding-block:22px;display:flex;flex-wrap:wrap;gap:8px 24px;justify
     <section aria-live="polite">
       <div class="listhead"><p id="conteo"></p><div class="active" id="activos"></div><button class="linkbtn" id="copiar" type="button" hidden>Copiar enlace de esta búsqueda</button></div>
       <ol class="jobs" id="lista"></ol>
-      <div class="more" id="mas" hidden><button type="button" id="btnMas">Ver más vacantes</button></div>
+      <nav class="pager" id="pager" aria-label="Paginación" hidden></nav>
     </section>
   </div>
 </main>
@@ -201,7 +216,7 @@ footer .wrap{padding-block:22px;display:flex;flex-wrap:wrap;gap:8px 24px;justify
 window.addEventListener('DOMContentLoaded', async () => {
   // Hora de referencia: UTC-6 (Ciudad de México / Centroamérica). Una vacante sigue abierta hasta el fin del día de cierre en esa zona.
   const OFFSET_H = -6;
-  const PAGE = 30;
+  const TAMANOS = [25, 50, 100];
   const MESES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
 
   let data = window.VACANTES;
@@ -248,7 +263,7 @@ window.addEventListener('DOMContentLoaded', async () => {
   ];
   const sel = Object.fromEntries(GRUPOS.map(g => [g.k, new Set()]));
   const expanded = new Set();
-  let shown = PAGE;
+  let porPagina = 25, pagina = 1;
 
   const vals = (j, g) => g.multi ? j[g.k] : (j[g.k] ? [j[g.k]] : []);
   const passGroup = (j, g) => sel[g.k].size === 0 || vals(j, g).some(v => sel[g.k].has(v));
@@ -310,10 +325,12 @@ window.addEventListener('DOMContentLoaded', async () => {
     list.sort(orden.value === 'cierre'
       ? (a, b) => (a.dl || '9999') .localeCompare(b.dl || '9999') || b.fd.localeCompare(a.fd)
       : (a, b) => b.fd.localeCompare(a.fd) || (a.dl || '9999').localeCompare(b.dl || '9999'));
+    const paginas = Math.max(1, Math.ceil(list.length / porPagina));
+    pagina = Math.min(Math.max(1, pagina), paginas);
     document.getElementById('lista').innerHTML = list.length
-      ? list.slice(0, shown).map(card).join('')
+      ? list.slice((pagina - 1) * porPagina, pagina * porPagina).map(card).join('')
       : '<li class="empty">No hay vacantes con estos filtros. Prueba quitando alguno.</li>';
-    document.getElementById('mas').hidden = list.length <= shown;
+    renderPager(list.length, paginas);
     document.getElementById('conteo').textContent = `${list.length} ${list.length === 1 ? 'vacante' : 'vacantes'}`;
     const act = GRUPOS.flatMap(g => [...sel[g.k]].map(v => `<button type="button" data-g="${g.k}" data-v="${esc(v)}" aria-label="Quitar filtro ${esc(v)}">${esc(v)} ✕</button>`));
     document.getElementById('activos').innerHTML = act.join('');
@@ -324,18 +341,47 @@ window.addEventListener('DOMContentLoaded', async () => {
     escribirURL();
   }
 
+  function renderPager(total, paginas) {
+    const nav = document.getElementById('pager');
+    nav.hidden = total <= TAMANOS[0];
+    if (nav.hidden) return;
+    const ini = (pagina - 1) * porPagina + 1, fin = Math.min(total, pagina * porPagina);
+    const nums = [...new Set([1, pagina - 1, pagina, pagina + 1, paginas])].filter(p => p >= 1 && p <= paginas).sort((a, b) => a - b);
+    let botones = '', prev = 0;
+    nums.forEach(p => {
+      if (p - prev > 1) botones += '<span class="gap" aria-hidden="true">…</span>';
+      botones += `<button type="button" class="pg${p === pagina ? ' on' : ''}" data-p="${p}" aria-label="Página ${p}"${p === pagina ? ' aria-current="page"' : ''}>${p}</button>`;
+      prev = p;
+    });
+    nav.innerHTML = `
+      <div class="pinfo">
+        <span><label for="porPagina">Vacantes por página</label>
+        <select id="porPagina">${TAMANOS.map(n => `<option${n === porPagina ? ' selected' : ''}>${n}</option>`).join('')}</select></span>
+        <span class="rango">${ini}–${fin} de ${total}</span>
+      </div>
+      <div class="pnums">
+        <button type="button" class="pg arrow" data-p="${pagina - 1}"${pagina === 1 ? ' disabled' : ''} aria-label="Página anterior">‹<span class="lbl"> Anterior</span></button>
+        <span class="nums">${botones}</span>
+        <button type="button" class="pg arrow" data-p="${pagina + 1}"${pagina === paginas ? ' disabled' : ''} aria-label="Página siguiente"><span class="lbl">Siguiente </span>›</button>
+      </div>`;
+  }
+
   // Filtros en la URL: ?pais=Chile&vertical=Clima (un parámetro repetido por cada valor)
   function leerURL() {
     const ps = new URLSearchParams(location.search);
     GRUPOS.forEach(g => ps.getAll(g.param).forEach(v => v && sel[g.k].add(v)));
     if (ps.get('q')) q.value = ps.get('q');
     if (ps.get('orden') === 'cierre') orden.value = 'cierre';
+    const por = parseInt(ps.get('por'), 10); if (TAMANOS.includes(por)) porPagina = por;
+    const pg = parseInt(ps.get('pagina'), 10); if (pg > 1) pagina = pg;
   }
   function urlActual() {
     const ps = new URLSearchParams();
     if (q.value.trim()) ps.set('q', q.value.trim());
     GRUPOS.forEach(g => [...sel[g.k]].forEach(v => ps.append(g.param, v)));
     if (orden.value === 'cierre') ps.set('orden', 'cierre');
+    if (porPagina !== TAMANOS[0]) ps.set('por', porPagina);
+    if (pagina > 1) ps.set('pagina', pagina);
     const s = ps.toString();
     return location.pathname + (s ? '?' + s : '') + location.hash;
   }
@@ -355,7 +401,7 @@ window.addEventListener('DOMContentLoaded', async () => {
   document.getElementById('grupos').addEventListener('change', e => {
     const c = e.target; if (!c.dataset.g) return;
     c.checked ? sel[c.dataset.g].add(c.value) : sel[c.dataset.g].delete(c.value);
-    shown = PAGE; render();
+    pagina = 1; render();
   });
   document.getElementById('grupos').addEventListener('click', e => {
     const k = e.target.dataset && e.target.dataset.more; if (!k) return;
@@ -363,12 +409,22 @@ window.addEventListener('DOMContentLoaded', async () => {
   });
   document.getElementById('activos').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
-    sel[b.dataset.g].delete(b.dataset.v); render();
+    sel[b.dataset.g].delete(b.dataset.v); pagina = 1; render();
   });
-  document.getElementById('limpiar').addEventListener('click', () => { GRUPOS.forEach(g => sel[g.k].clear()); q.value = ''; render(); });
-  document.getElementById('btnMas').addEventListener('click', () => { shown += PAGE; render(); });
-  q.addEventListener('input', () => { shown = PAGE; render(); });
-  orden.addEventListener('change', render);
+  document.getElementById('limpiar').addEventListener('click', () => { GRUPOS.forEach(g => sel[g.k].clear()); q.value = ''; pagina = 1; render(); });
+  q.addEventListener('input', () => { pagina = 1; render(); });
+  orden.addEventListener('change', () => { pagina = 1; render(); });
+  const pager = document.getElementById('pager');
+  const subir = () => document.querySelector('.listhead').scrollIntoView({
+    behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  pager.addEventListener('click', e => {
+    const b = e.target.closest('button[data-p]'); if (!b || b.disabled) return;
+    pagina = +b.dataset.p; render(); subir();
+  });
+  pager.addEventListener('change', e => {
+    if (e.target.id !== 'porPagina') return;
+    porPagina = +e.target.value; pagina = 1; render(); subir();
+  });
   const bf = document.getElementById('btnFiltros'), af = document.getElementById('filtros');
   bf.addEventListener('click', () => { const o = af.classList.toggle('open'); bf.setAttribute('aria-expanded', o); });
   const bc = document.getElementById('copiar');

@@ -1,0 +1,62 @@
+name: Actualizar estados y publicar web
+
+on:
+  schedule:
+    # 45 min después de cada corrida del Radar (10:00 y 16:00 hora de Chile).
+    # Chile cambia de horario, así que hay dos horas UTC por corrida; el paso "¿Toca correr?" deja pasar solo la correcta.
+    - cron: '45 13 * * *'   # 10:45 Chile en verano (UTC-3)
+    - cron: '45 14 * * *'   # 10:45 Chile en invierno (UTC-4)
+    - cron: '45 19 * * *'   # 16:45 Chile en verano
+    - cron: '45 20 * * *'   # 16:45 Chile en invierno
+    - cron: '15 6 * * *'    # 00:15 en UTC-6: cierre del día
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'simulacion (solo informa) o aplicar (escribe en Notion)'
+        default: simulacion
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: ¿Toca correr?
+        id: gate
+        run: |
+          h=$(TZ=America/Santiago date +%H); u=$(date -u +%H)
+          if [ "${{ github.event_name }}" != "schedule" ] || [ "$h" = "10" ] || [ "$h" = "16" ] || [ "$u" = "06" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Hora de Chile $h: esta es la entrada del horario que no corresponde hoy; se omite."
+          fi
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'true'
+      - uses: actions/setup-node@v4
+        if: steps.gate.outputs.run == 'true'
+        with:
+          node-version: 20
+      - name: Calcular estados y generar web
+        if: steps.gate.outputs.run == 'true'
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          # Programado: usa la variable del repositorio MODO (simulacion hasta que la cambies a aplicar).
+          MODO: ${{ github.event.inputs.modo || vars.MODO || 'simulacion' }}
+        run: node scripts/actualizar.mjs
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.gate.outputs.run == 'true'
+        with:
+          path: dist
+      - id: deploy
+        if: steps.gate.outputs.run == 'true'
+        uses: actions/deploy-pages@v4

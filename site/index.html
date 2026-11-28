@@ -42,6 +42,12 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 nav.main{display:flex;align-items:center;gap:22px;font-weight:500;font-size:14px}
 nav.main a{text-decoration:none;color:var(--muted)}
 nav.main a:hover{color:var(--fg)}
+header.top{position:relative;z-index:30}
+.menu-btn{display:none;place-items:center;width:42px;height:42px;border:1px solid var(--line);background:var(--surface);border-radius:999px;cursor:pointer;flex:none}
+.menu-cel{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 12px 24px -12px rgba(17,26,23,.25);display:flex;flex-direction:column;padding:6px max(20px,env(safe-area-inset-left,0px)) 12px}
+.menu-cel a{text-decoration:none;font-size:16px;font-weight:500;padding:13px 0}
+.menu-cel a + a{border-top:1px solid var(--line)}
+@media (min-width:641px){.menu-cel{display:none!important}}
 .btn-ink{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;background:var(--ink);color:var(--ink-fg)!important;font-weight:600;font-size:14px;border-radius:999px;padding:9px 16px;text-decoration:none;cursor:pointer;white-space:nowrap}
 .btn-ink:hover{opacity:.88}
 .btn-line{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line);background:var(--surface);font-weight:600;font-size:14px;border-radius:999px;padding:8px 14px;cursor:pointer;white-space:nowrap;text-decoration:none}
@@ -177,7 +183,8 @@ footer .wrap{padding-block:22px;display:flex;flex-wrap:wrap;gap:8px 24px;justify
   aside.side .card.regions{display:none}
 }
 @media (max-width:640px){
-  nav.main .hide-sm{display:none}
+  nav.main{display:none}
+  .menu-btn{display:grid}
   .brand small{display:none}
   .brand svg{width:34px;height:34px}
   .brand b{font-size:18px}
@@ -227,7 +234,16 @@ footer .wrap{padding-block:22px;display:flex;flex-wrap:wrap;gap:8px 24px;justify
       <a class="hide-sm" href="#acerca">Acerca de</a>
       <a class="btn-ink" href="#suscribir">Recibir alertas</a>
     </nav>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuCel" aria-label="Abrir menú">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
   </div>
+  <nav class="menu-cel" id="menuCel" aria-label="Menú" hidden>
+    <a href="#vacantes">Vacantes</a>
+    <a href="#acerca">Acerca de</a>
+    <a href="#suscribir">Recibir alertas</a>
+    <a href="https://www.linkedin.com/company/empleos-con-impacto-latam" target="_blank" rel="noopener">LinkedIn ↗</a>
+  </nav>
 </header>
 
 <main>
@@ -644,6 +660,13 @@ window.addEventListener('DOMContentLoaded', async () => {
     expanded.has(k) ? expanded.delete(k) : expanded.add(k); renderFiltros();
   });
   $('limpiar').addEventListener('click', () => { limpiar(); render(); });
+
+  // Menú del celular
+  const mb = $('menuBtn'), mc = $('menuCel');
+  const menu = abierto => { mc.hidden = !abierto; mb.setAttribute('aria-expanded', abierto); mb.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú'); };
+  mb.addEventListener('click', () => menu(mc.hidden));
+  mc.addEventListener('click', e => { if (e.target.closest('a')) menu(false); });
+  document.addEventListener('click', e => { if (!mc.hidden && !e.target.closest('header.top')) menu(false); });
 
   leerURL();
   render();

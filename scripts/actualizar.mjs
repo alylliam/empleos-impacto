@@ -1,0 +1,111 @@
+// Actualiza el Estado de las vacantes en Notion y genera la web.
+// Uso: NOTION_TOKEN=... MODO=simulacion node scripts/actualizar.mjs
+//   MODO=simulacion (por defecto): solo informa qué cambiaría; no escribe en Notion.
+//   MODO=aplicar: escribe los cambios de Estado en Notion.
+// Siempre genera dist/ (la web) con las vacantes publicables.
+
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+
+const DB_ID = 'f3819c15afe2437e9245d2cd28e8b622';
+const TOKEN = process.env.NOTION_TOKEN;
+const MODO = (process.env.MODO || 'simulacion').toLowerCase();
+const OFFSET_H = -6;            // UTC-6: una vacante sigue abierta hasta el fin del día de cierre en esta zona
+const DIAS_SIN_DEADLINE = 15;   // vacantes sin deadline se publican 15 días desde la Fecha detectada
+const DIAS_NUEVA = 2;           // "Nueva" durante 48 h (Fecha detectada es una fecha sin hora)
+const MANUALES = new Set(['Por revisar', 'Descartar']); // el script nunca toca estos
+
+if (!TOKEN) { console.error('Falta NOTION_TOKEN.'); process.exit(1); }
+
+const hoy = new Date(Date.now() + OFFSET_H * 3600e3).toISOString().slice(0, 10);
+const dias = (a, b) => Math.round((Date.parse(a) - Date.parse(b)) / 864e5); // a − b
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+async function notion(path, body, method = 'POST') {
+  for (let intento = 0; intento < 5; intento++) {
+    const res = await fetch(`https://api.notion.com/v1/${path}`, {
+      method,
+      headers: { Authorization: `Bearer ${TOKEN}`, 'Notion-Version': '2022-06-28', 'Content-Type': 'application/json' },
+      body: body ? JSON.stringify(body) : undefined,
+    });
+    if (res.status === 429 || res.status >= 500) { await sleep(1000 * (intento + 1)); continue; }
+    if (!res.ok) throw new Error(`Notion ${res.status}: ${await res.text()}`);
+    return res.json();
+  }
+  throw new Error('Notion no respondió después de 5 intentos.');
+}
+
+const txt = p => (p?.title || p?.rich_text || []).map(t => t.plain_text).join('').trim();
+const sel = p => p?.select?.name || null;
+const multi = p => (p?.multi_select || []).map(o => o.name);
+const fecha = p => p?.date?.start?.slice(0, 10) || null;
+
+function estadoCalculado(fd, dl) {
+  if (dl) {
+    const d = dias(dl, hoy);
+    if (d < 0) return 'Cerrada';
+    if (d <= 2) return 'Cierra en 2 días';
+    if (d <= 7) return 'Cierra en 7 días';
+  } else if (!fd || dias(hoy, fd) > DIAS_SIN_DEADLINE) {
+    return 'Cerrada';
+  }
+  return fd && dias(hoy, fd) < DIAS_NUEVA ? 'Nueva' : 'Abierta';
+}
+
+// 1. Leer todas las vacantes
+const filas = [];
+let cursor;
+do {
+  const r = await notion(`databases/${DB_ID}/query`, { page_size: 100, ...(cursor && { start_cursor: cursor }) });
+  filas.push(...r.results);
+  cursor = r.has_more ? r.next_cursor : undefined;
+} while (cursor);
+console.log(`Leídas ${filas.length} vacantes. Hoy (UTC-6): ${hoy}. Modo: ${MODO}.`);
+
+// 2. Calcular estados
+const cambios = [];
+const publicables = [];
+for (const pg of filas) {
+  const P = pg.properties;
+  const actual = sel(P['Estado']);
+  if (MANUALES.has(actual)) continue;
+  const fd = fecha(P['Fecha detectada']);
+  const dl = fecha(P['Deadline']);
+  let nuevo = estadoCalculado(fd, dl);
+  if (actual === 'Cerrada') nuevo = 'Cerrada'; // una vacante cerrada no se reabre sola
+  if (nuevo !== actual) cambios.push({ id: pg.id, vacante: txt(P['Vacante']), de: actual || '(vacío)', a: nuevo });
+  if (nuevo !== 'Cerrada') {
+    publicables.push({
+      t: txt(P['Vacante']), o: txt(P['Empresa/Organización']), to: sel(P['Tipo de organización']),
+      u: P['Fuente']?.url || null, fd, dl,
+      p: multi(P['País']), r: sel(P['Región']), m: sel(P['Modalidad']),
+      v: multi(P['Vertical']), i: multi(P['Idioma']), s: txt(P['Salario']) || null,
+    });
+  }
+}
+
+// 3. Informe y escritura
+const resumen = {};
+cambios.forEach(c => { const k = `${c.de} → ${c.a}`; resumen[k] = (resumen[k] || 0) + 1; });
+console.log(`\n${cambios.length} cambios de Estado ${MODO === 'aplicar' ? 'a aplicar' : '(simulación, no se escribe nada)'}:`);
+Object.entries(resumen).sort((a, b) => b[1] - a[1]).forEach(([k, n]) => console.log(`  ${String(n).padStart(4)}  ${k}`));
+cambios.slice(0, 40).forEach(c => console.log(`  · ${c.vacante.slice(0, 70)} — ${c.de} → ${c.a}`));
+if (cambios.length > 40) console.log(`  … y ${cambios.length - 40} más`);
+
+if (MODO === 'aplicar') {
+  let ok = 0;
+  for (const c of cambios) {
+    await notion(`pages/${c.id}`, { properties: { Estado: { select: { name: c.a } } } }, 'PATCH');
+    ok++; await sleep(350); // límite de Notion: ~3 solicitudes por segundo
+  }
+  console.log(`Aplicados ${ok} cambios en Notion.`);
+}
+
+// 4. Generar la web
+const vistos = new Set();
+const unicas = publicables.filter(j => { const k = j.u || j.t + j.o; if (vistos.has(k)) return false; vistos.add(k); return true; });
+const ahora = new Intl.DateTimeFormat('es-CL', { timeZone: 'America/Santiago', dateStyle: 'medium', timeStyle: 'short' }).format(new Date());
+await mkdir('dist', { recursive: true });
+await writeFile('dist/vacantes.json', JSON.stringify({ actualizado: `${ahora} (hora de Chile)`, vacantes: unicas }));
+const pagina = await readFile('site/index.html', 'utf8');
+await writeFile('dist/index.html', `<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n</head>\n<body>\n${pagina}\n</body>\n</html>\n`);
+console.log(`\nWeb generada en dist/ con ${unicas.length} vacantes publicables.`);

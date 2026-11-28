@@ -171,7 +171,7 @@ footer .wrap{padding-block:22px;display:flex;flex-wrap:wrap;gap:8px 24px;justify
       <div id="grupos"></div>
     </aside>
     <section aria-live="polite">
-      <div class="listhead"><p id="conteo"></p><div class="active" id="activos"></div></div>
+      <div class="listhead"><p id="conteo"></p><div class="active" id="activos"></div><button class="linkbtn" id="copiar" type="button" hidden>Copiar enlace de esta búsqueda</button></div>
       <ol class="jobs" id="lista"></ol>
       <div class="more" id="mas" hidden><button type="button" id="btnMas">Ver más vacantes</button></div>
     </section>
@@ -238,13 +238,13 @@ window.addEventListener('DOMContentLoaded', async () => {
     .filter(j => j.est);
 
   const GRUPOS = [
-    {k:'r', label:'Región', order:['Sudamérica','Centroamérica','México','Caribe','LATAM','Américas','Global']},
-    {k:'p', label:'País', multi:true},
-    {k:'m', label:'Modalidad', order:['Presencial','Híbrido','Remoto – solo un país','Remoto – LATAM','Remoto – global']},
-    {k:'v', label:'Vertical', multi:true},
-    {k:'to', label:'Tipo de organización'},
-    {k:'cierre', label:'Fecha de cierre', order:['Esta semana','Este mes','Más adelante','Sin información']},
-    {k:'i', label:'Idioma', multi:true},
+    {k:'r', param:'region', label:'Región', order:['Sudamérica','Centroamérica','México','Caribe','LATAM','Américas','Global']},
+    {k:'p', param:'pais', label:'País', multi:true},
+    {k:'m', param:'modalidad', label:'Modalidad', order:['Presencial','Híbrido','Remoto – solo un país','Remoto – LATAM','Remoto – global']},
+    {k:'v', param:'vertical', label:'Vertical', multi:true},
+    {k:'to', param:'tipo', label:'Tipo de organización'},
+    {k:'cierre', param:'cierre', label:'Fecha de cierre', order:['Esta semana','Este mes','Más adelante','Sin información']},
+    {k:'i', param:'idioma', label:'Idioma', multi:true},
   ];
   const sel = Object.fromEntries(GRUPOS.map(g => [g.k, new Set()]));
   const expanded = new Set();
@@ -319,7 +319,28 @@ window.addEventListener('DOMContentLoaded', async () => {
     document.getElementById('activos').innerHTML = act.join('');
     const n = GRUPOS.reduce((s, g) => s + sel[g.k].size, 0);
     document.getElementById('nf').textContent = n ? `(${n})` : '';
+    document.getElementById('copiar').hidden = !(n || q.value.trim());
     renderFiltros();
+    escribirURL();
+  }
+
+  // Filtros en la URL: ?pais=Chile&vertical=Clima (un parámetro repetido por cada valor)
+  function leerURL() {
+    const ps = new URLSearchParams(location.search);
+    GRUPOS.forEach(g => ps.getAll(g.param).forEach(v => v && sel[g.k].add(v)));
+    if (ps.get('q')) q.value = ps.get('q');
+    if (ps.get('orden') === 'cierre') orden.value = 'cierre';
+  }
+  function urlActual() {
+    const ps = new URLSearchParams();
+    if (q.value.trim()) ps.set('q', q.value.trim());
+    GRUPOS.forEach(g => [...sel[g.k]].forEach(v => ps.append(g.param, v)));
+    if (orden.value === 'cierre') ps.set('orden', 'cierre');
+    const s = ps.toString();
+    return location.pathname + (s ? '?' + s : '') + location.hash;
+  }
+  function escribirURL() {
+    try { history.replaceState(null, '', urlActual()); } catch (e) { /* vista previa sin historial */ }
   }
 
   // Resumen
@@ -350,7 +371,16 @@ window.addEventListener('DOMContentLoaded', async () => {
   orden.addEventListener('change', render);
   const bf = document.getElementById('btnFiltros'), af = document.getElementById('filtros');
   bf.addEventListener('click', () => { const o = af.classList.toggle('open'); bf.setAttribute('aria-expanded', o); });
+  const bc = document.getElementById('copiar');
+  bc.addEventListener('click', async () => {
+    const url = location.origin + urlActual();
+    try { await navigator.clipboard.writeText(url); bc.textContent = 'Enlace copiado ✓'; }
+    catch (e) { window.prompt && prompt('Copia este enlace:', url); }
+    setTimeout(() => { bc.textContent = 'Copiar enlace de esta búsqueda'; }, 2000);
+  });
 
+  leerURL();
+  if (GRUPOS.some(g => sel[g.k].size) && window.innerWidth <= 860) { af.classList.add('open'); bf.setAttribute('aria-expanded', true); }
   render();
 });
 </script>

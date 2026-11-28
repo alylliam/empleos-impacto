@@ -33,6 +33,7 @@
   --new-bg:#3B3115; --new-fg:#F3D37A; color-scheme:dark }
 
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:15px;line-height:1.5}
 a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
@@ -299,7 +300,7 @@ window.addEventListener('DOMContentLoaded', async () => {
         <div class="pills">${j.nueva ? '<span class="pill nueva">Nueva</span>' : ''}<span class="pill ${cls}">${j.est}</span></div>
         <div class="dl">${dl}</div>
         ${j.s ? `<div class="sal">${esc(j.s)}</div>` : ''}
-        <a class="apply" href="${esc(j.u)}" target="_blank" rel="noopener">Postular ↗</a>
+        <a class="apply" href="${esc(j.u)}" target="_blank" rel="noopener">Ver oferta ↗</a>
       </div>
     </li>`;
   }

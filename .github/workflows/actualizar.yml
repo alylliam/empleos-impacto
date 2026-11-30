@@ -34,11 +34,16 @@ jobs:
       - name: ¿Toca correr?
         id: gate
         run: |
-          h=$(TZ=America/Santiago date +%H); u=$(date -u +%H)
-          if [ "${{ github.event_name }}" != "schedule" ] || [ "$h" = "10" ] || [ "$h" = "16" ] || [ "$u" = "06" ]; then
+          # GitHub suele atrasar las corridas programadas hasta 1-2 horas, así que se acepta un margen:
+          # 10 a 13 h y 16 a 19 h en Chile, y 06 a 09 h UTC para el cierre del día.
+          h=$((10#$(TZ=America/Santiago date +%H))); u=$((10#$(date -u +%H)))
+          if [ "${{ github.event_name }}" != "schedule" ] \
+             || { [ $h -ge 10 ] && [ $h -le 13 ]; } \
+             || { [ $h -ge 16 ] && [ $h -le 19 ]; } \
+             || { [ $u -ge 6 ] && [ $u -le 9 ]; }; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           else
-            echo "Hora de Chile $h: esta es la entrada del horario que no corresponde hoy; se omite."
+            echo "Hora de Chile $h: fuera de los horarios de actualización; se omite."
           fi
       - uses: actions/checkout@v5
         if: steps.gate.outputs.run == 'true'

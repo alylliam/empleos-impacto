@@ -1,0 +1,124 @@
+"""Lista de fuentes del Radar.
+
+Para agregar o quitar una fuente, edita esta lista (y su fila en la ficha técnica de Notion).
+Campos:
+  nombre   : nombre de la fuente (igual que en la ficha técnica)
+  prefijo  : Company Unique ID (primera parte de la "ID única")
+  empresa  : nombre que va en Empresa/Organización
+  tipo     : Tipo de organización (nombre exacto de Notion; None en agregadores)
+  vertical : lista de Vertical por defecto
+  leer     : función que trae los avisos
+  onu      : True = bloque ONU (solo en la corrida de la tarde)
+  aviso    : True = "Solo aviso" (no crea filas; se lista para Lily)
+"""
+import plataformas as P
+import sitios as S
+
+ONG = "ONG / sin fines de lucro"
+FUN = "Fundación / fondo filantrópico"
+MUL = "Multilateral / ONU / banco de desarrollo"
+INV = "Investigación / universidad"
+EIM = "Empresa de impacto (B / social / cooperativa)"
+EMP = "Empresa"
+
+CLIMA, AGRO, NAT, FIN, DS = "Clima", "Agro", "Naturaleza", "Finanzas", "Desarrollo Social"
+
+
+def F(nombre, prefijo, empresa, tipo, vertical, leer, **kw):
+    d = dict(nombre=nombre, prefijo=prefijo, empresa=empresa, tipo=tipo, vertical=vertical, leer=leer)
+    d.update(kw)
+    return d
+
+
+FUENTES = [
+    # --- A. APIs y feeds ---
+    F("Enveritas", "enveritas", "Enveritas", ONG, [AGRO], lambda: P.greenhouse("enveritas")),
+    F("FSC International", "fsc", "FSC International", ONG, [NAT], lambda: P.personio("fsc")),
+    F("Preferred by Nature", "pbn", "Preferred by Nature", ONG, [NAT], lambda: P.teamtailor("https://career.preferredbynature.org/jobs.json")),
+    F("Agroecology Fund", "agroecology", "Agroecology Fund", FUN, [AGRO], lambda: P.wordpress("https://agroecologyfund.org/wp-json/wp/v2/jobs")),
+    F("Solidaridad LATAM", "solidaridad", "Solidaridad LATAM", ONG, [AGRO], lambda: P.wordpress("https://solidaridadlatam.org/wp-json/wp/v2/posts?categories=122&per_page=30"), americas=True),
+    F("IICA", "iica", "IICA", MUL, [AGRO], S.iica, americas=True),
+    F("Kiwa", "kiwa", "Kiwa", EMP, [AGRO], S.kiwa),
+    F("Sistema B", "sistemab", "Sistema B", ONG, [DS], lambda: P.greenhouse("blab")),
+    F("Oxfam LAC", "oxfam-lac", "Oxfam LAC", ONG, [DS], S.oxfam_lac, americas=True),
+    F("EcoVadis", "ecovadis", "EcoVadis", EMP, [CLIMA], lambda: P.smartrecruiters("ecovadis", "EcoVadis")),
+    F("Assent", "assent", "Assent", EMP, [AGRO], lambda: P.smartrecruiters("assent", "Assent")),
+    F("Sedex", "sedex", "Sedex", EMP, [DS], lambda: P.teamtailor("https://careers.sedex.com/jobs.json")),
+    F("Prewave", "prewave", "Prewave", EMP, [AGRO], lambda: P.personio("prewave")),
+    F("The Nature Conservancy", "tnc", "The Nature Conservancy", ONG, [NAT], lambda: P.workday("nature.wd108.myworkdayjobs.com", "nature", "ExternalCareers"), verificar_link=True),
+    F("Pew Charitable Trusts", "pew", "Pew Charitable Trusts", FUN, [DS], lambda: P.workday("pewtrusts.wd5.myworkdayjobs.com", "pewtrusts", "TrustsExternal")),
+    F("GGGI – Global Green Growth Institute", "gggi", "GGGI", MUL, [CLIMA], lambda: P.greenhouse("globalgreengrowthinstitute")),
+    F("Conservation International", "ci", "Conservation International", ONG, [NAT], lambda: P.taleo_rss("https://phh.tbe.taleo.net/phh04/ats/servlet/Rss?org=CONSERVATION&cws=39")),
+    F("Ashoka", "ashoka", "Ashoka", ONG, [DS], lambda: P.lever("ashoka")),
+    F("IDRC – Centro Internacional de Investigaciones para el Desarrollo", "idrc", "IDRC", INV, [DS], lambda: P.taleo_rss("https://phg.tbe.taleo.net/phg02/ats/servlet/Rss?org=IDRC&cws=63")),
+    F("IFPRI – International Food Policy Research Institute", "ifpri", "IFPRI", INV, [AGRO], lambda: P.taleo_rss("https://phf.tbe.taleo.net/phf04/ats/servlet/Rss?org=IFPRI&cws=43&WebPage=SRCHR&WebVersion=0&_rss_version=2")),
+    F("WRI – World Resources Institute", "wri", "WRI", INV, [CLIMA], lambda: P.workday("wri.wd501.myworkdayjobs.com", "wri", "WRI")),
+    F("MiracleFeet", "miraclefeet", "MiracleFeet", ONG, [DS], lambda: P.bamboohr("miraclefeet")),
+    F("Thousand Currents", "tc", "Thousand Currents", FUN, [DS], lambda: P.bamboohr("thousandcurrents")),
+    F("Sustainable Harvest International", "shi", "Sustainable Harvest International", ONG, [AGRO], lambda: P.bamboohr("sustainableharvest")),
+    F("IISD", "iisd", "IISD", INV, [CLIMA], lambda: P.bamboohr("iisd")),
+    F("GEM (Global Energy Monitor)", "gem", "Global Energy Monitor", INV, [CLIMA], lambda: P.bamboohr("globalenergymonitor")),
+    F("Clean Air Task Force (CATF)", "catf", "Clean Air Task Force", ONG, [CLIMA], lambda: P.breezy("https://clean-air-task-force.breezy.hr/json")),
+    F("CARDI", "cardi", "CARDI", INV, [AGRO], lambda: P.wordpress("https://www.cardi.org/wp-json/wp/v2/posts?categories=3&per_page=20"), americas=True),
+    F("CARE USA", "care", "CARE USA", ONG, [DS], lambda: P.taleo_rss("https://phg.tbe.taleo.net/phg02/ats/servlet/Rss?org=CAREUSA&cws=52")),
+    F("WWF (SmartRecruiters)", "wwf-smart", "WWF", ONG, [NAT], lambda: P.smartrecruiters("WorldWildlifeFundInc1"), clave="ref"),
+    F("Ember", "ember", "Ember", ONG, [CLIMA], lambda: S.workable("ember-1")),
+    F("Heifer International", "heifer", "Heifer International", ONG, [AGRO, DS], lambda: S.jobvite("heifer")),
+
+    # --- B. HTML y sitemaps ---
+    F("Fairtrade International", "fairtrade", "Fairtrade International", ONG, [AGRO], lambda: _fairtrade()),
+    F("Volcafe", "volcafe", "Volcafe (ED&F Man)", EMP, [AGRO], S.volcafe),
+    F("Control Union Chile", "controlunion", "Control Union Chile", EMP, [AGRO], S.control_union, pais="Chile"),
+    F("Pegas con Sentido", "pegas", None, None, [], S.pegas, agregador=True),
+    F("Ecocert", "ecocert", "Ecocert", EMP, [AGRO], S.ecocert),
+    F("BID (IDB)", "bid", "BID (IDB)", MUL, [FIN], lambda: S.sitemap_successfactors("jobs.iadb.org", "MDY")),
+    F("CIP – Centro Internacional de la Papa (CGIAR)", "cip", "CIP (CGIAR)", INV, [AGRO], lambda: S.zoho("https://cgiar.zohorecruit.com/jobs/CIP-Jobs")),
+    F("Alliance Bioversity-CIAT", "ciat", "Alliance Bioversity-CIAT", INV, [AGRO], lambda: S.zoho("https://bioversityinternational.zohorecruit.eu/jobs/Careers")),
+    F("IPA (Innovations for Poverty Action)", "ipa", "IPA (Innovations for Poverty Action)", INV, [DS], S.ipa),
+    F("SIG (Spatial Informatics Group)", "sig", "SIG (Spatial Informatics Group)", EMP, [NAT], S.sig),
+    F("Cosecha Partners", "cosecha", "Cosecha Partners", EIM, [AGRO], S.cosecha, americas=True),
+    F("Prosper Global (ex Mercy Corps)", "prosper", "Prosper Global", ONG, [DS], lambda: S.jobvite("prosperglobal")),
+    F("Rare", "rare", "Rare", ONG, [NAT], S.rare),
+    F("Caribbean Climate-Smart Accelerator (CCSA)", "ccsa", "Caribbean Climate-Smart Accelerator", ONG, [CLIMA], S.ccsa, americas=True),
+    F("CCCCC – Centro de Cambio Climático de la Comunidad del Caribe", "ccccc", "CCCCC (Caribbean Community Climate Change Centre)", MUL, [CLIMA],
+      lambda: S.rss("https://caribbeanclimate.org/blog/category/opportunities-notices/careers/feed/"), americas=True),
+    F("WWF-Brasil (Gupy)", "wwf-br", "WWF-Brasil", ONG, [NAT], lambda: S.gupy("wwfbrasil")),
+    F("WWF México", "wwf-mx", "WWF México", ONG, [NAT], lambda: S.panda("https://www.wwf.org.mx/el_panda/convocatorias_y_bolsa_de_trabajo/", "https://www.wwf.org.mx/", "México")),
+    F("WWF Perú", "wwf-pe", "WWF Perú", ONG, [NAT], lambda: S.panda("https://www.wwf.org.pe/wwf/convocatoriaconsultorias/", "https://www.wwf.org.pe/", "Perú")),
+    F("WWF Paraguay", "wwf-py", "WWF Paraguay", ONG, [NAT], lambda: S.panda("https://www.wwf.org.py/informate/convocatorias/", "https://www.wwf.org.py/", "Paraguay")),
+    F("WWF Chile", "wwf-cl", "WWF Chile", ONG, [NAT], lambda: S.panda("https://www.wwf.cl/quienes_somos/trabaja_con_nosotros/", "https://www.wwf.cl/", "Chile")),
+    F("WWF Bolivia", "wwf-bo", "WWF Bolivia", ONG, [NAT], lambda: S.panda("https://www.wwf.org.bo/convocatorias_wwf_bolivia/", "https://www.wwf.org.bo/", "Bolivia")),
+    F("J-PAL LAC", "jpal", "J-PAL LAC", INV, [DS], S.jpal),
+
+    # --- C. ONU (solo en la tarde) ---
+    F("ONU (careers.un.org)", "onu", "Naciones Unidas", MUL, [DS], S.onu, onu=True),
+    F("UNICEF", "unicef", "UNICEF", MUL, [DS], S.unicef, onu=True),
+    F("UN Women", "unwomen", "ONU Mujeres", MUL, [DS], lambda: P.oracle_hcm("estm.fa.em2.oraclecloud.com", "CX_1001"), onu=True),
+    F("PNUD (UNDP)", "pnud", "PNUD (UNDP)", MUL, [DS], lambda: P.oracle_hcm("estm.fa.em2.oraclecloud.com", "CX_1"), onu=True),
+    F("UNESCO", "unesco", "UNESCO", MUL, [DS], lambda: S.sitemap_successfactors("careers.unesco.org", "DMY"), onu=True),
+    F("OIM (IOM)", "oim", "OIM (IOM)", MUL, [DS], lambda: P.oracle_hcm("fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com", "CX_1001"), onu=True),
+    F("WMO – Organización Meteorológica Mundial", "wmo", "OMM (WMO)", MUL, [CLIMA], lambda: P.oracle_hcm("estm.fa.em2.oraclecloud.com", "CX_5001"), onu=True),
+    F("FAO", "fao", "FAO", MUL, [AGRO], S.fao, onu=True, aviso=True),
+]
+
+
+def _fairtrade():
+    import re
+    from util import bajar, texto
+    t = bajar("https://fairtrade-portal.rexx-recruitment.com/")
+    out, vistos = [], set()
+    for m in re.finditer(r'href="(https://fairtrade-portal\.rexx-recruitment\.com/[^"]*-j(\d+)\.html)"[^>]*>(.*?)</a>(.*?)joboffer_informations joboffer_box">(.*?)</div>', t, re.S):
+        if m.group(2) in vistos:
+            continue
+        vistos.add(m.group(2))
+        out.append({"id": m.group(2), "titulo": texto(m.group(3)), "url": m.group(1), "ubicacion": texto(m.group(5)),
+                    "publicado": None, "cierre": None, "descripcion": ""})
+    return out
+
+
+# Prefijos antiguos que aparecen en Notion para la misma fuente (para no duplicar).
+ALIAS_PREFIJO = {
+    "undp": "pnud", "nature": "tnc", "un": "onu", "worldwildlifefundinc1": "wwf-smart", "wwf": "wwf-smart",
+    "omm": "wmo", "onumujeres": "unwomen", "un-women": "unwomen", "iom": "oim", "sistema-b": "sistemab", "blab": "sistemab",
+    "jpal-lac": "jpal", "cgiar": "cip", "wwfbr": "wwf-br", "fairtrade-int": "fairtrade",
+}

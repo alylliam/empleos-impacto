@@ -1,0 +1,91 @@
+"""Vigilante de páginas sin lista de vacantes (texto libre).
+
+En cada corrida baja la página, se queda con las líneas y links que hablan de empleo
+y las compara con la corrida anterior. Solo avisa lo que apareció de nuevo, para que
+Claude lo lea y decida si hay una vacante. La primera vez solo guarda la página (no avisa).
+
+La memoria queda en radar/salida/vigilancia.json (GitHub la guarda en cada corrida).
+Solo se vigilan páginas cuyo robots.txt lo permite y sin bloqueo anti-robots.
+"""
+import hashlib
+import json
+import os
+import re
+
+from util import FalloFuente, bajar, norm, texto
+
+ONG = "ONG / sin fines de lucro"
+FUN = "Fundación / fondo filantrópico"
+MUL = "Multilateral / ONU / banco de desarrollo"
+INV = "Investigación / universidad"
+EIM = "Empresa de impacto (B / social / cooperativa)"
+
+# nombre (igual que en la ficha técnica), prefijo, url, tipo, vertical, país
+PAGINAS = [
+    ("AMATELA", "amatela", "https://www.amatela.org/unete-amatela", ONG, ["Naturaleza"], None),
+    ("BCRC-Caribe (Centro Regional del Convenio de Basilea)", "bcrc", "https://www.bcrc-caribbean.org/category/opportunities/", MUL, ["Clima"], None),
+    ("Belize Audubon Society", "bas", "https://belizeaudubon.org/", ONG, ["Naturaleza"], "Belice"),
+    ("BFREE (Belize Foundation for Research & Environmental Education)", "bfree", "https://www.bfreebz.org/get-involved/", ONG, ["Naturaleza"], "Belice"),
+    ("Caribbean Biodiversity Fund (CBF)", "cbf", "https://caribbeanbiodiversityfund.org/join-our-team/", FUN, ["Naturaleza"], None),
+    ("CCREEE – Centro Caribeño de Energía Renovable y Eficiencia Energética", "ccreee", "https://www.ccreee.org/procurements/tor-me/", MUL, ["Clima"], None),
+    ("FUNDES", "fundes", "https://fundes.org/", EIM, ["Desarrollo Social"], None),
+    ("Root Capital", "rootcapital", "https://rootcapital.org/careers/", ONG, ["Finanzas", "Agro"], None),
+    ("SOIL Haití", "soil", "https://www.oursoil.org/", ONG, ["Desarrollo Social"], "Haití"),
+    ("Southern Voice", "southernvoice", "https://southernvoice.org/career-opportunity/", INV, ["Desarrollo Social"], None),
+    ("Vivamos Mejor Guatemala", "vivamosmejor", "https://vivamosmejor.org.gt/involucrate/", ONG, ["Desarrollo Social"], "Guatemala"),
+    ("VOICE Network", "voice", "https://voicenetwork.cc/news-updates/hiring-latin-america/", ONG, ["Agro"], None),
+    ("WCS Belize (Wildlife Conservation Society)", "wcs-bz", "https://belize.wcs.org/en-us/About-Us/Career-Opportunities.aspx", ONG, ["Naturaleza"], "Belice"),
+    ("Ya'axché Conservation Trust", "yaaxche", "https://www.yaaxche.org/careers/", ONG, ["Naturaleza"], "Belice"),
+]
+
+_EMPLEO = re.compile(
+    r"vacan|empleo|trabaj|consultor|consultan|cargo|puesto|position|\bjobs?\b|hiring|career|oportunidad|opportunit|"
+    r"convocatoria|deadline|fecha limite|cierre|apply|postul|recruit|officer|manager|coordinat|specialist|especialista|"
+    r"assistant|asistente|ranger|guardaparque|intern|pasant|\btdr\b|terms of reference|terminos de referencia|analyst|analista|director")
+
+
+def _huellas(html):
+    """Líneas y links que hablan de empleo, normalizados."""
+    html = re.sub(r"(?is)<(script|style|nav|footer|header)[^>]*>.*?</\1>", " ", html)
+    out = {}
+    for linea in texto(html).split("\n"):
+        l = linea.strip()
+        if 8 <= len(l) <= 300 and _EMPLEO.search(norm(l)):
+            out[norm(l)] = l
+    for m in re.finditer(r'<a\b[^>]*href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', html, re.S | re.I):
+        t = texto(m.group(2))
+        if t and (_EMPLEO.search(norm(t)) or _EMPLEO.search(norm(m.group(1)))) and len(t) <= 200:
+            out[norm(t) + " -> " + m.group(1)] = "%s -> %s" % (t, m.group(1))
+    return out
+
+
+def revisar(ruta_estado, activas=None):
+    """Devuelve (cambios, errores). `activas`: nombres a vigilar (None = todas)."""
+    try:
+        estado = json.load(open(ruta_estado))
+    except Exception:
+        estado = {}
+    cambios, errores = [], []
+    for nombre, prefijo, url, tipo, vertical, pais in PAGINAS:
+        if activas is not None and nombre not in activas:
+            continue
+        try:
+            h = _huellas(bajar(url))
+        except FalloFuente as e:
+            errores.append({"fuente": nombre, "error": str(e)})
+            continue
+        if not h:
+            errores.append({"fuente": nombre, "error": "la página no tiene texto de empleo (¿cambió el diseño?)"})
+            continue
+        claves = {hashlib.sha1(k.encode()).hexdigest()[:12]: v for k, v in h.items()}
+        previas = estado.get(url)
+        estado[url] = sorted(claves)
+        if previas is None:
+            continue  # primera vez: solo se guarda
+        nuevas = [v for k, v in claves.items() if k not in set(previas)]
+        if nuevas:
+            cambios.append({"fuente": nombre, "prefijo": prefijo, "pagina": url, "tipo_organizacion": tipo,
+                            "vertical_sugerida": vertical, "pais_sugerido": pais, "lineas_nuevas": nuevas[:40]})
+    os.makedirs(os.path.dirname(ruta_estado), exist_ok=True)
+    json.dump(estado, open(ruta_estado, "w"), indent=0)
+    return cambios, errores

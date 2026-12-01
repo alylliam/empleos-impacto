@@ -1,0 +1,549 @@
+"""Lectores de sitios propios (HTML, sitemaps y APIs particulares)."""
+import html as htmlmod
+import json
+import re
+import xml.etree.ElementTree as ET
+
+from util import (FalloFuente, bajar, bajar_json, fecha_iso, fecha_texto, texto, paises_en, hoy)
+from plataformas import cierre_en_texto
+
+try:
+    from zoneinfo import ZoneInfo
+    NY = ZoneInfo("America/New_York")
+except Exception:  # pragma: no cover
+    NY = None
+
+
+def _anclas(html_txt):
+    """(href, texto) de cada <a>."""
+    for m in re.finditer(r'<a\b[^>]*?href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', html_txt, re.S | re.I):
+        yield htmlmod.unescape(m.group(1)), texto(m.group(2)), m.start()
+
+
+def _jsonld(html_txt):
+    for m in re.finditer(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', html_txt, re.S | re.I):
+        try:
+            d = json.loads(m.group(1).strip())
+        except ValueError:
+            continue
+        for x in (d if isinstance(d, list) else [d]):
+            if isinstance(x, dict) and x.get("@type") == "JobPosting":
+                return x
+            if isinstance(x, dict) and "@graph" in x:
+                for y in x["@graph"]:
+                    if isinstance(y, dict) and y.get("@type") == "JobPosting":
+                        return y
+    return {}
+
+
+# ---------- Sistema ONU ----------
+
+def onu():
+    out, pagina, total = [], 0, 1
+    while pagina * 100 < total and pagina < 10:
+        d = bajar_json("https://careers.un.org/api/public/opening/jo/list/filteredV2/en", metodo="POST",
+                       datos={"filterConfig": {"keyword": ""},
+                              "pagination": {"page": pagina, "itemPerPage": 100, "sortBy": "startDate", "sortDirection": -1}})
+        data = d.get("data") or {}
+        total = int(data.get("count") or 0)
+        for j in data.get("list", []):
+            ds = j.get("dutyStation") or []
+            ciudades = ", ".join((x or {}).get("description", "") for x in ds)
+            dept = (j.get("dept") or {}).get("name", "")
+            out.append({
+                "id": str(j["jobId"]), "titulo": j.get("postingTitle") or j.get("jobTitle"),
+                "url": "https://careers.un.org/jobSearchDescription/%s?language=en" % j["jobId"],
+                "ubicacion": ciudades, "empresa": dept or None,
+                "publicado": fecha_iso(j.get("startDate"), NY), "cierre": fecha_iso(j.get("endDate"), NY),
+                "descripcion": texto(j.get("jobDescription"), 2500),
+                "extra": "%s · %s" % ((j.get("jc") or {}).get("name", ""), j.get("jobLevel", "")),
+            })
+        pagina += 1
+    return out
+
+
+def unicef():
+    out, vistos = [], set()
+    for p in (1, 2, 3):
+        t = bajar("https://jobs.unicef.org/jobs/search?query=LACR&page=%d" % p)
+        for href, txt, _ in _anclas(t):
+            if "/jobs/" not in href or "search" in href or "lacr" not in href.lower():
+                continue
+            url = href if href.startswith("http") else "https://jobs.unicef.org" + href
+            if url in vistos:
+                continue
+            vistos.add(url)
+            slug = url.rstrip("/").rsplit("/", 1)[-1]
+            m = re.search(r"(00\d{6})", slug)
+            aviso = {"id": m.group(1) if m else slug, "titulo": txt or slug.replace("-", " "), "url": url,
+                     "ubicacion": slug.replace("-", " "), "publicado": None, "cierre": None, "descripcion": ""}
+            aviso["detalle"] = _detalle_jsonld(url, usar_cierre=False)
+            out.append(aviso)
+    return out
+
+
+def _detalle_jsonld(url, usar_cierre=True, sufijo=""):
+    def f(a):
+        t = bajar(url + sufijo)
+        jp = _jsonld(t)
+        if jp:
+            a["publicado"] = fecha_iso(jp.get("datePosted")) or a.get("publicado")
+            if usar_cierre and jp.get("validThrough"):
+                a["cierre"] = fecha_iso(jp["validThrough"])
+            if jp.get("title") and not a.get("titulo"):
+                a["titulo"] = jp["title"]
+            locs = jp.get("jobLocation") or []
+            if isinstance(locs, dict):
+                locs = [locs]
+            partes = []
+            for l in locs:
+                ad = (l or {}).get("address") or {}
+                if isinstance(ad, dict):
+                    partes += [ad.get("addressLocality"), ad.get("addressRegion"), ad.get("addressCountry") if isinstance(ad.get("addressCountry"), str) else (ad.get("addressCountry") or {}).get("name")]
+            if any(partes):
+                a["ubicacion"] = (a.get("ubicacion", "") + " · " + ", ".join(filter(None, partes))).strip(" ·")
+                a["lugar"] = a["ubicacion"]
+            a["descripcion"] = texto(jp.get("description"), 2500) or a.get("descripcion", "")
+        else:
+            a["descripcion"] = a.get("descripcion") or texto(t, 2500)
+        if not a.get("cierre"):
+            a["cierre"] = cierre_en_texto(texto(t))
+    return f
+
+
+def sitemap_successfactors(dominio, formato_cierre):
+    """BID y UNESCO: un <loc> por vacante; la ciudad va en la URL."""
+    raw = bajar("https://%s/sitemap.xml" % dominio)
+    out = []
+    for m in re.finditer(r"<url>\s*<loc>([^<]+)</loc>(?:\s*<lastmod>([^<]+)</lastmod>)?", raw):
+        loc = htmlmod.unescape(m.group(1)).strip()
+        num = re.search(r"/(\d+)/?$", loc)
+        if not num:
+            continue
+        slug = loc.split("/job/", 1)[-1].rsplit("/", 2)[0]
+        from urllib.parse import unquote
+        slug_txt = unquote(slug).replace("-", " ")
+        aviso = {"id": num.group(1), "titulo": slug_txt, "url": loc, "ubicacion": slug_txt,
+                 "publicado": fecha_iso(m.group(2)), "cierre": None, "descripcion": "", "fecha_aprox": True}
+        aviso["detalle"] = _detalle_sf(loc, formato_cierre)
+        out.append(aviso)
+    return out
+
+
+def _detalle_sf(url, formato_cierre):
+    def f(a):
+        t = bajar(url)
+        m = re.search(r'<title>([^<]+)</title>', t)
+        if m:
+            a["titulo"] = re.sub(r"\s*Job Details\s*$", "", htmlmod.unescape(m.group(1)).split("|")[0]).strip()
+        m = re.search(r'Posted"\s+content="([^"]+)"', t) or re.search(r'datePosted"\s*:\s*"([^"]+)"', t)
+        if m:
+            a["publicado"] = fecha_iso(m.group(1))
+            a.pop("fecha_aprox", None)
+        txt = texto(t)
+        m = re.search(r"(Posting End Date|Application deadline[^:]*|Closing date|Fecha de cierre)\s*:?\s*([^\n]{6,40})", txt, re.I)
+        if m:
+            a["cierre"] = fecha_texto(m.group(2), formato_cierre)
+        m = re.search(r"(Duty Station|City|Location|Lugar de destino)\s*:\s*([^\n]{2,60})", txt)
+        if m:
+            a["ubicacion"] = m.group(2) + " · " + a["ubicacion"]
+        i = max(txt.find("Job Description"), txt.find("OVERVIEW"), 0)
+        a["descripcion"] = txt[i:i + 2500]
+    return f
+
+
+def oxfam_lac():
+    d = bajar_json("https://lac.oxfam.org/wp-json/wp/v2/pages?slug=empleos")
+    if not d:
+        raise FalloFuente("página empleos vacía")
+    html_c = (d[0].get("content") or {}).get("rendered", "")
+    contenido = texto(html_c)
+    out, vistos = [], set()
+    for href, txt, pos in _anclas(html_c):
+        if "oxfamintermon.org/jobs/" not in href or href in vistos or "base-de-talento" in href:
+            continue
+        vistos.add(href)
+        bloque_html = html_c[max(0, pos - 6000):pos]
+        cabs = re.findall(r"<h[1-6][^>]*>(.*?)</h[1-6]>", bloque_html, re.S)
+        if not cabs:
+            cabs = re.findall(r"<strong>(.*?)</strong>", bloque_html, re.S)[:1]
+        genericos = ("objetivo", "requisito", "funcion", "perfil", "responsab", "como postular", "condicion", "ofrecemos", "sobre")
+        cabs = [c for c in cabs if not texto(c).lower().startswith(genericos)] or cabs
+        titulo = texto(cabs[-1]) if cabs else ""
+        if not titulo or titulo.lower().startswith(genericos):
+            titulo = href.rstrip("/").rsplit("/", 1)[-1].replace("-", " ").capitalize()
+        corte = bloque_html.rfind(cabs[-1]) if cabs else 0
+        antes = texto(bloque_html[corte:])
+        out.append({"id": href.rstrip("/").rsplit("/", 1)[-1], "titulo": titulo,
+                    "url": href, "ubicacion": antes[-800:], "publicado": fecha_iso(d[0].get("modified")),
+                    "cierre": cierre_en_texto(antes), "descripcion": antes[-2500:], "fecha_aprox": True})
+    if not out and "no hay procesos" not in contenido.lower():
+        out.append({"id": "revisar", "titulo": "(Oxfam: la página cambió, revisar)", "url": "https://lac.oxfam.org/empleos/",
+                    "ubicacion": "", "publicado": None, "cierre": None, "descripcion": contenido[:1500], "alerta": True})
+    return out
+
+
+def kiwa():
+    out, pagina = [], 1
+    while pagina < 20:
+        d = bajar_json("https://careers.kiwa.com/api/careersList", metodo="POST", datos={
+            "searchRootId": "adb33c5e-0d07-463b-8f26-4be027e99504", "language": "es", "pageNumber": pagina,
+            "perPage": 50, "searchQuery": "", "filters": []})
+        lista = d.get("results") or d.get("items") or d.get("data") or (d if isinstance(d, list) else [])
+        if isinstance(lista, dict):
+            lista = lista.get("items") or lista.get("results") or []
+        if not lista:
+            break
+        for j in lista:
+            link = j.get("link") or j.get("url") or ""
+            if link and not link.startswith("http"):
+                link = "https://careers.kiwa.com" + link
+            out.append({
+                "id": (link.rstrip("/").rsplit("/", 1)[-1] or str(j.get("id"))), "titulo": j.get("title") or j.get("name"),
+                "url": link, "ubicacion": ", ".join(filter(None, [str(j.get(k) or "") for k in ("city", "location", "country", "countryName")])),
+                "publicado": fecha_iso(j.get("publicationDate") or j.get("date") or j.get("publishedDate")),
+                "cierre": fecha_iso(j.get("endDate") or j.get("closingDate")), "descripcion": texto(j.get("jobSummary") or j.get("intro") or j.get("description"), 1500), "extra": j.get("jobType"),
+            })
+        pagina += 1
+        if len(lista) < 50:
+            break
+    return out
+
+
+def iica():
+    d = bajar_json("https://iica.int/wp-json/wp/v2/job_opportunity?per_page=50")
+    out = []
+    for j in d:
+        cont = texto((j.get("content") or {}).get("rendered"), 3000)
+        url = j.get("link")
+        aviso = {"id": str(j["id"]), "titulo": texto((j.get("title") or {}).get("rendered")), "url": url,
+                 "ubicacion": cont[:500], "publicado": fecha_iso(j.get("date")),
+                 "cierre": cierre_en_texto(cont), "descripcion": cont[:2500]}
+        if len(cont) < 200:
+            aviso["detalle"] = _iica_pdf(j["id"])
+        out.append(aviso)
+    return out
+
+
+def _iica_pdf(id_):
+    def f(a):
+        m = bajar_json("https://iica.int/wp-json/wp/v2/media?parent=%s" % id_)
+        pdfs = [x for x in m if (x.get("mime_type") or "").endswith("pdf")]
+        if pdfs:
+            pdfs.sort(key=lambda x: x.get("date") or "")
+            a["url"] = pdfs[-1].get("source_url")
+            a["nota_radar"] = "Link = PDF del aviso (la página no tiene texto)."
+        else:
+            a["alerta"] = "IICA sin aviso (sin texto ni PDF)"
+    return f
+
+
+def zoho(url_lista):
+    t = bajar(url_lista)
+    m = re.search(r'<input[^>]*value="([^"]*)"[^>]*id="jobs"', t) or re.search(r'id="jobs"[^>]*value="([^"]*)"', t)
+    if not m:
+        raise FalloFuente("no aparece el JSON de avisos (posible cambio de diseño)")
+    datos = json.loads(htmlmod.unescape(m.group(1)))
+    out = []
+    for j in datos:
+        if j.get("Publish") is False or j.get("Is_Locked"):
+            continue
+        desc = texto(j.get("Job_Description"), 3000)
+        out.append({
+            "id": str(j["id"]), "titulo": j.get("Posting_Title"), "url": "%s/%s" % (url_lista, j["id"]),
+            "ubicacion": ", ".join(filter(None, [j.get("City"), j.get("State"), j.get("Country")])) + (" (remote)" if j.get("Remote_Job") else ""),
+            "publicado": fecha_iso(j.get("Date_Opened")), "cierre": cierre_en_texto(desc) or fecha_iso(j.get("Target_Date")),
+            "descripcion": desc[:2500], "extra": j.get("Job_Type") or "",
+        })
+    return out
+
+
+def ipa():
+    out, vistos = [], set()
+    for p in range(0, 8):
+        t = bajar("https://poverty-action.org/current-opportunities?page=%d" % p)
+        nuevos = 0
+        for bloque in t.split('view-grouping-content')[1:]:
+            pais = re.findall(r"<h3>([^<]+)</h3>", bloque[:600])
+            pais = texto(pais[0]) if pais else ""
+            region = ""
+            for m in re.finditer(r'<a href="(/[^"]+)" class="link-stnd">(.*?)</a>', bloque.split('view-grouping-header')[0], re.S):
+                href, txt = m.group(1), texto(m.group(2))
+                url = "https://poverty-action.org" + href
+                if url in vistos:
+                    continue
+                vistos.add(url)
+                nuevos += 1
+                aviso = {"id": href.strip("/"), "titulo": txt, "url": url, "ubicacion": pais,
+                         "publicado": None, "cierre": None, "descripcion": ""}
+                aviso["detalle"] = _detalle_texto(url)
+                out.append(aviso)
+        if nuevos == 0:
+            break
+    return out
+
+
+def _detalle_texto(url, formato="DMY"):
+    def f(a):
+        t = texto(bajar(url))
+        a["cierre"] = a.get("cierre") or cierre_en_texto(t, formato)
+        a["descripcion"] = t[:3000]
+    return f
+
+
+def jpal():
+    out, vistos = [], set()
+    for p in range(0, 10):
+        t = bajar("https://www.povertyactionlab.org/careers?page=%d" % p)
+        filas = t.split('class="views-row"')[1:]
+        nuevos = 0
+        for f in filas:
+            m = re.search(r'href="(/careers/[^"]+)"[^>]*>(.*?)</a>', f, re.S)
+            if not m or m.group(1) in vistos:
+                continue
+            vistos.add(m.group(1))
+            nuevos += 1
+            paises = re.findall(r"<li>([^<]+)</li>", f.split("job-teaser-country", 1)[-1][:600]) if "job-teaser-country" in f else []
+            slug = m.group(1).rsplit("/", 1)[-1]
+            n = re.search(r"-job-(\d+)$", slug)
+            url = "https://www.povertyactionlab.org" + m.group(1)
+            aviso = {"id": n.group(1) if n else slug, "titulo": texto(m.group(2)), "url": url,
+                     "ubicacion": ", ".join(texto(x) for x in paises), "publicado": None, "cierre": None,
+                     "descripcion": "", "sin_fechas": True}
+            aviso["detalle"] = _detalle_texto(url)
+            out.append(aviso)
+        if nuevos == 0:
+            break
+    return out
+
+
+def workable(cuenta):
+    d = bajar_json("https://apply.workable.com/api/v1/widget/accounts/%s" % cuenta)
+    out = []
+    for j in d.get("jobs", []):
+        locs = ", ".join(filter(None, [(l.get("city") or "") + " " + (l.get("country") or "") for l in j.get("locations") or []]))
+        out.append({"id": j.get("shortcode"), "titulo": j.get("title"), "url": j.get("url"),
+                    "ubicacion": locs + (" (remote)" if j.get("telecommuting") else ""), "remoto": bool(j.get("telecommuting")),
+                    "publicado": fecha_iso(j.get("published_on") or j.get("created_at")), "cierre": None, "descripcion": ""})
+    return out
+
+
+def sig():
+    t = bajar("https://sig-gis.com/careers/")
+    zona = t.split("Open <span>Positions", 1)[-1]
+    zona = re.split(r"<h2[^>]*>\s*Who we are", zona)[0]
+    partes = re.split(r'<h2 class="elementor-heading-title[^"]*">', zona)[1:]
+    out = []
+    for p in partes:
+        titulo = texto(p.split("</h2>", 1)[0])
+        cuerpo = texto(p.split("</h2>", 1)[-1], 1500)
+        if not titulo:
+            continue
+        links = [h for h, _, _ in _anclas(p) if "sig-gis.com" in h and "careers" not in h]
+        slug = re.sub(r"[^a-z0-9]+", "-", titulo.lower()).strip("-")
+        out.append({"id": slug, "titulo": titulo, "url": links[0] if links else "https://sig-gis.com/careers/",
+                    "sin_link_propio": not links, "ubicacion": cuerpo[:400], "publicado": None, "cierre": None,
+                    "descripcion": cuerpo, "sin_fechas": True})
+    return out
+
+
+def cosecha():
+    t = bajar("https://cosechapartners.com/careers/")
+    out = []
+    for m in re.finditer(r'href="(https://[^"]*supabase[^"]*\.pdf)"', t):
+        pdf = m.group(1)
+        antes = t[max(0, m.start() - 8000):m.start()]
+        antes = antes[antes.rfind('class="card-title"'):] if 'class="card-title"' in antes else antes
+        cab = re.findall(r'class="card-title"[^>]*>(.*?)</', antes, re.S)
+        titulo = texto(cab[-1]) if cab else ""
+        bloque = texto(antes[-1200:])
+        nombre = pdf.rsplit("/", 1)[-1]
+        if "talent" in (titulo + nombre).lower() and "pool" in (titulo + nombre).lower():
+            continue
+        out.append({"id": nombre.lower(), "titulo": titulo, "url": pdf, "ubicacion": bloque[-300:] + " " + nombre,
+                    "publicado": None, "cierre": None, "descripcion": bloque, "sin_fechas": True})
+    return out
+
+
+def jobvite(cuenta):
+    t = bajar("https://jobs.jobvite.com/%s/jobs" % cuenta)
+    out = []
+    for m in re.finditer(r'<a href="(/%s/job/([A-Za-z0-9]+))"[^>]*>(.*?)</a>' % cuenta, t, re.S):
+        nombre = re.search(r'jv-job-list-name">(.*?)</div>', m.group(3), re.S)
+        lugar = re.search(r'jv-job-list-location">(.*?)</div>', m.group(3), re.S)
+        url = "https://jobs.jobvite.com" + m.group(1)
+        aviso = {"id": m.group(2), "titulo": texto(nombre.group(1) if nombre else m.group(3)), "url": url,
+                 "ubicacion": texto(lugar.group(1)) if lugar else "", "publicado": None, "cierre": None, "descripcion": ""}
+        aviso["detalle"] = _detalle_jsonld(url, usar_cierre=False)
+        out.append(aviso)
+    return out
+
+
+def rare():
+    t = bajar("https://rare.org/careers/")
+    out, vistos = [], set()
+    for tabla in re.findall(r"<table.*?</table>", t, re.S):
+        cab = re.search(r"<th>(.*?)</th>", tabla, re.S)
+        region = texto(cab.group(1)) if cab else ""
+        for fila in re.findall(r"<tr>(.*?)</tr>", tabla, re.S):
+            celdas = re.findall(r"<td>(.*?)</td>", fila, re.S)
+            m = re.search(r'href="(https://careers-rare\.icims\.com/jobs/(\d+)/[^"?]+/job)', fila)
+            if not m or m.group(2) in vistos:
+                continue
+            titulo = texto(celdas[0]) if celdas else ""
+            if not titulo:
+                continue
+            vistos.add(m.group(2))
+            url = m.group(1) + "?mode=view"
+            aviso = {"id": m.group(2), "titulo": titulo, "url": url,
+                     "ubicacion": (texto(celdas[1]) if len(celdas) > 1 else "") + " · " + region,
+                     "publicado": None, "cierre": None, "descripcion": ""}
+            aviso["detalle"] = _detalle_jsonld(url, usar_cierre=False, sufijo="&in_iframe=1")
+            out.append(aviso)
+    return out
+
+
+def volcafe():
+    t = bajar("https://www.volcafe.com/pages/careers")
+    out = []
+    for m in re.finditer(r'<li>\s*<a href="(https?://(?:www\.)?edfman\.com/jobs/[^"]+)"[^>]*>(.*?)</a>(.*?)</li>', t, re.S):
+        partes = [x.strip() for x in texto(m.group(2)).split("|")]
+        pub = re.search(r"(\d{1,2})/(\d{1,2})/(\d{2,4})", m.group(3))
+        publicado = None
+        if pub:
+            y = int(pub.group(3)); y = y + 2000 if y < 100 else y
+            publicado = fecha_texto("%s/%s/%d" % (pub.group(1), pub.group(2), y), "DMY")
+        slug = m.group(1).rstrip("/").rsplit("/", 1)[-1]
+        out.append({"id": slug, "titulo": partes[0], "empresa": partes[1] if len(partes) > 1 else None,
+                    "url": m.group(1), "ubicacion": " ".join(partes[2:]) or slug.replace("-", " "),
+                    "publicado": publicado, "cierre": None, "descripcion": ""})
+    return out
+
+
+def control_union():
+    t = bajar("https://chile.controlunion.com/vacantes-chile/")
+    out = []
+    for m in re.finditer(r'href="(https://chile\.controlunion\.com/vacancy/([^"/]+)/?)"[^>]*title="([^"]*)"', t):
+        out.append({"id": m.group(2), "titulo": htmlmod.unescape(m.group(3)), "url": m.group(1), "ubicacion": "Chile",
+                    "publicado": None, "cierre": None, "descripcion": ""})
+    return out
+
+
+def pegas():
+    t = bajar("https://www.pegasconsentido.cl/ofertas-laborales")
+    out = []
+    for c in t.split('<li class="job-list__item')[1:]:
+        m = re.search(r'href="(/ofertas-laborales/(\d+)-[^"]+)"', c)
+        if not m:
+            continue
+        fecha = re.search(r'job-card__date"[^>]*datetime="([^"]+)"', c)
+        tit = re.search(r'<h[23][^>]*>(.*?)</h[23]>', c, re.S)
+        emp = re.search(r'job-card__(?:company|org|employer)[^"]*"[^>]*>(.*?)</', c, re.S)
+        data_text = re.search(r'data-text="([^"]*)"', c)
+        out.append({"id": m.group(2), "titulo": texto(tit.group(1)) if tit else "",
+                    "empresa": texto(emp.group(1)) if emp else None,
+                    "url": "https://www.pegasconsentido.cl" + m.group(1), "ubicacion": "Chile",
+                    "publicado": fecha_iso(fecha.group(1)) if fecha else None, "cierre": None,
+                    "descripcion": htmlmod.unescape(data_text.group(1))[:1500] if data_text else texto(c, 800)})
+    return out
+
+
+def ecocert():
+    out = []
+    for pais, cod in (("Chile", "es-CL"), ("Argentina", "es-AR"), ("Colombia", "es-CO"), ("México", "es-MX"), ("Perú", "es-PE")):
+        t = bajar("https://www.ecocert.com/%s/carrera" % cod)
+        for href, txt, _ in _anclas(t):
+            if "/job-offer/" not in href:
+                continue
+            url = href if href.startswith("http") else "https://www.ecocert.com" + href
+            out.append({"id": url.rstrip("/").rsplit("/", 1)[-1], "titulo": txt, "url": url, "ubicacion": pais,
+                        "publicado": None, "cierre": None, "descripcion": "", "detalle": _detalle_texto(url)})
+    return out
+
+
+def ccsa():
+    t = bajar("https://caribbeanaccelerator.org/get-involved/careers")
+    if "currently no open vacancies" in t:
+        return []
+    if "Vacancies" not in t:
+        raise FalloFuente("no aparece el bloque de vacantes (posible cambio de diseño)")
+    zona = t.split("Vacancies", 1)[-1]
+    return [{"id": "revisar", "titulo": "(CCSA publicó vacantes: revisar la página)", "url": "https://caribbeanaccelerator.org/get-involved/careers",
+             "ubicacion": "Caribe", "publicado": None, "cierre": None, "descripcion": texto(zona, 2000), "alerta": True}]
+
+
+def rss(url):
+    raw = bajar(url)
+    raiz = ET.fromstring(raw.encode("utf-8"))
+    out = []
+    for it in raiz.iter("item"):
+        link = (it.findtext("link") or "").strip()
+        desc = texto(it.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or it.findtext("description") or "", 3000)
+        out.append({"id": link.rstrip("/").rsplit("/", 1)[-1], "titulo": texto(it.findtext("title")), "url": link,
+                    "ubicacion": desc[:500], "publicado": fecha_iso(it.findtext("pubDate")),
+                    "cierre": cierre_en_texto(desc), "descripcion": desc[:2500]})
+    return out
+
+
+def gupy(sub):
+    t = bajar("https://%s.gupy.io/" % sub)
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', t, re.S)
+    if not m:
+        raise FalloFuente("no aparece __NEXT_DATA__")
+    jobs = ((json.loads(m.group(1)).get("props") or {}).get("pageProps") or {}).get("jobs") or []
+    hrefs = {h for h, _, _ in _anclas(t) if "/jobs/" in h}
+    out = []
+    for j in jobs:
+        propio = [h for h in hrefs if str(j["id"]) in h]
+        ad = ((j.get("workplace") or {}).get("address") or {})
+        url = propio[0] if propio else None
+        if url and url.startswith("/"):
+            url = "https://%s.gupy.io%s" % (sub, url)
+        out.append({"id": str(j["id"]), "titulo": j.get("title"), "url": url or "https://%s.gupy.io/" % sub,
+                    "sin_link_propio": not propio,
+                    "ubicacion": ", ".join(filter(None, [ad.get("city"), ad.get("state"), ad.get("country"), (j.get("workplace") or {}).get("workplaceType")])),
+                    "publicado": fecha_iso(j.get("publishedDate")), "cierre": fecha_iso(j.get("applicationDeadline")),
+                    "descripcion": j.get("type") or ""})
+    return out
+
+
+def panda(url, raiz, pais):
+    """Páginas de oficinas WWF (CMS de panda.org)."""
+    t = bajar(url)
+    t = re.sub(r"(?is)<(script|style).*?</\1>", " ", t)
+    out, vistos = [], set()
+    for href, txt, pos in _anclas(t):
+        m = re.match(r"^\?(?:uNewsID=)?(\d+)", href)
+        if not m or not txt or m.group(1) in vistos:
+            continue
+        vistos.add(m.group(1))
+        antes = texto(t[max(0, pos - 700):pos])
+        fecha = None
+        fechas = re.findall(r"\b(\d{1,2} (?:[A-Za-z]{3,10})\.? \d{4})\b", antes)
+        if fechas:
+            fecha = fecha_texto(fechas[-1])
+        else:
+            despues = texto(t[pos:pos + 400])
+            f2 = re.findall(r"\b(\d{1,2} (?:[A-Za-z]{3,10})\.? \d{4})\b", despues)
+            fecha = fecha_texto(f2[0]) if f2 else None
+        mf = re.match(r"^(\d{1,2} [A-Za-z]{3,10}\.? \d{4})\s+(.*)$", txt)
+        if mf:
+            fecha, txt = fecha_texto(mf.group(1)), mf.group(2)
+        out.append({"id": m.group(1), "titulo": txt, "url": raiz + href, "ubicacion": pais, "paises": [pais],
+                    "publicado": fecha, "cierre": None, "descripcion": "", "detalle": _detalle_texto(raiz + href)})
+    return out
+
+
+def fao():
+    url = ("https://jobs.fao.org/careersection/feed/joblist.rss?lang=en&portal=8105120163&searchtype=3"
+           "&f=null&s=1%7CD&a=null&multiline=true")
+    raw = bajar(url)
+    raiz = ET.fromstring(raw.encode("utf-8"))
+    out = []
+    for it in raiz.iter("item"):
+        link = htmlmod.unescape((it.findtext("link") or "").strip())
+        m = re.search(r"job=(\d+)", link)
+        desc = texto(it.findtext("description") or "", 1500)
+        out.append({"id": m.group(1) if m else link, "titulo": texto(it.findtext("title")), "url": link,
+                    "ubicacion": desc[:400], "publicado": fecha_iso(it.findtext("pubDate")), "cierre": None, "descripcion": desc})
+    return out

@@ -1,0 +1,315 @@
+"""Herramientas comunes: descargar, limpiar texto, fechas y países."""
+import gzip
+import html as htmlmod
+import json
+import re
+import time
+import unicodedata
+import urllib.error
+import urllib.request
+from datetime import date, datetime, timedelta, timezone
+
+try:
+    from zoneinfo import ZoneInfo
+    CHILE = ZoneInfo("America/Santiago")
+except Exception:  # pragma: no cover
+    CHILE = timezone(timedelta(hours=-3))
+
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+
+
+class FalloFuente(Exception):
+    """La fuente no respondió o cambió de formato."""
+
+
+def hoy():
+    return datetime.now(CHILE).date()
+
+
+def bajar(url, metodo="GET", datos=None, cabeceras=None, tiempo=40, intentos=2):
+    """Descarga una URL y devuelve el texto. Reintenta una vez tras 5 segundos."""
+    cab = {"User-Agent": UA, "Accept-Encoding": "gzip", "Accept": "*/*"}
+    if cabeceras:
+        cab.update(cabeceras)
+    cuerpo = None
+    if datos is not None:
+        cuerpo = json.dumps(datos).encode() if not isinstance(datos, bytes) else datos
+        cab.setdefault("Content-Type", "application/json")
+    ultimo = None
+    for i in range(intentos):
+        try:
+            req = urllib.request.Request(url, data=cuerpo, headers=cab, method=metodo)
+            with urllib.request.urlopen(req, timeout=tiempo) as r:
+                raw = r.read()
+                if r.headers.get("Content-Encoding") == "gzip" or raw[:2] == b"\x1f\x8b":
+                    raw = gzip.decompress(raw)
+                cs = r.headers.get_content_charset() or "utf-8"
+                return raw.decode(cs, errors="replace")
+        except urllib.error.HTTPError as e:
+            ultimo = "HTTP %s" % e.code
+            if e.code in (404, 410):
+                break
+        except Exception as e:  # timeout, DNS, SSL
+            ultimo = type(e).__name__ + ": " + str(e)[:80]
+            if "SSL" in str(e) or "TLS" in str(e):
+                r = _con_curl(url, metodo, cuerpo, cab, tiempo)
+                if r is not None:
+                    return r
+        if i + 1 < intentos:
+            time.sleep(5)
+    raise FalloFuente("%s (%s)" % (ultimo, url[:90]))
+
+
+def _con_curl(url, metodo, cuerpo, cab, tiempo):
+    """Respaldo para sitios cuyo cifrado no acepta el Python del sistema."""
+    import subprocess
+    cmd = ["curl", "-s", "-L", "--compressed", "-m", str(tiempo), "-X", metodo, "-A", UA, url]
+    for k, v in cab.items():
+        if k not in ("User-Agent", "Accept-Encoding"):
+            cmd[1:1] = ["-H", "%s: %s" % (k, v)]
+    if cuerpo:
+        cmd[1:1] = ["--data-binary", cuerpo.decode()]
+    try:
+        r = subprocess.run(cmd, capture_output=True, timeout=tiempo + 5)
+        return r.stdout.decode("utf-8", "replace") if r.returncode == 0 and r.stdout else None
+    except Exception:
+        return None
+
+
+def bajar_json(url, **kw):
+    t = bajar(url, **kw)
+    try:
+        return json.loads(t)
+    except ValueError:
+        raise FalloFuente("respuesta no es JSON (%s)" % url[:90])
+
+
+def estado_http(url):
+    """Código HTTP de un link (para verificar que existe)."""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA}, method="GET")
+        with urllib.request.urlopen(req, timeout=25) as r:
+            return r.status
+    except urllib.error.HTTPError as e:
+        return e.code
+    except Exception:
+        return 0
+
+
+def texto(s, maximo=None):
+    """HTML a texto plano."""
+    if not s:
+        return ""
+    s = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", s)
+    s = re.sub(r"(?i)<br\s*/?>|</p>|</li>|</h\d>", "\n", s)
+    s = re.sub(r"<[^>]+>", " ", s)
+    s = htmlmod.unescape(htmlmod.unescape(s))
+    s = re.sub(r"[ \t\r\f\v ]+", " ", s)
+    s = re.sub(r"\n\s*\n+", "\n", s).strip()
+    if maximo and len(s) > maximo:
+        s = s[:maximo].rsplit(" ", 1)[0] + " …"
+    return s
+
+
+def norm(s):
+    """Minúsculas, sin acentos, sin puntuación ni texto entre paréntesis."""
+    s = unicodedata.normalize("NFKD", s or "")
+    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+    s = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", s)
+    s = re.sub(r"[^a-z0-9]+", " ", s)
+    return s.strip()
+
+
+# ---------- Fechas ----------
+MESES = {
+    "jan": 1, "january": 1, "ene": 1, "enero": 1, "janeiro": 1,
+    "feb": 2, "february": 2, "febrero": 2, "fev": 2, "fevereiro": 2,
+    "mar": 3, "march": 3, "marzo": 3, "marco": 3,
+    "apr": 4, "april": 4, "abr": 4, "abril": 4,
+    "may": 5, "mayo": 5, "mai": 5, "maio": 5,
+    "jun": 6, "june": 6, "junio": 6, "junho": 6,
+    "jul": 7, "july": 7, "julio": 7, "julho": 7,
+    "aug": 8, "august": 8, "ago": 8, "agosto": 8,
+    "sep": 9, "sept": 9, "september": 9, "septiembre": 9, "set": 9, "setembro": 9,
+    "oct": 10, "october": 10, "octubre": 10, "out": 10, "outubro": 10,
+    "nov": 11, "november": 11, "noviembre": 11, "novembro": 11,
+    "dec": 12, "december": 12, "dic": 12, "diciembre": 12, "dez": 12, "dezembro": 12,
+}
+
+
+def fecha_iso(valor, zona=None):
+    """Convierte varios formatos a 'AAAA-MM-DD'. Regla del Radar: si trae hora en UTC
+    distinta de medianoche, se convierte a la zona de la fuente (Chile por defecto)."""
+    if valor in (None, ""):
+        return None
+    if isinstance(valor, (int, float)):  # milisegundos (Lever)
+        return datetime.fromtimestamp(valor / 1000, CHILE).date().isoformat()
+    v = str(valor).strip()
+    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2})(?::(\d{2}))?(?:\.\d+)?\s*(Z|[+-]\d{2}:?\d{2})?)?", v)
+    if m:
+        y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        if m.group(4) and m.group(7) in ("Z", "+00:00", "+0000"):
+            hh, mm = int(m.group(4)), int(m.group(5))
+            if hh or mm:
+                dt = datetime(y, mo, d, hh, mm, tzinfo=timezone.utc).astimezone(zona or CHILE)
+                return dt.date().isoformat()
+        return "%04d-%02d-%02d" % (y, mo, d)
+    # RFC 822: "Thu, 26 Nov 2026 10:49:17 EST"
+    m = re.match(r"^(?:\w{3},\s*)?(\d{1,2})\s+([A-Za-z]{3,})\.?\s+(\d{4})", v)
+    if m and m.group(2).lower()[:3] in MESES:
+        return "%s-%02d-%02d" % (m.group(3), MESES[m.group(2).lower()[:3]], int(m.group(1)))
+    # "Wed Nov 25 00:00:00 UTC 2026"
+    m = re.match(r"^\w{3}\s+([A-Za-z]{3})\s+(\d{1,2})\s+[\d:]+\s+\w+\s+(\d{4})", v)
+    if m and m.group(1).lower() in MESES:
+        return "%s-%02d-%02d" % (m.group(3), MESES[m.group(1).lower()], int(m.group(2)))
+    return fecha_texto(v)
+
+
+def fecha_texto(s, formato_num="DMY"):
+    """Busca una fecha escrita en un texto: '5 de diciembre de 2026', 'December 5, 2026',
+    '05/12/2026' (DMY o MDY según formato_num)."""
+    if not s:
+        return None
+    t = norm(s)
+    m = re.search(r"\b(\d{1,2}) (?:de )?([a-z]{3,10})\.? (?:de |del )?(\d{4})\b", t)
+    if m and m.group(2) in MESES:
+        return _ok(int(m.group(3)), MESES[m.group(2)], int(m.group(1)))
+    m = re.search(r"\b([a-z]{3,10})\.? (\d{1,2})(?:st|nd|rd|th)? (\d{4})\b", t)
+    if m and m.group(1) in MESES:
+        return _ok(int(m.group(3)), MESES[m.group(1)], int(m.group(2)))
+    m = re.search(r"\b(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})\b", s)
+    if m:
+        a, b, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        return _ok(y, b, a) if formato_num == "DMY" else _ok(y, a, b)
+    m = re.search(r"\b(\d{4})-(\d{2})-(\d{2})\b", s)
+    if m:
+        return _ok(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+    return None
+
+
+def _ok(y, mo, d):
+    try:
+        return date(y, mo, d).isoformat()
+    except ValueError:
+        return None
+
+
+def dias_desde(iso):
+    if not iso:
+        return None
+    return (hoy() - date.fromisoformat(iso)).days
+
+
+def workday_fecha(posted_on):
+    """'Posted Today' / 'Posted Yesterday' / 'Posted 5 Days Ago' / 'Posted 30+ Days Ago'."""
+    if not posted_on:
+        return None
+    p = posted_on.lower()
+    if "today" in p:
+        return hoy().isoformat()
+    if "yesterday" in p:
+        return (hoy() - timedelta(days=1)).isoformat()
+    if "30+" in p:
+        return (hoy() - timedelta(days=31)).isoformat()
+    m = re.search(r"(\d+)\s+days?", p)
+    if m:
+        return (hoy() - timedelta(days=int(m.group(1)))).isoformat()
+    return fecha_iso(posted_on)
+
+
+# ---------- Países ----------
+# Nombre en Notion -> (código ISO, subregión)
+PAISES = {
+    "Argentina": ("AR", "Sudamérica"), "Bolivia": ("BO", "Sudamérica"), "Brasil": ("BR", "Sudamérica"),
+    "Chile": ("CL", "Sudamérica"), "Colombia": ("CO", "Sudamérica"), "Ecuador": ("EC", "Sudamérica"),
+    "Guyana": ("GY", "Sudamérica"), "Paraguay": ("PY", "Sudamérica"), "Perú": ("PE", "Sudamérica"),
+    "Surinam": ("SR", "Sudamérica"), "Uruguay": ("UY", "Sudamérica"), "Venezuela": ("VE", "Sudamérica"),
+    "Belice": ("BZ", "Centroamérica"), "Costa Rica": ("CR", "Centroamérica"), "El Salvador": ("SV", "Centroamérica"),
+    "Guatemala": ("GT", "Centroamérica"), "Honduras": ("HN", "Centroamérica"), "Nicaragua": ("NI", "Centroamérica"),
+    "Panamá": ("PA", "Centroamérica"), "México": ("MX", "México"),
+    "Cuba": ("CU", "Caribe"), "República Dominicana": ("DO", "Caribe"), "Haití": ("HT", "Caribe"),
+    "Jamaica": ("JM", "Caribe"), "Trinidad y Tobago": ("TT", "Caribe"), "Barbados": ("BB", "Caribe"),
+    "Bahamas": ("BS", "Caribe"), "Santa Lucía": ("LC", "Caribe"), "San Vicente y las Granadinas": ("VC", "Caribe"),
+    "Granada": ("GD", "Caribe"), "Antigua y Barbuda": ("AG", "Caribe"), "Dominica": ("DM", "Caribe"),
+    "San Cristóbal y Nieves": ("KN", "Caribe"), "Puerto Rico": ("PR", "Caribe"),
+}
+ISO_A_PAIS = {v[0]: k for k, v in PAISES.items()}
+
+# Palabras (normalizadas) que indican cada país: nombres en ES/EN/PT, capitales y ciudades frecuentes.
+_ALIAS = {
+    "Argentina": ["argentina", "buenos aires"],
+    "Bolivia": ["bolivia", "la paz", "santa cruz de la sierra", "cochabamba"],
+    "Brasil": ["brasil", "brazil", "sao paulo", "rio de janeiro", "brasilia", "belem", "manaus", "recife", "salvador bahia", "pantanal"],
+    "Chile": ["chile", "santiago de chile", "santiago", "valparaiso", "concepcion chile", "temuco", "antofagasta", "valdivia"],
+    "Colombia": ["colombia", "bogota", "medellin", "cali colombia", "barranquilla", "cartagena", "popayan", "antioquia"],
+    "Ecuador": ["ecuador", "quito", "guayaquil"],
+    "Guyana": ["guyana", "georgetown"],
+    "Paraguay": ["paraguay", "asuncion"],
+    "Perú": ["peru", "lima", "cusco", "cuzco", "arequipa", "puno", "piura", "junin", "madre de dios"],
+    "Surinam": ["suriname", "surinam", "paramaribo"],
+    "Uruguay": ["uruguay", "montevideo"],
+    "Venezuela": ["venezuela", "caracas", "maracaibo"],
+    "Belice": ["belize", "belice", "belmopan"],
+    "Costa Rica": ["costa rica", "san jose"],
+    "El Salvador": ["el salvador", "san salvador"],
+    "Guatemala": ["guatemala"],
+    "Honduras": ["honduras", "tegucigalpa", "san pedro sula"],
+    "Nicaragua": ["nicaragua", "managua"],
+    "Panamá": ["panama"],
+    "México": ["mexico", "cdmx", "ciudad de mexico", "guadalajara", "monterrey", "oaxaca", "chiapas", "yucatan", "merida mexico"],
+    "Cuba": ["cuba", "havana", "la habana"],
+    "República Dominicana": ["dominican republic", "republica dominicana", "santo domingo"],
+    "Haití": ["haiti", "port au prince"],
+    "Jamaica": ["jamaica", "kingston"],
+    "Trinidad y Tobago": ["trinidad", "tobago", "port of spain"],
+    "Barbados": ["barbados", "bridgetown"],
+    "Bahamas": ["bahamas", "nassau"],
+    "Santa Lucía": ["saint lucia", "st lucia", "santa lucia"],
+    "San Vicente y las Granadinas": ["saint vincent", "st vincent"],
+    "Granada": ["grenada"],
+    "Antigua y Barbuda": ["antigua"],
+    "Dominica": ["dominica"],
+    "San Cristóbal y Nieves": ["saint kitts", "st kitts", "nevis"],
+    "Puerto Rico": ["puerto rico", "san juan pr"],
+}
+_REGION_TXT = ["latin america", "latam", "america latina", "latinoamerica", "lac region", "caribbean", "caribe",
+               "central america", "centroamerica", "south america", "sudamerica", "americas", "mesoamerica", "amazon", "amazonia"]
+_REMOTO_TXT = ["remote", "remoto", "remota", "home based", "homebased", "global", "anywhere", "worldwide", "flexible", "virtual"]
+
+
+def paises_en(texto_libre):
+    """Países LATAM mencionados en un texto (nombres de Notion), en orden de aparición."""
+    t = " " + norm(texto_libre) + " "
+    hallados = []
+    for pais, alias in _ALIAS.items():
+        for a in alias:
+            i = t.find(" " + a + " ")
+            if i >= 0:
+                hallados.append((i, pais))
+                break
+    # "dominica" aparece dentro de "dominican republic"
+    nombres = [p for _, p in sorted(hallados)]
+    if "República Dominicana" in nombres and "Dominica" in nombres and " dominica " not in t.replace("dominican republic", ""):
+        nombres.remove("Dominica")
+    if "Guatemala" in nombres and "Panamá" in nombres and "panama city" in t and "guatemala" not in t:
+        pass
+    return list(dict.fromkeys(nombres))
+
+
+def menciona_region(texto_libre):
+    t = " " + norm(texto_libre) + " "
+    return any(" " + r + " " in t for r in _REGION_TXT)
+
+
+def es_remoto(texto_libre):
+    t = " " + norm(texto_libre) + " "
+    return any(" " + r + " " in t for r in _REMOTO_TXT)
+
+
+def region_de(paises):
+    if not paises:
+        return None
+    subs = {PAISES[p][1] for p in paises if p in PAISES}
+    if len(subs) == 1:
+        return subs.pop()
+    return "LATAM"

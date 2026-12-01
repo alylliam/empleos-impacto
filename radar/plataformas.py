@@ -1,0 +1,315 @@
+"""Lectores por plataforma (ATS con API pública).
+
+Cada lector devuelve una lista de avisos (dict) con estas llaves:
+  id, titulo, url, ubicacion, publicado, cierre, descripcion
+y opcionalmente: paises (lista de nombres Notion), remoto (bool), empresa, detalle (función
+que completa el aviso con más datos; se llama solo para los avisos que pasan los filtros).
+"""
+import json
+import re
+import xml.etree.ElementTree as ET
+
+from util import (FalloFuente, bajar, bajar_json, fecha_iso, fecha_texto, texto, workday_fecha,
+                  ISO_A_PAIS, paises_en)
+
+
+def greenhouse(board):
+    d = bajar_json("https://boards-api.greenhouse.io/v1/boards/%s/jobs?content=true" % board)
+    out = []
+    for j in d.get("jobs", []):
+        meta = {m.get("name", "").lower(): m.get("value") for m in j.get("metadata") or []}
+        cierre = None
+        for k, v in meta.items():
+            if "deadline" in k and v:
+                cierre = fecha_iso(v)
+        out.append({
+            "id": str(j["id"]), "titulo": j.get("title"), "url": j.get("absolute_url"),
+            "ubicacion": (j.get("location") or {}).get("name", ""),
+            "publicado": fecha_iso(j.get("first_published") or j.get("updated_at")),
+            "cierre": cierre or fecha_iso(j.get("application_deadline")),
+            "descripcion": texto(j.get("content"), 2500),
+        })
+    return out
+
+
+def lever(empresa):
+    d = bajar_json("https://api.lever.co/v0/postings/%s?mode=json" % empresa)
+    out = []
+    for j in d:
+        cat = j.get("categories") or {}
+        ubic = " / ".join(filter(None, [cat.get("location")] + (cat.get("allLocations") or [])))
+        desc = j.get("descriptionPlain") or ""
+        out.append({
+            "id": j["id"], "titulo": j.get("text"), "url": j.get("hostedUrl"),
+            "ubicacion": ubic + (" (remote)" if j.get("workplaceType") == "remote" else ""),
+            "remoto": j.get("workplaceType") == "remote",
+            "publicado": fecha_iso(j.get("createdAt")),
+            "cierre": None, "descripcion": texto(desc, 2500),
+        })
+    return out
+
+
+def smartrecruiters(empresa, nombre_url=None):
+    nombre_url = nombre_url or empresa
+    out, offset, total = [], 0, 1
+    while offset < total:
+        d = bajar_json("https://api.smartrecruiters.com/v1/companies/%s/postings?limit=100&offset=%d" % (empresa, offset))
+        total = d.get("totalFound", 0)
+        for j in d.get("content", []):
+            loc = j.get("location") or {}
+            iso = (loc.get("country") or "").upper()
+            aviso = {
+                "id": j["id"], "ref": j.get("refNumber"), "titulo": j.get("name"),
+                "url": "https://jobs.smartrecruiters.com/%s/%s" % (nombre_url, j["id"]),
+                "ubicacion": ", ".join(filter(None, [loc.get("city"), loc.get("region"), iso])) + (" (remote)" if loc.get("remote") else ""),
+                "paises": [ISO_A_PAIS[iso]] if iso in ISO_A_PAIS else None,
+                "remoto": bool(loc.get("remote")),
+                "publicado": fecha_iso(j.get("releasedDate")), "cierre": None, "descripcion": "",
+            }
+            aviso["detalle"] = _sr_detalle(empresa, j["id"])
+            out.append(aviso)
+        offset += 100
+        if not d.get("content"):
+            break
+    return out
+
+
+def _sr_detalle(empresa, id_):
+    def f(a):
+        d = bajar_json("https://api.smartrecruiters.com/v1/companies/%s/postings/%s" % (empresa, id_))
+        sec = ((d.get("jobAd") or {}).get("sections") or {})
+        partes = [((sec.get(k) or {}).get("text") or "") for k in ("jobDescription", "qualifications", "additionalInformation")]
+        a["descripcion"] = texto(" ".join(partes), 2500)
+    return f
+
+
+def teamtailor(url_json):
+    d = bajar_json(url_json)
+    out = []
+    for j in d.get("items", []):
+        jp = j.get("_jobposting") or {}
+        if isinstance(jp, str):
+            try:
+                jp = json.loads(jp)
+            except ValueError:
+                jp = {}
+        locs = jp.get("jobLocation") or []
+        if isinstance(locs, dict):
+            locs = [locs]
+        partes = []
+        for l in locs:
+            ad = (l or {}).get("address") or {}
+            partes += [ad.get("addressLocality"), ad.get("addressCountry")]
+        req = jp.get("applicantLocationRequirements") or []
+        if isinstance(req, dict):
+            req = [req]
+        partes += [(r or {}).get("name") for r in req]
+        remoto = jp.get("jobLocationType") == "TELECOMMUTE"
+        out.append({
+            "id": str(j.get("id")), "titulo": j.get("title"), "url": j.get("url"),
+            "ubicacion": ", ".join(filter(None, partes)) + (" (remote)" if remoto else ""),
+            "remoto": remoto,
+            "publicado": fecha_iso(j.get("date_published")), "cierre": None,
+            "descripcion": texto(j.get("content_html") or jp.get("description"), 2500),
+        })
+    return out
+
+
+def personio(sub):
+    raw = bajar("https://%s.jobs.personio.com/xml" % sub)
+    raiz = ET.fromstring(raw.encode("utf-8"))
+    out = []
+    for p in raiz.findall("position"):
+        oficinas = [p.findtext("office") or ""] + [o.text or "" for o in p.findall("additionalOffices/office")]
+        desc = " ".join((jd.findtext("value") or "") for jd in p.findall("jobDescriptions/jobDescription"))
+        id_ = p.findtext("id")
+        out.append({
+            "id": id_, "titulo": p.findtext("name"), "url": "https://%s.jobs.personio.com/job/%s" % (sub, id_),
+            "ubicacion": ", ".join(filter(None, oficinas)),
+            "publicado": fecha_iso(p.findtext("createdAt")), "cierre": None, "descripcion": texto(desc, 2500),
+        })
+    return out
+
+
+def bamboohr(sub):
+    d = bajar_json("https://%s.bamboohr.com/careers/list" % sub)
+    out = []
+    for j in d.get("result", []):
+        loc = j.get("location") or {}
+        ats = j.get("atsLocation") or {}
+        ubic = ", ".join(filter(None, [loc.get("city"), loc.get("state"), ats.get("city"), ats.get("state"), ats.get("country")]))
+        aviso = {
+            "id": str(j["id"]), "titulo": j.get("jobOpeningName"),
+            "url": "https://%s.bamboohr.com/careers/%s" % (sub, j["id"]),
+            "ubicacion": ubic + (" (remote)" if j.get("isRemote") else ""), "remoto": bool(j.get("isRemote")),
+            "publicado": None, "cierre": None, "descripcion": "",
+        }
+        aviso["detalle"] = _bamboo_detalle(sub, j["id"])
+        out.append(aviso)
+    return out
+
+
+def _bamboo_detalle(sub, id_):
+    def f(a):
+        d = bajar_json("https://%s.bamboohr.com/careers/%s/detail" % (sub, id_))
+        j = (d.get("result") or {}).get("jobOpening") or {}
+        a["publicado"] = fecha_iso(j.get("datePosted"))
+        a["descripcion"] = texto(j.get("description"), 2500)
+        loc = j.get("location") or {}
+        extra = ", ".join(filter(None, [loc.get("city"), loc.get("state"), loc.get("addressCountry")]))
+        if extra:
+            a["ubicacion"] = (a["ubicacion"] + ", " + extra).strip(", ")
+    return f
+
+
+def breezy(url_json):
+    d = bajar_json(url_json)
+    out = []
+    for j in d:
+        loc = j.get("location") or {}
+        pais = (loc.get("country") or {}).get("name", "")
+        remoto = bool(loc.get("is_remote"))
+        detalle_rem = ((loc.get("remote_details") or {}).get("label") or "")
+        out.append({
+            "id": j.get("id"), "titulo": j.get("name"), "url": j.get("url"),
+            "ubicacion": ", ".join(filter(None, [loc.get("name"), pais, detalle_rem])),
+            "remoto": remoto, "publicado": fecha_iso(j.get("published_date")), "cierre": None, "descripcion": "",
+        })
+    return out
+
+
+def workday(host, tenant, sitio):
+    """host p.ej. 'nature.wd108.myworkdayjobs.com'."""
+    base = "https://%s/wday/cxs/%s/%s" % (host, tenant, sitio)
+    out, offset, total = [], 0, 1
+    while offset < total and offset < 2000:
+        d = bajar_json(base + "/jobs", metodo="POST", datos={"limit": 20, "offset": offset, "searchText": "", "appliedFacets": {}})
+        if offset == 0:
+            total = d.get("total", 0)
+        for j in d.get("jobPostings", []):
+            ext = j.get("externalPath", "")
+            jr = (j.get("bulletFields") or [""])[0]
+            if not re.match(r"^[A-Z]{1,3}\d+", jr or ""):
+                m = re.search(r"(JR\d+)", ext) or re.search(r"_([A-Z]{0,3}\d{4,})(?:-\d+)?$", ext)
+                jr = m.group(1) if m else ext.rsplit("/", 1)[-1]
+            aviso = {
+                "id": jr, "titulo": j.get("title"), "url": "https://%s/%s%s" % (host, sitio, ext),
+                "ubicacion": j.get("locationsText") or "", "publicado": workday_fecha(j.get("postedOn")),
+                "cierre": None, "descripcion": "",
+            }
+            aviso["detalle"] = _wd_detalle(base, ext)
+            out.append(aviso)
+        offset += 20
+        if not d.get("jobPostings"):
+            break
+    return out
+
+
+def _wd_detalle(base, ext):
+    def f(a):
+        d = bajar_json(base + ext)
+        j = d.get("jobPostingInfo") or {}
+        if j.get("startDate"):
+            a["publicado"] = fecha_iso(j["startDate"])
+        a["cierre"] = fecha_iso(j.get("endDate"))
+        locs = [j.get("location")] + (j.get("additionalLocations") or [])
+        pais = (j.get("country") or {}).get("descriptor")
+        a["ubicacion"] = " / ".join(filter(None, locs + [pais]))
+        a["lugar"] = a["ubicacion"]
+        a["descripcion"] = texto(j.get("jobDescription"), 2500)
+        if j.get("remoteType"):
+            a["ubicacion"] += " (%s)" % j["remoteType"]
+    return f
+
+
+def taleo_rss(url):
+    raw = bajar(url)
+    raw = re.sub(r"&(?!amp;|lt;|gt;|quot;|apos;|#)", "&amp;", raw)
+    raiz = ET.fromstring(raw.encode("utf-8"))
+    out = []
+    for it in raiz.iter("item"):
+        campos = {}
+        for c in it:
+            campos[c.tag.split("}")[-1]] = (c.text or "").strip()
+        link = campos.get("link", "")
+        m = re.search(r"rid=(\d+)", link)
+        desc = campos.get("description", "")
+        out.append({
+            "id": m.group(1) if m else link, "titulo": campos.get("title"), "url": link,
+            "ubicacion": ", ".join(filter(None, [campos.get("location"), campos.get("locationCity"), campos.get("locationState"), campos.get("locationCountry")])),
+            "publicado": fecha_iso(campos.get("pubDate")),
+            "cierre": _cierre_en_texto(texto(desc)), "descripcion": texto(desc, 2500),
+        })
+    return out
+
+
+def oracle_hcm(servidor, sitio):
+    base = "https://%s/hcmRestApi/resources/latest/" % servidor
+    out, offset, total = [], 0, 1
+    while offset < total and offset < 1000:
+        url = (base + "recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;"
+               "siteNumber=%s,limit=200,offset=%d,sortBy=POSTING_DATES_DESC" % (sitio, offset))
+        d = bajar_json(url, tiempo=60)
+        it = (d.get("items") or [{}])[0]
+        total = it.get("TotalJobsCount") or 0
+        lista = it.get("requisitionList") or []
+        for r in lista:
+            iso = r.get("PrimaryLocationCountry") or ""
+            aviso = {
+                "id": str(r["Id"]), "titulo": r.get("Title"),
+                "url": "https://%s/hcmUI/CandidateExperience/en/sites/%s/job/%s" % (servidor, sitio, r["Id"]),
+                "ubicacion": "%s (%s)" % (r.get("PrimaryLocation") or "", iso),
+                "paises": [ISO_A_PAIS[iso]] if iso in ISO_A_PAIS else None,
+                "remoto": iso == "U2" or "home" in (r.get("PrimaryLocation") or "").lower(),
+                "publicado": fecha_iso(r.get("PostedDate")), "cierre": fecha_iso(r.get("PostingEndDate")),
+                "descripcion": texto(r.get("ShortDescriptionStr"), 800),
+            }
+            aviso["detalle"] = _oracle_detalle(base, sitio, r["Id"])
+            out.append(aviso)
+        offset += 200
+        if not lista:
+            break
+    return out
+
+
+def _oracle_detalle(base, sitio, id_):
+    def f(a):
+        url = (base + 'recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%%22%s%%22,siteNumber=%s' % (id_, sitio))
+        d = bajar_json(url)
+        it = (d.get("items") or [{}])[0]
+        a["cierre"] = fecha_iso(it.get("ExternalPostedEndDate")) or a.get("cierre")
+        partes = [it.get(k) or "" for k in ("ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr")]
+        a["descripcion"] = texto(" ".join(partes), 3000)
+        a["lugar"] = it.get("PrimaryLocation") or a["ubicacion"]
+        extra = [it.get("RequisitionType"), it.get("JobSchedule"), it.get("PrimaryLocation")]
+        a["ubicacion"] = " · ".join(filter(None, [a["ubicacion"]] + extra))
+    return f
+
+
+def wordpress(url, campo_titulo="title"):
+    d = bajar_json(url)
+    out = []
+    for j in d:
+        contenido = texto((j.get("content") or {}).get("rendered"), 3000)
+        out.append({
+            "id": str(j["id"]), "titulo": texto((j.get(campo_titulo) or {}).get("rendered")), "url": j.get("link"),
+            "ubicacion": contenido[:600], "publicado": fecha_iso(j.get("date")),
+            "cierre": _cierre_en_texto(contenido), "descripcion": contenido[:2500],
+        })
+    return out
+
+
+_PAL_CIERRE = r"(deadline|closing date|close[sd]? on|apply by|applications? (?:will )?close|fecha l[ií]mite|plazo|cierre|hasta el|prazo|data limite|date limite|until)"
+
+
+def _cierre_en_texto(t, formato_num="DMY"):
+    if not t:
+        return None
+    for m in re.finditer(_PAL_CIERRE, t, re.I):
+        f = fecha_texto(t[m.start():m.start() + 120], formato_num)
+        if f:
+            return f
+    return None
+
+
+cierre_en_texto = _cierre_en_texto

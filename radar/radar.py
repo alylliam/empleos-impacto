@@ -322,12 +322,16 @@ def main():
         k = clave(f["prefijo"], a.get("clave_id") or a["id"])
         if any(c["id_unica"] == k for c in candidatas):
             continue
+        empresa = a.get("empresa") or f["empresa"]
+        if f["prefijo"] == "bid":  # regla de nombres del BID
+            t = (a.get("titulo") or "").lower()
+            empresa = "BID Invest" if "idb invest" in t or "bid invest" in t else "BID Lab" if "idb lab" in t or "bid lab" in t else "BID (IDB)"
         e["candidatas"] += 1
         candidatas.append({
             "id_unica": clave(f["prefijo"], a.get("clave_id") or a["id"]),
             "fuente": f["nombre"],
             "vacante": (a.get("titulo") or "").strip(),
-            "empresa": a.get("empresa") or f["empresa"],
+            "empresa": empresa,
             "tipo_organizacion": f["tipo"],
             "vertical_sugerida": f["vertical"],
             "link": a["url"],

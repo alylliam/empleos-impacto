@@ -262,22 +262,21 @@ def ipa():
     out, vistos = [], set()
     for p in range(0, 8):
         t = bajar("https://poverty-action.org/current-opportunities?page=%d" % p)
-        nuevos = 0
-        for bloque in t.split('view-grouping-content')[1:]:
-            pais = re.findall(r"<h3>([^<]+)</h3>", bloque[:600])
-            pais = texto(pais[0]) if pais else ""
-            region = ""
-            for m in re.finditer(r'<a href="(/[^"]+)" class="link-stnd">(.*?)</a>', bloque.split('view-grouping-header')[0], re.S):
-                href, txt = m.group(1), texto(m.group(2))
-                url = "https://poverty-action.org" + href
-                if url in vistos:
-                    continue
-                vistos.add(url)
-                nuevos += 1
-                aviso = {"id": href.strip("/"), "titulo": txt, "url": url, "ubicacion": pais,
-                         "publicado": None, "cierre": None, "descripcion": ""}
-                aviso["detalle"] = _detalle_texto(url)
-                out.append(aviso)
+        nuevos, pais = 0, ""
+        for m in re.finditer(r'<h3>([^<]+)</h3>|<a href="(/[^"]+)" class="link-stnd">(.*?)</a>', t, re.S):
+            if m.group(1):
+                pais = texto(m.group(1))
+                continue
+            href, txt = m.group(2), texto(m.group(3))
+            url = "https://poverty-action.org" + href
+            if url in vistos:
+                continue
+            vistos.add(url)
+            nuevos += 1
+            aviso = {"id": href.strip("/"), "titulo": txt, "url": url, "ubicacion": pais,
+                     "publicado": None, "cierre": None, "descripcion": ""}
+            aviso["detalle"] = _detalle_texto(url)
+            out.append(aviso)
         if nuevos == 0:
             break
     return out
@@ -285,7 +284,11 @@ def ipa():
 
 def _detalle_texto(url, formato="DMY"):
     def f(a):
-        t = texto(bajar(url))
+        h = re.sub(r"(?is)<(nav|header|footer|aside)[^>]*>.*?</\1>", " ", bajar(url))
+        t = texto(h)
+        i = t.find(a.get("titulo") or "\x00")
+        if i > 0:
+            t = t[i:]
         a["cierre"] = a.get("cierre") or cierre_en_texto(t, formato)
         a["descripcion"] = t[:3000]
     return f
@@ -330,19 +333,21 @@ def workable(cuenta):
 
 def sig():
     t = bajar("https://sig-gis.com/careers/")
-    zona = t.split("Open <span>Positions", 1)[-1]
-    zona = re.split(r"<h2[^>]*>\s*Who we are", zona)[0]
-    partes = re.split(r'<h2 class="elementor-heading-title[^"]*">', zona)[1:]
-    out = []
+    partes = re.split(r'<h2 class="elementor-heading-title[^"]*">', t)[1:]
+    out, vistos = [], set()
     for p in partes:
         titulo = texto(p.split("</h2>", 1)[0])
-        cuerpo = texto(p.split("</h2>", 1)[-1], 1500)
-        if not titulo:
+        cuerpo = texto(p.split("</h2>", 1)[-1], 2500)
+        if not titulo or titulo in vistos or titulo.endswith(":") or re.match(
+                r"(?i)(applications?|responsibilit|key responsibilit|about the role|qualifications|requirements|who we are|benefits|how to apply)", titulo):
             continue
-        links = [h for h, _, _ in _anclas(p) if "sig-gis.com" in h and "careers" not in h]
+        if not re.search(r"(?i)we are (seeking|looking)|is seeking|this role|responsibilit|qualifications|google form", cuerpo[:2500]):
+            continue
+        vistos.add(titulo)
+        links = [h for h, _, _ in _anclas(p.split("<h2", 1)[0]) if "sig-gis.com" in h and "careers" not in h]
         slug = re.sub(r"[^a-z0-9]+", "-", titulo.lower()).strip("-")
         out.append({"id": slug, "titulo": titulo, "url": links[0] if links else "https://sig-gis.com/careers/",
-                    "sin_link_propio": not links, "ubicacion": cuerpo[:400], "publicado": None, "cierre": None,
+                    "sin_link_propio": not links, "ubicacion": cuerpo[:600], "publicado": None, "cierre": None,
                     "descripcion": cuerpo, "sin_fechas": True})
     return out
 

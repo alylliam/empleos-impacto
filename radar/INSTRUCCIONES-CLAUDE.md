@@ -16,7 +16,7 @@ Revisa que la lista sea de esta corrida: `resumen.fecha` debe ser de hoy, antes 
 - Si es vieja: el programa no corrió. No cargues nada. Crea la fila de la corrida (paso 5) con Notas = "El programa de GitHub no corrió (lista del <fecha>)" y termina.
 - Si el archivo dice `"error": "notion"`: no cargues nada. Crea la fila de la corrida con Notas = ese error y termina.
 
-El archivo tiene `resumen`, `candidatas`, `fao_ultimos_2_dias` y `fuentes`. Si `candidatas` está vacía, solo registra la corrida.
+El archivo tiene `resumen`, `candidatas`, `paginas_con_cambios`, `fao_ultimos_2_dias` y `fuentes`. Si `candidatas` y `paginas_con_cambios` están vacías, solo registra la corrida.
 
 ## 2. Decidir cada candidata
 
@@ -31,6 +31,8 @@ Para cada candidata, una de tres:
 **B. Descartar**: no cumple lo anterior. Se anota en "Radar · Descartadas" (paso 4) para que el programa no la vuelva a mostrar.
 
 **C. Para validar**: duda real que debe decidir Lily (ubicación ambigua, no se sabe si es empleo o licitación, `alerta` con link roto). No la cargues ni la descartes: va en la fila de la corrida.
+
+**Antes de cargar, verifica la ubicación real en la `descripcion`**: busca "Location", "Based in", "Duty station", "Lugar", "must be authorized to work in" o similares. Si la descripción dice otro lugar que `paises` (por ejemplo, Estados Unidos), manda la descripción: si queda fuera de LATAM, va a Descartadas con Motivo "Fuera de LATAM".
 
 Pistas que trae cada candidata: `motivo_ubicacion` (latam / region / remoto), `posible_no_empleo` (palabra sospechosa en el título), `alerta`, `publicacion_aproximada`, `descripcion`. Lee la descripción para decidir; no inventes nada que no esté ahí.
 
@@ -76,7 +78,7 @@ Base "Radar · Descartadas": `collection://42957661-8de0-81fd-b35d-000b2ab5b13a`
 Base "Radar · Corridas": `collection://42957661-8de0-8137-ba6a-000b91e366c8`. Una fila:
 - Corrida: "AAAA-MM-DD mañana" o "AAAA-MM-DD tarde"
 - Fecha: hoy · Candidatas, Creadas, Descartadas: números
-- Fuentes caídas: las del `informe.md` (nombre y error, una por línea). Si una fuente aparece caída en la corrida anterior también, agrega "(2ª vez: revisar)".
+- Fuentes caídas: las del `informe.md` (nombre y error, una por línea). Si una fuente aparece caída en la corrida anterior también, agrega "(2ª vez: revisar)". WWF México, Paraguay y Chile bloquean a GitHub (403): anótalas en una sola línea como "WWF MX/PY/CL: bloqueo conocido".
 - Para validar: una línea por caso: ID, fuente y motivo.
 - Notas: FAO de los últimos 2 días (título + link; 🌎 si nombra LATAM) y cualquier cosa rara.
 

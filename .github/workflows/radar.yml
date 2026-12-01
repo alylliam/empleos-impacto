@@ -1,0 +1,37 @@
+name: Radar de vacantes
+
+# Lee las 61 fuentes, compara con Notion y deja la lista de candidatas en
+# radar/salida/candidatas.json. Claude la revisa y carga a las 10:00 y 16:00 (Chile).
+on:
+  schedule:
+    - cron: '0 12 * * 1-5'    # 9:00 Chile en verano (8:00 en invierno)
+    - cron: '0 18 * * 1-5'    # 15:00 Chile en verano (14:00 en invierno)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Leer fuentes
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: python3 radar/radar.py || echo "El programa terminó con error; se guarda igual para que Claude lo informe."
+      - name: Guardar la lista
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add -f radar/salida/
+          git commit -m "Radar: candidatas $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')" || echo "Sin cambios"
+          git pull --rebase && git push

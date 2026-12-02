@@ -9,14 +9,14 @@ import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 const DB_ID = 'f3819c15afe2437e9245d2cd28e8b622';
 const TOKEN = process.env.NOTION_TOKEN;
 const MODO = (process.env.MODO || 'simulacion').toLowerCase();
-const OFFSET_H = -6;            // UTC-6: una vacante sigue abierta hasta el fin del día de cierre en esta zona
+const ZONA = 'America/Santiago'; // hora de Chile: una vacante sigue abierta hasta el fin del día de cierre en Chile
 const DIAS_SIN_DEADLINE = 15;   // vacantes sin deadline se publican 15 días desde la Fecha detectada
 const DIAS_NUEVA = 2;           // "Nueva" durante 48 h (Fecha detectada es una fecha sin hora)
 const MANUALES = new Set(['Por revisar', 'Descartar']); // el script nunca toca estos
 
 if (!TOKEN) { console.error('Falta NOTION_TOKEN.'); process.exit(1); }
 
-const hoy = new Date(Date.now() + OFFSET_H * 3600e3).toISOString().slice(0, 10);
+const hoy = new Intl.DateTimeFormat('en-CA', { timeZone: ZONA }).format(new Date()); // AAAA-MM-DD en Chile
 const dias = (a, b) => Math.round((Date.parse(a) - Date.parse(b)) / 864e5); // a − b
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -59,7 +59,7 @@ do {
   filas.push(...r.results);
   cursor = r.has_more ? r.next_cursor : undefined;
 } while (cursor);
-console.log(`Leídas ${filas.length} vacantes. Hoy (UTC-6): ${hoy}. Modo: ${MODO}.`);
+console.log(`Leídas ${filas.length} vacantes. Hoy (Chile): ${hoy}. Modo: ${MODO}.`);
 
 // 2. Calcular estados
 const cambios = [];

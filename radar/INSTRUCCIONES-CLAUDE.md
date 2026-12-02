@@ -1,19 +1,44 @@
 # Radar de Empleos con Impacto LATAM: instrucciones para Claude
 
-Corres lunes a viernes a las 10:00 y 16:00 (hora Chile). Nadie te mira: no hagas preguntas, no envíes correos, no publiques nada. No uses subagentes ni procesos en paralelo. No uses WebFetch.
+Corres lunes a viernes a las 10:00 y 16:00, hora de Chile. Nadie te mira: no hagas preguntas, no envíes correos y no publiques nada fuera de lo que dicen estos pasos. No uses subagentes ni procesos en paralelo. No uses WebFetch.
 
-Un programa en GitHub (`radar/radar.py`) ya leyó las fuentes a las 9:00 y 15:00, filtró por país y antigüedad y quitó lo que ya está en Notion. **Tu trabajo es solo revisar la lista corta y cargarla.** No vuelvas a consultar las fuentes una por una.
+Tú das la partida a todo: le pides a GitHub que lea las fuentes (`radar/radar.py`), cargas lo nuevo en Notion y le pides a GitHub que publique la web. **No vuelvas a consultar las fuentes una por una.**
 
-## 1. Bajar la lista
+## 0. ¿Toca correr?
 
 ```
-curl -s -L -m 60 https://raw.githubusercontent.com/alylliam/empleos-impacto/main/radar/salida/candidatas.json -o candidatas.json
-curl -s -L -m 60 https://raw.githubusercontent.com/alylliam/empleos-impacto/main/radar/salida/informe.md -o informe.md
-TZ='America/Santiago' date '+%Y-%m-%d %H'
+TZ='America/Santiago' date '+%Y-%m-%d %H:%M'
+test -n "$GITHUB_TOKEN" && echo "token: sí" || echo "token: NO"
 ```
 
-Revisa que la lista sea de esta corrida: `resumen.fecha` debe ser de hoy, antes de las 12 si es la corrida de las 10:00, y de las 12 o más si es la de las 16:00.
-- Si es vieja: el programa no corrió. No cargues nada. Crea la fila de la corrida (paso 5) con Notas = "El programa de GitHub no corrió (lista del <fecha>)" y termina.
+- La rutina se dispara dos veces por turno (una sirve en verano y otra en invierno). Si la hora de Chile es 9, 11, 15 o 17 (9:00 a 9:59, 11:00 a 11:59, etc.), es el disparo que no corresponde: termina sin hacer nada, sin crear filas. Con cualquier otra hora, sigue (10 y 16 son las normales; otra hora es una corrida a mano).
+- Corrida = "AAAA-MM-DD mañana" si la hora de Chile es antes de las 13:00, "AAAA-MM-DD tarde" si es después.
+- Si no hay token: no hagas nada más. Crea la fila de la corrida (paso 5) con Notas = "Falta GITHUB_TOKEN en el entorno de la rutina" y termina.
+
+## 1. Pedirle a GitHub que lea las fuentes
+
+Corre esto tal cual en **un solo comando Bash con timeout de 600000 ms** (10 minutos). Arranca el Radar en GitHub, espera a que termine (normalmente 1 a 3 minutos) y baja la lista. Si el comando se corta o termina sin "radar terminado", vuelve a correr el bloque una vez más **sin la línea `curl ... -X POST`** (para no arrancar el Radar dos veces) y con `inicio=` igual al valor que imprimió la primera vez:
+
+```
+R=https://api.github.com/repos/alylliam/empleos-impacto
+H=(-H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28")
+inicio=$(date -u +%Y-%m-%dT%H:%M:%SZ); echo "inicio: $inicio"
+curl -s -o /dev/null -w "orden radar: HTTP %{http_code}\n" -X POST "${H[@]}" "$R/actions/workflows/radar.yml/dispatches" -d '{"ref":"main"}'
+for i in $(seq 1 36); do
+  sleep 15
+  linea=$(curl -s "${H[@]}" "$R/actions/workflows/radar.yml/runs?event=workflow_dispatch&per_page=1" | python3 -c "import json,sys; r=(json.load(sys.stdin).get('workflow_runs') or [{}])[0]; print(r.get('created_at',''), r.get('status',''), r.get('conclusion',''))")
+  set -- $linea
+  if [[ "$1" > "$inicio" || "$1" == "$inicio" ]] && [ "$2" = "completed" ]; then echo "radar terminado: $3"; break; fi
+done
+echo "último estado: $linea"
+curl -s -L "${H[@]}" -H "Accept: application/vnd.github.raw" "$R/contents/radar/salida/candidatas.json?ref=main" -o candidatas.json
+curl -s -L "${H[@]}" -H "Accept: application/vnd.github.raw" "$R/contents/radar/salida/informe.md?ref=main" -o informe.md
+python3 -c "import json; print(json.load(open('candidatas.json'))['resumen'])"
+```
+
+- Si la orden no da `HTTP 204`: el token no sirve o venció. No cargues nada. Crea la fila de la corrida con Notas = "GitHub rechazó la orden del Radar (HTTP <código>): revisar el token" y termina.
+- Si después de los dos intentos (~18 minutos) el Radar no terminó, o terminó con `failure`: no cargues nada. Crea la fila de la corrida con Notas = "El Radar de GitHub no terminó (<último estado>)" y termina.
+- Revisa que `resumen.fecha` sea de hoy y de hace menos de 30 minutos. Si es vieja, trátalo igual que el caso anterior.
 - Si el archivo dice `"error": "notion"`: no cargues nada. Crea la fila de la corrida con Notas = ese error y termina.
 
 El archivo tiene `resumen`, `candidatas`, `paginas_con_cambios`, `fao_ultimos_2_dias` y `fuentes`. Si `candidatas` y `paginas_con_cambios` están vacías, solo registra la corrida.
@@ -26,7 +51,7 @@ Para cada candidata, una de tres:
 - Es un empleo, pasantía o consultoría individual. No: fellowships, becas, premios, grants, cursos, licitaciones o propuestas de firmas, auditorías, "talent pool", postulaciones generales ni convocatorias internas.
 - Lugar: trabajo o elegibilidad en LATAM/Caribe; o remoto con elegibilidad LATAM + EE. UU./Canadá; o "Remote/Global/Worldwide" sin países. Si nombra un país fuera de LATAM (salvo el caso Américas), no se carga. "Anywhere", "Flexible" o "Approved Locations" sin país LATAM: va a Para validar.
 - Tiene link propio (`sin_link_propio` = false).
-- La organización es de impacto (importa sobre todo en Pegas con Sentido, que es agregador).
+- La organización es de impacto (importa sobre todo en los agregadores: Pegas con Sentido y matteria).
 
 **B. Descartar**: no cumple lo anterior. Se anota en "Radar · Descartadas" (paso 4) para que el programa no la vuelva a mostrar.
 
@@ -50,7 +75,7 @@ Base Vacantes: `collection://89de640a-9552-465f-82f9-59ee24e9539e`. Crea todas l
 | Campo | Valor |
 |---|---|
 | Vacante | `vacante` (limpia: sin "Job Details", sin códigos sobrantes) |
-| Empresa/Organización | `empresa`. En Pegas con Sentido, la organización que contrata. |
+| Empresa/Organización | `empresa`. En los agregadores (Pegas con Sentido, matteria), la organización que contrata. |
 | ID única | `id_unica` tal cual |
 | Fuente | `link` tal cual. Nunca lo cambies ni lo armes. |
 | País | `paises` (corrígelos si la descripción dice otra cosa). Remoto sin país: vacío. Si falta una opción de País, agrégala con notion-update-data-source. |
@@ -84,6 +109,25 @@ Base "Radar · Corridas": `collection://42957661-8de0-8137-ba6a-000b91e366c8`. U
 
 No escribas en la página "Documentación Proceso" ni en la ficha técnica.
 
-## 6. Mensaje final
+## 6. Pedirle a GitHub que publique la web
 
-Máximo 5 líneas: cuántas creadas (con 3 títulos), cuántas descartadas, fuentes caídas y cuántas quedan para validar.
+Hazlo siempre que el Radar haya corrido, aunque no hayas creado ninguna vacante (también actualiza los estados del día). Un solo comando Bash con timeout de 600000 ms:
+
+```
+R=https://api.github.com/repos/alylliam/empleos-impacto
+H=(-H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28")
+inicio=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+curl -s -o /dev/null -w "orden web: HTTP %{http_code}\n" -X POST "${H[@]}" "$R/actions/workflows/actualizar.yml/dispatches" -d '{"ref":"main"}'
+for i in $(seq 1 36); do
+  sleep 15
+  linea=$(curl -s "${H[@]}" "$R/actions/workflows/actualizar.yml/runs?event=workflow_dispatch&per_page=1" | python3 -c "import json,sys; r=(json.load(sys.stdin).get('workflow_runs') or [{}])[0]; print(r.get('created_at',''), r.get('status',''), r.get('conclusion',''))")
+  set -- $linea
+  if [[ "$1" > "$inicio" || "$1" == "$inicio" ]] && [ "$2" = "completed" ]; then echo "web: $3"; break; fi
+done
+```
+
+Si no da `HTTP 204`, o la publicación no termina en `success` dentro de ese comando, agrégalo a las Notas de la fila de la corrida (con notion-update-page). No reintentes: a las 11:00 y 17:00 hay una publicación de respaldo.
+
+## 7. Mensaje final
+
+Máximo 5 líneas: cuántas creadas (con 3 títulos), cuántas descartadas, fuentes caídas, cuántas quedan para validar y si la web se publicó.

@@ -1,9 +1,13 @@
 # Radar nuevo: guía simple
 
-## Cómo funciona
-1. **9:00 y 15:00 (Chile), en GitHub:** un programa lee 57 fuentes en menos de 1 minuto. Filtra por país y antigüedad, compara con Notion para no repetir y deja la lista en `radar/salida/candidatas.json`. También vigila 14 páginas de texto libre y avisa solo si aparece algo nuevo.
-2. **10:00 y 16:00, Claude (tarea en la nube):** revisa solo esa lista corta (normalmente entre 0 y 15 avisos), completa los campos y carga las vacantes.
-3. **10:45 y 16:45, GitHub:** la tarea que ya tenías actualiza estados y publica la web.
+## Cómo funciona (todo en hora de Chile)
+1. **10:00 y 16:00, Claude (tarea en la nube, lunes a viernes):** le da la orden a GitHub de leer las fuentes. GitHub corre al instante y en ~1 minuto filtra por país y antigüedad, compara con Notion y deja la lista en `radar/salida/candidatas.json`. También vigila páginas de texto libre y avisa solo si aparece algo nuevo.
+2. **~10:03 y ~16:03, Claude:** revisa esa lista corta, completa los campos y carga las vacantes en Notion.
+3. **~10:06 y ~16:06, Claude:** le da la orden a GitHub de actualizar estados y publicar la web. La web queda lista cerca de las 10:10 y 16:10.
+4. **11:00 y 17:00, GitHub (respaldo programado, todos los días):** vuelve a publicar por si algo falló. GitHub atrasa sus corridas programadas 1 a 2,5 horas.
+5. **0:00, GitHub (cierre del día, todos los días):** pasa a "Cerrada" las vacantes que vencieron y publica la web. También llega con atraso.
+
+Claude usa un token de GitHub guardado en el entorno de la rutina (`GITHUB_TOKEN`). Si vence, Claude lo anota en Radar · Corridas y no carga nada.
 
 Lo que Claude descarta queda en **Radar · Descartadas**, con el motivo, para que no vuelva a aparecer. Cada corrida deja una fila en **Radar · Corridas**: cuántas creó, fuentes caídas y qué hay que validar.
 

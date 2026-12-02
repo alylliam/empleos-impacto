@@ -23,7 +23,7 @@ Corre esto tal cual en **un solo comando Bash con timeout de 600000 ms** (10 min
 R=https://api.github.com/repos/alylliam/empleos-impacto
 H=(-H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28")
 inicio=$(date -u +%Y-%m-%dT%H:%M:%SZ); echo "inicio: $inicio"
-curl -s -o /dev/null -w "orden radar: HTTP %{http_code}\n" -X POST "${H[@]}" "$R/actions/workflows/radar.yml/dispatches" -d '{"ref":"main"}'
+curl -s -o /dev/null -w "orden radar: HTTP %{http_code}\n" -X POST "${H[@]}" -H "Content-Type: application/json" "$R/actions/workflows/radar.yml/dispatches" -d '{"ref":"main"}'
 for i in $(seq 1 36); do
   sleep 15
   linea=$(curl -s "${H[@]}" "$R/actions/workflows/radar.yml/runs?event=workflow_dispatch&per_page=1" | python3 -c "import json,sys; r=(json.load(sys.stdin).get('workflow_runs') or [{}])[0]; print(r.get('created_at',''), r.get('status',''), r.get('conclusion',''))")
@@ -117,7 +117,7 @@ Hazlo siempre que el Radar haya corrido, aunque no hayas creado ninguna vacante 
 R=https://api.github.com/repos/alylliam/empleos-impacto
 H=(-H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28")
 inicio=$(date -u +%Y-%m-%dT%H:%M:%SZ)
-curl -s -o /dev/null -w "orden web: HTTP %{http_code}\n" -X POST "${H[@]}" "$R/actions/workflows/actualizar.yml/dispatches" -d '{"ref":"main"}'
+curl -s -o /dev/null -w "orden web: HTTP %{http_code}\n" -X POST "${H[@]}" -H "Content-Type: application/json" "$R/actions/workflows/actualizar.yml/dispatches" -d '{"ref":"main"}'
 for i in $(seq 1 36); do
   sleep 15
   linea=$(curl -s "${H[@]}" "$R/actions/workflows/actualizar.yml/runs?event=workflow_dispatch&per_page=1" | python3 -c "import json,sys; r=(json.load(sys.stdin).get('workflow_runs') or [{}])[0]; print(r.get('created_at',''), r.get('status',''), r.get('conclusion',''))")

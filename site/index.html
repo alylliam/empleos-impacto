@@ -316,7 +316,7 @@ footer .wrap{padding-block:22px;display:flex;flex-wrap:wrap;gap:8px 24px;justify
     <h2>Acerca de</h2>
     <div>
       <p>Empleos con Impacto LATAM reúne una selección de oportunidades laborales en sostenibilidad, ESG, desarrollo social, acción humanitaria y conservación en América Latina y el Caribe.</p>
-      <p>El listado se actualiza de lunes a viernes, a las 11:00 y a las 17:00 (hora de Chile). Cada vacante se clasifica por país, modalidad, tema y tipo de organización para que encuentres rápido la que te sirve.</p>
+      <p>El listado se actualiza de lunes a viernes, a las 10:00 y a las 16:00 (hora de Chile). Cada vacante se clasifica por país, modalidad, tema y tipo de organización para que encuentres rápido la que te sirve.</p>
       <p>No es una lista exhaustiva. Agregamos organizaciones con frecuencia, pero no publicamos todas las vacantes del mercado.</p>
       <p>Postulas directamente en el sitio de la organización que contrata.</p>
     </div>
@@ -333,8 +333,8 @@ footer .wrap{padding-block:22px;display:flex;flex-wrap:wrap;gap:8px 24px;justify
 
 <script>
 window.addEventListener('DOMContentLoaded', async () => {
-  // Hora de referencia: UTC-6. Una vacante sigue abierta hasta el fin del día de cierre en esa zona.
-  const OFFSET_H = -6;
+  // Hora de referencia: Chile. Una vacante sigue abierta hasta el fin del día de cierre en Chile.
+  const ZONA = 'America/Santiago';
   const TAMANOS = [25, 50, 100];
   const POR_SECCION = 5;
   const MESES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
@@ -349,7 +349,7 @@ window.addEventListener('DOMContentLoaded', async () => {
   const meta = window.ACTUALIZADO || (data && data.actualizado) || null;
   if (data && !Array.isArray(data)) data = data.vacantes || [];
 
-  const hoy = new Date(Date.now() + OFFSET_H * 3600e3).toISOString().slice(0, 10);
+  const hoy = new Intl.DateTimeFormat('en-CA', { timeZone: ZONA }).format(new Date()); // AAAA-MM-DD en Chile
   const dias = (a, b) => Math.round((Date.parse(a) - Date.parse(b)) / 864e5); // a − b
   const fmt = iso => { const [y,m,d] = iso.split('-'); return `${+d} ${MESES[+m-1]}`; };
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

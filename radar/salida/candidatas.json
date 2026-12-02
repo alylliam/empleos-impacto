@@ -1,665 +1,35 @@
 {
  "resumen": {
-  "fecha": "2026-12-01 18:44",
-  "bloque_onu": "procesado",
-  "fuentes_revisadas": 61,
-  "fuentes_caidas": 3,
-  "conocidas_en_notion": 1592,
-  "candidatas": 22,
+  "fecha": "2026-12-02 10:46",
+  "bloque_onu": "omitido (mañana)",
+  "fuentes_revisadas": 54,
+  "fuentes_caidas": 4,
+  "conocidas_en_notion": 1614,
+  "candidatas": 0,
   "aviso_notion": null,
   "aviso_ficha": null,
-  "omitidas_por_ficha": [
-   "Heifer International (Revisión manual)"
-  ],
-  "paginas_con_cambios": 0
+  "omitidas_por_ficha": [],
+  "paginas_con_cambios": 1
  },
- "candidatas": [
+ "candidatas": [],
+ "paginas_con_cambios": [
   {
-   "id_unica": "solidaridad:29247",
-   "fuente": "Solidaridad LATAM",
-   "vacante": "Convocatoria de consultoría: arquitectura, infraestructura de datos y desarrollo full-stack de la plataforma AURA+",
-   "empresa": "Solidaridad LATAM",
+   "fuente": "BFREE (Belize Foundation for Research & Environmental Education)",
+   "prefijo": "bfree",
+   "pagina": "https://www.bfreebz.org/get-involved/",
    "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
-    "Agro"
+    "Naturaleza"
    ],
-   "link": "https://solidaridadlatam.org/vacantes/consultoria-desarrollo-full-stack-plataforma-aura-plus/",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "[vc_row][vc_column width=»1/6″][/vc_column][vc_column width=»2/3″][vc_single_image image=»29255″ img_size=»full» parallax_scroll=»no» woodmart_inline=»no»][/vc_column][vc_column width=»1/6″][/vc_column][/vc_row][vc_row][vc_column][vc_column_text woodmart_inline=»no» text_larger=»no»] Solidaridad (Of",
-   "motivo_ubicacion": "region",
-   "publicacion": "2026-11-27",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-06",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "[vc_row][vc_column width=»1/6″][/vc_column][vc_column width=»2/3″][vc_single_image image=»29255″ img_size=»full» parallax_scroll=»no» woodmart_inline=»no»][/vc_column][vc_column width=»1/6″][/vc_column][/vc_row][vc_row][vc_column][vc_column_text woodmart_inline=»no» text_larger=»no»] Solidaridad (Oficinas Regionales de Latinoamérica), en el marco del programa Protect Forests and Farmers (PFF), invita a presentar propuestas para la contratación de una consultoría especializada en ingeniería de software, geotecnologías y arquitectura de datos en la nube. El objetivo es diseñar la infraestructura de datos y ejecutar el desarrollo full-stack de la plataforma AURA+, incluyendo la puesta en producción del módulo 1 (geoespacial y cumplimiento EUDR) y la preparación estructural de los módulos 2 (carbono) y 3 (riesgo climático). \n ¿Quiénes pueden participar? \n La convocatoria está abierta a personas jurídicas legalmente constituidas, como empresas de desarrollo de software, firmas de consultoría tecnológica e ingeniería de datos, o profesionales formalizados como persona jurídica (de forma individual o en equipos ágiles de especialistas). \n Modalidad y fechas clave \n Modalidad de contratación: precio fijo cerrado ( lump sum ) bajo condición «todo incluido», pagadero en cuatro cuotas iguales del 25 % vinculadas a productos aprobados (sin anticipo a la firma). \n Fecha límite para enviar propuestas: 6 de diciembre de 2026. \n Firma de contrato: hasta el 18 de diciembre de 2026. \n Período de ejecución: del 6 de enero al 30 de abril de 2027 (con hito mandatorio de primera versión funcional el 30 de marzo de 2027 y salida a producción oficial el 30 de abril de 2027). \n Cómo aplicar \n Las propuestas deben enviarse en formato digital a karine.machado@solidaridadnetwork.org y gerson.perez@solidaridadnetwork.org e incluir obligatoriamente los siguientes documentos: \n Portafolio de proyectos actualmente en producción (con enlaces activos y descripción del rol desempeñado). \n Enlaces a repositorios de código (GitHub, GitLab o Bitbucket) para evaluación técnica. \n Currículum técnico o perfil del equipo ejecutor. \n Propuesta técnica y metodológica (que incluya stack tecnológico, diagrama de arquitectura separando AURA+ WebGIS y AURA+ Studio, enfoque de seguridad/privacidad de datos y cronograma por sprints ). \n Propuesta comercial y económica bajo modalidad «todo incluido» y esquema de cuatro cuotas del 25 %. \n Referencias profesionales verificables (opcional). \n Para conocer en "
-  },
-  {
-   "id_unica": "wri:jr100565",
-   "fuente": "WRI – World Resources Institute",
-   "vacante": "Engineering Manager, MRV Product",
-   "empresa": "WRI",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Clima"
-   ],
-   "link": "https://wri.wd501.myworkdayjobs.com/WRI/job/Washington-DC-United-States/Engineering-Manager--MRV-Product_2026-JR100565-1",
-   "paises": [
-    "México"
-   ],
-   "region_sugerida": "México",
-   "ubicacion_original": "Washington, D.C., United States / The Hague, The Netherlands / Kigali, Rwanda / Mexico City, Mexico / London, United Kingdom / Addis Ababa, Ethiopia / United States of America (Office Flex)",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-19",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-12",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "This is a hybrid position which requires 8 days per month in the office. You can be based in any one of our offices in Washington, D.C, The Hague, London, Mexico City, Addis Ababa or Kigali. \n Existing work authorization is required at the time of application submission as WRI is unable to sponsor any visa work sponsorship for this position. To be eligible for this position in US, you must be a resident of DC, Maryland or Virginia at the start of employment. \n About the Program \n We’re building a New Restoration Economy \n Two billion hectares of the world’s land is degraded. That’s an area larger than South America, and one of the greatest economic opportunities of our time. A growing movement is working to seize it by building a New Restoration Economy, where restoration is trusted, priced, and investable, and the people doing the work share in the value it creates. WRI is proud to be at the forefront of that effort. \n For more than a decade, WRI’s Global Restoration Initiative has worked to make restoration happen on the ground. We partner with governments to put restoration into national policy and planning, and we help direct funding to the local enterprises, cooperatives, and community groups doing the work. \n Meet RestorationWorks \n RestorationWorks is a new platform, built to become the operating system for restoration. It connects the local enterprises and community groups restoring land with the funders, investors, and governments who can scale their work. \n Today, that connection breaks down over trust. Funders want to back local restoration, but they have no consistent way to verify that it’s working. Without credible proof, money stays on the sidelines. \n We’re addressing this with a narrow focus, to start. Building on the data we’ve gathered from our TerraMatch platform, RestorationWorks will do one critical thing: verify tree growth for small scale restoration projects. We’re building tools that enable comprehensive reporting and verification of restoration activities, with the ability to share results funders can rely on. Get that right, and it becomes the model for every restoration outcome that follows. \n The team you’ll join \n RestorationWorks is built through a dedicated Product team with two distinct groups. The MRV Product (monitoring, reporting and verification) group builds the tools that turn reported into verified results. The Core Platform group builds the shared infrastructure and data architecture everything runs on, so …"
-  },
-  {
-   "id_unica": "wri:jr100568",
-   "fuente": "WRI – World Resources Institute",
-   "vacante": "Senior Product Manager, Core Platform, RestorationWorks",
-   "empresa": "WRI",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Clima"
-   ],
-   "link": "https://wri.wd501.myworkdayjobs.com/WRI/job/Washington-DC-United-States/Senior-Product-Manager--Core-Platform--RestorationWorks_2026-JR100568",
-   "paises": [
-    "México",
-    "Brasil"
-   ],
-   "region_sugerida": "LATAM",
-   "ubicacion_original": "Washington, D.C., United States / The Hague, The Netherlands / Mexico City, Mexico / London, United Kingdom / United States of America (Office Flex)",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-18",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-10",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "This is a hybrid position which requires 8 days per month in the office. You can be based in any one of our offices in Washington, D.C, London, The Hague or Mexico City. \n Existing work authorization is required at the time of application submission as WRI is unable to sponsor any visa work sponsorship for this position. To be eligible for this position in US, you must be a resident of DC, Maryland or Virginia at the start of employment. \n About the Program: Global Restoration Initiative : \n WRI’s Global Restoration Initiative informs, enables, and invests in people restoring degraded land, with its flagship TerraFund program supporting over 200 enterprises and community nonprofits across Africa, Latin America, and South Asia. The Restore Local initiative advances this work through a $60M+ portfolio of locally led projects across priority landscapes in Africa, Brazil, and India. The portfolio spans grant funding, as well as debt and equity investments in SMEs and blended finance structures. \n In its next phase, WRI’s Restoration team is leveraging technology and its growing network of local partners to develop scalable finance solutions that mobilize greater public and private capital, delivering measurable outcomes for people, nature, and climate. We are making significant investment in our software products and analytical services to support our work to dramatically increase (from millions to billions of dollars) our ability to bring money to the ground for local restoration. This is an exciting opportunity for someone passionate about applying data innovation and software solutions to mobilize finance for nature-positive solutions and sustainable economic development. \n Restoring the world’s 2 billion degraded hectares is currently held back by fragmented, small-scale efforts and a persistent mismatch between local restoration champions — community groups, cooperatives, and NGOs — and the large-scale investors and governments who could fund and scale their work. Our new platform concept, RestorationWorks, has the ambition of closing that gap by bringing the full restoration journey onto one platform: connecting practitioners, funders, and governments; embedding WRI’s locally-led restoration methodology into intuitive digital workflows; and centralizing restoration intelligence — case studies, best practices, and AI-powered geospatial data — to equip any stakeholder in our ecosystem with the tools they need to do restoration well. \n About the Program: …"
-  },
-  {
-   "id_unica": "pegas:747738",
-   "fuente": "Pegas con Sentido",
-   "vacante": "Jefe de Tienda Solidaria Colina",
-   "empresa": "Fundación Debra",
-   "tipo_organizacion": null,
-   "vertical_sugerida": [],
-   "link": "https://www.pegasconsentido.cl/ofertas-laborales/747738-jefe-de-tienda-solidaria-colina",
-   "paises": [
-    "Chile"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Chile",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-30",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": true,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "jefe de tienda solidaria colina fundacion debra importante fundacion sin fines de lucro dedicada al apoyo y financiamiento de tratamientos medicos busca incorporar a su equipo a un/a jefe/a de tienda para sucursal chicureo colina   presencial"
-  },
-  {
-   "id_unica": "bid:1454135900",
-   "fuente": "BID (IDB)",
-   "vacante": "IDB Invest - Development Effectiveness Consultant",
-   "empresa": "BID (IDB)",
-   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
-   "vertical_sugerida": [
-    "Finanzas"
-   ],
-   "link": "https://jobs.iadb.org/job/Bogot%C3%A1-IDB-Invest-Development-Effectiveness-Consultant/1454135900/",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Asuncion, Belize City, Bogotá, Brasilia, Buenos Aires, Chris · Bogotá IDB Invest Development Effectiveness Consultant",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-28",
-   "publicacion_aproximada": true,
-   "deadline": "2026-12-09",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Job Description \n Apply now\n Start applying with LinkedIn\n Apply Now\n Start \n Please wait... \n IDB Invest - Development Effectiveness Consultant\n City: \n Asuncion, Belize City, Bogotá, Brasilia, Buenos Aires, Christ Church, Georgetown, Guatemala City, Kingston, La Paz, Lima, Madrid, Mexico City, Montevideo, Nassau, Panamá, Paramaribo, Port of Spain, Port-au-Prince, Quito, San Jose, San Salvador, Santiago, Santo Domingo, Sao Paulo, Tegucigalpa\n Company: \n IDB Invest\n Posting End Date: \n 12/9/2026 11:59 PM EST\n We improve lives \n IDB Invest is the private sector arm of the IDB Group and an international financial institution committed to addressing the development needs of Latin America and the Caribbean. Our mission is to support sustainable enterprises and projects that deliver financial results while maximizing social and environmental impact in the region. \n IDB Invest operates in 26 countries, structured across four geographic regions and three industry verticals: Infrastructure and Energy, Financial Intermediaries, and Corporates. \n In support of a new transformative business model “Originate to Share” our shareholders recently approved a $3.5 billion capitalization. This will allow IDB Invest to significantly scale up its investments, to approximately $19 billion, and unlocking greater private sector participation to drive development and climate impact across the region. \n About this position \n We are looking for a Development Effectiveness Consultant to support the Development Effectiveness Division (DVF) team in different tasks connected to the implementation of IDB Invest Impact Management Framework.\n What you’ll do \n Ensure that throughout the lifecycle of IDB Invest products and services, development effectiveness objectives are met; and that quality standards are followed to ensure relevance, efficiency, effectiveness, and evaluability, as well as the financial sustainability and financial contribution of these products and services. \n Participate in project preparation and supervision, providing technical inputs that support project design and the preparation of monitoring and evaluation plans, as well as with data collection and data analysis to support the annual monitoring of operations.\n Participate in final project evaluations one IDB Invest operations reach maturity, including the preparation or revision of Expanded Supervision Reports, looking at the relevance, effectiveness, efficiency and sustainability of the operations.\n Support the"
-  },
-  {
-   "id_unica": "bid:1454450900",
-   "fuente": "BID (IDB)",
-   "vacante": "Consultor de Investigación Económica",
-   "empresa": "BID (IDB)",
-   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
-   "vertical_sugerida": [
-    "Finanzas"
-   ],
-   "link": "https://jobs.iadb.org/job/La-Paz-Consultor-de-Investigaci%C3%B3n-Econ%C3%B3mica-14973/1454450900/",
-   "paises": [
-    "Bolivia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "La Paz · La Paz Consultor de Investigación Económica 14973",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-28",
-   "publicacion_aproximada": true,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Job Description \n Apply now\n Start applying with LinkedIn\n Apply Now\n Start \n Please wait... \n Consultor de Investigación Económica\n City: \n La Paz\n Company: \n IDB\n Posting End Date: \n December 04 (12:00 PM EST)\n Mejoramos vidas \n El Grupo BID es una comunidad diversa de personas versátiles y apasionadas, unidas para mejorar vidas en América Latina y el Caribe. Quienes trabajan con nosotros encuentran un propósito y hacen lo que aman en un entorno inclusivo, colaborativo, ágil y gratificante. \n Sobre este puesto \n Estamos buscando un/a profesional analítico/a, proactivo/a con sólidas capacidades de investigación y orientado/a a resultados para desempeñarse como Consultor/a de Apoyo Económico. Como Consultor/a de Apoyo al Economista de País, llevarás a cabo actividades de monitoreo macroeconómico, análisis de información, investigación aplicada y asistencia técnica al Economista de País en una amplia variedad de temas relacionados con el desarrollo económico y social de Bolivia. \n Trabajarás en el equipo de País de Bolivia, que forma parte del Departamento CAN/CBO. Este equipo es responsable de apoyar el diálogo estratégico con el país, generar conocimiento económico, coordinar operaciones y promover iniciativas que contribuyan al desarrollo sostenible e inclusivo de Bolivia. \n Lo que harás \n Crear y mantener bases de datos de variables macroeconómicas, financieras y sociales. \n Realizar análisis de sostenibilidad macroeconómica (ej. deuda, sector externo). \n Elaborar informes de coyuntura económica, social y política. \n Contribuir a nivel técnico en el desarrollo de proyectos de investigación. \n Preparar reportes de coyuntura y presentaciones en Power Point. \n Revisar bibliografía sobre temas relevantes. \n Realizar análisis estadístico y econométrico usando STATA, R, y dominio de Excel y otros programas de Microsoft Office. \n Colaborar en la redacción de notas, reportes y estudios económicos. \n Colaborar en la organización de eventos. \n Lo que necesitas \n Educación: Bachillerato/Licenciatura en Economía (Master preferido) u otros campos pertinentes a las responsabilidades de la posición. \n Experiencia: Por lo menos 2 años de experiencia progresiva en investigación económica y análisis macroeconómico. \n Idiomas: Se requiere dominio del idioma inglés y uno de los otros idiomas oficiales del Banco (español, francés o portugués) \n Requisitos \n Ciudadanía: Usted es ciudadano/a de uno de nuestros 48 países miembros . Debe ser elegible para trabajar en la(s) ubic"
-  },
-  {
-   "id_unica": "bid:1453621100",
-   "fuente": "BID (IDB)",
-   "vacante": "IDB Lab Private Sector Development Consultant",
-   "empresa": "BID (IDB)",
-   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
-   "vertical_sugerida": [
-    "Finanzas"
-   ],
-   "link": "https://jobs.iadb.org/job/Belize-City-IDB-Lab-Private-Sector-Development-Consultant/1453621100/",
-   "paises": [
-    "Belice"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Belize City · Belize City IDB Lab Private Sector Development Consultant",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-28",
-   "publicacion_aproximada": true,
-   "deadline": "2026-12-10",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Job Description \n Apply now\n Start applying with LinkedIn\n Apply Now\n Start \n Please wait... \n IDB Lab Private Sector Development Consultant\n City: \n Belize City\n Company: \n IDB Lab\n Posting End Date: \n 12/10/2026 11:59 PM EST\n We improve lives \n The IDB Group is a community of diverse, versatile, and passionate people who come together on a journey to improve lives in Latin America and the Caribbean. Our people find purpose and do what they love in an inclusive, collaborative, agile, and rewarding environment.\n About this position \n We are looking for an innovative, results-oriented, and collaborative consultant to join IDB Lab’s Caribbean team based out of Belize. As an IDB Lab Private Sector Development Consultant, you will identify new projects by receiving, screening, and monitoring a pipeline of opportunities; conducting initial reviews and discussions with potential partners; preparing project pitches; and supporting research and the design of operations eligible for financing. You will also monitor the existing IDB Lab portfolio, liaise with project team leaders and executing partners to address implementation queries or challenges, and support communication, promotion, and visibility activities as needed.\n You will work in the IDB’s Belize Country Office as part of IDB Lab’s Ecosystem Building and Acceleration (EBA) Division, in particular with the Caribbean EBA team. The EBA Division originates and manages the portfolio of non-reimbursable technical cooperation projects and oversees the operational relationship with the IDB, helping ensure an adequate distribution of technical cooperation across countries and strategic areas.\n What you’ll do \n Support the development of Belize and other Caribbean innovation and startup ecosystem by strengthening connections among founders, ecosystem support organizations, universities, public agencies, investors, and other relevant actors, and by identifying opportunities to build sustainable local ecosystem capacity.\n Engage with potential clients and diverse partners to identify highly innovative operations focused on results and impact, with particular attention to IDB Lab and wider IDB Group programmatic priorities in Belize and the wider Caribbean.\n Support the origination process of new projects through research and assessment of potential clients and opportunities and drafting project pitches for financing\n Contribute to the design of innovative projects, including: conducting technical and financial analy"
-  },
-  {
-   "id_unica": "ipa:legal-counsel-5",
-   "fuente": "IPA (Innovations for Poverty Action)",
-   "vacante": "Legal Counsel",
-   "empresa": "IPA (Innovations for Poverty Action)",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://poverty-action.org/legal-counsel-5",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": null,
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Legal Counsel | IPA \n Skip to main content\n Skip to main content \n Search\n Search \n Utility Menu\n Blog \n Careers \n Contact \n Events \n News \n GTranslate\n English English French Spanish \n Search Give Menu\n Give \n Ways to Give \n Legacy Giving \n Donate Monthly \n Search \n Give\n Donate Online Donate Monthly Other Ways to Give Legacy Giving \n About\n Our Story & Mission \n Our People \n Our Ambition \n Learn More \n Annual Reports & Finances \n Our Values \n Careers \n Contact Us \n Code of Conduct & Associated Policies \n Legal Disclosures \n What We Do\n Explore Research \n Studies \n Public Data \n Evidence Generation \n Sectoral Expertise \n Agriculture \n Climate & Environment \n Consumer Protection \n Education \n Entrepreneurship & Private Sector Development \n Financial Inclusion \n Health & Nutrition \n Human Trafficking \n Intimate Partner Violence \n Peace & Recovery \n Social Protection \n Research Funding \n Open Opportunities \n Closed Opportunities \n Rigorous Research \n High-Quality Data \n Ethics & IPA IRB \n Research Methods \n Research Support \n Data Science \n Evidence Use \n Embedded Evidence Labs \n Policy Influence \n Scaling What Works \n Advisory Services \n Poverty Measurement \n Right-Fit Evidence \n Where We Work\n IPA has 15 country offices. To date, we have more than 1,000 projects completed or underway in more than 60 countries. \n Learn More \n East Africa \n Kenya \n Malawi \n Rwanda \n Tanzania \n Uganda \n Zambia \n West Africa \n Côte d’Ivoire \n Ghana \n Liberia \n Nigeria \n Sierra Leone \n Asia \n Philippines \n Latin America & the Caribbean \n Colombia \n Mexico \n Peru \n Other LAC Countries \n Impact\n Partner With Us\n For Practitioners \n For Policymakers \n For Researchers \n See funding opportunities» \n For Donors \n Blog\n News\n Careers\n Events\n Contact\n Our Story & Mission \n Our People \n Our Ambition \n Learn More \n Annual Reports & Finances \n Our Values \n Careers \n Contact Us \n Code of Conduct & Associated Policies \n Legal Disclosures \n Evidence Use \n Equipping Decision-Makers \n Influencing Policy & Programming \n Read More \n What Do We Mean by Impact? \n Theory of Action \n For Practitioners \n For Policymakers \n For Researchers \n See funding opportunities» \n For Donors \n Explore Research \n Studies \n Public Data \n Evidence Generation \n Sectoral Expertise \n Agriculture \n Climate & Environment \n Consumer Protection \n Education \n Entrepreneurship & Private Sector Development \n Financial Inclusion \n Health & Nutrition \n Human Trafficking \n Intimate Partner Violence \n Peace & Recovery \n Social "
-  },
-  {
-   "id_unica": "ipa:research-scientist-health",
-   "fuente": "IPA (Innovations for Poverty Action)",
-   "vacante": "Research Scientist - Health",
-   "empresa": "IPA (Innovations for Poverty Action)",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://poverty-action.org/research-scientist-health",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Global/Flexible Location",
-   "motivo_ubicacion": "remoto",
-   "publicacion": null,
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Research Scientist - Health | IPA \n Skip to main content\n Skip to main content \n Search\n Search \n Utility Menu\n Blog \n Careers \n Contact \n Events \n News \n GTranslate\n English English French Spanish \n Search Give Menu\n Give \n Ways to Give \n Legacy Giving \n Donate Monthly \n Search \n Give\n Donate Online Donate Monthly Other Ways to Give Legacy Giving \n About\n Our Story & Mission \n Our People \n Our Ambition \n Learn More \n Annual Reports & Finances \n Our Values \n Careers \n Contact Us \n Code of Conduct & Associated Policies \n Legal Disclosures \n What We Do\n Explore Research \n Studies \n Public Data \n Evidence Generation \n Sectoral Expertise \n Agriculture \n Climate & Environment \n Consumer Protection \n Education \n Entrepreneurship & Private Sector Development \n Financial Inclusion \n Health & Nutrition \n Human Trafficking \n Intimate Partner Violence \n Peace & Recovery \n Social Protection \n Research Funding \n Open Opportunities \n Closed Opportunities \n Rigorous Research \n High-Quality Data \n Ethics & IPA IRB \n Research Methods \n Research Support \n Data Science \n Evidence Use \n Embedded Evidence Labs \n Policy Influence \n Scaling What Works \n Advisory Services \n Poverty Measurement \n Right-Fit Evidence \n Where We Work\n IPA has 15 country offices. To date, we have more than 1,000 projects completed or underway in more than 60 countries. \n Learn More \n East Africa \n Kenya \n Malawi \n Rwanda \n Tanzania \n Uganda \n Zambia \n West Africa \n Côte d’Ivoire \n Ghana \n Liberia \n Nigeria \n Sierra Leone \n Asia \n Philippines \n Latin America & the Caribbean \n Colombia \n Mexico \n Peru \n Other LAC Countries \n Impact\n Partner With Us\n For Practitioners \n For Policymakers \n For Researchers \n See funding opportunities» \n For Donors \n Blog\n News\n Careers\n Events\n Contact\n Our Story & Mission \n Our People \n Our Ambition \n Learn More \n Annual Reports & Finances \n Our Values \n Careers \n Contact Us \n Code of Conduct & Associated Policies \n Legal Disclosures \n Evidence Use \n Equipping Decision-Makers \n Influencing Policy & Programming \n Read More \n What Do We Mean by Impact? \n Theory of Action \n For Practitioners \n For Policymakers \n For Researchers \n See funding opportunities» \n For Donors \n Explore Research \n Studies \n Public Data \n Evidence Generation \n Sectoral Expertise \n Agriculture \n Climate & Environment \n Consumer Protection \n Education \n Entrepreneurship & Private Sector Development \n Financial Inclusion \n Health & Nutrition \n Human Trafficking \n Intimate Partner Violence \n Peace & Reco"
-  },
-  {
-   "id_unica": "onu:289538",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "Expert for Rapid assessment – Profitability Analysis of Sargassum in Grenada & Barbados",
-   "empresa": "International Trade Centre",
-   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/289538?language=en",
-   "paises": [
-    "Granada",
-    "Barbados"
-   ],
-   "region_sugerida": "Caribe",
-   "ubicacion_original": "GENEVA",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-01",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-13",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
-   "descripcion": "Result of Service Description of duties/responsibilities Under the supervision of the Programme Officer, GIVC and Programme Officer, OLAC, the candidate will undertake the following tasksThe consultant will: • Map the availability, seasonality, and volumes of sargassum in Grenada and Barbados (rapid assessment). • Characterize the supplier base (estimated numbers, demographics, organization) and possible pilot sites. • Assess current collection, storage, and handling practices. • Update profitability and business potential analysis (costs vs. potential revenues). • Identify potential business models for sargassum (community-level, SME, industrial) (within collection, drying, processing/valorisation etc.) and investment opportunities • Highlight international market opportunities and priority end-use applications. • Evaluate the current financial feasibility of Sargassum product segments in the Caribbean. • Prepare a visual, slide-based draft report (with charts, figures, and infographics) suitable for market / investor engagement. \n Work Location Home-Based (Caribbean region) \n Expected duration 2 months \n Duties and Responsibilities Background The International Trade Centre (ITC) is a joint agency of the United Nations and the World Trade Organization for trade-related technical cooperation in developing countries. The Office for Latin America and the Caribbean (OLAC), as geographical section of the Division of Country Programmes (DCP), is responsible for defining the ITC strategy and coordinating all interventions in the region, either for individual countries or at the sub-regional and regional levels. The Green & Inclusive Value Chains section (GIVC) within the Division for Sustainable and Inclusive Trade (DSIT) is responsible for sector-wide transformation, improving market linkages and private sector competitiveness linked to responsible production and consumption, climate resilience, food security, sustainable standards, and market systems. The section utilizes the Alliances for Action (A4A) methodologies to implement projects in its Inclusive and Sustainable Agribusiness value chains areas of work. The A4A is a participatory partnership model that focuses on increasing the competitiveness of MSMES, smallholder farmers and value chain actors while ensuring respect of environmental, economic, and social requirements. A4A seeks to develop responsible, inclusive and sustainable trade by aligning investment and coordination across the full ecosystem of "
-  },
-  {
-   "id_unica": "onu:289259",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "Desarrollo de un marco metodológico para integrar el financiamiento en las políticas de desarrollo productivo en México",
-   "empresa": "Economic Commission for Latin America and the Caribbean",
-   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/289259?language=en",
-   "paises": [
-    "México"
-   ],
-   "region_sugerida": "México",
-   "ubicacion_original": "MEXICO CITY",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-30",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-14",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
-   "descripcion": "Result of Service Al finalizar la consultoría, la CEPAL contará con un documento que desarrolle un diagnóstico de la arquitectura financiera vigente, la identificación de desalineamientos y oportunidades, y recomendaciones para fortalecer la articulación entre actores públicos y privados, así como entre los niveles nacional y subnacional. Este ejercicio incluirá una visión prospectiva y marco metodológico sobre la incorporación del financiamiento desde las etapas iniciales del diseño de las políticas de desarrollo productivo en México con base en otras experiencias recientes en América Latina y el Caribe. El estudio resultante de esta consultoría contribuirá a generar conocimiento útil para los gobiernos nacionales – subnacionales que les permita incorporar el financiamiento desde las etapas iniciales del diseño de las políticas, para avanzar hacia un desarrollo más productivo, inclusivo y sostenible, en el marco del proyecto “Integración regional y desarrollo productivo verde: hacia un futuro más productivo, inclusivo y sostenible en América Latina” y el Plan de Trabajo de la Unidad de Comercio Internacional y Desarrollo Productivo de la CEPAL México. \n Work Location Home based \n Expected duration 15/01/26 - 16/06/27 \n Duties and Responsibilities Antecedentes La CEPAL ha planteado que los países de América Latina y el Caribe (ALC) han enfrentado una crisis del desarrollo constituida por tres trampas que se refuerzan mutuamente y que conllevan a una nueva década perdida: una trampa de baja capacidad de crecimiento; una trampa de elevada desigualdad y de baja movilidad social, y una trampa de bajas capacidades institucionales y de gobernanza. La superación de la triple trampa de desarrollo pasa por un ejercicio de mapeo de “qué” hacer y “cómo” hacerlo para generar un futuro más productivo, inclusivo y sostenible en la región. En este marco, la CEPAL ha propuesto una estrategia de cambio estructural donde el ingrediente fundamental es que los países amplíen sus políticas de desarrollo productivo y de promoción de un gran impulso para la sostenibilidad. Marcadas por el renacimiento de la adopción explícita de instrumentos de políticas industriales, estas estrategias y medidas se diferencian de las políticas industriales del pasado con relación a sus objetivos, instrumentos y gobernanza. La elaboración e implementación de estas políticas requiere considerar no solo qué transformaciones productivas se buscan impulsar, sino también cómo hacerlas viables desde …"
-  },
-  {
-   "id_unica": "onu:288774",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "Coordinador/a del Proyecto Paraguay + Verde (GCF-FP 121)",
-   "empresa": "United Nations Environment Programme",
-   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/288774?language=en",
-   "paises": [
-    "Paraguay"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "PAR - Other cities",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-27",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-09",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
-   "descripcion": "Result of Service El resultado esperado es una segunda fase del proyecto gestionada de manera oportuna, transparente y orientada a resultados, con planes de trabajo y presupuestos actualizados, coordinación efectiva de la UGP y los socios implementadores, productos técnicamente revisados, informes de calidad y medidas correctivas documentadas ante retrasos o riesgos de ejecución. El/la Coordinador/a mantendrá una estrecha coordinación con el PNUMA, el MADES, el MEF, la AFD, el PNUD y otros socios, con especial atención al seguimiento del Acuerdo ONU-ONU entre el PNUMA y el PNUD para el Componente 1 y al avance del mecanismo financiero del Componente 2. Contribuirá al seguimiento de las decisiones de la Junta Directiva del Proyecto y al cumplimiento de los requisitos aplicables del GCF, incluidas las salvaguardas y la igualdad de género. El/la Coordinador/a desempeñará las siguientes responsabilidades, en coordinación con el PNUMA y los socios del proyecto y de acuerdo con los arreglos de implementación acordados: A. Gestión e implementación del proyecto • Liderar la preparación, actualización y seguimiento de los planes de trabajo anuales, presupuestos, cronogramas y prioridades de los dos componentes, con responsables, hitos y productos claramente definidos. • Coordinar el trabajo técnico y operativo de la UGP, estableciendo prioridades, responsabilidades y plazos claros; dar seguimiento al cumplimiento de las actividades, compromisos y productos de los especialistas y consultores, velando por su calidad y entrega oportuna, identificando dificultades e incumplimientos y proponiendo medidas correctivas, conforme a las responsabilidades institucionales y modalidades contractuales aplicables. • Identificar y comunicar oportunamente retrasos, riesgos, dificultades o incumplimientos; proponer medidas correctivas, acordar responsables y plazos, y documentar su seguimiento hasta la resolución. • Dar seguimiento al cumplimiento de los acuerdos legales y de implementación, requisitos del GCF, cronogramas de reporte y demás obligaciones del proyecto, solicitando el apoyo especializado que corresponda. • Mantener al PNUMA informado de los avances, asuntos críticos y decisiones requeridas, promoviendo una gestión basada en integridad, transparencia, responsabilidad y relaciones de trabajo constructivas. B. Monitoreo, reporte y aseguramiento de la calidad • Coordinar el seguimiento periódico de indicadores, resultados, presupuestos e hitos de ambos componentes, …"
-  },
-  {
-   "id_unica": "onu:288066",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "International Consultant - Strengthening national capacities to promote low-GWP refrigerants and energy efficiency in the RAC sector in Paraguay, Bolivia, Peru, El Salvador and Honduras.",
-   "empresa": "United Nations Environment Programme",
-   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/288066?language=en",
-   "paises": [
-    "Paraguay",
-    "Bolivia",
-    "Perú",
-    "El Salvador",
-    "Honduras"
-   ],
-   "region_sugerida": "LATAM",
-   "ubicacion_original": "PARIS",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-26",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-07",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
-   "descripcion": "Result of Service Lead the timely provision of specialized technical guidance to maintain and enhance energy efficiency and promote low-GWP refrigerants in the RAC sector across Paraguay, Bolivia, Peru, El Salvador and Honduras. \n Work Location Homebased \n Expected duration 10 months \n Duties and Responsibilities The United Nations Environment Programme (UNEP) is the leading global environmental authority that sets the global environmental agenda, promotes the coherent implementation of the environmental dimension of sustainable development within the United Nations system and serves as an authoritative advocate for the global environment.\" Its mandate is to coordinate the development of environmental policy consensus by keeping the global environment under review and bringing emerging issues to the attention of governments and the international community for action. UNEP's Law Division works with international and national partners, providing technical support and capacity development for the implementation of environmental policy, and strengthening the environmental management capacity of developing countries and countries with economies in transition. UNEP is an Implementing Agency of the Multilateral Fund of the Montreal Protocol on Substances that Deplete the Ozone Layer. That role is discharged through the Law Division's OzonAction Branch, whose goal is to enable developing countries to meet and sustain their compliance obligations under the treaty. OzonAction’s Compliance Assistance Programme (CAP) provides a range of services and project implementation support to assist those countries. The assignment supports approved activities that maintain or enhance energy efficiency and promote low-GWP refrigerants in the RAC sector in Paraguay, Bolivia, Peru, El Salvador and Honduras. The work covers regulatory strengthening, technical guidance, training, stakeholder outreach, missions and reporting to UNEP and the Executive Committee of the Multilateral Fund. Duties and Responsibilities: In close coordination with the compliance assistance regional team for Latin America, the consultant shall provide technical guidance, both remotely and face to face (if feasible), technical support to national ozone units and relevant RAC-sector stakeholders. The consultant will be responsible for the following actions: -Prepare technical guides, diagnoses, regulatory recommendations, road maps and consolidated implementation reports on energy efficiency and low-GWP …"
-  },
-  {
-   "id_unica": "onu:288062",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "National Consultant for the delivery of training workshops on Alternative Low-GWP  Substances and Energy Efficiency in the RAC Sector for El Salvador",
-   "empresa": "United Nations Environment Programme",
-   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/288062?language=en",
-   "paises": [
-    "El Salvador"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "PARIS",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-25",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-05",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
-   "descripcion": "Result of Service Enhanced national capacity and awareness in the RAC sector to adopt energy-efficient technologies and low- or zero-GWP refrigerants, supported by trained stakeholders and coordinated actions that promote a more sustainable RAC sector in El Salvador \n Work Location Homebased \n Expected duration 7 months part time \n Duties and Responsibilities The United Nations Environment Programme (UNEP) is the leading global environmental authority that sets the global environmental agenda, promotes the coherent implementation of the environmental dimension of sustainable development within the United Nations system and serves as an authoritative advocate for the global environment.\" Its mandate is to coordinate the development of environmental policy consensus by keeping the global environment under review and bringing emerging issues to the attention of governments and the international community for action. UNEP's Law Division works with international and national partners, providing technical assistance and capacity development for the implementation of environmental policy, and strengthening the environmental management capacity of developing countries and countries with economies in transition. UNEP is an Implementing Agency of the Multilateral Fund of the Montreal Protocol on Substances that Deplete the Ozone Layer. That role is discharged through the Law Division's OzonAction Branch, whose goal is to enable developing countries to meet and sustain their compliance obligations under the treaty. OzonAction’s Compliance Assistance Programme (CAP) provides a range of services and project implementation support to assist those countries. In this context, the Government of El Salvador, through the Ministry of Environment and Natural Resources and its National Ozone Unit (NOU), in coordination with UNEP, is advancing additional activities to introduce low-GWP alternatives to HCFCs and maintain energy efficiency in the refrigeration servicing sector under Stage II of the HCFC Phase-out Management Plan (HPMP II). Document UNEP/OzL.Pro/ExCom/97/50 describes the project proposal and the 2026–2027 implementation plan, submitted in line with decisions 89/6(b) and 92/22. The project seeks to strengthen the energy efficiency regulatory framework, develop technical capacities and disseminate information on efficient RAC equipment using low- or zero-GWP refrigerants. A National Consultant is required to provide technical implementation support and national …"
-  },
-  {
-   "id_unica": "unwomen:38379",
-   "fuente": "UN Women",
-   "vacante": "UN Women: Programme Analyst, Nexus Humanitarian Peace, IPPSA-9, Homebased, Haiti",
-   "empresa": "ONU Mujeres",
-   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38379",
-   "paises": [
-    "Haití"
-   ],
-   "region_sugerida": "Caribe",
-   "ubicacion_original": "Home Based (U2) · International PSA- Regular · Full time · Home Based",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-01",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-16",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Background: \n UN Women, grounded in the vision of equality enshrined in the Charter of the United Nations, works for the elimination of discrimination against women and girls; the empowerment of women; and the achievement of equality between women and men as partners and beneficiaries of development, human rights, humanitarian action and peace and security.\n UN Women exists to advance women’s rights, gender equality and the empowerment of all women and girls. As the lead United Nations entity on gender equality and secretariat of the UN Commission on the Status of Women, we shift laws, institutions, social norms and services to close the gender gap and build an equal world for all women and girls. Our partnerships with governments, women’s movements and the private sector, coupled with our coordination of the broader United Nations, deliver lasting changes. We make strides in four areas: leadership, economic empowerment, freedom from violence, peace, security, and humanitarian action. UN Women keeps the rights of women and girls at the center of global progress – always, everywhere. Because gender equality is not just what we do. It is who we are. \n The UN Women Haiti Strategic Note (2024-2028) aligns with the global UN Women's Strategic Plan together with national priorities on gender equality and women's empowerment, notably those led by the Ministry of Women's Status and Women's Rights (MCFDF). UN Women action in Haiti notably aims to support national institutions, women's organizations, humanitarian and development partners in implementing policies and programmes based on the rights of women and girls. \n To ensure the technical coherence of these interventions, achieve the results and impacts of the strategic note, while ensuring accountability to donors and other stakeholders, UN Women Haiti wishes to recruit an International Programme Analyst in support of its growing portfolio in a multisectoral crisis environment where the triple Nexus of humanitarian, Peace and Development is the key response to perform our mandate in Haiti. \n Reporting to Deputy Representative the Programme Analyst contributes to the effective management of UN Women programmes in the Haiti CO by providing substantive inputs to programme design, formulation, implementation and evaluation. The Programme Analyst guides and facilitates the delivery of UN Women programmes by monitoring results achieved during implementation and ensuring appropriate application of systems and procedure"
-  },
-  {
-   "id_unica": "unwomen:38311",
-   "fuente": "UN Women",
-   "vacante": "UN Women: Gender Equality Research and Data Specialist, Beirut, Lebanon - International Consultant - Home-Based",
-   "empresa": "ONU Mujeres",
-   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38311",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Home Based (U2) · International Consultancy (IC/SSA) · Part time · Home Based",
-   "motivo_ubicacion": "remoto",
-   "publicacion": "2026-11-30",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-15",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Background: \n UN Women, grounded in the vision of equality enshrined in the Charter of the United Nations, works for the elimination of discrimination against women and girls; the empowerment of women; and the achievement of equality between women and men as partners and beneficiaries of development, human rights, humanitarian action and peace and security.\n Placing women’s rights at the centre of all its efforts, UN Women leads and coordinates United Nations system efforts to ensure that commitments to gender equality and gender mainstreaming translate into action. It provides leadership in support of Member States’ priorities and efforts and builds effective partnerships with government, civil society, women-led and women’s rights organizations, the United Nations system, academia, development partners and other relevant actors.\n In Lebanon, timely, credible and policy-relevant evidence is essential to understand how political, economic, social, humanitarian and security developments affect women and girls differently, and to translate that evidence into programming, policy dialogue, advocacy and strategic positioning. UN Women therefore seeks to strengthen its research, data and analytical capacity across its mandate, including women’s political participation and governance; women, peace and security; women’s economic empowerment; prevention of and response to violence against women and girls; humanitarian action, recovery and resilience; social protection and the care economy; legal and policy reform; and the rights and inclusion of women and girls facing intersecting forms of discrimination.\n To strengthen its capacity to generate and utilize gender-responsive evidence and policy solutions, UN Women Lebanon seeks an experienced international consultant to lead research, data and policy analysis, develop innovative approaches to gender analysis and knowledge generation, and contribute to strengthening UN Women's positioning as a source of evidence-based policy recommendations.\n The consultant will report directly to the Country Representative and work closely with relevant Programme Managers, technical specialists and monitoring, reporting and communications colleagues.\n Description of Responsibilities / Scope of Work \n UN Women is recruiting a Gender Equality Research and Data Specialist to lead and support high-quality research, policy analysis and knowledge production relevant to UN Women’s mandate in Lebanon. The consultant will translate data and "
-  },
-  {
-   "id_unica": "unwomen:38336",
-   "fuente": "UN Women",
-   "vacante": "ONU Mujeres RO Americas & Caribbean: Consultoría Internacional técnica especializada en gestión y monitoreo de programas con foco en Gestión de Socios programáticos, Home-Based",
-   "empresa": "ONU Mujeres",
-   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38336",
-   "paises": [
-    "Bolivia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Home Based (U2) · International Consultancy (IC/SSA) · Part time · Home Based",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-30",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-11",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Contexto organizacional \n La entidad de las Naciones Unidas para la Igualdad de Género y el Empoderamiento de las mujeres, ONU Mujeres, basándose en la visión de igualdad consagrada en la Carta de las Naciones Unidas, trabaja para eliminar la discriminación en contra de las mujeres y las niñas; por el empoderamiento de las mujeres, y para lograr la igualdad entre mujeres y hombres como socios y beneficiarios del desarrollo, por los derechos humanos, en las acciones humanitarias, en la paz y seguridad. Al colocar los derechos de las mujeres como el eje central de su labor, ONU Mujeres lidera y coordina los esfuerzos del Sistema de las Naciones Unidas para asegurar que los compromisos de igualdad y transversalidad de género se traduzcan en acciones en todo el mundo. Al mismo tiempo, ejerce un liderazgo sustantivo y coherente para apoyar las prioridades y los esfuerzos de los Estados Miembro, construyendo una asociación eficaz con el gobierno, la sociedad civil, así como con otros actores relevantes. \n ONU-Mujeres aborda integralmente las causas profundas de la desigualdad desde una perspectiva de transformación de los sistemas de reproducción de las desigualdades de género y discriminaciones y con un enfoque de construcción de paz en torno a: \n Voz, liderazgo y autonomías de las mujeres\n Fortalecimiento de marcos normativos multilaterales y regional, y leyes, políticas e instituciones que promuevan la igualdad de género a nivel nacional y subnacional; \n Participación efectiva y protección de las mujeres en todos los ámbitos de la construcción de la Paz, la Seguridad, y la acción humanitaria\n Acceso equitativo de las mujeres a los servicios, bienes y recursos; \n Financiamiento de la igualdad de género y el empoderamiento de las mujeres;\n Normas sociales positivas, incluida la participación de hombres y niños; \n Producción, análisis y utilización de estadísticas de género; y \n Coordinación del sistema de las Naciones Unidas para la igualdad de género y el empoderamiento de las mujeres.\n El Plan Estratégico 2026–2029 tiene como objetivo avanzar hacia la igualdad de género, el empoderamiento de todas las mujeres y las niñas y la realización plena de sus derechos humanos. El Plan está anclado en las obligaciones internacionales en materia de derechos humanos y en compromisos globales como la Convención sobre la Eliminación de Todas las Formas de Discriminación contra la Mujer (CEDAW), la Declaración y la Plataforma de Acción de Beijing, las resoluciones del Conse"
-  },
-  {
-   "id_unica": "unwomen:38341",
-   "fuente": "UN Women",
-   "vacante": "UN Women: GiHA Coordination Specialist (Retainer), International Consultant, Homebased",
-   "empresa": "ONU Mujeres",
-   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38341",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Home Based (U2) · International Consultancy (IC/SSA) · Part time · Home Based",
-   "motivo_ubicacion": "remoto",
-   "publicacion": "2026-11-30",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-08",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Background: \n UN Women, grounded in the vision of equality enshrined in the Charter of the United Nations, works for the elimination of discrimination against women and girls; the empowerment of women; and the achievement of equality between women and men as partners and beneficiaries of development, human rights, humanitarian action and peace and security.\n Yemen’s protracted humanitarian crisis and evolving humanitarian coordination and financing arrangements require a collective response that systematically addresses gender-differentiated risks, needs, capacities and priorities. Women and girls are not only recipients of protection and essential services: they are rights-holders, community leaders, economic actors and agents of humanitarian response, recovery and peace. Gender considerations must therefore be integrated across sectors, including protection, food security, health, WASH, shelter, displacement, livelihoods and early recovery.\n In line with its normative, coordination and operational mandates, UN Women Yemen leads Gender in Humanitarian Action (GiHA) coordination, provides technical support to humanitarian actors, and works with Women Lead and Women’s Rights Organizations (WLOs/WROs), including partners in various locations. These partnerships offer practical knowledge of access negotiations, local risks and community priorities. The consultancy will strengthen GiHA as an effective inter-agency mechanism and translate gender commitments into cluster strategies, funded priorities, implementation and accountability, in collaboration with cluster and working groups leads and partners.\n To provide senior technical and coordination leadership to strengthen the GiHA mechanism; influence humanitarian planning, cluster strategies, implementation and monitoring; advance women’s meaningful participation and WLO/WRO leadership; and reinforce UN Women’s substantive and operational contribution to a coherent, gender-responsive humanitarian response in Yemen.\n Against this background, UN Women Yemen seeks to recruit an international consultant who will work under the direct supervision of the UN Women Yemen Country Representative and in close collaboration with the humanitarian coordination focal point, programme team, GiHA members, OCHA, Protection Cluster and other cluster coordinators. The consultant provides technical leadership and representation only as delegated by UN Women; formal inter-agency decisions remain with their respective bodies. Travel"
-  },
-  {
-   "id_unica": "pnud:38313",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "UNV Human Resources Section-Capacity Development Intern-Remote",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38313",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Home Based (U2) · Internship · Full time · Home Based",
-   "motivo_ubicacion": "remoto",
-   "publicacion": "2026-11-26",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-04",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Background \n The United Nations Volunteers (UNV) programme contributes to peace and development through volunteerism worldwide. We work with partners to integrate qualified, highly motivated and well supported UN Volunteers into development programming and promote the value and global recognition of volunteerism. UNV is active in around 130 countries every year. With field presences in over 80 countries, UNV is represented worldwide. UNV is administered by the United Nations Development Programme (UNDP). UNV is headquartered in Bonn, Germany, with a field presence through 6 regional offices and 50+ field units.\n The Human Resources Section (HRS) provides a full range of HR services to the organization and its workforce. As part of the Human Resources Section, the Capacity Development Team (CDT) designs capacity development and learning programmes for UN Volunteers. The team supports the implementation of the UNV Learning Portfolio which consists of five comprehensive learning experiences; onboarding, skills surge, empowerment for change, connect and learn, and career craft.\n Duties and Responsibilities \n Collaborate with the Capacity Development Team, Regional Offices, Field Units, and subject matter experts to align learning initiatives with organizational priorities under the direction of the Learning Analyst and Team Lead CDT, contributing to:\n Event Administration and Logistics \n Assist in coordination and delivery of global workshops, including managing enrolments, facilitator scheduling, logistical arrangements, and providing technical support during virtual events.\n Ensure timely preparation, review, and dissemination of learning materials, collaborating with focal points and facilitators.\n Perform administrative tasks such as tracking attendance, managing participant lists, and preparing event summaries. \n Learning Design Support for UN Volunteers \n Assist in developing and designing learning content, for delivery to UN Volunteers across different contexts..\n Collaborate with subject matter experts and learning stakeholders to create engaging and accessible learning experiences.\n Support facilitators by consolidating inputs, version-checking materials, and ensuring materials are shared in a timely and accessible manner.\n Communication and Advocacy \n Support content curation, design and distribution of promotional materials, and updates on UNV learning initiatives to increase awareness and participation in UNV learning opportunities.\n Collaborate wi"
-  },
-  {
-   "id_unica": "wmo:38346",
-   "fuente": "WMO – Organización Meteorológica Mundial",
-   "vacante": "CONSULTANCY: Instructional Designer for  agrometeorology and nowcasting courses_SSA-2026-DPPD-TCU-22",
-   "empresa": "OMM (WMO)",
-   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
-   "vertical_sugerida": [
-    "Clima"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/38346",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Home Based (U2) · International Consultancy (IC/SSA) · Home Based",
-   "motivo_ubicacion": "remoto",
-   "publicacion": "2026-11-30",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-10",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Background \n WMO offers online training courses on agrometeorological communication and nowcasting via the WMO e-learning platform. To expand access to learners in French- and Spanish-speaking countries, WMO is preparing French and Spanish adaptations of these courses. WMO is also developing a new course on Impact-Based Forecasting and Anticipatory Action in Agriculture for the WMO e-learning platform. The content will be provided by WMO; the consultant will not translate, but rather design, lay out, and build the new and translated courses into interactive, user-friendly modules ready for deployment.\n The assignment comprises four components: the French version of the agrometeorological communication course, the Spanish version of the same course, the French version of the nowcasting course and one new course on Impact-Based Forecasting and Anticipatory Action in Agriculture.\n Duties and Responsibilities \n Review the original English e-learning courses and the translated content provided by WMO.\n Propose the visual design and structural layout for the French and Spanish courses.\n Populate the course design with translated content, adapting text formatting, graphics, and infographics to fit seamlessly.\n Rebuild interactive elements such as exercises and quizzes in coordination with WMO staff and subject matter experts.\n Build, test, and quality-assure the courses on the WMO e-learning platform (Moodle).\n Produce one new course on Impact-Based Forecasting and Anticipatory Action in Agriculture for the WMO e-learning platform (Moodle). \n Incorporate WMO feedback to deliver final, fully functional courses.\n Main deliverables \n Deliverable 1: French version of the agrometeorological communication course, fully operational on the WMO e-learning platform.\n Deliverable 2: Spanish version of the agrometeorological communication course, fully operational on the WMO e-learning platform.\n Deliverable 3: French version of the nowcasting course, fully operational on the WMO e-learning platform.\n Deliverable 4: New course on Impact-Based Forecasting and Anticipatory Action in Agriculture fully delivered and functional in the WMO e-learning platform \n Required Skills and Experience \n Education: \n University degree (Bachelor’s or Master’s) in instructional design, digital design, educational technology, or related field.\n Experience: \n Minimum of 5 years of professional experience in instructional design and e-learning course development.\n Other Requirements: \n Technical "
-  },
-  {
-   "id_unica": "wmo:38354",
-   "fuente": "WMO – Organización Meteorológica Mundial",
-   "vacante": "CONSULTANCY - Preparation and Coordination of WMO Marine Services Course Phase II SSA-2026-MAS-SSCD-5",
-   "empresa": "OMM (WMO)",
-   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
-   "vertical_sugerida": [
-    "Clima"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/38354",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Home Based (U2) · International Consultancy (IC/SSA) · Home Based",
-   "motivo_ubicacion": "remoto",
-   "publicacion": "2026-11-30",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-10",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Background \n The World Meteorological Organization (WMO) Marine Services Course was established to strengthen the capacity of WMO Members to deliver effective marine meteorological services, improve understanding of user requirements and contribute to implementation of WMO marine weather competency frameworks. \n The course consists of two phases. Following the completion of Phase I for Arabic-speaking countries in Africa, and Southeast Asia, WMO intends to prepare Phase II for both regional groups, building upon the knowledge acquired during Phase I and the experience gained from previous regional implementations. \n WMO, Marine and Aviation Services Section, seeks to engage a consultant to support the technical and organisational preparation of the Marine Services Course Phase II (Arabic) and Southeast Asia. \n The consultant will review existing training resources and lessons learned, develop a tailored course programme, coordinate technical contributions, and prepare the documentation and organisational arrangements required for subsequent course implementation. \n This assignment is limited to the preparation and planning of the course and does not include its delivery. \n Duties and Responsibilities \n Under the supervision of the Chief of the Marine and Aviation Services Section, and in coordination with the WMO Education and Training Programme and relevant technical experts, the consultant will undertake the following tasks: \n 1.Review of existing course materials and previous implementations. \n Review the structure, objectives, training materials and outcomes of previous Marine Services Course Phase II editions. \n Review available documentation and outcomes from Phase I for Arabic-speaking countries in Africa and Southeast Asia. \n Identify lessons learned, good practices and relevant training resources that can be adapted to participants in each region.\n Identify potential gaps and additional training needs to be addressed in Phase II course.\n 2. Development of the Phase II course programmes for both regions \n Develop a proposed course structure and detailed training programme, taking into account the blended learning approach. \n Define learning objectives and expected learning outcomes, aligned with relevant WMO marine weather competency standards. \n Identify appropriate thematic modules, technical topics, practical exercises and case studies. \n Propose suitable training methodologies and an appropriate balance between online and face-to-face activitie"
-  },
-  {
-   "id_unica": "wmo:38253",
-   "fuente": "WMO – Organización Meteorológica Mundial",
-   "vacante": "CONSULTANCY: EWS Specialist – Supporting WMO Members in the Rollout of Early Warnings for All (EW4All) in Montenegro, North Macedonia, Serbia and the Syrian Arab Republic SSA-2026-EWS-SSCD-6",
-   "empresa": "OMM (WMO)",
-   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
-   "vertical_sugerida": [
-    "Clima"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/38253",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Home Based (U2) · International Consultancy (IC/SSA) · Home Based",
-   "motivo_ubicacion": "remoto",
-   "publicacion": "2026-11-24",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-04",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Background \n The purpose of this consultancy is to support the WMO Secretariat and relevant Members in advancing EW4All implementation in the targeted countries, including facilitating national consultations, strengthening coordination among EW4All pillars and relevant stakeholders, supporting the development and operationalization of national EW4All roadmaps, and identifying priority actions to address gaps in MHEWS. The assignment will also contribute to strengthening regional collaboration and ensuring alignment with WMO frameworks and the broader objectives of EW4All.\n DUTIES AND RESPONSIBILITIES: \n 1.Support the preparation of an inception report outlining the methodology, country-specific priorities, consultation framework, and workplan for advancing EW4All implementation in Montenegro, North Macedonia, Serbia, and the Syrian Arab Republic; \n 2.Support WMO Members in the targeted countries in the national rollout of EW4All, including the planning, organization, and facilitation of national EW4All workshops, engagement with relevant national authorities and stakeholders, and identification of priority actions to advance implementation; \n 3.Facilitate coordination and consultations with NMHSs, national authorities, EW4All pillar leads, and relevant regional and international partners to assess progress, identify gaps and priorities, and support the development and operationalization of national EW4All roadmaps and action plans; \n 4.Provide technical and operational support to targeted WMO Members in strengthening MHEWS, including identifying institutional and technical capacity needs, supporting alignment with relevant WMO frameworks and regional priorities, and facilitating knowledge exchange and collaboration among Members; \n 5.Support the WMO Secretariat in monitoring and documenting progress in EW4All implementation across the targeted countries, identifying challenges and opportunities, and preparing country-specific recommendations and follow-up actions; \n 6.Prepare a final report summarizing activities undertaken, key outcomes, progress achieved, and recommendations for sustaining and accelerating EW4All implementation in the targeted countries. \n MAINS DELIVERABLES: \n The following deliverables, in accordance with the Duties and Responsibilities, are expected for the endorsement of WMO: \n 1.Inception Report outlining the proposed methodology, workplan, consultation framework, and country-specific priorities for supporting the rollout and implem"
+   "pais_sugerido": "Belice",
+   "lineas_nuevas": [
+    "BFREE Field Assistants are volunteer positions. Field Assistants pay for their international airfare and travel costs from the airport to the BFREE Field Station.",
+    "Apply Expand",
+    "Opportunities to volunteer occur year round, with the majority occurring during the summer months. We ask for at least 2 months notice to apply to volunteer."
+   ]
   }
  ],
- "paginas_con_cambios": [],
- "fao_ultimos_2_dias": [
-  {
-   "titulo": "Science, Technology and Innovation (STI) Financing Specialist",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602440",
-   "publicado": "2026-12-01",
-   "latam": false
-  },
-  {
-   "titulo": "Programme Associate",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602439",
-   "publicado": "2026-12-01",
-   "latam": false
-  },
-  {
-   "titulo": "STI Policy Analysis Specialist",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602438",
-   "publicado": "2026-12-01",
-   "latam": false
-  },
-  {
-   "titulo": "Office Assistant",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602437",
-   "publicado": "2026-12-01",
-   "latam": false
-  },
-  {
-   "titulo": "Office Assistant (Social Security and Wellbeing)",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602435",
-   "publicado": "2026-12-01",
-   "latam": false
-  },
-  {
-   "titulo": "Young Professional Officer (Water Resources Management)",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602416",
-   "publicado": "2026-12-01",
-   "latam": false
-  },
-  {
-   "titulo": "Farmer Field School (FFS) Specialist",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602432",
-   "publicado": "2026-12-01",
-   "latam": false
-  },
-  {
-   "titulo": "Transformative Partnerships Specialist",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602430",
-   "publicado": "2026-12-01",
-   "latam": false
-  },
-  {
-   "titulo": "Technical Assistant (Monitoring, Evaluation, Accountability and Learning – MEAL) – 2 positions",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602429",
-   "publicado": "2026-12-01",
-   "latam": false
-  },
-  {
-   "titulo": "National Project Personnel",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602425",
-   "publicado": "2026-11-30",
-   "latam": false
-  }
- ],
+ "fao_ultimos_2_dias": [],
  "fuentes": [
   {
    "fuente": "Enveritas",
@@ -712,8 +82,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 28,
-   "duplicadas": 1,
-   "candidatas": 1,
+   "duplicadas": 2,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -730,9 +100,9 @@
   {
    "fuente": "Kiwa",
    "prefijo": "kiwa",
-   "total": 181,
+   "total": 175,
    "error": null,
-   "fuera": 179,
+   "fuera": 173,
    "antiguas": 0,
    "duplicadas": 2,
    "candidatas": 0,
@@ -807,10 +177,10 @@
   {
    "fuente": "The Nature Conservancy",
    "prefijo": "tnc",
-   "total": 69,
+   "total": 68,
    "error": null,
-   "fuera": 61,
-   "antiguas": 2,
+   "fuera": 59,
+   "antiguas": 3,
    "duplicadas": 6,
    "candidatas": 0,
    "cerradas": 0
@@ -818,10 +188,10 @@
   {
    "fuente": "Pew Charitable Trusts",
    "prefijo": "pew",
-   "total": 20,
-   "error": null,
-   "fuera": 17,
-   "antiguas": 3,
+   "total": 0,
+   "error": "HTTP 429 (https://pewtrusts.wd5.myworkdayjobs.com/wday/cxs/pewtrusts/TrustsExternal/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -829,9 +199,9 @@
   {
    "fuente": "GGGI – Global Green Growth Institute",
    "prefijo": "gggi",
-   "total": 22,
+   "total": 21,
    "error": null,
-   "fuera": 18,
+   "fuera": 17,
    "antiguas": 4,
    "duplicadas": 0,
    "candidatas": 0,
@@ -884,12 +254,12 @@
   {
    "fuente": "WRI – World Resources Institute",
    "prefijo": "wri",
-   "total": 21,
+   "total": 22,
    "error": null,
-   "fuera": 16,
+   "fuera": 17,
    "antiguas": 0,
-   "duplicadas": 3,
-   "candidatas": 2,
+   "duplicadas": 5,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -972,9 +342,9 @@
   {
    "fuente": "CARE USA",
    "prefijo": "care",
-   "total": 15,
+   "total": 16,
    "error": null,
-   "fuera": 14,
+   "fuera": 15,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -998,6 +368,17 @@
    "error": null,
    "fuera": 2,
    "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Heifer International",
+   "prefijo": "heifer",
+   "total": 17,
+   "error": null,
+   "fuera": 14,
+   "antiguas": 3,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1042,8 +423,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 14,
-   "duplicadas": 4,
-   "candidatas": 1,
+   "duplicadas": 5,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1064,8 +445,8 @@
    "error": null,
    "fuera": 7,
    "antiguas": 0,
-   "duplicadas": 9,
-   "candidatas": 3,
+   "duplicadas": 12,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1082,9 +463,9 @@
   {
    "fuente": "Alliance Bioversity-CIAT",
    "prefijo": "ciat",
-   "total": 49,
+   "total": 47,
    "error": null,
-   "fuera": 29,
+   "fuera": 27,
    "antiguas": 16,
    "duplicadas": 4,
    "candidatas": 0,
@@ -1095,20 +476,20 @@
    "prefijo": "ipa",
    "total": 25,
    "error": null,
-   "fuera": 17,
+   "fuera": 19,
    "antiguas": 0,
    "duplicadas": 0,
-   "candidatas": 2,
+   "candidatas": 0,
    "cerradas": 6
   },
   {
    "fuente": "SIG (Spatial Informatics Group)",
    "prefijo": "sig",
-   "total": 1,
+   "total": 14,
    "error": null,
-   "fuera": 1,
+   "fuera": 12,
    "antiguas": 0,
-   "duplicadas": 0,
+   "duplicadas": 2,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1126,9 +507,9 @@
   {
    "fuente": "Prosper Global (ex Mercy Corps)",
    "prefijo": "prosper",
-   "total": 29,
+   "total": 30,
    "error": null,
-   "fuera": 24,
+   "fuera": 25,
    "antiguas": 3,
    "duplicadas": 2,
    "candidatas": 0,
@@ -1236,102 +617,19 @@
   {
    "fuente": "J-PAL LAC",
    "prefijo": "jpal",
-   "total": 52,
+   "total": 53,
    "error": null,
-   "fuera": 51,
+   "fuera": 52,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
-  },
-  {
-   "fuente": "ONU (careers.un.org)",
-   "prefijo": "onu",
-   "total": 478,
-   "error": null,
-   "fuera": 421,
-   "antiguas": 9,
-   "duplicadas": 43,
-   "candidatas": 5,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UNICEF",
-   "prefijo": "unicef",
-   "total": 6,
-   "error": null,
-   "fuera": 0,
-   "antiguas": 1,
-   "duplicadas": 5,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UN Women",
-   "prefijo": "unwomen",
-   "total": 39,
-   "error": null,
-   "fuera": 32,
-   "antiguas": 0,
-   "duplicadas": 3,
-   "candidatas": 4,
-   "cerradas": 0
-  },
-  {
-   "fuente": "PNUD (UNDP)",
-   "prefijo": "pnud",
-   "total": 121,
-   "error": null,
-   "fuera": 93,
-   "antiguas": 1,
-   "duplicadas": 26,
-   "candidatas": 1,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UNESCO",
-   "prefijo": "unesco",
-   "total": 55,
-   "error": null,
-   "fuera": 50,
-   "antiguas": 0,
-   "duplicadas": 5,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "OIM (IOM)",
-   "prefijo": "oim",
-   "total": 156,
-   "error": null,
-   "fuera": 147,
-   "antiguas": 0,
-   "duplicadas": 9,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "WMO – Organización Meteorológica Mundial",
-   "prefijo": "wmo",
-   "total": 12,
-   "error": null,
-   "fuera": 3,
-   "antiguas": 1,
-   "duplicadas": 5,
-   "candidatas": 3,
-   "cerradas": 0
-  },
-  {
-   "fuente": "FAO",
-   "prefijo": "fao",
-   "total": 11,
-   "error": null,
-   "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 0,
-   "cerradas": 0
   }
  ],
- "paginas_con_error": []
+ "paginas_con_error": [
+  {
+   "fuente": "Caribbean Biodiversity Fund (CBF)",
+   "error": "HTTP 403 (https://caribbeanbiodiversityfund.org/join-our-team/)"
+  }
+ ]
 }

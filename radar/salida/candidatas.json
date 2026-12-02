@@ -1,35 +1,418 @@
 {
  "resumen": {
-  "fecha": "2026-12-02 10:46",
-  "bloque_onu": "omitido (mañana)",
-  "fuentes_revisadas": 54,
-  "fuentes_caidas": 4,
+  "fecha": "2026-12-02 16:50",
+  "bloque_onu": "procesado",
+  "fuentes_revisadas": 62,
+  "fuentes_caidas": 5,
   "conocidas_en_notion": 1614,
-  "candidatas": 0,
+  "candidatas": 13,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
-  "paginas_con_cambios": 1
+  "paginas_con_cambios": 0
  },
- "candidatas": [],
- "paginas_con_cambios": [
+ "candidatas": [
   {
-   "fuente": "BFREE (Belize Foundation for Research & Environmental Education)",
-   "prefijo": "bfree",
-   "pagina": "https://www.bfreebz.org/get-involved/",
+   "id_unica": "ci:2828",
+   "fuente": "Conservation International",
+   "vacante": "Chief Field Officer, Americas",
+   "empresa": "Conservation International",
    "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
     "Naturaleza"
    ],
-   "pais_sugerido": "Belice",
-   "lineas_nuevas": [
-    "BFREE Field Assistants are volunteer positions. Field Assistants pay for their international airfare and travel costs from the airport to the BFREE Field Station.",
-    "Apply Expand",
-    "Opportunities to volunteer occur year round, with the majority occurring during the summer months. We ask for at least 2 months notice to apply to volunteer."
-   ]
+   "link": "https://phh.tbe.taleo.net/phh04/ats/careers/requisition.jsp?org=CONSERVATION&cws=39&rid=2828",
+   "paises": [
+    "Ecuador"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Quito, Ecuador, EC",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-02",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-31",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Chief Field Officer, Americas Shape the future of conservation in one of the world's most biodiverse regions. At Conservation International (CI), we believe that protecting nature is fundamental to human well-being. Across the Americas, we work alongside communities, Indigenous peoples, governments, businesses, and other partners to deliver lasting conservation solutions. Our work in the Americas region has built a strong foundation for conservation impact at scale. By focusing on high-impact geographies and strategic priorities, we have strong collaboration across countries and global teams, a shared vision for Amazonia, expanded restoration efforts, Indigenous leadership and inclusive bioeconomies. Our growing influence is reflected in strategic partnerships with major development, philanthropic, and private-sector actors. We are now seeking a purpose-driven executive leader to build on these achievements and shape the next chapter of CI's impact across the Americas. The Opportunity As Chief Field Officer, Americas, you will lead Conservation International's regional strategy and oversee a diverse portfolio of programs, partnerships, and investments. You will guide a network of country leaders and multidisciplinary teams and serve as a member of the organization's global Leadership Team. Your key responsibilities will include: Lead regional fundraising and resource mobilization, securing significant new investments and strengthening long-term financial sustainability. Shape and oversee CI’s conservation strategy in the region, translating priorities into funded programs and measurable outcomes. Oversee country directors and multidisciplinary teams, fostering collaboration, accountability and leadership development. Ensure effective financial stewardship and operational performance across the regional portfolio. Strengthen strategic partnerships with donors, governments, Indigenous peoples, corporations and civil society, advancing CI’s influence and conservation impact. Who We Are Looking For The ideal candidate will bring: A demonstrated track record of leading successful, high-value fundraising initiatives, cultivating strategic donor relationships and securing significant financial commitments. Proven executive leadership of complex, multi-country organizations or programs. Significant experience advancing conservation, sustainable development or natural resource management. Strong financial stewardship, strategic execution and operational management "
+  },
+  {
+   "id_unica": "wri:jr100617",
+   "fuente": "WRI – World Resources Institute",
+   "vacante": "Project Analyst II (Analista Pleno)",
+   "empresa": "WRI",
+   "tipo_organizacion": "Investigación / universidad",
+   "vertical_sugerida": [
+    "Clima"
+   ],
+   "link": "https://wri.wd501.myworkdayjobs.com/WRI/job/So-Paulo-Brazil/Project-Analyst-II--Analista-Pleno-_2026-JR100617",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "São Paulo, Brazil / Brazil (Office Flex)",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-02",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-05",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Posição: Analista de Projetos II - Restaura Biomas \n Programa: Florestas e Uso da Terra \n Localização: São Paulo/SP \n Sobre o Programa: \n O programa de Florestas e Uso da Terra trabalha para que a conservação e a recuperação da vegetação nativa se tornem elementos centrais nos planos econômicos, sociais e ambientais de cidades, estados e do Brasil. \n https://www.wribrasil.org.br/florestas \n Destaque da Vaga: \nNessa posição, você irá atuar na implementação das ações do Projeto Restaura Biomas, com o objetivo de criar condições estruturantes para a restauração em larga escala no Brasil. Você irá apoiar o planejamento e a implementação de ações de restauração em paisagens prioritárias; apoiar a estratégia de fortalecimento dos serviços de Assistência Técnica e Extensão Rural (ATER) e das redes e coletivos de restauração nos seis biomas brasileiros; acompanhar consultorias, analisar produtos e entregas e apoiar as prestações de contas; e produzir relatórios, publicações e outros produtos de conhecimento. É uma posição que exige autonomia na condução de atividades e capacidade de organização e que interage com as demais equipes do programa e com muitos parceiros (governos, sociedade civil, setor privado e atores locais).\n O que você fará: \n Apoiar tecnicamente o planejamento e a implementação das atividades do Projeto Restaura Biomas, com autonomia nas decisões técnicas da área e propondo melhorias e caminhos estratégicos à coordenação.\n Planejar e apoiar a implementação de ações de restauração em paisagens prioritárias em diferentes biomas brasileiros, incluindo a realização de oficinas de planejamento e de implementação com atores locais e a estruturação de arranjos territoriais de implementação.\n Contribuir para o desenvolvimento e conduzir a implementação de atividades da estratégia de ATER, incluindo a priorização e o fortalecimento de serviços públicos e privados de ATER, a oferta de cursos e programas de capacitação para técnicos e a facilitação de encontros.\n Conduzir e acompanhar as iniciativas de fortalecimento das redes e coletivos de restauração, incluindo o acompanhamento dos planos de gestão operacional das Secretarias Executivas, processos de capacitação, intercâmbios e dias de campo, e a operacionalização dos Núcleos de Articulação por Bioma (NABs) da CONAVEG.\n Elaborar Termos de Referência, acompanhar a contratação e a execução de consultorias e prestadores de serviço, e analisar tecnicamente produtos e entregas, garantindo sua qualidade e o …"
+  },
+  {
+   "id_unica": "care:8100",
+   "fuente": "CARE USA",
+   "vacante": "Chief of Party, USDA Food for Peace",
+   "empresa": "CARE USA",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://phg.tbe.taleo.net/phg02/ats/careers/requisition.jsp?org=CAREUSA&cws=52&rid=8100",
+   "paises": [
+    "Guatemala"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "Guatemala - Guatemala City, Guatemala City, GT",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-02",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "CARE seeks a Chief of Party (COP) for an anticipated U.S. Department of Agriculture (USDA), Foreign Agricultural Service (FAS)-funded Food for Peace, Title II non-emergency food assistance project. Each award is expected to be worth USD 25 million, including U.S. commodity, freight and operating costs. The anticipated period of performance is 3-5 years. subject to award and availability of funds. The position will be based in the capital city of one of these countries: DRC, Mozambique, Ethiopia, Kenya, Haiti, Guatemala or Honduras. The project will deliver U.S.-grown commodities to households facing acute food insecurity from conflict, climate shocks or other crises (IPC Phase 3 or above). It will build in strict accountability so that every commodity and dollar can be traced to the people it is meant for. In line with USDA's priorities, the project will also reduce long-term dependence on aid by focusing on recovery and resilience. Anticipated areas of intervention include: General and targeted food distributions of U.S. in-kind commodities; Food-for-work/assets and conditional rations that rebuild household and community assets; Prevention and management of acute malnutrition, including specialized nutritious foods (RUTF/RUSF, fortified blended foods); Food-assisted social protection and early recovery activities, building on CARE's Graduation, resilience and market systems approaches; Commodity management and logistics, including port clearance, inland transport, warehousing and distribution; and Robust monitoring, beneficiary verification and safeguards against fraud, waste, abuse and diversion. The project will work closely with the host government, humanitarian clusters, other donors and implementing organizations, local and faith-based organizations, and private sector actors. Together they will avoid duplication, maximize reach and plan a clear exit or transition at the end of the award. JOB SUMMARY The COP will be responsible for overall leadership of the project: strategy, management and technical direction, commodity pipeline and logistics oversight, monitoring and reporting, compliance, and partner coordination. The COP will be the key liaison with USDA/FAS (Washington and the relevant Embassy and USDA Overseas Office), host government counterparts, UN agencies and humanitarian clusters, subrecipients and other stakeholders. The COP will manage and supervise program staff, consultants and subrecipients, and will ensure that all assistance is …"
+  },
+  {
+   "id_unica": "care:8099",
+   "fuente": "CARE USA",
+   "vacante": "DEPUTY DIRECTOR-SOAR, REGIONAL RISK AND SECURITY-AMERICAS",
+   "empresa": "CARE USA",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://phg.tbe.taleo.net/phg02/ats/careers/requisition.jsp?org=CAREUSA&cws=52&rid=8099",
+   "paises": [],
+   "region_sugerida": null,
+   "ubicacion_original": "US - Atlanta, GA, Atlanta, GA, US",
+   "motivo_ubicacion": "region",
+   "publicacion": "2026-12-02",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "JOB SUMMARY: The Director, SOAR - Regional Risk and Security - Americas will work to reduce the risks faced by CARE personnel, assets and programs in the assigned portfolio, through the provision of specialized, coordinated and focused safety and security preparedness and management support. This will include regional assessments, country office specific assessments, and regular contact with Country Directors and Regional Leadership Teams and Management Teams. The RRS will be responsible for advising, administrating, coaching, mentoring and developing the capacity of Safety & Security Managers and country office Safety & Security Focal Points. The RRS will work closely with the Regional Director and Country Directors in identifying priority issues for country offices and program presences, building capacity and systems as required. The RRS will establish and implement processes and systems, drawing from SOAR's best practices, to ensure an effective regional wide security system as well as train and support staff to ensure that operational risks are minimized. The RRSM will lead Safety & Security Focal Point training, and work with response members to support the safety and security training needs of all staff in order to ensure operational risks are maintained at appropriate levels. She/He will demonstrate a high level of socio-cultural, political and economic understanding of the many contexts in which CARE works. The RRSM will also develop a solid working knowledge of CARE's program framework in order to provide guidance and direction for safety and security to support CARE's vision and mission. The RRSM will be required to develop and maintain a network of information on strategic regional developments that could harm or influence CARE's operations. The RRS will be required to travel to CARE's operational areas, including volatile and hazardous locations to support Country Offices in addressing changing contexts, developing security plans, and providing technical and strategic assistance where appropriate. In the function of Director-SOAR, this role will also support on the day-to-day operational management of SOAR, and other RRSM's in support of the Senior Director-SOAR. Details related to this component of this role are set out below. RESPONSIBILITIES: Operational & Enterprise Risk Management - The RRS will, on a daily basis, prioritize their engagement with Country Offices (primarily via Country Directors) within the portfolio assigned to provide …"
+  },
+  {
+   "id_unica": "onu:289542",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Data Analyst",
+   "empresa": "United Nations Human Settlements Programme",
+   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/289542?language=en",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "RIO DE JANEIRO",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-01",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-08",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "descripcion": "Result of Service The incumbent will work in close collaboration with programme, operations and project teams to contribute to the achievement of project objectives and organizational priorities. \n Work Location Home Based \n Expected duration Four (4) Months \n Duties and Responsibilities Background The main mandate of the United Nations Human Settlements Programme (UN-Habitat) is to promote sustainable development of human settlements and policies conducive to adequate housing for all. Within this framework, UN-Habitat supports central and state governments, as well as local authorities and other partners for the implementation of the Habitat Agenda, the 2030 Agenda with the Sustainable Development Goals and the New Urban Agenda. UN-Habitat helps the urban poor by transforming cities into safer, more inclusive, compact, integrated, resilient and connected places with better opportunities where everyone can live with dignity. It works with organizations at every level, including all spheres of government, civil society, and the private sector to help build, manage, plan, and finance sustainable urban development. The Regional Office for Latin American and the Caribbean – ROLAC – is based in Rio de Janeiro, Brazil. The Agency puts emphasis on developing and managing activities in the host country. Indeed, for the past years, UN-Habitat has expanded its portfolio in Brazil by working with the three tiers of government to support the formulation and implementation of more effective, sustainable, participative, and socially fairer urban economic, social, and environmental policies. UN-Habitat is currently developing an ongoing project with the municipality of Congonhas, in the state of Minas Gerais, in cooperation with the Municipal Planning and Management Department. Thie project aims to revise the city’s Master Plan and develop its Mobility Plan. To achieve this objective, the “Congonhas 2030+2” project is designed to strengthen public institutional capacity and promote a culture of transparent, data-driven decision-making. This will be accomplished through diagnostic studies, analyses, training activities, and the drafting of strategic plans. Both Master Plan and the Mobility Plan will be developed with the participation of society, establishing as social pacts that consider collective interpretations of the city’s strengths, potential, and challenges. The process seeks to guide the development and organization of urban spaces while improving the …"
+  },
+  {
+   "id_unica": "unwomen:38367",
+   "fuente": "UN Women",
+   "vacante": "UN Women: Gender in Emergencies Research and Advocacy Specialist, Home-Based, I-PPSA 11, International Partner Personnel Service Agreement",
+   "empresa": "ONU Mujeres",
+   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38367",
+   "paises": [],
+   "region_sugerida": null,
+   "ubicacion_original": "Home Based (U2) · International PSA- Regular · Full time · Home Based",
+   "motivo_ubicacion": "remoto",
+   "publicacion": "2026-12-02",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-09",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Background: \n UN Women, grounded in the vision of equality enshrined in the Charter of the United Nations, works for the elimination of discrimination against women and girls; the empowerment of women; and the achievement of equality between women and men as partners and beneficiaries of development, human rights, humanitarian action and peace and security. Afghanistan remains one of the world’s most complex and protracted crises. Afghan women and girls face severe restrictions on their rights and participation in public life, compounded by humanitarian and economic challenges. UN Women Afghanistan remains committed to supporting Afghan women and girls and ensuring their leadership and participation in all response efforts. The Country Office focuses on five programmatic pillars: (1) Integrated Programming and Localization; (2) Women’s Civil Society; (3) Policy and Research; (4) Economic Resilience and Empowerment; and (5) Coordination, Access and Humanitarian Response. The office operates from Kabul with sub-offices in Balkh, Bamyan, Herat, Kandahar, and Nangarhar.\n The Gender in Emergencies Research and Advocacy Specialist will be providing support to the Coordination, Access and Humanitarian Response Unit. UN Women is the permanent co-chair of the Gender Coordination Group (GCG) which covers both Basic Human Needs (BHN) and humanitarian areas of work.\n The Gender in Emergencies Research and Advocacy Specialist will support GCG related processes, lead research and advocacy under the humanitarian stream of the GCG, feeding into processes relating to the Humanitarian Country Team (HCT) and the Inter-Cluster Coordination Team (ICCT), clusters and technical working groups, in Kabul and in the regions, to ensure gender analysis influences decision making. In addition, the incumbent will support the Women Advisory Group to the HCT.\n Under the supervision of the Coordination and Access Specialist, the Gender in Emergencies Research and Advocacy Specialist works with and provides support to the UN Women Access, Coordination and Humanitarian Response team and the GCG through the development of research, management of research products and provision of dedicated support to the WAG and broader GCG advocacy.\n The Gender in Emergencies Research and Advocacy Specialist leads the development of knowledge products and advocacy to enable UN Women and the GCG to inform the overall humanitarian response and decision-making with tailored gender-disaggregated data, informati"
+  },
+  {
+   "id_unica": "unwomen:38370",
+   "fuente": "UN Women",
+   "vacante": "UN Women: Gender in Emergencies Specialist, Home-Based, I-PPSA 11, International Partner Personnel Service Agreement",
+   "empresa": "ONU Mujeres",
+   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38370",
+   "paises": [],
+   "region_sugerida": null,
+   "ubicacion_original": "Home Based (U2) · International PSA- Regular · Full time · Home Based",
+   "motivo_ubicacion": "remoto",
+   "publicacion": "2026-12-02",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-09",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Background: \n UN Women, grounded in the vision of equality enshrined in the Charter of the United Nations, works for the elimination of discrimination against women and girls; the empowerment of women; and the achievement of equality between women and men as partners and beneficiaries of development, human rights, humanitarian action and peace and security. Afghanistan remains one of the world’s most complex and protracted crises. Afghan women and girls face severe restrictions on their rights and participation in public life, compounded by humanitarian and economic challenges. UN Women Afghanistan remains committed to supporting Afghan women and girls and ensuring their leadership and participation in all response efforts. The Country Office focuses on five programmatic pillars: (1) Integrated Programming and Localization; (2) Women’s Civil Society; (3) Policy and Research; (4) Economic Resilience and Empowerment; and (5) Coordination, Access and Humanitarian Response. The office operates from Kabul with sub-offices in Balkh, Bamyan, Herat, Kandahar, and Nangarhar. \n The Gender in Emergencies Specialist will be providing support to the Coordination, Access and Humanitarian Response Unit. UN Women is the permanent co-chair of the Gender Coordination Group (GCG) which covers both Basic Human Needs (BHN) and humanitarian areas of work. \n The incumbent will provide support to the humanitarian stream of the GCG at national level, and to the regional GCGs at regional level, and work to provide technical, advisory and programmatic support to the HCT and the Inter-Cluster Coordination Team (ICCT), clusters and technical working groups, in Kabul and in the regions, to ensure gender analysis and gender mainstreaming. In addition, the incumbent will support emergency scale up of UN Women programming during emergencies, as well as coordination of UN Women’s response to access challenges across the office. The Gender in Emergencies Specialist will be working with all members of the Coordination, Access and Humanitarian Response Unit and will report to the Coordination and Access Specialist/head of unit. \n Under the supervision of the Special Representative and working closely with Deputy Special Representative, the Gender Advisor at the Resident Coordinator Office, UN Women Crisis Response Specialist, the programme managers and heads of sub-offices, the incumbent will support the work of the GCG as well as UN Women’s emergency work. \n III. Scope of Work \n 1- Provide s"
+  },
+  {
+   "id_unica": "unwomen:38403",
+   "fuente": "UN Women",
+   "vacante": "UN Women Management Specialist - Organizational Performance and Business Intelligence, IPSA-11, Homebased",
+   "empresa": "ONU Mujeres",
+   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38403",
+   "paises": [],
+   "region_sugerida": null,
+   "ubicacion_original": "Home Based (U2) · International PSA- Regular · Full time · Home Based",
+   "motivo_ubicacion": "remoto",
+   "publicacion": "2026-12-02",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-10",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Background: \n UN Women, grounded in the vision of equality enshrined in the Charter of the United Nations, works for the elimination of discrimination against women and girls; the empowerment of women; and the achievement of equality between women and men as partners and beneficiaries of development, human rights, humanitarian action and peace and security. \n The Strategy, Planning, Results, and Effectiveness Division (SPRED), under the direct supervision of the Assistant Secretary General (ASG) / Deputy Executive Director Resource Management, Sustainability and Partnerships, leads the integrated management of UN Women’s corporate strategy, including strategic planning, project and programme management and implementation support, results and performance management, and internal governance. Together, these functions strengthen UN Women’s second line of defense, enabling coherence, efficiency, transparency and accountability across the organization’s triple mandate, and supporting the delivery of gender equality, the empowerment of women and girls, and the realization of their rights in line with the UN Women Strategic Plan and the 2030 Agenda. \n Within SPRED, the Corporate Performance and Accountability Unit (CPAU) brings together key second line functions—risk management, internal audit follow-up, internal policy management, organizational performance, and business transformation—into one integrated team. Its purpose is to strengthen accountability, promote coherent oversight, and ensure that risk informed decision making is embedded across UN Women. The unit supports SPRED in driving transparent, efficient and consistent delivery of corporate performance objectives, aligning organizational performance monitoring with strategic planning processes. Through this, CPAU enhances the Entity’s ability to safeguard fiduciary integrity, maintain robust assurance mechanisms, and strengthen UN Women’s overall culture of accountability and results. \n Under the supervision of the Chief, CPAU, the Management Specialist is responsible for leading data driven organizational performance management, and supporting evidence-based, risk-informed corporate decision-making through data analytics. Responsibilities include developing comprehensive, cross-cutting corporate analysis and decision-making tools through forward looking data modelling, forecasting and scenario planning; managing business intelligence, data management and reporting for strategic planning and organizatio"
+  },
+  {
+   "id_unica": "pnud:38313",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "UNV Human Resources Section-Capacity Development Intern-Remote",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38313",
+   "paises": [],
+   "region_sugerida": null,
+   "ubicacion_original": "Home Based (U2) · Internship · Full time · Home Based",
+   "motivo_ubicacion": "remoto",
+   "publicacion": "2026-11-26",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-04",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Background \n The United Nations Volunteers (UNV) programme contributes to peace and development through volunteerism worldwide. We work with partners to integrate qualified, highly motivated and well supported UN Volunteers into development programming and promote the value and global recognition of volunteerism. UNV is active in around 130 countries every year. With field presences in over 80 countries, UNV is represented worldwide. UNV is administered by the United Nations Development Programme (UNDP). UNV is headquartered in Bonn, Germany, with a field presence through 6 regional offices and 50+ field units.\n The Human Resources Section (HRS) provides a full range of HR services to the organization and its workforce. As part of the Human Resources Section, the Capacity Development Team (CDT) designs capacity development and learning programmes for UN Volunteers. The team supports the implementation of the UNV Learning Portfolio which consists of five comprehensive learning experiences; onboarding, skills surge, empowerment for change, connect and learn, and career craft.\n Duties and Responsibilities \n Collaborate with the Capacity Development Team, Regional Offices, Field Units, and subject matter experts to align learning initiatives with organizational priorities under the direction of the Learning Analyst and Team Lead CDT, contributing to:\n Event Administration and Logistics \n Assist in coordination and delivery of global workshops, including managing enrolments, facilitator scheduling, logistical arrangements, and providing technical support during virtual events.\n Ensure timely preparation, review, and dissemination of learning materials, collaborating with focal points and facilitators.\n Perform administrative tasks such as tracking attendance, managing participant lists, and preparing event summaries. \n Learning Design Support for UN Volunteers \n Assist in developing and designing learning content, for delivery to UN Volunteers across different contexts..\n Collaborate with subject matter experts and learning stakeholders to create engaging and accessible learning experiences.\n Support facilitators by consolidating inputs, version-checking materials, and ensuring materials are shared in a timely and accessible manner.\n Communication and Advocacy \n Support content curation, design and distribution of promotional materials, and updates on UNV learning initiatives to increase awareness and participation in UNV learning opportunities.\n Collaborate wi"
+  },
+  {
+   "id_unica": "oim:24321",
+   "fuente": "OIM (IOM)",
+   "vacante": "SVN MX004-2026 Asistente de Operaciones RVA (Parental Leave Coverage)",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24321",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "Monterrey, Mexico (MX) · General Service · Monterrey, Mexico",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-01",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-09",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Introduction \n La Organización Internacional para las Migraciones (OIM), creada en 1951, es la principal Organización Internacional en el ámbito de la migración y trabaja en estrecha colaboración con asociados gubernamentales, intergubernamentales y no gubernamentales. La labor de la OIM consiste en contribuir a una gestión ordenada y humana de la migración; promover la cooperación internacional en cuestiones migratorias; ayudar a encontrar soluciones prácticas a los retos que implican los movimientos migratorios y ofrecer asistencia humanitaria a las personas migrantes. \n La OIM está comprometida a la promoción de un ambiente diverso e inclusivo. Candidatos internos y externos son elegibles para postularse a esta vacante. Para el propósito de esta vacante, los candidatos internos serán considerados como candidatos primarios. \n Organizational Context and Scope \n Bajo la supervisión directa de la Oficial de Operaciones de Retorno Voluntario Asistido, el/la Asistente de Operaciones RVA, será responsable de ejecutar las funciones asignadas durante la atención de personas migrantes que se ubican en la Frontera Norte, principalmente aquellos que sean elegibles al Programa de Retorno Voluntario Asistido, que se detallan a continuación:\n Informar a las personas migrantes que esténinteresadas de apegarseal Programa de Retorno Voluntario Asistido de la OIM, paraque la decisión que tomen sea informada.\n Entrevistar a las personas migrantes que soliciten el retorno voluntario asistido, a fin de evaluar y establecer la voluntad y elegibilidad para apegarse al Programa de Retorno Voluntario Asistido de la OIM.\n Identificar si existen vulnerabilidades específicas de las personas migrantes entrevistadas, con la finalidad de hacer la canalización a la Institución u Organización que atienda a las necesidades expuestas.\n Facilitar el llenado de los formularios de las personas migrantes y recolectar las firmas y/o huellas correspondientes.\n Realizar los preparativos logísticos y administrativos para los retornos, incluyendo trámites ante Consulado para salvoconductos, aviso al Instituto Nacional de Migración para salida, recepción de grupos, alojamiento y demás actividades relacionadas.\n Avisar a la OIM de país de origen y a Oficinas Centrales de OIM México, los movimientos de retornovoluntario asistido a través de correo electrónico para hacer llegarla documentación necesaria (formatos e informes), conforme a los procedimientos establecidos por la OIM, para que se otorgue l"
+  },
+  {
+   "id_unica": "oim:24320",
+   "fuente": "OIM (IOM)",
+   "vacante": "SVN MX005-2026 Asociado de Operaciones RVA",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24320",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "Monterrey, Mexico (MX) · General Service · Monterrey, Mexico",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-01",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-09",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Introduction \n La Organización Internacional para las Migraciones (OIM), creada en 1951, es la principal Organización Internacional en el ámbito de la migración y trabaja en estrecha colaboración con asociados gubernamentales, intergubernamentales y no gubernamentales. La labor de la OIM consiste en contribuir a una gestión ordenada y humana de la migración; promover la cooperación internacional en cuestiones migratorias; ayudar a encontrar soluciones prácticas a los retos que implican los movimientos migratorios y ofrecer asistencia humanitaria a las personas migrantes. \n La OIM está comprometida a la promoción de un ambiente diverso e inclusivo. Se alienta decididamente la candidatura de mujeres.\n Organizational Context and Scope \n Bajo la supervisión directa de la Oficial de Operaciones de Retorno Voluntario Asistido, el/la Asociado/a de Operaciones RVA, será responsable de ejecutar las funciones asignadas durante la atención de personas migrantes, principalmente aquellos que sean elegibles al Programa de Retorno Voluntario Asistido:\n Informar a las personas migrantes que estén interesadas de apegarse al Programa de Retorno Voluntario Asistido de la OIM, para que la decisión que tomen sea informada. \n Entrevistar a las personas migrantes que soliciten el retorno voluntario asistido, a fin de evaluar y establecer la voluntad y elegibilidad para apegarse al Programa de Retorno Voluntario Asistido de la OIM u otros fondos globales de asistencia, así como facilitar el llenado de los formularios de las personas migrantes y recolectar las firmas y/o huellas correspondientes. \n Identificar si existen situaciones de vulnerabilidad específicas de las personas migrantes entrevistadas, con la finalidad de hacer la canalización a la Institución u Organización que atienda a las necesidades expuestas, así como brindar seguimiento puntual de cada caso. \n Realizar los preparativos logísticos y administrativos para los retornos, incluyendo trámites ante Consulado para salvoconductos, oficios de exoneración, aviso al Instituto Nacional de Migración para salida, recepción de grupos, alojamiento y demás actividades relacionadas. \n Notificar a la OIM de país de origen y a Oficinas Centrales de OIM México, los movimientos de retorno voluntario asistido a través de correo electrónico para hacer llegar la documentación necesaria (formatos e informes), conforme a los procedimientos establecidos por la OIM, para que se otorgue la asistencia necesaria. \n Revisar que la documentac"
+  },
+  {
+   "id_unica": "wmo:38346",
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "vacante": "CONSULTANCY: Instructional Designer for  agrometeorology and nowcasting courses_SSA-2026-DPPD-TCU-22",
+   "empresa": "OMM (WMO)",
+   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
+   "vertical_sugerida": [
+    "Clima"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/38346",
+   "paises": [],
+   "region_sugerida": null,
+   "ubicacion_original": "Home Based (U2) · International Consultancy (IC/SSA) · Home Based",
+   "motivo_ubicacion": "remoto",
+   "publicacion": "2026-11-30",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-10",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Background \n WMO offers online training courses on agrometeorological communication and nowcasting via the WMO e-learning platform. To expand access to learners in French- and Spanish-speaking countries, WMO is preparing French and Spanish adaptations of these courses. WMO is also developing a new course on Impact-Based Forecasting and Anticipatory Action in Agriculture for the WMO e-learning platform. The content will be provided by WMO; the consultant will not translate, but rather design, lay out, and build the new and translated courses into interactive, user-friendly modules ready for deployment.\n The assignment comprises four components: the French version of the agrometeorological communication course, the Spanish version of the same course, the French version of the nowcasting course and one new course on Impact-Based Forecasting and Anticipatory Action in Agriculture.\n Duties and Responsibilities \n Review the original English e-learning courses and the translated content provided by WMO.\n Propose the visual design and structural layout for the French and Spanish courses.\n Populate the course design with translated content, adapting text formatting, graphics, and infographics to fit seamlessly.\n Rebuild interactive elements such as exercises and quizzes in coordination with WMO staff and subject matter experts.\n Build, test, and quality-assure the courses on the WMO e-learning platform (Moodle).\n Produce one new course on Impact-Based Forecasting and Anticipatory Action in Agriculture for the WMO e-learning platform (Moodle). \n Incorporate WMO feedback to deliver final, fully functional courses.\n Main deliverables \n Deliverable 1: French version of the agrometeorological communication course, fully operational on the WMO e-learning platform.\n Deliverable 2: Spanish version of the agrometeorological communication course, fully operational on the WMO e-learning platform.\n Deliverable 3: French version of the nowcasting course, fully operational on the WMO e-learning platform.\n Deliverable 4: New course on Impact-Based Forecasting and Anticipatory Action in Agriculture fully delivered and functional in the WMO e-learning platform \n Required Skills and Experience \n Education: \n University degree (Bachelor’s or Master’s) in instructional design, digital design, educational technology, or related field.\n Experience: \n Minimum of 5 years of professional experience in instructional design and e-learning course development.\n Other Requirements: \n Technical "
+  },
+  {
+   "id_unica": "wmo:38354",
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "vacante": "CONSULTANCY - Preparation and Coordination of WMO Marine Services Course Phase II SSA-2026-MAS-SSCD-5",
+   "empresa": "OMM (WMO)",
+   "tipo_organizacion": "Multilateral / ONU / banco de desarrollo",
+   "vertical_sugerida": [
+    "Clima"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/38354",
+   "paises": [],
+   "region_sugerida": null,
+   "ubicacion_original": "Home Based (U2) · International Consultancy (IC/SSA) · Home Based",
+   "motivo_ubicacion": "remoto",
+   "publicacion": "2026-11-30",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-10",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Background \n The World Meteorological Organization (WMO) Marine Services Course was established to strengthen the capacity of WMO Members to deliver effective marine meteorological services, improve understanding of user requirements and contribute to implementation of WMO marine weather competency frameworks. \n The course consists of two phases. Following the completion of Phase I for Arabic-speaking countries in Africa, and Southeast Asia, WMO intends to prepare Phase II for both regional groups, building upon the knowledge acquired during Phase I and the experience gained from previous regional implementations. \n WMO, Marine and Aviation Services Section, seeks to engage a consultant to support the technical and organisational preparation of the Marine Services Course Phase II (Arabic) and Southeast Asia. \n The consultant will review existing training resources and lessons learned, develop a tailored course programme, coordinate technical contributions, and prepare the documentation and organisational arrangements required for subsequent course implementation. \n This assignment is limited to the preparation and planning of the course and does not include its delivery. \n Duties and Responsibilities \n Under the supervision of the Chief of the Marine and Aviation Services Section, and in coordination with the WMO Education and Training Programme and relevant technical experts, the consultant will undertake the following tasks: \n 1.Review of existing course materials and previous implementations. \n Review the structure, objectives, training materials and outcomes of previous Marine Services Course Phase II editions. \n Review available documentation and outcomes from Phase I for Arabic-speaking countries in Africa and Southeast Asia. \n Identify lessons learned, good practices and relevant training resources that can be adapted to participants in each region.\n Identify potential gaps and additional training needs to be addressed in Phase II course.\n 2. Development of the Phase II course programmes for both regions \n Develop a proposed course structure and detailed training programme, taking into account the blended learning approach. \n Define learning objectives and expected learning outcomes, aligned with relevant WMO marine weather competency standards. \n Identify appropriate thematic modules, technical topics, practical exercises and case studies. \n Propose suitable training methodologies and an appropriate balance between online and face-to-face activitie"
   }
  ],
- "fao_ultimos_2_dias": [],
+ "paginas_con_cambios": [],
+ "fao_ultimos_2_dias": [
+  {
+   "titulo": "Cocoa Value Chain Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602453",
+   "publicado": "2026-12-02",
+   "latam": true
+  },
+  {
+   "titulo": "Evidence Synthesis Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602451",
+   "publicado": "2026-12-02",
+   "latam": false
+  },
+  {
+   "titulo": "Science, Technology and Innovation (STI) Assessment Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602446",
+   "publicado": "2026-12-02",
+   "latam": false
+  },
+  {
+   "titulo": "Call Operator (Monitoring and Data Collection )",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602445",
+   "publicado": "2026-12-02",
+   "latam": false
+  },
+  {
+   "titulo": "Remote Sensing and GIS Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2600759",
+   "publicado": "2026-12-02",
+   "latam": false
+  },
+  {
+   "titulo": "National Project Specialist (Solomon Islands and Vanuatu)",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602444",
+   "publicado": "2026-12-02",
+   "latam": false
+  },
+  {
+   "titulo": "Finance Officer",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602443",
+   "publicado": "2026-12-02",
+   "latam": false
+  },
+  {
+   "titulo": "Finance Officer (Accounting)",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602442",
+   "publicado": "2026-12-02",
+   "latam": false
+  },
+  {
+   "titulo": "Science, Technology and Innovation (STI) Financing Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602440",
+   "publicado": "2026-12-01",
+   "latam": false
+  },
+  {
+   "titulo": "Programme Associate",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602439",
+   "publicado": "2026-12-01",
+   "latam": false
+  }
+ ],
  "fuentes": [
   {
    "fuente": "Enveritas",
@@ -100,9 +483,9 @@
   {
    "fuente": "Kiwa",
    "prefijo": "kiwa",
-   "total": 175,
+   "total": 172,
    "error": null,
-   "fuera": 173,
+   "fuera": 170,
    "antiguas": 0,
    "duplicadas": 2,
    "candidatas": 0,
@@ -155,9 +538,9 @@
   {
    "fuente": "Sedex",
    "prefijo": "sedex",
-   "total": 6,
+   "total": 7,
    "error": null,
-   "fuera": 5,
+   "fuera": 6,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -177,11 +560,11 @@
   {
    "fuente": "The Nature Conservancy",
    "prefijo": "tnc",
-   "total": 68,
-   "error": null,
-   "fuera": 59,
-   "antiguas": 3,
-   "duplicadas": 6,
+   "total": 0,
+   "error": "HTTP 429 (https://nature.wd108.myworkdayjobs.com/wday/cxs/nature/ExternalCareers/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -210,12 +593,12 @@
   {
    "fuente": "Conservation International",
    "prefijo": "ci",
-   "total": 16,
+   "total": 17,
    "error": null,
    "fuera": 15,
    "antiguas": 0,
    "duplicadas": 1,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -256,10 +639,10 @@
    "prefijo": "wri",
    "total": 22,
    "error": null,
-   "fuera": 17,
+   "fuera": 16,
    "antiguas": 0,
    "duplicadas": 5,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -342,12 +725,12 @@
   {
    "fuente": "CARE USA",
    "prefijo": "care",
-   "total": 16,
+   "total": 18,
    "error": null,
    "fuera": 15,
    "antiguas": 0,
    "duplicadas": 1,
-   "candidatas": 0,
+   "candidatas": 2,
    "cerradas": 0
   },
   {
@@ -377,8 +760,8 @@
    "prefijo": "heifer",
    "total": 17,
    "error": null,
-   "fuera": 14,
-   "antiguas": 3,
+   "fuera": 15,
+   "antiguas": 2,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -441,9 +824,9 @@
   {
    "fuente": "BID (IDB)",
    "prefijo": "bid",
-   "total": 19,
+   "total": 21,
    "error": null,
-   "fuera": 7,
+   "fuera": 9,
    "antiguas": 0,
    "duplicadas": 12,
    "candidatas": 0,
@@ -622,6 +1005,94 @@
    "fuera": 52,
    "antiguas": 0,
    "duplicadas": 1,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "ONU (careers.un.org)",
+   "prefijo": "onu",
+   "total": 518,
+   "error": null,
+   "fuera": 459,
+   "antiguas": 11,
+   "duplicadas": 47,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNICEF",
+   "prefijo": "unicef",
+   "total": 6,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 1,
+   "duplicadas": 5,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UN Women",
+   "prefijo": "unwomen",
+   "total": 44,
+   "error": null,
+   "fuera": 34,
+   "antiguas": 0,
+   "duplicadas": 7,
+   "candidatas": 3,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PNUD (UNDP)",
+   "prefijo": "pnud",
+   "total": 114,
+   "error": null,
+   "fuera": 90,
+   "antiguas": 1,
+   "duplicadas": 22,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNESCO",
+   "prefijo": "unesco",
+   "total": 59,
+   "error": null,
+   "fuera": 54,
+   "antiguas": 0,
+   "duplicadas": 5,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIM (IOM)",
+   "prefijo": "oim",
+   "total": 166,
+   "error": null,
+   "fuera": 156,
+   "antiguas": 0,
+   "duplicadas": 8,
+   "candidatas": 2,
+   "cerradas": 0
+  },
+  {
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "prefijo": "wmo",
+   "total": 12,
+   "error": null,
+   "fuera": 3,
+   "antiguas": 1,
+   "duplicadas": 6,
+   "candidatas": 2,
+   "cerradas": 0
+  },
+  {
+   "fuente": "FAO",
+   "prefijo": "fao",
+   "total": 11,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   }

@@ -1,11 +1,11 @@
 name: Radar de vacantes
 
-# Lee las 61 fuentes, compara con Notion y deja la lista de candidatas en
-# radar/salida/candidatas.json. Claude la revisa y carga a las 10:00 y 16:00 (Chile).
+# Lee las fuentes, compara con Notion y deja la lista de candidatas en
+# radar/salida/candidatas.json.
+# No tiene horario propio: lo arranca Claude (rutina en la nube) a las 10:00 y 16:00 hora de Chile,
+# porque las corridas programadas de GitHub se atrasan 1 a 2,5 horas y las arrancadas a mano parten al instante.
+# También se puede correr a mano desde Actions → "Radar de vacantes" → Run workflow.
 on:
-  schedule:
-    - cron: '0 12 * * 1-5'    # 9:00 Chile en verano (8:00 en invierno)
-    - cron: '0 18 * * 1-5'    # 15:00 Chile en verano (14:00 en invierno)
   workflow_dispatch:
 
 permissions:

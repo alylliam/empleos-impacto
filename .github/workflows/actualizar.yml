@@ -2,18 +2,22 @@ name: Actualizar estados y publicar web
 
 on:
   schedule:
-    # 45 min después de cada corrida del Radar (10:00 y 16:00 hora de Chile).
-    # Chile cambia de horario, así que hay dos horas UTC por corrida; el paso "¿Toca correr?" deja pasar solo la correcta.
-    - cron: '45 13 * * *'   # 10:45 Chile en verano (UTC-3)
-    - cron: '45 14 * * *'   # 10:45 Chile en invierno (UTC-4)
-    - cron: '45 19 * * *'   # 16:45 Chile en verano
-    - cron: '45 20 * * *'   # 16:45 Chile en invierno
-    - cron: '15 6 * * *'    # 00:15 en UTC-6: cierre del día
+    # Todo en hora de Chile. GitHub solo entiende hora UTC y Chile cambia de horario,
+    # así que cada horario tiene dos líneas (verano e invierno). El paso "¿Toca correr?"
+    # deja pasar solo la que corresponde a la hora de Chile de ese día.
+    # Ojo: GitHub atrasa estas corridas entre 1 y 2,5 horas.
+    - cron: '0 3 * * *'     # 0:00 Chile en verano (UTC-3): cierre del día
+    - cron: '0 4 * * *'     # 0:00 Chile en invierno (UTC-4): cierre del día
+    - cron: '0 14 * * *'    # 11:00 Chile en verano: respaldo de la mañana
+    - cron: '0 15 * * *'    # 11:00 Chile en invierno: respaldo de la mañana
+    - cron: '0 20 * * *'    # 17:00 Chile en verano: respaldo de la tarde
+    - cron: '0 21 * * *'    # 17:00 Chile en invierno: respaldo de la tarde
+  # La publicación principal (10:00 y 16:00) la arranca Claude apenas termina de cargar las vacantes.
   workflow_dispatch:
     inputs:
       modo:
-        description: 'simulacion (solo informa) o aplicar (escribe en Notion)'
-        default: simulacion
+        description: 'Vacío = usa la variable MODO del repositorio. simulacion (solo informa) o aplicar (escribe en Notion)'
+        default: ''
 
 permissions:
   contents: read
@@ -33,17 +37,21 @@ jobs:
     steps:
       - name: ¿Toca correr?
         id: gate
+        env:
+          CRON: ${{ github.event.schedule }}
         run: |
-          # GitHub suele atrasar las corridas programadas hasta 1-2 horas, así que se acepta un margen:
-          # 10 a 13 h y 16 a 19 h en Chile, y 06 a 09 h UTC para el cierre del día.
-          h=$((10#$(TZ=America/Santiago date +%H))); u=$((10#$(date -u +%H)))
-          if [ "${{ github.event_name }}" != "schedule" ] \
-             || { [ $h -ge 10 ] && [ $h -le 13 ]; } \
-             || { [ $h -ge 16 ] && [ $h -le 19 ]; } \
-             || { [ $u -ge 6 ] && [ $u -le 9 ]; }; then
+          # Corridas manuales o arrancadas por Claude: siempre corren.
+          # Programadas: se calcula a qué hora de Chile corresponde la hora UTC de la línea que la disparó
+          # (no la hora real, que llega atrasada) y solo corre si es 0, 11 o 17 hora de Chile.
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          hu=$(echo "$CRON" | awk '{print $2}')
+          dia=$(date -u +%F)
+          if [ "$hu" -ge 20 ] && [ "$(date -u +%H)" -lt 12 ]; then dia=$(date -u -d 'yesterday' +%F); fi
+          hc=$((10#$(TZ=America/Santiago date -d "$dia $hu:00 UTC" +%H)))
+          if [ $hc -eq 0 ] || [ $hc -eq 11 ] || [ $hc -eq 17 ]; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           else
-            echo "Hora de Chile $h: fuera de los horarios de actualización; se omite."
+            echo "Esta línea corresponde a las $hc:00 de Chile (es la del otro horario); se omite."
           fi
       - uses: actions/checkout@v5
         if: steps.gate.outputs.run == 'true'

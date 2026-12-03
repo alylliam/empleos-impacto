@@ -6,8 +6,8 @@ on:
     # así que cada horario tiene dos líneas (verano e invierno). El paso "¿Toca correr?"
     # deja pasar solo la que corresponde a la hora de Chile de ese día.
     # Ojo: GitHub atrasa estas corridas entre 1 y 2,5 horas.
-    - cron: '0 3 * * *'     # 0:00 Chile en verano (UTC-3): cierre del día
-    - cron: '0 4 * * *'     # 0:00 Chile en invierno (UTC-4): cierre del día
+    - cron: '0 6 * * *'     # 3:00 Chile en verano (UTC-3): cierre nocturno
+    - cron: '0 7 * * *'     # 3:00 Chile en invierno (UTC-4): cierre nocturno
     - cron: '0 14 * * *'    # 11:00 Chile en verano: respaldo de la mañana
     - cron: '0 15 * * *'    # 11:00 Chile en invierno: respaldo de la mañana
     - cron: '0 20 * * *'    # 17:00 Chile en verano: respaldo de la tarde
@@ -42,13 +42,13 @@ jobs:
         run: |
           # Corridas manuales o arrancadas por Claude: siempre corren.
           # Programadas: se calcula a qué hora de Chile corresponde la hora UTC de la línea que la disparó
-          # (no la hora real, que llega atrasada) y solo corre si es 0, 11 o 17 hora de Chile.
+          # (no la hora real, que llega atrasada) y solo corre si es 3, 11 o 17 hora de Chile.
           if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           hu=$(echo "$CRON" | awk '{print $2}')
           dia=$(date -u +%F)
           if [ "$hu" -ge 20 ] && [ "$(date -u +%H)" -lt 12 ]; then dia=$(date -u -d 'yesterday' +%F); fi
           hc=$((10#$(TZ=America/Santiago date -d "$dia $hu:00 UTC" +%H)))
-          if [ $hc -eq 0 ] || [ $hc -eq 11 ] || [ $hc -eq 17 ]; then
+          if [ $hc -eq 3 ] || [ $hc -eq 11 ] || [ $hc -eq 17 ]; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           else
             echo "Esta línea corresponde a las $hc:00 de Chile (es la del otro horario); se omite."

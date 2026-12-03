@@ -365,6 +365,10 @@ window.addEventListener('DOMContentLoaded', async () => {
     }
     return dias(hoy, j.fd) > 15 ? null : 'Abierta';
   }
+  function publicada(j) {
+    const d = dias(hoy, j.fd);
+    return d <= 1 ? 'Nueva' : d <= 6 ? 'Esta semana' : 'Más antigua';
+  }
   function cierre(j) {
     if (!j.dl) return 'Sin información';
     const d = dias(j.dl, hoy);
@@ -372,16 +376,17 @@ window.addEventListener('DOMContentLoaded', async () => {
   }
 
   const jobs = data.map(j => ({...j, p: j.p || [], v: j.v || [], i: j.i || [],
-      est: estado(j), nueva: dias(hoy, j.fd) < 2, cierre: cierre(j)}))
+      est: estado(j), nueva: dias(hoy, j.fd) < 2, pub: publicada(j), cierre: cierre(j)}))
     .filter(j => j.est);
 
   const GRUPOS = [
+    {k:'pub', param:'publicada', label:'Publicada', order:['Nueva','Esta semana','Más antigua']},
+    {k:'cierre', param:'cierre', label:'Fecha de cierre', order:['Esta semana','Este mes','Más adelante','Sin información']},
     {k:'r', param:'region', label:'Región', order:['Sudamérica','Centroamérica','México','Caribe','LATAM','Américas','Global']},
     {k:'p', param:'pais', label:'País', multi:true},
     {k:'m', param:'modalidad', label:'Modalidad', order:['Presencial','Híbrido','Remoto – solo un país','Remoto – LATAM','Remoto – global']},
     {k:'v', param:'vertical', label:'Tema', multi:true},
     {k:'to', param:'tipo', label:'Tipo de organización'},
-    {k:'cierre', param:'cierre', label:'Fecha de cierre', order:['Esta semana','Este mes','Más adelante','Sin información']},
     {k:'i', param:'idioma', label:'Idioma', multi:true},
   ];
   const G = Object.fromEntries(GRUPOS.map(g => [g.k, g]));
@@ -440,7 +445,7 @@ window.addEventListener('DOMContentLoaded', async () => {
   function portada() {
     const bloques = [];
     const nuevas = jobs.filter(j => j.nueva).sort(porRecientes);
-    if (nuevas.length) bloques.push({titulo: 'Nuevas', sub: 'Publicadas en las últimas 48 horas', lista: nuevas, accion: 'recientes'});
+    if (nuevas.length) bloques.push({titulo: 'Nuevas', sub: 'Publicadas hoy y ayer', lista: nuevas, accion: 'publicada=Nueva'});
     const pronto = jobs.filter(j => j.dl && dias(j.dl, hoy) <= 7).sort(porCierre);
     if (pronto.length) bloques.push({titulo: 'Cierran esta semana', sub: 'Postula antes de que cierren', lista: pronto, accion: 'cierre=Esta semana'});
     [...contar('v')].sort((a, b) => b[1] - a[1]).forEach(([v]) => {
@@ -624,6 +629,7 @@ window.addEventListener('DOMContentLoaded', async () => {
       if (acc === 'inicio') { verTodas = false; render(); window.scrollTo({top: 0, behavior: 'smooth'}); return; }
       verTodas = true;
       if (acc === 'cierre=Esta semana') { sel.cierre.add('Esta semana'); orden.value = 'cierre'; }
+      else if (acc === 'publicada=Nueva') sel.pub.add('Nueva');
       else if (acc.startsWith('vertical=')) sel.v.add(acc.slice(9));
       render(); subir(); return;
     }

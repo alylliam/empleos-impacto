@@ -16,7 +16,8 @@ from util import FalloFuente, bajar, norm, texto
 
 ONG = "ONG / sin fines de lucro"
 FUN = "Fundación / fondo filantrópico"
-MUL = "Multilateral / ONU / banco de desarrollo"
+MUL = "Multilateral / Banco de Desarrollo"
+ONU = "ONU"
 INV = "Investigación / universidad"
 EIM = "Empresa de impacto (B / social / cooperativa)"
 

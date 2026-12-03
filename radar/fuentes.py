@@ -16,7 +16,8 @@ import sitios as S
 
 ONG = "ONG / sin fines de lucro"
 FUN = "Fundación / fondo filantrópico"
-MUL = "Multilateral / ONU / banco de desarrollo"
+MUL = "Multilateral / Banco de Desarrollo"
+ONU = "ONU"
 INV = "Investigación / universidad"
 EIM = "Empresa de impacto (B / social / cooperativa)"
 EMP = "Empresa"
@@ -64,6 +65,7 @@ FUENTES = [
     F("WWF (SmartRecruiters)", "wwf-smart", "WWF", ONG, [NAT], lambda: P.smartrecruiters("WorldWildlifeFundInc1"), clave="ref"),
     F("Ember", "ember", "Ember", ONG, [CLIMA], lambda: S.workable("ember-1")),
     F("Heifer International", "heifer", "Heifer International", ONG, [AGRO, DS], lambda: S.jobvite("heifer")),
+    F("matteria", "matteria", None, None, [], lambda: _matteria(), agregador=True),
 
     # --- B. HTML y sitemaps ---
     F("Fairtrade International", "fairtrade", "Fairtrade International", ONG, [AGRO], lambda: _fairtrade()),
@@ -91,14 +93,14 @@ FUENTES = [
     F("J-PAL LAC", "jpal", "J-PAL LAC", INV, [DS], S.jpal),
 
     # --- C. ONU (solo en la tarde) ---
-    F("ONU (careers.un.org)", "onu", "Naciones Unidas", MUL, [DS], S.onu, onu=True),
-    F("UNICEF", "unicef", "UNICEF", MUL, [DS], S.unicef, onu=True),
-    F("UN Women", "unwomen", "ONU Mujeres", MUL, [DS], lambda: P.oracle_hcm("estm.fa.em2.oraclecloud.com", "CX_1001"), onu=True),
-    F("PNUD (UNDP)", "pnud", "PNUD (UNDP)", MUL, [DS], lambda: P.oracle_hcm("estm.fa.em2.oraclecloud.com", "CX_1"), onu=True),
-    F("UNESCO", "unesco", "UNESCO", MUL, [DS], lambda: S.sitemap_successfactors("careers.unesco.org", "DMY"), onu=True),
-    F("OIM (IOM)", "oim", "OIM (IOM)", MUL, [DS], lambda: P.oracle_hcm("fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com", "CX_1001"), onu=True),
-    F("WMO – Organización Meteorológica Mundial", "wmo", "OMM (WMO)", MUL, [CLIMA], lambda: P.oracle_hcm("estm.fa.em2.oraclecloud.com", "CX_5001"), onu=True),
-    F("FAO", "fao", "FAO", MUL, [AGRO], S.fao, onu=True, aviso=True),
+    F("ONU (careers.un.org)", "onu", "Naciones Unidas", ONU, [DS], S.onu, onu=True),
+    F("UNICEF", "unicef", "UNICEF", ONU, [DS], S.unicef, onu=True),
+    F("UN Women", "unwomen", "ONU Mujeres", ONU, [DS], lambda: P.oracle_hcm("estm.fa.em2.oraclecloud.com", "CX_1001"), onu=True),
+    F("PNUD (UNDP)", "pnud", "PNUD (UNDP)", ONU, [DS], lambda: P.oracle_hcm("estm.fa.em2.oraclecloud.com", "CX_1"), onu=True),
+    F("UNESCO", "unesco", "UNESCO", ONU, [DS], lambda: S.sitemap_successfactors("careers.unesco.org", "DMY"), onu=True),
+    F("OIM (IOM)", "oim", "OIM (IOM)", ONU, [DS], lambda: P.oracle_hcm("fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com", "CX_1001"), onu=True),
+    F("WMO – Organización Meteorológica Mundial", "wmo", "OMM (WMO)", ONU, [CLIMA], lambda: P.oracle_hcm("estm.fa.em2.oraclecloud.com", "CX_5001"), onu=True),
+    F("FAO", "fao", "FAO", ONU, [AGRO], S.fao, onu=True, aviso=True),
 ]
 
 
@@ -113,6 +115,18 @@ def _fairtrade():
         vistos.add(m.group(2))
         out.append({"id": m.group(2), "titulo": texto(m.group(3)), "url": m.group(1), "ubicacion": texto(m.group(5)),
                     "publicado": None, "cierre": None, "descripcion": ""})
+    return out
+
+
+def _matteria():
+    """Consultora de selección (Teamtailor). El título trae la organización al final: "Cargo - Organización"."""
+    import re
+    out = []
+    for a in P.teamtailor("https://jobs.matteria.co/jobs.json"):
+        m = re.match(r"^(.*\S)\s+[-–]\s+([^-–]+)$", (a["titulo"] or "").strip())
+        if m:
+            a["titulo"], a["empresa"] = m.group(1).strip(), m.group(2).strip()
+        out.append(a)
     return out
 
 

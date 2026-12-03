@@ -80,7 +80,7 @@ Base Vacantes: `collection://89de640a-9552-465f-82f9-59ee24e9539e`. Crea todas l
 | Fuente | `link` tal cual. Nunca lo cambies ni lo armes. |
 | País | `paises` (corrígelos si la descripción dice otra cosa). Remoto sin país: vacío. Si falta una opción de País, agrégala con notion-update-data-source. |
 | Región | `region_sugerida`; LATAM + EE. UU./Canadá → Américas; mundial → Global. |
-| Tipo de organización | `tipo_organizacion` (en Pegas, el de quien contrata; si no se sabe, vacío) |
+| Tipo de organización | `tipo_organizacion` (en Pegas, el de quien contrata; si no se sabe, vacío). Todo organismo del sistema ONU (PNUD, UNICEF, OIM, OPS, CEPAL, FAO, ITC, Pacto Global de la ONU, etc.) va como "ONU", nunca como "Multilateral / Banco de Desarrollo"; esa queda para BID, CAF, Banco Mundial, IICA, GGGI y similares. |
 | Modalidad | Presencial / Híbrido / Remoto – solo un país / Remoto – LATAM / Remoto – global |
 | Idioma | Solo los exigidos. Si no dice, el idioma en que está escrito. |
 | Vertical | `vertical_sugerida` (1 a 3; corrige si el aviso es claramente de otra) |

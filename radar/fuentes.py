@@ -59,6 +59,8 @@ FUENTES = [
     F("Sustainable Harvest International", "shi", "Sustainable Harvest International", ONG, [AGRO], lambda: P.bamboohr("sustainableharvest")),
     F("IISD", "iisd", "IISD", INV, [CLIMA], lambda: P.bamboohr("iisd")),
     F("GEM (Global Energy Monitor)", "gem", "Global Energy Monitor", INV, [CLIMA], lambda: P.bamboohr("globalenergymonitor")),
+    F("Amazon Frontlines", "amazonfrontlines", "Amazon Frontlines", ONG, [NAT, CLIMA], lambda: P.bamboohr("amazonfrontlines"), americas=True),
+    F("Climate Tracker América Latina", "climatetracker", "Climate Tracker América Latina", ONG, [CLIMA], lambda: P.wordpress("https://climatetrackerlatam.org/wp-json/wp/v2/oportunidades?per_page=20"), americas=True),
     F("Clean Air Task Force (CATF)", "catf", "Clean Air Task Force", ONG, [CLIMA], lambda: P.breezy("https://clean-air-task-force.breezy.hr/json")),
     F("CARDI", "cardi", "CARDI", INV, [AGRO], lambda: P.wordpress("https://www.cardi.org/wp-json/wp/v2/posts?categories=3&per_page=20"), americas=True),
     F("CARE USA", "care", "CARE USA", ONG, [DS], lambda: P.taleo_rss("https://phg.tbe.taleo.net/phg02/ats/servlet/Rss?org=CAREUSA&cws=52")),

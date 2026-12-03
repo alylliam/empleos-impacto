@@ -12,34 +12,31 @@ TZ='America/Santiago' date '+%Y-%m-%d %H:%M'
 
 - La rutina se dispara dos veces por turno (una sirve en verano y otra en invierno). Si la hora de Chile es 9, 11, 15 o 17 (9:00 a 9:59, 11:00 a 11:59, etc.), es el disparo que no corresponde: termina sin hacer nada, sin crear filas. Con cualquier otra hora, sigue (10 y 16 son las normales; otra hora es una corrida a mano).
 - Corrida = "AAAA-MM-DD mañana" si la hora de Chile es antes de las 13:00, "AAAA-MM-DD tarde" si es después.
-- El token de GitHub no está en una variable: lo agrega solo la red de la nube (secreto de red del entorno "Radar" para api.github.com). No mandes encabezado Authorization ni revises $GITHUB_TOKEN.
+- La sesión tiene clonado el repositorio `alylliam/empleos-impacto`. A GitHub le das órdenes **solo con git** (subiendo un commit vacío a una rama `claude/...`): no llames a api.github.com ni uses tokens. Para todo lo de git, trabaja dentro de la carpeta del repositorio.
 
 ## 1. Pedirle a GitHub que lea las fuentes
 
-Corre esto tal cual en **un solo comando Bash con timeout de 600000 ms** (10 minutos). Arranca el Radar en GitHub, espera a que termine (normalmente 1 a 3 minutos) y baja la lista. Si el comando se corta o termina sin "radar terminado", vuelve a correr el bloque una vez más **sin la línea `curl ... -X POST`** (para no arrancar el Radar dos veces) y con `inicio=` igual al valor que imprimió la primera vez:
+Corre esto tal cual en **un solo comando Bash con timeout de 600000 ms** (10 minutos), dentro de la carpeta del repositorio. Sube la orden "orden: radar" (el workflow `orden.yml` de GitHub la ve y arranca el Radar sobre main), espera a que el Radar guarde la lista nueva en main (normalmente 2 a 4 minutos) y la copia. `RAMA` es la rama de trabajo que te indicó la sesión (empieza con `claude/`); si no te indicaron una, usa `claude/radar-` + fecha y hora. Si el comando se corta sin "lista nueva", vuelve a correr solo la parte desde `for` (con el mismo `inicio`), una vez.
 
 ```
-R=https://api.github.com/repos/alylliam/empleos-impacto
-H=(-H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28")
-inicio=$(date -u +%Y-%m-%dT%H:%M:%SZ); echo "inicio: $inicio"
-codigo=$(curl -s -o respuesta.txt -w "%{http_code}" -X POST "${H[@]}" -H "Content-Type: application/json" "$R/actions/workflows/radar.yml/dispatches" -d '{"ref":"main"}')
-echo "orden radar: HTTP $codigo"
-if [ "$codigo" != "204" ]; then echo "respuesta: $(head -c 300 respuesta.txt)"; exit 1; fi
+RAMA="claude/..."   # pon aquí la rama de trabajo de la sesión
+inicio=$(date +%s); echo "inicio: $inicio"
+git checkout -B "$RAMA"
+git -c user.name="radar-bot" -c user.email="radar-bot@users.noreply.github.com" commit --allow-empty -q -m "orden: radar"
+git push origin "$RAMA" 2>&1 | tail -3; echo "push: ${PIPESTATUS[0]}"
 for i in $(seq 1 36); do
   sleep 15
-  linea=$(curl -s "${H[@]}" "$R/actions/workflows/radar.yml/runs?event=workflow_dispatch&per_page=1" | python3 -c "import json,sys; r=(json.load(sys.stdin).get('workflow_runs') or [{}])[0]; print(r.get('created_at',''), r.get('status',''), r.get('conclusion',''))")
-  set -- $linea
-  if [[ "$1" > "$inicio" || "$1" == "$inicio" ]] && [ "$2" = "completed" ]; then echo "radar terminado: $3"; break; fi
+  git fetch -q origin main
+  t=$(git log -1 --format=%ct origin/main -- radar/salida/candidatas.json)
+  if [ "$t" -ge "$inicio" ]; then echo "lista nueva: $(git log -1 --format=%s origin/main -- radar/salida/candidatas.json)"; break; fi
 done
-echo "último estado: $linea"
-RAW=https://raw.githubusercontent.com/alylliam/empleos-impacto/main/radar/salida
-curl -s -L -H "Cache-Control: no-cache" "$RAW/candidatas.json?t=$(date +%s)" -o candidatas.json
-curl -s -L -H "Cache-Control: no-cache" "$RAW/informe.md?t=$(date +%s)" -o informe.md
+git show origin/main:radar/salida/candidatas.json > candidatas.json
+git show origin/main:radar/salida/informe.md > informe.md
 python3 -c "import json; print(json.load(open('candidatas.json'))['resumen'])"
 ```
 
-- Si la orden no da `HTTP 204` (el bloque se corta solo y muestra la respuesta): no cargues nada. Crea la fila de la corrida con Notas = "GitHub rechazó la orden del Radar (HTTP <código>): <primeros 150 caracteres de la respuesta>. Revisar el secreto de red del entorno Radar" y termina. En este caso no reintentes el bloque.
-- Si después de los dos intentos (~18 minutos) el Radar no terminó, o terminó con `failure`: no cargues nada. Crea la fila de la corrida con Notas = "El Radar de GitHub no terminó (<último estado>)" y termina.
+- Si `push` no da 0: no cargues nada. Crea la fila de la corrida con Notas = "No pude subir la orden a GitHub: <últimas líneas del push>" y termina, sin reintentar.
+- Si después de los dos intentos (~18 minutos) no apareció "lista nueva": no cargues nada. Crea la fila de la corrida con Notas = "El Radar de GitHub no dejó lista nueva (orden enviada a las <hora>): revisar Actions → Orden de Claude y Radar de vacantes" y termina.
 - Revisa que `resumen.fecha` sea de hoy y de hace menos de 30 minutos. Si es vieja, trátalo igual que el caso anterior.
 - Si el archivo dice `"error": "notion"`: no cargues nada. Crea la fila de la corrida con Notas = ese error y termina.
 
@@ -113,22 +110,15 @@ No escribas en la página "Documentación Proceso" ni en la ficha técnica.
 
 ## 6. Pedirle a GitHub que publique la web
 
-Hazlo siempre que el Radar haya corrido, aunque no hayas creado ninguna vacante (también actualiza los estados del día). Un solo comando Bash con timeout de 600000 ms:
+Hazlo siempre que el Radar haya corrido, aunque no hayas creado ninguna vacante (también actualiza los estados del día). Un solo comando Bash, dentro de la carpeta del repositorio, en la misma rama del paso 1 (GitHub la borra después de cada orden; el push la vuelve a crear):
 
 ```
-R=https://api.github.com/repos/alylliam/empleos-impacto
-H=(-H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28")
-inicio=$(date -u +%Y-%m-%dT%H:%M:%SZ)
-curl -s -o respuesta-web.txt -w "orden web: HTTP %{http_code}\n" -X POST "${H[@]}" -H "Content-Type: application/json" "$R/actions/workflows/actualizar.yml/dispatches" -d '{"ref":"main"}'
-for i in $(seq 1 36); do
-  sleep 15
-  linea=$(curl -s "${H[@]}" "$R/actions/workflows/actualizar.yml/runs?event=workflow_dispatch&per_page=1" | python3 -c "import json,sys; r=(json.load(sys.stdin).get('workflow_runs') or [{}])[0]; print(r.get('created_at',''), r.get('status',''), r.get('conclusion',''))")
-  set -- $linea
-  if [[ "$1" > "$inicio" || "$1" == "$inicio" ]] && [ "$2" = "completed" ]; then echo "web: $3"; break; fi
-done
+RAMA="claude/..."   # la misma rama del paso 1
+git -c user.name="radar-bot" -c user.email="radar-bot@users.noreply.github.com" commit --allow-empty -q -m "orden: web"
+git push origin "$RAMA" 2>&1 | tail -3; echo "push web: ${PIPESTATUS[0]}"
 ```
 
-Si no da `HTTP 204`, o la publicación no termina en `success` dentro de ese comando, agrégalo a las Notas de la fila de la corrida (con notion-update-page). No reintentes: a las 11:00 y 17:00 hay una publicación de respaldo.
+Si `push web` no da 0, agrégalo a las Notas de la fila de la corrida (con notion-update-page). No esperes a que termine la publicación ni reintentes: a las 11:00 y 17:00 hay una publicación de respaldo.
 
 ## 7. Mensaje final
 

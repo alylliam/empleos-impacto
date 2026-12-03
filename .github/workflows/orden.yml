@@ -1,0 +1,35 @@
+name: Orden de Claude
+
+# La rutina de Claude en la nube no puede arrancar workflows directamente
+# (la app de Claude en GitHub no tiene ese permiso), pero sí puede subir cambios
+# a ramas que empiezan con claude/. Para dar una orden, sube un commit vacío
+# con el mensaje "orden: radar" o "orden: web". Este workflow lo ve, arranca el
+# workflow que corresponde sobre main y borra la rama.
+on:
+  push:
+    branches: ['claude/**']
+
+permissions:
+  actions: write
+  contents: write
+
+jobs:
+  orden:
+    if: startsWith(github.event.head_commit.message, 'orden:')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Arrancar lo pedido
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MSG: ${{ github.event.head_commit.message }}
+        run: |
+          case "$MSG" in
+            "orden: radar"*) gh workflow run radar.yml --ref main -R "$GITHUB_REPOSITORY"; echo "Radar arrancado" ;;
+            "orden: web"*)   gh workflow run actualizar.yml --ref main -R "$GITHUB_REPOSITORY"; echo "Publicación arrancada" ;;
+            *) echo "Orden desconocida: $MSG" ;;
+          esac
+      - name: Borrar la rama de la orden
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$GITHUB_REF_NAME" || true

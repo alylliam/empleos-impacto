@@ -28,6 +28,7 @@ PAGINAS = [
     ("Belize Audubon Society", "bas", "https://belizeaudubon.org/", ONG, ["Naturaleza"], "Belice"),
     ("BFREE (Belize Foundation for Research & Environmental Education)", "bfree", "https://www.bfreebz.org/get-involved/", ONG, ["Naturaleza"], "Belice"),
     ("Caribbean Biodiversity Fund (CBF)", "cbf", "https://caribbeanbiodiversityfund.org/join-our-team/", FUN, ["Naturaleza"], None),
+    ("Conservation Strategy Fund (CSF)", "csf", "https://www.conservation-strategy.org/careers", ONG, ["Naturaleza", "Clima"], None),
     ("CCREEE – Centro Caribeño de Energía Renovable y Eficiencia Energética", "ccreee", "https://www.ccreee.org/procurements/tor-me/", MUL, ["Clima"], None),
     ("FUNDES", "fundes", "https://fundes.org/", EIM, ["Desarrollo Social"], None),
     ("Root Capital", "rootcapital", "https://rootcapital.org/careers/", ONG, ["Finanzas", "Agro"], None),

@@ -66,6 +66,9 @@ FUENTES = [
     F("CARE USA", "care", "CARE USA", ONG, [DS], lambda: P.taleo_rss("https://phg.tbe.taleo.net/phg02/ats/servlet/Rss?org=CAREUSA&cws=52")),
     F("WWF (SmartRecruiters)", "wwf-smart", "WWF", ONG, [NAT], lambda: P.smartrecruiters("WorldWildlifeFundInc1"), clave="ref"),
     F("Ember", "ember", "Ember", ONG, [CLIMA], lambda: S.workable("ember-1")),
+    F("Humanity & Inclusion", "hi", "Humanity & Inclusion", ONG, [DS], lambda: S.workable("hi-jobs")),
+    F("Equality Now", "equalitynow", "Equality Now", ONG, [DS], lambda: P.bamboohr("equalitynow")),
+    F("Teach For All", "teachforall", "Teach For All", ONG, [DS], lambda: P.greenhouse("teachforall")),
     F("Heifer International", "heifer", "Heifer International", ONG, [AGRO, DS], lambda: S.jobvite("heifer")),
     F("matteria", "matteria", None, None, [], lambda: _matteria(), agregador=True),
 

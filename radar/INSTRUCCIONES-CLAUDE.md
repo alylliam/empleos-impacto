@@ -8,12 +8,11 @@ Tú das la partida a todo: le pides a GitHub que lea las fuentes (`radar/radar.p
 
 ```
 TZ='America/Santiago' date '+%Y-%m-%d %H:%M'
-test -n "$GITHUB_TOKEN" && echo "token: sí" || echo "token: NO"
 ```
 
 - La rutina se dispara dos veces por turno (una sirve en verano y otra en invierno). Si la hora de Chile es 9, 11, 15 o 17 (9:00 a 9:59, 11:00 a 11:59, etc.), es el disparo que no corresponde: termina sin hacer nada, sin crear filas. Con cualquier otra hora, sigue (10 y 16 son las normales; otra hora es una corrida a mano).
 - Corrida = "AAAA-MM-DD mañana" si la hora de Chile es antes de las 13:00, "AAAA-MM-DD tarde" si es después.
-- Si no hay token: no hagas nada más. Crea la fila de la corrida (paso 5) con Notas = "Falta GITHUB_TOKEN en el entorno de la rutina" y termina.
+- El token de GitHub no está en una variable: lo agrega solo la red de la nube (secreto de red del entorno "Radar" para api.github.com). No mandes encabezado Authorization ni revises $GITHUB_TOKEN.
 
 ## 1. Pedirle a GitHub que lea las fuentes
 
@@ -21,9 +20,11 @@ Corre esto tal cual en **un solo comando Bash con timeout de 600000 ms** (10 min
 
 ```
 R=https://api.github.com/repos/alylliam/empleos-impacto
-H=(-H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28")
+H=(-H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28")
 inicio=$(date -u +%Y-%m-%dT%H:%M:%SZ); echo "inicio: $inicio"
-curl -s -o /dev/null -w "orden radar: HTTP %{http_code}\n" -X POST "${H[@]}" -H "Content-Type: application/json" "$R/actions/workflows/radar.yml/dispatches" -d '{"ref":"main"}'
+codigo=$(curl -s -o respuesta.txt -w "%{http_code}" -X POST "${H[@]}" -H "Content-Type: application/json" "$R/actions/workflows/radar.yml/dispatches" -d '{"ref":"main"}')
+echo "orden radar: HTTP $codigo"
+if [ "$codigo" != "204" ]; then echo "respuesta: $(head -c 300 respuesta.txt)"; exit 1; fi
 for i in $(seq 1 36); do
   sleep 15
   linea=$(curl -s "${H[@]}" "$R/actions/workflows/radar.yml/runs?event=workflow_dispatch&per_page=1" | python3 -c "import json,sys; r=(json.load(sys.stdin).get('workflow_runs') or [{}])[0]; print(r.get('created_at',''), r.get('status',''), r.get('conclusion',''))")
@@ -31,12 +32,13 @@ for i in $(seq 1 36); do
   if [[ "$1" > "$inicio" || "$1" == "$inicio" ]] && [ "$2" = "completed" ]; then echo "radar terminado: $3"; break; fi
 done
 echo "último estado: $linea"
-curl -s -L "${H[@]}" -H "Accept: application/vnd.github.raw" "$R/contents/radar/salida/candidatas.json?ref=main" -o candidatas.json
-curl -s -L "${H[@]}" -H "Accept: application/vnd.github.raw" "$R/contents/radar/salida/informe.md?ref=main" -o informe.md
+RAW=https://raw.githubusercontent.com/alylliam/empleos-impacto/main/radar/salida
+curl -s -L -H "Cache-Control: no-cache" "$RAW/candidatas.json?t=$(date +%s)" -o candidatas.json
+curl -s -L -H "Cache-Control: no-cache" "$RAW/informe.md?t=$(date +%s)" -o informe.md
 python3 -c "import json; print(json.load(open('candidatas.json'))['resumen'])"
 ```
 
-- Si la orden no da `HTTP 204`: el token no sirve o venció. No cargues nada. Crea la fila de la corrida con Notas = "GitHub rechazó la orden del Radar (HTTP <código>): revisar el token" y termina.
+- Si la orden no da `HTTP 204` (el bloque se corta solo y muestra la respuesta): no cargues nada. Crea la fila de la corrida con Notas = "GitHub rechazó la orden del Radar (HTTP <código>): <primeros 150 caracteres de la respuesta>. Revisar el secreto de red del entorno Radar" y termina. En este caso no reintentes el bloque.
 - Si después de los dos intentos (~18 minutos) el Radar no terminó, o terminó con `failure`: no cargues nada. Crea la fila de la corrida con Notas = "El Radar de GitHub no terminó (<último estado>)" y termina.
 - Revisa que `resumen.fecha` sea de hoy y de hace menos de 30 minutos. Si es vieja, trátalo igual que el caso anterior.
 - Si el archivo dice `"error": "notion"`: no cargues nada. Crea la fila de la corrida con Notas = ese error y termina.
@@ -115,9 +117,9 @@ Hazlo siempre que el Radar haya corrido, aunque no hayas creado ninguna vacante 
 
 ```
 R=https://api.github.com/repos/alylliam/empleos-impacto
-H=(-H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28")
+H=(-H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28")
 inicio=$(date -u +%Y-%m-%dT%H:%M:%SZ)
-curl -s -o /dev/null -w "orden web: HTTP %{http_code}\n" -X POST "${H[@]}" -H "Content-Type: application/json" "$R/actions/workflows/actualizar.yml/dispatches" -d '{"ref":"main"}'
+curl -s -o respuesta-web.txt -w "orden web: HTTP %{http_code}\n" -X POST "${H[@]}" -H "Content-Type: application/json" "$R/actions/workflows/actualizar.yml/dispatches" -d '{"ref":"main"}'
 for i in $(seq 1 36); do
   sleep 15
   linea=$(curl -s "${H[@]}" "$R/actions/workflows/actualizar.yml/runs?event=workflow_dispatch&per_page=1" | python3 -c "import json,sys; r=(json.load(sys.stdin).get('workflow_runs') or [{}])[0]; print(r.get('created_at',''), r.get('status',''), r.get('conclusion',''))")

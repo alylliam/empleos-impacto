@@ -5,7 +5,7 @@
 2. **~10:03 y ~16:03, Claude:** revisa esa lista corta, completa los campos y carga las vacantes en Notion.
 3. **~10:06 y ~16:06, Claude:** le da la orden a GitHub de actualizar estados y publicar la web. La web queda lista cerca de las 10:10 y 16:10.
 4. **11:00 y 17:00, GitHub (respaldo programado, todos los días):** vuelve a publicar por si algo falló. GitHub atrasa sus corridas programadas 1 a 2,5 horas.
-5. **0:00, GitHub (cierre del día, todos los días):** pasa a "Cerrada" las vacantes que vencieron y publica la web. También llega con atraso.
+5. **3:00, GitHub (cierre nocturno, todos los días):** pasa a "Cerrada" las vacantes que vencieron el día anterior y publica la web. También llega con atraso (entre 4:00 y 5:30).
 
 Claude usa un token de GitHub guardado en el entorno de la rutina (`GITHUB_TOKEN`). Si vence, Claude lo anota en Radar · Corridas y no carga nada.
 

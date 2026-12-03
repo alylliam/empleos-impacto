@@ -120,6 +120,13 @@ git push origin "$RAMA" 2>&1 | tail -3; echo "push web: ${PIPESTATUS[0]}"
 
 Si `push web` no da 0, agrégalo a las Notas de la fila de la corrida (con notion-update-page). No esperes a que termine la publicación ni reintentes: a las 11:00 y 17:00 hay una publicación de respaldo.
 
-## 7. Mensaje final
+## 7. Dejar limpio y mensaje final
+
+Antes del mensaje final, borra los archivos de trabajo que quedaron dentro del repositorio (si no, la sesión te pedirá subirlos y quedará una rama sobrante en GitHub). No hagas ningún commit que no sea "orden: ...":
+
+```
+cd /home/user/empleos-impacto 2>/dev/null; rm -f instrucciones.md candidatas.json informe.md respuesta*.txt; git status --short
+```
+
 
 Máximo 5 líneas: cuántas creadas (con 3 títulos), cuántas descartadas, fuentes caídas, cuántas quedan para validar y si la web se publicó.

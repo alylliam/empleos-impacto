@@ -22,7 +22,7 @@ Corre esto tal cual en **un solo comando Bash con timeout de 600000 ms** (10 min
 RAMA="claude/..."   # pon aquí la rama de trabajo de la sesión
 inicio=$(date +%s); echo "inicio: $inicio"
 git checkout -B "$RAMA"
-git -c user.name="radar-bot" -c user.email="radar-bot@users.noreply.github.com" commit --allow-empty -q -m "orden: radar"
+git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit --allow-empty -q -m "orden: radar"
 git push origin "$RAMA" 2>&1 | tail -3; echo "push: ${PIPESTATUS[0]}"
 for i in $(seq 1 36); do
   sleep 15
@@ -114,7 +114,7 @@ Hazlo siempre que el Radar haya corrido, aunque no hayas creado ninguna vacante 
 
 ```
 RAMA="claude/..."   # la misma rama del paso 1
-git -c user.name="radar-bot" -c user.email="radar-bot@users.noreply.github.com" commit --allow-empty -q -m "orden: web"
+git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit --allow-empty -q -m "orden: web"
 git push origin "$RAMA" 2>&1 | tail -3; echo "push web: ${PIPESTATUS[0]}"
 ```
 

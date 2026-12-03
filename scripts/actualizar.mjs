@@ -4,7 +4,7 @@
 //   MODO=aplicar: escribe los cambios de Estado en Notion.
 // Siempre genera dist/ (la web) con las vacantes publicables.
 
-import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
+import { copyFile, cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 
 const DB_ID = 'f3819c15afe2437e9245d2cd28e8b622';
 const TOKEN = process.env.NOTION_TOKEN;
@@ -115,6 +115,9 @@ for (const f of ['favicon.svg', 'apple-touch-icon.png', 'imagen-redes.png']) {
   try { await copyFile(`marca/${f}`, `dist/${f}`); }
   catch (e) { console.warn(`Aviso: no encontré marca/${f}; la web se publica sin ese archivo.`); }
 }
+// Fotos del sitio (carpeta site/fotos/)
+try { await cp('site/fotos', 'dist/fotos', { recursive: true }); }
+catch (e) { console.warn('Aviso: no encontré site/fotos; la web se publica sin fotos.'); }
 const cabecera = [
   '<meta charset="utf-8">',
   '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',

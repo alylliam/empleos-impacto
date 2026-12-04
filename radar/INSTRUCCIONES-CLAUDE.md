@@ -47,14 +47,30 @@ El archivo tiene `resumen`, `candidatas`, `paginas_con_cambios`, `fao_ultimos_2_
 Para cada candidata, una de tres:
 
 **A. Cargar** en Vacantes, si cumple todo:
-- Es un empleo, pasantía o consultoría individual. No: fellowships, becas, premios, grants, cursos, licitaciones o propuestas de firmas, auditorías, "talent pool", postulaciones generales ni convocatorias internas.
-- Lugar: trabajo o elegibilidad en LATAM/Caribe; o remoto con elegibilidad LATAM + EE. UU./Canadá; o "Remote/Global/Worldwide" sin países. Si nombra un país fuera de LATAM (salvo el caso Américas), no se carga. "Anywhere", "Flexible" o "Approved Locations" sin país LATAM: va como Por revisar (caso C).
+- Es un empleo o consultoría individual. No: pasantías, internships, prácticas profesionales ni fellowships (tampoco en portugués, "estágio"; decisión de Lily, 4/12/2026; un empleo que administra un programa de pasantías o fellowships sí entra), becas, premios, grants, cursos, licitaciones o propuestas de firmas, auditorías, "talent pool", postulaciones generales ni convocatorias internas.
+- Lugar: trabajo o elegibilidad en LATAM/Caribe; o remoto con elegibilidad LATAM + EE. UU./Canadá; o remoto global. Si limita a un país fuera de LATAM (salvo el caso Américas), no se carga. "Flexible" o "Approved Locations" sin país LATAM (hay una lista que no se ve): va como Por revisar (caso C). Sin país: aplica la regla "Vacantes sin país".
 - Tiene link propio (`sin_link_propio` = false).
 - La organización es de impacto (importa sobre todo en los agregadores: Pegas con Sentido y matteria).
 
 **B. Descartar**: no cumple lo anterior. Se anota en "Radar · Descartadas" (paso 4) para que el programa no la vuelva a mostrar.
 
 **C. Por revisar**: duda real que debe decidir Lily (ubicación ambigua, no se sabe si es empleo o licitación, `alerta` con link roto). Cárgala en Vacantes igual que una A (paso 3, con todos los campos que se puedan llenar), pero con **Estado = Por revisar** y Notas que empiecen con tu recomendación: "Recomiendo publicar: <motivo en pocas palabras>." o "Recomiendo descartar: <motivo>.", y después la duda en una línea. La web no muestra "Por revisar". Lily la ve en la vista "Para decidir" y cambia el Estado a Nueva (se publica) o Descartar.
+
+### Vacantes sin país
+
+Una vacante remota sin país es **Remoto – LATAM** o **Remoto – global**. Decide quién puede postular según la descripción, en este orden (el primer caso que calce):
+
+| El aviso dice | Modalidad | Región |
+|---|---|---|
+| Solo pueden postular desde otra región o país fuera de LATAM (Africa, Asia, Europe, MENA, "US only"...) | No se carga: Descartadas, "Fuera de LATAM" | |
+| Solo desde LATAM o el Caribe | Remoto – LATAM | LATAM |
+| Solo desde las Américas, o LATAM + EE. UU./Canadá | Remoto – LATAM | Américas |
+| Desde cualquier lugar ("any location", "anywhere", "worldwide"), aunque prefiera candidatos de LATAM o el trabajo trate sobre LATAM | Remoto – global | Global |
+| No dice quién puede postular, y el cargo se centra en LATAM ("Latin America", "LAC" en el título o las funciones) | Remoto – LATAM (en Notas: "Elegibilidad no explícita") | LATAM |
+| No dice quién puede postular, y el cargo se centra en otra región (por ejemplo "(Africa)" en el título) | No se carga: Descartadas, "Fuera de LATAM" | |
+| No dice quién puede postular ni nombra ninguna región ("Remote", "Home-based", "Global") | Remoto – global | Global |
+
+En estos casos País queda vacío (no uses "Remoto sin país específico"). Si la vacante **no es remota** y no trae país, no la marques como remota: busca las ciudades en la descripción y carga esos países; si no se pueden saber, va como Por revisar (caso C).
 
 **Antes de cargar, verifica la ubicación real en la `descripcion`**: busca "Location", "Based in", "Duty station", "Lugar", "must be authorized to work in" o similares. Si la descripción dice otro lugar que `paises` (por ejemplo, Estados Unidos), manda la descripción: si queda fuera de LATAM, va a Descartadas con Motivo "Fuera de LATAM".
 
@@ -77,7 +93,7 @@ Base Vacantes: `collection://89de640a-9552-465f-82f9-59ee24e9539e`. Crea todas l
 | Empresa/Organización | `empresa`. En los agregadores (Pegas con Sentido, matteria), la organización que contrata. |
 | ID única | `id_unica` tal cual |
 | Fuente | `link` tal cual. Nunca lo cambies ni lo armes. |
-| País | `paises` (corrígelos si la descripción dice otra cosa). Remoto sin país: vacío. Si falta una opción de País, agrégala con notion-update-data-source. |
+| País | `paises` (corrígelos si la descripción dice otra cosa). Remoto sin país: vacío (ver "Vacantes sin país"). Si falta una opción de País, agrégala con notion-update-data-source. |
 | Región | `region_sugerida`; LATAM + EE. UU./Canadá → Américas; mundial → Global. |
 | Tipo de organización | `tipo_organizacion` (en Pegas, el de quien contrata; si no se sabe, vacío). Todo organismo del sistema ONU (PNUD, UNICEF, OIM, OPS, CEPAL, FAO, ITC, Pacto Global de la ONU, etc.) va como "ONU", nunca como "Multilateral / Banco de Desarrollo"; esa queda para BID, CAF, Banco Mundial, IICA, GGGI y similares. |
 | Modalidad | Presencial / Híbrido / Remoto / Remoto – LATAM / Remoto – global ("Remoto" = remoto desde un solo país; antes se llamaba "Remoto – solo un país") |

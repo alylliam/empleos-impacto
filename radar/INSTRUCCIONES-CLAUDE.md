@@ -35,10 +35,10 @@ git show origin/main:radar/salida/informe.md > informe.md
 python3 -c "import json; print(json.load(open('candidatas.json'))['resumen'])"
 ```
 
-- Si `push` no da 0: no cargues nada. Crea la fila de la corrida con Notas = "No pude subir la orden a GitHub: <últimas líneas del push>" y termina, sin reintentar.
-- Si después de los dos intentos (~18 minutos) no apareció "lista nueva": no cargues nada. Crea la fila de la corrida con Notas = "El Radar de GitHub no dejó lista nueva (orden enviada a las <hora>): revisar Actions → Orden de Claude y Radar de vacantes" y termina.
+- Si `push` no da 0: no cargues nada. Crea la fila de la corrida con Resultado = Falló y Notas = "No pude subir la orden a GitHub: <últimas líneas del push>" y termina, sin reintentar.
+- Si después de los dos intentos (~18 minutos) no apareció "lista nueva": no cargues nada. Crea la fila de la corrida con Resultado = Falló y Notas = "El Radar de GitHub no dejó lista nueva (orden enviada a las <hora>): revisar Actions → Orden de Claude y Radar de vacantes" y termina.
 - Revisa que `resumen.fecha` sea de hoy y de hace menos de 30 minutos. Si es vieja, trátalo igual que el caso anterior.
-- Si el archivo dice `"error": "notion"`: no cargues nada. Crea la fila de la corrida con Notas = ese error y termina.
+- Si el archivo dice `"error": "notion"`: no cargues nada. Crea la fila de la corrida con Resultado = Falló y Notas = ese error y termina.
 
 El archivo tiene `resumen`, `candidatas`, `paginas_con_cambios`, `fao_ultimos_2_dias` y `fuentes`. Si `candidatas` y `paginas_con_cambios` están vacías, solo registra la corrida.
 
@@ -48,13 +48,13 @@ Para cada candidata, una de tres:
 
 **A. Cargar** en Vacantes, si cumple todo:
 - Es un empleo, pasantía o consultoría individual. No: fellowships, becas, premios, grants, cursos, licitaciones o propuestas de firmas, auditorías, "talent pool", postulaciones generales ni convocatorias internas.
-- Lugar: trabajo o elegibilidad en LATAM/Caribe; o remoto con elegibilidad LATAM + EE. UU./Canadá; o "Remote/Global/Worldwide" sin países. Si nombra un país fuera de LATAM (salvo el caso Américas), no se carga. "Anywhere", "Flexible" o "Approved Locations" sin país LATAM: va a Para validar.
+- Lugar: trabajo o elegibilidad en LATAM/Caribe; o remoto con elegibilidad LATAM + EE. UU./Canadá; o "Remote/Global/Worldwide" sin países. Si nombra un país fuera de LATAM (salvo el caso Américas), no se carga. "Anywhere", "Flexible" o "Approved Locations" sin país LATAM: va como Por revisar (caso C).
 - Tiene link propio (`sin_link_propio` = false).
 - La organización es de impacto (importa sobre todo en los agregadores: Pegas con Sentido y matteria).
 
 **B. Descartar**: no cumple lo anterior. Se anota en "Radar · Descartadas" (paso 4) para que el programa no la vuelva a mostrar.
 
-**C. Para validar**: duda real que debe decidir Lily (ubicación ambigua, no se sabe si es empleo o licitación, `alerta` con link roto). No la cargues ni la descartes: va en la fila de la corrida.
+**C. Por revisar**: duda real que debe decidir Lily (ubicación ambigua, no se sabe si es empleo o licitación, `alerta` con link roto). Cárgala en Vacantes igual que una A (paso 3, con todos los campos que se puedan llenar), pero con **Estado = Por revisar** y Notas que empiecen con tu recomendación: "Recomiendo publicar: <motivo en pocas palabras>." o "Recomiendo descartar: <motivo>.", y después la duda en una línea. La web no muestra "Por revisar". Lily la ve en la vista "Para decidir" y cambia el Estado a Nueva (se publica) o Descartar.
 
 **Antes de cargar, verifica la ubicación real en la `descripcion`**: busca "Location", "Based in", "Duty station", "Lugar", "must be authorized to work in" o similares. Si la descripción dice otro lugar que `paises` (por ejemplo, Estados Unidos), manda la descripción: si queda fuera de LATAM, va a Descartadas con Motivo "Fuera de LATAM".
 
@@ -64,7 +64,7 @@ Pistas que trae cada candidata: `motivo_ubicacion` (latam / region / remoto), `p
 
 Son páginas de texto libre (Belize Audubon, BFREE, Root Capital, etc.). Cada una trae solo las `lineas_nuevas` desde la corrida anterior; las que tienen link vienen como "texto -> link".
 - Si una línea nueva es una vacante concreta con link propio: abre **solo ese link** con `curl -s -L -m 30 -A "Mozilla/5.0"` para leer lugar, fechas y requisitos, y decide con las mismas reglas A/B/C. ID única = `prefijo` + ":" + el número o slug final del link. Tipo y Vertical: `tipo_organizacion` y `vertical_sugerida`; País: `pais_sugerido` si el aviso no dice otro.
-- Si es una vacante sin link propio (solo un PDF compartido, un correo o una imagen): va a Para validar con el link de la página.
+- Si es una vacante sin link propio (solo un PDF compartido, un correo o una imagen): va como Por revisar (caso C), con el link de la página como Fuente.
 - Si las líneas nuevas no son vacantes (noticias, menús, avisos cerrados): no hagas nada.
 
 ## 3. Cargar en Vacantes
@@ -88,7 +88,7 @@ Base Vacantes: `collection://89de640a-9552-465f-82f9-59ee24e9539e`. Crea todas l
 | Fecha detectada | hoy |
 | Fecha de publicación | `publicacion` (vacía si viene null) |
 | Deadline | `deadline` (vacío si viene null) |
-| Estado | Nueva |
+| Estado | Nueva (las del caso C: Por revisar) |
 | Notas | Máximo 2 líneas: restricción de elegibilidad sin nombrar países, idioma deseable, `nota_radar`, dudas. |
 
 Nunca cambies filas que ya existen en Vacantes. Nunca borres nada.
@@ -103,7 +103,8 @@ Base "Radar · Corridas": `collection://42957661-8de0-8137-ba6a-000b91e366c8`. U
 - Corrida: "AAAA-MM-DD mañana" o "AAAA-MM-DD tarde"
 - Fecha: hoy · Candidatas, Creadas, Descartadas: números
 - Fuentes caídas: las del `informe.md` (nombre y error, una por línea). Si una fuente aparece caída en la corrida anterior también, agrega "(2ª vez: revisar)". WWF México, Paraguay y Chile bloquean a GitHub (403): anótalas en una sola línea como "WWF MX/PY/CL: bloqueo conocido".
-- Para validar: una línea por caso: ID, fuente y motivo.
+- Para validar: "N en Para decidir" (las cargadas como Por revisar), o vacío si no hubo.
+- Resultado: OK (o Falló en los casos del paso 1). El vigía de GitHub le avisa a Lily por correo si una corrida falla o no aparece.
 - Notas: FAO de los últimos 2 días (título + link; 🌎 si nombra LATAM) y cualquier cosa rara.
 
 No escribas en la página "Documentación Proceso" ni en la ficha técnica.
@@ -129,4 +130,4 @@ cd /home/user/empleos-impacto 2>/dev/null; rm -f instrucciones.md candidatas.jso
 ```
 
 
-Máximo 5 líneas: cuántas creadas (con 3 títulos), cuántas descartadas, fuentes caídas, cuántas quedan para validar y si la web se publicó.
+Máximo 5 líneas: cuántas creadas (con 3 títulos), cuántas descartadas, fuentes caídas, cuántas quedaron Por revisar y si la web se publicó.

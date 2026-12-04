@@ -1,0 +1,53 @@
+name: Vigía del Radar
+
+# Después de cada turno del Radar (lunes a viernes) revisa en Notion si la corrida salió bien.
+# Solo si algo falló abre un aviso (issue) en GitHub, y GitHub se lo manda a Lily por correo.
+# Si el aviso del mismo turno ya existe, no repite.
+# Horario: 11:15 y 17:15 hora de Chile (dos crons por hora para verano e invierno; GitHub suele atrasarlos).
+on:
+  schedule:
+    - cron: '15 14 * * 1-5'   # 11:15 Chile en verano (UTC-3)
+    - cron: '15 15 * * 1-5'   # 11:15 Chile en invierno (UTC-4)
+    - cron: '15 20 * * 1-5'   # 17:15 Chile en verano
+    - cron: '15 21 * * 1-5'   # 17:15 Chile en invierno
+  workflow_dispatch:
+    inputs:
+      corrida:
+        description: 'Corrida a revisar, por ejemplo "2026-12-03 tarde" (vacío = el último turno)'
+        required: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Revisar la corrida
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          CORRIDA: ${{ github.event.inputs.corrida }}
+        run: python3 radar/vigia.py $CORRIDA
+      - name: Avisar si hubo problema
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          primera=$(head -1 vigia.txt)
+          case "$primera" in
+            PROBLEMA:*)
+              titulo="Radar: ${primera#PROBLEMA: }"
+              ya=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "\"$titulo\" in:title" --json title --jq ".[] | select(.title == \"$titulo\") | .title")
+              if [ -n "$ya" ]; then echo "El aviso ya existe: $titulo"; exit 0; fi
+              tail -n +2 vigia.txt > cuerpo.txt
+              echo "" >> cuerpo.txt
+              echo "Cuando esté resuelto, cierra este aviso." >> cuerpo.txt
+              gh issue create -R "$GITHUB_REPOSITORY" --title "$titulo" --body-file cuerpo.txt --assignee alylliam
+              ;;
+            *) echo "Todo bien: no se avisa." ;;
+          esac

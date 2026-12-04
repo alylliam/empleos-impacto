@@ -3,6 +3,7 @@ import gzip
 import html as htmlmod
 import json
 import re
+import threading
 import time
 import unicodedata
 import urllib.error
@@ -22,6 +23,13 @@ class FalloFuente(Exception):
     """La fuente no respondió o cambió de formato."""
 
 
+# Workday (TNC, Pew, WRI) responde "429: demasiadas consultas" si le llegan varias juntas desde GitHub:
+# a esos sitios se les pide de a una, con pausa, y ante un 429 se espera bastante más antes de reintentar.
+_TURNO_WORKDAY = threading.Lock()
+PAUSA_WORKDAY = 2
+ESPERAS_429 = (30, 60)
+
+
 def hoy():
     return datetime.now(CHILE).date()
 
@@ -37,10 +45,14 @@ def bajar(url, metodo="GET", datos=None, cabeceras=None, tiempo=40, intentos=2, 
         cuerpo = json.dumps(datos).encode() if not isinstance(datos, bytes) else datos
         cab.setdefault("Content-Type", "application/json")
     ultimo = None
+    calma = "myworkdayjobs.com" in url
+    if calma:
+        intentos = max(intentos, len(ESPERAS_429) + 1)
     for i in range(intentos):
+        espera = 5
         try:
             req = urllib.request.Request(url, data=cuerpo, headers=cab, method=metodo)
-            with urllib.request.urlopen(req, timeout=tiempo) as r:
+            with _abrir(req, tiempo, calma) as r:
                 raw = r.read()
                 if r.headers.get("Content-Encoding") == "gzip" or raw[:2] == b"\x1f\x8b":
                     raw = gzip.decompress(raw)
@@ -51,6 +63,8 @@ def bajar(url, metodo="GET", datos=None, cabeceras=None, tiempo=40, intentos=2, 
             ultimo = "HTTP %s" % e.code
             if e.code in (404, 410):
                 break
+            if e.code == 429 and calma:
+                espera = ESPERAS_429[min(i, len(ESPERAS_429) - 1)]
         except Exception as e:  # timeout, DNS, SSL
             ultimo = type(e).__name__ + ": " + str(e)[:80]
             if "SSL" in str(e) or "TLS" in str(e):
@@ -58,8 +72,16 @@ def bajar(url, metodo="GET", datos=None, cabeceras=None, tiempo=40, intentos=2, 
                 if r is not None:
                     return (r, url) if con_url else r
         if i + 1 < intentos:
-            time.sleep(5)
+            time.sleep(espera)
     raise FalloFuente("%s (%s)" % (ultimo, url[:90]))
+
+
+def _abrir(req, tiempo, calma):
+    if not calma:
+        return urllib.request.urlopen(req, timeout=tiempo)
+    with _TURNO_WORKDAY:
+        time.sleep(PAUSA_WORKDAY)
+        return urllib.request.urlopen(req, timeout=tiempo)
 
 
 def _con_curl(url, metodo, cuerpo, cab, tiempo):

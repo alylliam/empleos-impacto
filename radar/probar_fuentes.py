@@ -34,3 +34,26 @@ for modo, calma, pausa in (("normal", False, 0), ("con calma", True, 30)):
     for nombre, url, cuerpo in PRUEBAS:
         time.sleep(pausa)
         print("%-10s %-13s %s" % (modo, nombre, pedir(url, cuerpo, calma)), flush=True)
+
+# Lectura completa de Workday con el lector real del Radar (en paralelo, como en una corrida)
+from concurrent.futures import ThreadPoolExecutor
+
+import fuentes
+
+
+def leer(f):
+    t = time.time()
+    try:
+        avisos = f["leer"]()
+        det = 0
+        for a in avisos[:8]:  # algunos detalles, como en una corrida
+            a["detalle"](a)
+            det += 1
+        return "lector     %-13s OK: %d avisos, %d detalles (%ds)" % (f["prefijo"], len(avisos), det, time.time() - t)
+    except Exception as e:
+        return "lector     %-13s FALLA: %s (%ds)" % (f["prefijo"], str(e)[:60], time.time() - t)
+
+
+with ThreadPoolExecutor(3) as ex:
+    for linea in ex.map(leer, [f for f in fuentes.FUENTES if f["prefijo"] in ("tnc", "pew", "wri")]):
+        print(linea, flush=True)

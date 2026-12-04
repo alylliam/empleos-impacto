@@ -1,0 +1,49 @@
+name: Resumen semanal de fuentes
+
+# Los viernes junta las fuentes que fallaron en la semana. Solo si hubo fallas abre un aviso (issue)
+# en GitHub, y GitHub se lo manda a Lily por correo. GitHub suele atrasar el horario.
+on:
+  schedule:
+    - cron: '30 15 * * 5'   # viernes 12:30 Chile en verano (11:30 en invierno)
+  workflow_dispatch:
+    inputs:
+      solo_ver:
+        description: 'Solo mostrar el resumen, sin avisar'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  resumen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Juntar las fallas de la semana
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: python3 radar/resumen_semanal.py
+      - name: Avisar si hubo fallas
+        if: ${{ github.event.inputs.solo_ver != 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          primera=$(head -1 resumen.txt)
+          case "$primera" in
+            PROBLEMA:*)
+              titulo="${primera#PROBLEMA: }"
+              ya=$(gh issue list -R "$GITHUB_REPOSITORY" --state all --search "\"$titulo\" in:title" --json title --jq ".[] | select(.title == \"$titulo\") | .title")
+              if [ -n "$ya" ]; then echo "El aviso ya existe: $titulo"; exit 0; fi
+              tail -n +2 resumen.txt > cuerpo.txt
+              gh issue create -R "$GITHUB_REPOSITORY" --title "$titulo" --body-file cuerpo.txt --assignee alylliam
+              ;;
+            *) echo "Sin fallas: no se avisa." ;;
+          esac

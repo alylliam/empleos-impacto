@@ -1,11 +1,11 @@
 {
  "resumen": {
-  "fecha": "2026-12-03 18:32",
-  "bloque_onu": "procesado",
-  "fuentes_revisadas": 65,
+  "fecha": "2026-12-04 10:08",
+  "bloque_onu": "omitido (mañana)",
+  "fuentes_revisadas": 60,
   "fuentes_caidas": 5,
-  "conocidas_en_notion": 1629,
-  "candidatas": 28,
+  "conocidas_en_notion": 1661,
+  "candidatas": 18,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
@@ -13,52 +13,20 @@
  },
  "candidatas": [
   {
-   "id_unica": "wri:jr100621",
-   "fuente": "WRI – World Resources Institute",
-   "vacante": "Gerente de Alianzas Estratégicas y Fondeo",
-   "empresa": "WRI",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Clima"
-   ],
-   "link": "https://wri.wd501.myworkdayjobs.com/WRI/job/Bogota-Colombia/Gerente-de-Alianzas-Estratgicas-y-Fondeo_2026-JR100621",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Bogota, Colombia / Colombia (Office Flex)",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-03",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-18",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Esta es una posición híbrida para WRI Colombia que requiere una asistencia de 8 días al mes en la oficina u otros espacios laborales.\n Aspectos destacados de la posición: \n Planear, dirigir y coordinar la estrategia de alianzas estratégicas y fondeo de WRI Colombia, mediante la identificación, priorización y gestión de oportunidades de cooperación y financiamiento, el fortalecimiento de relaciones con aliados y donantes y la articulación con los equipos programáticos y la red global de WRI, para contribuir a la diversificación de recursos, la sostenibilidad institucional y el cumplimiento de los objetivos de impacto.\n Funciones: \n Definir, implementar y hacer seguimiento a la estrategia de alianzas y fondeo, alineada con la misión, visión y prioridades de WRI Colombia.\n Mantener actualizado el mapa de fuentes de financiamiento, donantes, aliados y oportunidades de cooperación nacionales e internacionales.\n Identificar, evaluar y priorizar oportunidades de fondeo, considerando su pertinencia estratégica, viabilidad y potencial de impacto.\n Establecer, cultivar y fortalecer relaciones de largo plazo con aliados estratégicos, cooperantes y posibles donantes, en coordinación con la Dirección Ejecutiva y los programas.\n Coordinar con los equipos técnicos, financieros y operativos de WRI Colombia y otras oficinas la evaluación de viabilidad, formulación y presentación oportuna de propuestas técnicas y económicas.\n Administrar el portafolio de oportunidades de fondeo, con seguimiento a montos potenciales, responsables, cronogramas, riesgos y próximos pasos.\n Dar seguimiento a las propuestas presentadas y sus resultados; cuando se obtenga financiamiento, acompañar la transición a la formalización junto con los equipos responsables.\n Promover alianzas y propuestas conjuntas entre programas y con otras oficinas de la red global de WRI.\n Documentar y mejorar los procesos y procedimientos de alianzas y fondeo conforme a las políticas institucionales.\n Mantener actualizada la información de aliados, donantes y oportunidades en Salesforce según los lineamientos institucionales.\n Elaborar informes periódicos sobre la gestión del área, el portafolio de oportunidades, los resultados y la diversificación de fuentes de financiamiento.\n Desarrollar otras funciones relacionadas con el propósito y las responsabilidades del cargo, según las necesidades institucionales.\n Lo que necesitas: \n Educación \n - Profesional en Ciencias Políticas, Relaciones Internacionales, …"
-  },
-  {
-   "id_unica": "climatetracker:30592",
-   "fuente": "Climate Tracker América Latina",
-   "vacante": "¿Cómo se vive la transición energética en América Latina? Presentamos una investigación sobre las percepciones ciudadanas en cuatro países",
-   "empresa": "Climate Tracker América Latina",
+   "id_unica": "enveritas:5498672008",
+   "fuente": "Enveritas",
+   "vacante": "Junior Data Analyst – Latin America",
+   "empresa": "Enveritas",
    "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
-    "Clima"
+    "Agro"
    ],
-   "link": "https://climatetrackerlatam.org/oportunidades/como-se-vive-la-transicion-energetica-en-america-latina/",
-   "paises": [
-    "Argentina",
-    "Brasil",
-    "Colombia",
-    "México"
-   ],
-   "region_sugerida": "LATAM",
-   "ubicacion_original": "La transición energética ya está presente en muchos hogares, aunque no siempre se reconozca con ese nombre. Cambiar el gas por un termotanque solar, instalar paneles o usar una pava eléctrica son ejemplos de este proceso, que suele responder a motivos de ahorro y seguridad. \n ¿Cómo entienden las per",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-30",
+   "link": "https://job-boards.greenhouse.io/enveritas/jobs/5498672008",
+   "paises": [],
+   "region_sugerida": null,
+   "ubicacion_original": "Global - Remote Work",
+   "motivo_ubicacion": "region",
+   "publicacion": "2026-12-03",
    "publicacion_aproximada": false,
    "deadline": null,
    "posible_no_empleo": null,
@@ -67,25 +35,25 @@
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "La transición energética ya está presente en muchos hogares, aunque no siempre se reconozca con ese nombre. Cambiar el gas por un termotanque solar, instalar paneles o usar una pava eléctrica son ejemplos de este proceso, que suele responder a motivos de ahorro y seguridad. \n ¿Cómo entienden las personas estos cambios? ¿Qué preocupaciones tienen sobre la energía que utilizan? ¿Qué narrativas predominan al hablar de la transición energética y cuáles aún no forman parte de esas conversaciones? \n Para responder a estas preguntas, Climate Tracker América Latina organizará el encuentro virtual “La transición ya está en casa: cómo se vive y se nombra la energía en Argentina, Brasil, Colombia y México” , en el que se presentarán los resultados de una investigación realizada en estos cuatro países. \n El evento será el 28 de enero a las 17:00 (hora de Chile) por Zoom y durará unos 90 minutos. La actividad será en español y está dirigida a periodistas, comunicadores, organizaciones, investigadores y a cualquier persona interesada en la transición energética y en su dimensión social. \n Inscríbete aquí \n Cómo las personas viven la energía\n Los resultados que se presentarán forman parte del proyecto Laboratorio de Narrativas: Co-diseñando mensajes para una transición energética justa , realizado por Climate Tracker América Latina entre 2025 y 2026. La iniciativa buscó comprender cómo las audiencias urbanas no especializadas entienden, sienten y nombran la transición energética a partir de sus propias experiencias, con el objetivo de identificar formas de comunicación más cercanas y pertinentes a sus realidades. \n Para ello, entre abril y mayo de 2026 se realizaron doce talleres presenciales y veintiuna mesas de trabajo en Buenos Aires, Río de Janeiro, Bogotá y Ciudad de México . En total, participaron 109 personas que compartieron sus experiencias cotidianas con la energía, identificaron problemas, imaginaron escenarios futuros y diseñaron mensajes para comunicar los cambios que esperan. Los resultados permiten identificar tanto elementos compartidos entre los cuatro países como particularidades propias de cada contexto nacional. \n Entre los principales hallazgos, el estudio identificó que las personas suelen relacionarse con la energía como consumidoras: el servicio solo se nota cuando falla o cuando llega la factura. También encontró que ahorrar dinero y sentirse seguros son las principales razones para adoptar nuevas fuentes de energía, mientras que las preocupacion"
+   "descripcion": "<p><span style=\"font-size: 12pt;\">Smallholder farmers grow most of the world’s coffee and cocoa, yet they remain largely invisible to the supply chains they support and rarely share in the value they create. Enveritas exists to change that. We measure the sustainability of production on farms and build interventions to make smallholder agriculture more sustainable and improve farmer livelihoods. Working across more than 20 countries, we combine machine learning, remote sensing and rigorous fieldwork to understand supply chain sustainability and farmer livelihoods, and we use that knowledge to design and run interventions that move the needle. We are remote-first, with a dedicated team drawn from consultancies, tech companies, commodity traders, development organizations and data science.</span></p>\n<p><span style=\"font-size: 12pt;\">In Latin America, our Operations team verifies the sustainability of coffee supply chains, and our Impact team runs programs and pilots that support coffee farmers, schoolchildren and the broader community. This is demanding, meaningful work, and we are looking for someone early in their career who gets energy from working on hard problems and delivering measurable impact on the ground.</span></p>\n<h2><span style=\"font-size: 14pt;\"><strong>The role</strong></span></h2>\n<p><span style=\"font-size: 12pt;\">As a Junior Data Analyst in Latin America, you will work at the intersection of data, technology and fieldwork to drive better outcomes for smallholder farmers and their communities. Depending on team needs, you will join either our Americas Operations team, focusing on data quality and insights for our verification work, or our Impact team, focusing on farm and community interventions. We will confirm the placement during the recruiting process. You will report to a central/regional team and work closely with field teams across countries. In practice, this means:</span></p>\n<ul>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\"><strong>Analyzing and quantifying:</strong> running analyses on survey and program data to track KPIs and outcomes, and turning them into insights on farm practices, sustainability performance and, for Impact programs, farmer adoption and return on investment, with rigor and a view to practical recommendations</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\"><strong>Building and maintaining dashboards and trackers</strong> (e.g., Looker, Google Sheets, AI) that give …"
   },
   {
-   "id_unica": "care:8100",
-   "fuente": "CARE USA",
-   "vacante": "Chief of Party, USDA Food for Peace",
-   "empresa": "CARE USA",
+   "id_unica": "hi:80f3e6b9f9",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "Gerente Logistica Colombia",
+   "empresa": "Humanity & Inclusion",
    "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
     "Desarrollo Social"
    ],
-   "link": "https://phg.tbe.taleo.net/phg02/ats/careers/requisition.jsp?org=CAREUSA&cws=52&rid=8100",
+   "link": "https://apply.workable.com/j/80F3E6B9F9",
    "paises": [
-    "Guatemala"
+    "Colombia"
    ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Guatemala - Guatemala City, Guatemala City, GT",
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Bogotá Colombia",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-02",
+   "publicacion": "2026-11-28",
    "publicacion_aproximada": false,
    "deadline": null,
    "posible_no_empleo": null,
@@ -94,25 +62,25 @@
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "CARE seeks a Chief of Party (COP) for an anticipated U.S. Department of Agriculture (USDA), Foreign Agricultural Service (FAS)-funded Food for Peace, Title II non-emergency food assistance project. Each award is expected to be worth USD 25 million, including U.S. commodity, freight and operating costs. The anticipated period of performance is 3-5 years. subject to award and availability of funds. The position will be based in the capital city of one of these countries: DRC, Mozambique, Ethiopia, Kenya, Haiti, Guatemala or Honduras. The project will deliver U.S.-grown commodities to households facing acute food insecurity from conflict, climate shocks or other crises (IPC Phase 3 or above). It will build in strict accountability so that every commodity and dollar can be traced to the people it is meant for. In line with USDA's priorities, the project will also reduce long-term dependence on aid by focusing on recovery and resilience. Anticipated areas of intervention include: General and targeted food distributions of U.S. in-kind commodities; Food-for-work/assets and conditional rations that rebuild household and community assets; Prevention and management of acute malnutrition, including specialized nutritious foods (RUTF/RUSF, fortified blended foods); Food-assisted social protection and early recovery activities, building on CARE's Graduation, resilience and market systems approaches; Commodity management and logistics, including port clearance, inland transport, warehousing and distribution; and Robust monitoring, beneficiary verification and safeguards against fraud, waste, abuse and diversion. The project will work closely with the host government, humanitarian clusters, other donors and implementing organizations, local and faith-based organizations, and private sector actors. Together they will avoid duplication, maximize reach and plan a clear exit or transition at the end of the award. JOB SUMMARY The COP will be responsible for overall leadership of the project: strategy, management and technical direction, commodity pipeline and logistics oversight, monitoring and reporting, compliance, and partner coordination. The COP will be the key liaison with USDA/FAS (Washington and the relevant Embassy and USDA Overseas Office), host government counterparts, UN agencies and humanitarian clusters, subrecipients and other stakeholders. The COP will manage and supervise program staff, consultants and subrecipients, and will ensure that all assistance is …"
+   "descripcion": ""
   },
   {
-   "id_unica": "wwf-smart:r4792",
-   "fuente": "WWF (SmartRecruiters)",
-   "vacante": "Accounting Administrator - (Por proyecto)",
-   "empresa": "WWF",
+   "id_unica": "hi:a8d0da1025",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "OFICIAL CONTABLE - FED BOGOTA",
+   "empresa": "Humanity & Inclusion",
    "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
-    "Naturaleza"
+    "Desarrollo Social"
    ],
-   "link": "https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000165072209",
+   "link": "https://apply.workable.com/j/A8D0DA1025",
    "paises": [
-    "México"
+    "Colombia"
    ],
-   "region_sugerida": "México",
-   "ubicacion_original": "Ciudad de Mexico, MX",
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Bogotá Colombia",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-03",
+   "publicacion": "2026-11-24",
    "publicacion_aproximada": false,
    "deadline": null,
    "posible_no_empleo": null,
@@ -121,713 +89,426 @@
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "Objetivo: Realizar el análisis y registro de los movimientos y transacciones que se realizan en la organización en el sistema contable, garantizando el cumplimiento de las regulaciones mexicanas, políticas y procedimientos internos, así como la elaboración de conciliaciones bancarias, depuración de cuentas de balance y apoyo en la preparación de documentación para auditorías.\n Principales Responsabilidades \n Contabilidad Registro contable de pólizas de ingresos, egresos y diario en el sistema contable.\n Garantizar que todas las transacciones estén documentadas correctamente y que los gastos cumplan con las políticas y procedimiento internos.\n Validar que la distribución contable cumpla con los requerimientos necesarios para su registro.\n Revisar y registrar comprobaciones de gastos, validando que se cumplan con las políticas y procedimientos.\n Dar seguimiento de forma mensual a los anticipos solicitados pendientes de comprobar.\n Realizar la integración y depuración mensual de las cuentas de balance (activos y pasivos).\n Registro de reclasificaciones solicitadas por los programas.\n Elaboración mensual de conciliaciones bancarias y solicitud de firmas vía docusing.\n Impuestos Apoyar de forma mensual con el papel de trabajo para el pago de retenciones.\n Generación de pólizas mensuales para la solicitud de pago de impuestos (SAT, ISN, IMSS e Infonavit).\n Apoyar en la elaboración de declaraciones anuales, mensuales, trimestrales o cualquier requerimiento que llegara a ser solicitado por el SAT.\n Generales Participar en la preparación de documentación para auditorías internas y externas.\n Apoyo en elaboración de diversos reportes del área de finanzas.\n Apoyar al equipo de operaciones en otras actividades en caso de ser necesario.\n a. Educación \n Licenciatura en Contabilidad, finanzas, administración o carrera afín.\n b. Experiencia \n Al menos tres años de experiencia en el área contable administrativa.\n Dominio de Excel, base de datos y tablas dinámicas a nivel intermedio.\n Conocimiento de las Normas de información financiera.\n Conocimientos básicos de la regulación fiscal en México.\n Ingles básico-intermedio\n Experiencia en el manejo de ERP\n Conocimiento en control interno y auditoría\n c. Habilidades y Destrezas \n Atención al detalle y capacidad de organización.\n Adaptabilidad al cambio.\n Compromiso con la construcción y el fortalecimiento de una cultura de inclusión dentro y entre equipos.\n Tenga en cuenta que este empleo es por proyecto, con una duración de …"
+   "descripcion": ""
   },
   {
-   "id_unica": "matteria:cae5b080-cebe-4d70-9dd2-d550f350ecdf",
-   "fuente": "matteria",
-   "vacante": "Agricultural Production Lead – Diversified Crops",
-   "empresa": "Ball SB",
-   "tipo_organizacion": null,
-   "vertical_sugerida": [],
-   "link": "https://jobs.matteria.co/jobs/751049-agricultural-production-lead-diversified-crops-ball-sb",
+   "id_unica": "hi:c2c31bbd81",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "Oficial Contable y de Tesoreria",
+   "empresa": "Humanity & Inclusion",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://apply.workable.com/j/C2C31BBD81",
    "paises": [
-    "Colombia"
+    "Honduras"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "Tegucigalpa Honduras",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-22",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": ""
+  },
+  {
+   "id_unica": "hi:2a011af509",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "OFICIAL DE INCLUSIÓN - Acción Humanitaria Inclusiva (AHI)",
+   "empresa": "Humanity & Inclusion",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://apply.workable.com/j/2A011AF509",
+   "paises": [
+    "Venezuela"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Colombia, CO",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-02",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": true,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Selection process developed by matteria \n Cundinamarca, Colombia. On-site\n Who we are\n Global company with a strong presence in the flower industry, specializing in the development, production, and commercialization of innovative varieties. It is part of a large corporate group, granting access to advanced technology, research resources, and an international network of clients and suppliers. Its approach combines technical agronomic knowledge with commercial strategies to position its products across diverse global markets.\n Our impact\n The organization has established itself as a benchmark in its industry thanks to its innovation capacity, development of new varieties, and optimization of production processes. Its impact is reflected in the global expansion of its portfolio, improved quality and performance of its products, and the adoption of advanced technologies in its operations. Additionally, it has made a significant contribution to sustainability and efficiency within its sector, promoting responsible practices and creating value for both clients and local communities.\n Purpose of the Position\n Lead the technical and operational management of Ball SB's Research & Development farm, ensuring the agronomic management of diversified floriculture crops and the proper execution of new-variety trials under the organization's technical and quality standards. To this end, the role plans, coordinates and supervises crop activities, manages resources efficiently, leads the operational team and facilitates technical exchange with international companies and partners.\n Key Responsibilities\n Agronomic management: Plan, coordinate and supervise planting, cultivation, maintenance and harvest of diversified species (Gypsophila, Dianthus, sunflower, Stock, Snapdragon, Achillea, among others). Design and supervise the MIPE and MIRFE programs, including spraying, nutrition, fertilization and phytosanitary management. Supervise water quality, irrigation and input application. Ensure Good Agricultural Practices and Florverde compliance.\n Farm operations management: Coordinate daily operations and ensure the timely execution of weekly tasks, with the necessary resources, personnel and inputs. Ensure traceability and technical records (planting plans, labeling, fertilization and irrigation). Monitor quality, productivity and efficiency indicators.\n Variety research and development: Ensure the agronomic execution of the trials defined by Research & Development, in line …"
-  },
-  {
-   "id_unica": "matteria:1b1ce4a5-858e-4c87-aec6-474ca4351854",
-   "fuente": "matteria",
-   "vacante": "Gerencia de Operaciones",
-   "empresa": "Equipo San Basilio",
-   "tipo_organizacion": null,
-   "vertical_sugerida": [],
-   "link": "https://jobs.matteria.co/jobs/747391-gerencia-de-operaciones-equipo-san-basilio",
-   "paises": [
-    "México"
-   ],
-   "region_sugerida": "México",
-   "ubicacion_original": "Ciudad de México, MX",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-01",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": true,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Proceso de selección desarrollado por matteria \n Ubicación y Modalidad de Trabajo\n Punta San Basilio, al norte de Loreto, Baja California Sur, México - Presencial \n Quiénes somos\n Equipo San Basilio desarrolla un proyecto de conservación y gestión territorial en la bahía de San Basilio, Baja California Sur, como parte del ecosistema de Innovaciones Alumbra . Su trabajo integra la gestión de ranchos, la protección y conservación de ecosistemas terrestres y marinos, el aprovechamiento responsable de los recursos naturales y el desarrollo de experiencias turísticas de bajo impacto. A través de estas iniciativas, busca impulsar un modelo de gestión territorial que articule la conservación ambiental, las tradiciones locales y el desarrollo de actividades compatibles con la naturaleza.\n Nuestro impacto\n Conservación terrestre y marina: Desarrollo de iniciativas orientadas a proteger ecosistemas, hábitats y recursos naturales en la bahía de San Basilio .\n Economía azul: Impulso de proyectos de aprovechamiento responsable de recursos marinos, incluyendo una granja de bivalvos en desarrollo.\n Protección de recursos pesqueros: Desarrollo de una iniciativa de refugio pesquero y zonas de no pesca para contribuir a la conservación marina.\n Turismo de naturaleza: Desarrollo de experiencias de bajo impacto, incluyendo caminatas, campamentos y cabalgatas, que buscan promover una relación respetuosa con el entorno.\n Patrimonio cultural y comunitario: Interés en preservar las tradiciones rancheras de Baja California Sur y colaborar con actores y comunidades locales. \n Propósito del cargo\n Liderar la gestión integral de las operaciones de Equipo San Basilio, garantizando la coordinación eficiente de sus ranchos, equipos, recursos e infraestructura. Será responsable de estructurar una operación autónoma, organizada y orientada a resultados, asegurando que las iniciativas de conservación, aprovechamiento responsable de recursos naturales y experiencias turísticas avancen de manera articulada y en coherencia con el propósito del proyecto.\n Principales Responsabilidades\n Gestión integral y planificación de operaciones \n Liderar la gestión integral de las operaciones de Equipo San Basilio, asegurando el funcionamiento coordinado de los distintos ranchos, instalaciones y actividades desarrolladas en el territorio.\n Diseñar e implementar planes operativos que traduzcan las prioridades estratégicas del proyecto en actividades, responsables, cronogramas, presupuestos y resultados …"
-  },
-  {
-   "id_unica": "matteria:4de92949-ac9c-4fae-937e-c2f912baa3a4",
-   "fuente": "matteria",
-   "vacante": "Decano(a) de Ingeniería, Tecnología y Ciencias Básicas",
-   "empresa": "UNICAFAM",
-   "tipo_organizacion": null,
-   "vertical_sugerida": [],
-   "link": "https://jobs.matteria.co/jobs/747436-decano-a-de-ingenieria-tecnologia-y-ciencias-basicas-unicafam",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Colombia, CO",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-30",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": true,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Proceso de selección desarrollado por matteria \n Ubicación y Modalidad de Trabajo\n Bogotá. Colombia. Presencial.\n Quiénes somos\n La Fundación Universitaria Cafam – UNICAFAM es una institución de educación superior creada por la Caja de Compensación Familiar Cafam, con el propósito de contribuir a la formación integral de profesionales capaces de aportar al desarrollo empresarial, económico y social del país.\n Su proyecto educativo combina calidad académica, responsabilidad social, innovación, investigación y una conexión permanente con las necesidades del entorno productivo. La institución promueve el desarrollo de profesionales con pensamiento crítico, capacidad de adaptación, espíritu emprendedor y competencias para desenvolverse en escenarios laborales cada vez más exigentes y cambiantes.\n Desde el inicio de su oferta de pregrado en 2010, UNICAFAM ha evolucionado y ampliado sus programas académicos, incorporando nuevas disciplinas y áreas de formación que responden a los desafíos de la sociedad y del mercado laboral.\n Uno de sus diferenciales es su cercanía con el ecosistema empresarial y social de Cafam, que representa una oportunidad para fortalecer experiencias de aprendizaje aplicado, relacionamiento institucional y desarrollo de soluciones pertinentes para diferentes sectores económicos.\n Nuestro impacto\n Más de 1.800 estudiantes activos: UNICAFAM contribuye a la formación profesional y al desarrollo de oportunidades educativas, laborales y sociales.\n 89,1% de empleabilidad de sus graduados en 2025: el indicador más alto reportado en la historia de la institución.\n 11,85% de deserción anual en 2025: resultado inferior al promedio nacional reportado del 12,29%, reflejando los esfuerzos institucionales por fortalecer la permanencia estudiantil.\n Más de 1.200 personas beneficiadas en 10 localidades de Bogotá durante 2025: impacto de las iniciativas de Responsabilidad Social Universitaria en diferentes comunidades.\n Más de 2.500 personas beneficiadas anualmente: alcance de las estrategias institucionales de proyección social, participación comunitaria y desarrollo de capacidades, según la información institucional publicada.\n 1.103 egresados participantes durante 2024: vinculados a actividades de formación continua, actualización profesional, desarrollo de competencias y relacionamiento institucional.\n 220 egresados certificados en competencias digitales en 2024: a través del programa UNICAFAM Digital Training, contribuyendo al fortalecimiento de …"
-  },
-  {
-   "id_unica": "matteria:036482eb-f53f-4a5a-b84f-dbae6506a740",
-   "fuente": "matteria",
-   "vacante": "Senior Talent Consultant - Freelance",
-   "empresa": "matteria",
-   "tipo_organizacion": null,
-   "vertical_sugerida": [],
-   "link": "https://jobs.matteria.co/jobs/676991-senior-talent-consultant-freelance-matteria",
-   "paises": [
-    "México"
-   ],
-   "region_sugerida": "México",
-   "ubicacion_original": "Mexico (remote)",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-30",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": true,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Selection process developed by matteria \n Location and Work Mode\n Remote (Preferably based in Latin America**, working mainly in Latin American time zones**).\n Who we are\n We partner with mission-driven organizations and high-growth ventures to build leadership teams that move the world forward. Our approach blends rigorous executive search, data-informed market mapping, and a human, long-term relationship with both clients and candidates.\n We've delivered 1,900+ placements across 15 countries (Latin America, North America, and Europe), worked with 600+ organizations across the private, public, and civil sectors, and host a talent platform with 90,000+ registered users. This scale helps us run sharper searches, faster, with a consistently excellent candidate experience.\n Our impact\n 1,900+ executive and leadership placements completed.\n Active across 15 countries in Latin America, North America, and Europe.\n Trusted by 600+ organizations across the private, public, and social sectors.\n Community of 90,000+ professionals within our talent platform.\n Purpose of the Position\n The Senior Executive Search Consultant at matteria leads executive searches end to end, partnering with leaders who are changing the world, wherever they happen to be building.\n We are looking for a seasoned headhunter who can also own the client. You run every search with rigor — mapping, headhunting, assessing and closing — and you manage the client relationship with the same strength: advising, proposing options, debating profiles, and keeping the relationship strong for the next mandate.\n This person brings both the technical execution of headhunting and a strategic, consultative lens, listening closely to translate a client's ambitions into winning candidate profiles, and becomes the client's senior point of contact, able to navigate complex conversations fluently in English. They solve problems with their own judgment, bring new proposals when a search needs a different approach, and earn the client's trust that this time they will find the right candidate. \n Key Responsibilities\n Strategic Client Advisory \n Lead executive discovery sessions to deeply understand organizational challenges and leadership needs.\n Translate loosely defined client expectations into structured search strategies and compelling leadership profiles.\n Serve as the senior strategic point of contact throughout every engagement.\n Facilitate executive-level conversations and decision-making in English with …"
-  },
-  {
-   "id_unica": "matteria:5aed0c31-59c6-4995-8fb1-5baa4855ecaa",
-   "fuente": "matteria",
-   "vacante": "Dirección de Crecimiento y Mercadeo",
-   "empresa": null,
-   "tipo_organizacion": null,
-   "vertical_sugerida": [],
-   "link": "https://jobs.matteria.co/jobs/745311-direccion-de-crecimiento-y-mercadeo",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Colombia, CO",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-24",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": true,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Proceso de selección desarrollado por matteria \n Ubicación y Modalidad de Trabajo\n Bogotá. Colombia. Presencial\n Quiénes somos\n La Fundación Universitaria Cafam – UNICAFAM es una institución de educación superior creada por la Caja de Compensación Familiar Cafam, con el propósito de contribuir a la formación integral de profesionales capaces de aportar al desarrollo empresarial, económico y social del país.\n Su proyecto educativo combina calidad académica, responsabilidad social, innovación, investigación y una conexión permanente con las necesidades del entorno productivo. La institución promueve el desarrollo de profesionales con pensamiento crítico, capacidad de adaptación, espíritu emprendedor y competencias para desenvolverse en escenarios laborales cada vez más exigentes y cambiantes.\n Desde el inicio de su oferta de pregrado en 2010, UNICAFAM ha evolucionado y ampliado sus programas académicos, incorporando nuevas disciplinas y áreas de formación que responden a los desafíos de la sociedad y del mercado laboral.\n Uno de sus diferenciales es su cercanía con el ecosistema empresarial y social de Cafam, que representa una oportunidad para fortalecer experiencias de aprendizaje aplicado, relacionamiento institucional y desarrollo de soluciones pertinentes para diferentes sectores económicos.\n Nuestro impacto\n Más de 1.500 estudiantes activos: UNICAFAM contribuye a la formación profesional y al desarrollo de oportunidades educativas, laborales y sociales.\n 89,1% de empleabilidad de sus graduados en 2025: el indicador más alto reportado en la historia de la institución.\n 11,85% de deserción anual en 2025: resultado inferior al promedio nacional reportado del 12,29%, reflejando los esfuerzos institucionales por fortalecer la permanencia estudiantil.\n 1.232 personas beneficiadas en 10 localidades de Bogotá durante 2025: impacto de las iniciativas de Responsabilidad Social Universitaria en diferentes comunidades.\n Más de 2.500 personas beneficiadas anualmente: alcance de las estrategias institucionales de proyección social, participación comunitaria y desarrollo de capacidades, según la información institucional publicada.\n 1.103 egresados participantes durante 2024: vinculados a actividades de formación continua, actualización profesional, desarrollo de competencias y relacionamiento institucional.\n 220 egresados certificados en competencias digitales en 2024: a través del programa UNICAFAM Digital Training, contribuyendo al fortalecimiento de capacidades …"
-  },
-  {
-   "id_unica": "matteria:a1c8bc5c-edbf-4f03-a3d9-25b83aa72144",
-   "fuente": "matteria",
-   "vacante": "Dirección de Educación Continuada y Extensión",
-   "empresa": null,
-   "tipo_organizacion": null,
-   "vertical_sugerida": [],
-   "link": "https://jobs.matteria.co/jobs/745204-direccion-de-educacion-continuada-y-extension",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Colombia, CO",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-24",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": true,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Proceso de selección desarrollado por matteria \n Ubicación y Modalidad de Trabajo\n Bogotá. Colombia. Presencial\n Quiénes somos\n La Fundación Universitaria Cafam – UNICAFAM es una institución de educación superior creada por la Caja de Compensación Familiar Cafam, con el propósito de contribuir a la formación integral de profesionales capaces de aportar al desarrollo empresarial, económico y social del país.\n Su proyecto educativo combina calidad académica, responsabilidad social, innovación, investigación y una conexión permanente con las necesidades del entorno productivo. La institución promueve el desarrollo de profesionales con pensamiento crítico, capacidad de adaptación, espíritu emprendedor y competencias para desenvolverse en escenarios laborales cada vez más exigentes y cambiantes.\n Desde el inicio de su oferta de pregrado en 2010, UNICAFAM ha evolucionado y ampliado sus programas académicos, incorporando nuevas disciplinas y áreas de formación que responden a los desafíos de la sociedad y del mercado laboral.\n Uno de sus diferenciales es su cercanía con el ecosistema empresarial y social de Cafam, que representa una oportunidad para fortalecer experiencias de aprendizaje aplicado, relacionamiento institucional y desarrollo de soluciones pertinentes para diferentes sectores económicos.\n Nuestro impacto\n • Más de 1.500 estudiantes activos: UNICAFAM contribuye a la formación profesional y al desarrollo de oportunidades educativas, laborales y sociales.\n • 89,1% de empleabilidad de sus graduados en 2025: el indicador más alto reportado en la historia de la institución.\n • 11,85% de deserción anual en 2025: resultado inferior al promedio nacional reportado del 12,29%, reflejando los esfuerzos institucionales por fortalecer la permanencia estudiantil.\n • 1.232 personas beneficiadas en 10 localidades de Bogotá durante 2025: impacto de las iniciativas de Responsabilidad Social Universitaria en diferentes comunidades.\n • Más de 2.500 personas beneficiadas anualmente: alcance de las estrategias institucionales de proyección social, participación comunitaria y desarrollo de capacidades, según la información institucional publicada.\n • 1.103 egresados participantes durante 2024: vinculados a actividades de formación continua, actualización profesional, desarrollo de competencias y relacionamiento institucional.\n • 220 egresados certificados en competencias digitales en 2024: a través del programa UNICAFAM Digital Training, contribuyendo al fortalecimiento …"
-  },
-  {
-   "id_unica": "matteria:85b28473-84da-4b0c-9ad2-78457f4e6fc7",
-   "fuente": "matteria",
-   "vacante": "Auxiliar de Mercadeo",
-   "empresa": "Terramarte",
-   "tipo_organizacion": null,
-   "vertical_sugerida": [],
-   "link": "https://jobs.matteria.co/jobs/741281-auxiliar-de-mercadeo-terramarte",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Colombia, CO",
+   "ubicacion_original": "Caracas Venezuela, Bolivarian Republic of",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-11-20",
    "publicacion_aproximada": false,
    "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
-   "agregador": true,
+   "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "matteria sólo apoya con la difusión de esta vacante. La organización referida es responsable del proceso de selección. \n Ubicación y Modalidad de Trabajo\n Bogotá, Colombia. Híbrido\n Quiénes somos\n Somos una empresa colombiana con más de 15 años de experiencia, certificada como Empresa B, que fabrica bolsas reutilizables para promover hábitos de consumo más conscientes y contribuir a disminuir el uso de bolsas plásticas de un solo uso.\n Nuestro impacto\n Trabajamos con un propósito que integra el crecimiento empresarial, el impacto social y el cuidado ambiental.\n Propósito del cargo\n Apoyar la gestión de Mercadeo, con especial énfasis en el seguimiento y fortalecimiento de las exhibiciones de Terramarte en los puntos de venta. Buscamos una persona analítica, observadora y proactiva, con capacidad para identificar oportunidades, proponer mejoras y contribuir a la estandarización de los procesos y actividades del área.\n Principales Responsabilidades\n Realizar visitas periódicas a puntos de venta en Bogotá para verificar las exhibiciones, identificar oportunidades de mejora y documentar hallazgos.\n Hacer seguimiento a la correcta implementación de las exhibiciones y actividades de Trade Marketing en los diferentes puntos de venta.\n Elaborar informes de seguimiento, consolidar información y generar retroalimentaciones a los equipos responsables de la gestión en los puntos de venta.\n Analizar información de ventas, precios y comportamiento del mercado para identificar oportunidades y generar recomendaciones.\n Apoyar investigaciones de mercado, análisis de competencia y búsqueda de información relevante para la toma de decisiones.\n Participar en diferentes actividades de Mercadeo, incluyendo apoyo logístico en sesiones fotográficas, recopilación de información y elaboración de reportes.\n Gestionar la atención y respuesta a mensajes, comentarios y consultas de los usuarios en las redes sociales de Terramarte, manteniendo una comunicación oportuna y alineada con el tono de la marca.\n Apoyar la creación y redacción de contenidos para el blog, publicaciones y otros canales digitales.\n Brindar apoyo ocasional al equipo de diseño y contenido en actividades relacionadas con la producción de material de Mercadeo.\n Requisitos y competencias para trabajar con nosotros\n Educación \n Estudiante de Mercadeo de séptimo semestre en adelante o recién graduado/a,con interés en desarrollar sus habilidades en Marketing, Trade Marketing, análisis de información e investigación de …"
+   "descripcion": ""
   },
   {
-   "id_unica": "matteria:c7ff2899-3f5c-4322-a143-9a772a0eeefd",
-   "fuente": "matteria",
-   "vacante": "Business Engagement Manager",
-   "empresa": "WRAP",
-   "tipo_organizacion": null,
-   "vertical_sugerida": [],
-   "link": "https://jobs.matteria.co/jobs/741135-business-engagement-manager-wrap",
-   "paises": [
-    "México"
+   "id_unica": "hi:e045101664",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "OFICIAL DE RECURSOS HUMANOS / FORMACIÓN Y DESARROLLO DE TALENTO HUMANO",
+   "empresa": "Humanity & Inclusion",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
    ],
-   "region_sugerida": "México",
-   "ubicacion_original": "Ciudad de México, MX",
+   "link": "https://apply.workable.com/j/E045101664",
+   "paises": [
+    "Honduras"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "Tegucigalpa Honduras",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-19",
+   "publicacion": "2026-12-01",
    "publicacion_aproximada": false,
    "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
-   "agregador": true,
+   "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "Selection process developed by matteria \n Location and Work Mode\n Mexico City - Hybrid\n Who we are\n WRAP is a global environmental action NGO working to transform food and product systems through circular approaches that benefit climate, nature and people. Established in the UK, WRAP works internationally with governments, businesses and communities to accelerate systemic change. In Mexico, WRAP supports Pacto por la Comida, a national voluntary agreement bringing together actors across the food value chain to prevent and reduce food loss and waste.\n Our impact\n 50% reduction by 2030: Pacto por la Comida is working toward reducing food loss and waste in Mexico by 50%, aligned with UN Sustainable Development Goal 12.3.\n 80 kg per person: Mexico's first national household food-waste study, based on measurements across 1,119 households in six cities, estimated that one person wastes approximately 80 kg of food per year.\n 4,340+ tonnes rescued: In 2025, collaboration with Grupo Bimbo–Barcel enabled more than 4,340 tonnes of food to be rescued and redistributed.\n 2,778 tonnes CO₂e avoided: The same initiative avoided more than 2,777.75 tonnes of CO₂ equivalent emissions.\n Global reach: WRAP's Food Pact Network brings together initiatives across countries to accelerate food-waste reduction; in 2024–25, 10 Pacts were operating worldwide\n Purpose of the Position\n Lead the growth and retention of Pacto por la Comida's corporate signatory network in Mexico, driving business development, strategic account management and financial contributions. Build long-term business relationships, demonstrate the value of participation and connect signatories with WRAP's expertise and services, contributing to Pacto's environmental objectives and long-term financial sustainability.\n Key Responsibilities\n Corporate Recruitment and Business Development \n Develop, own and implement Pacto por la Comida’s corporate recruitment strategy, identifying and engaging prospective signatories across Mexico’s food and beverage value chain.\n Build, develop and actively manage a recruitment pipeline, taking direct accountability for achieving established signatory recruitment and financial contribution targets.\n Secure participation commitments and financial contributions from prospective signatories, aligned with WRAP’s impact and income objectives.\n Develop compelling, tailored value propositions that connect Pacto’s mission with each company’s operational priorities, commercial drivers and …"
+   "descripcion": ""
   },
   {
-   "id_unica": "pegas:752239",
-   "fuente": "Pegas con Sentido",
-   "vacante": "Consultor/a de Implementación",
-   "empresa": "Triple P",
-   "tipo_organizacion": null,
-   "vertical_sugerida": [],
-   "link": "https://www.pegasconsentido.cl/ofertas-laborales/752239-consultor-a-de-implementacion",
+   "id_unica": "hi:203210895a",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "Oficial de Rehabilitación - Caracas",
+   "empresa": "Humanity & Inclusion",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://apply.workable.com/j/203210895A",
    "paises": [
-    "Chile"
+    "Venezuela"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Chile",
+   "ubicacion_original": "CARACAS Venezuela, Bolivarian Republic of",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-30",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": ""
+  },
+  {
+   "id_unica": "hi:d39ae00a2b",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "OFICIAL DE REHABILITACIÓN - Puerto Cabello",
+   "empresa": "Humanity & Inclusion",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://apply.workable.com/j/D39AE00A2B",
+   "paises": [
+    "Venezuela"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Puerto cabello Venezuela, Bolivarian Republic of",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-30",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": ""
+  },
+  {
+   "id_unica": "hi:cd4605abcb",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "Oficial de Salud Inclusiva / Amazonas",
+   "empresa": "Humanity & Inclusion",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://apply.workable.com/j/CD4605ABCB",
+   "paises": [
+    "Venezuela"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "amazonas Venezuela, Bolivarian Republic of",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-24",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": ""
+  },
+  {
+   "id_unica": "hi:b058774d4b",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "OFICIAL DE TERAPIA OCUPACIONAL- CARACAS",
+   "empresa": "Humanity & Inclusion",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://apply.workable.com/j/B058774D4B",
+   "paises": [
+    "Venezuela"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "CARACAS Venezuela, Bolivarian Republic of",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-30",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": ""
+  },
+  {
+   "id_unica": "hi:dc3b3b2a78",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "OFICIAL DE TERAPIA OCUPACIONAL- PUERTO CABELLO",
+   "empresa": "Humanity & Inclusion",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://apply.workable.com/j/DC3B3B2A78",
+   "paises": [
+    "Venezuela"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Puerto Cabello Venezuela, Bolivarian Republic of",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-30",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": ""
+  },
+  {
+   "id_unica": "hi:9ab6b78351",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "Oficial M&E (Monitoreo y Evaluación)",
+   "empresa": "Humanity & Inclusion",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://apply.workable.com/j/9AB6B78351",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Bogotá Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-02",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": ""
+  },
+  {
+   "id_unica": "hi:f9693ef2c0",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "Oficial Senior de Finanzas",
+   "empresa": "Humanity & Inclusion",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://apply.workable.com/j/F9693EF2C0",
+   "paises": [
+    "Honduras"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "Tegucigalpa Honduras",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-03",
    "publicacion_aproximada": false,
    "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
-   "agregador": true,
+   "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "consultor/a de implementacion triple p los consultores de implementacion (ci) apoyan a las organizaciones en la instalacion, mantenimiento y escalamiento de triple p – programa de parentalidad positiva, promoviendo efectividad y fidelidad.   hibrido"
+   "descripcion": ""
   },
   {
-   "id_unica": "bid:1455396400",
+   "id_unica": "hi:57a12fff34",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "OFICIAL SENIOR DE RECURSOS HUMANOS / HRBP",
+   "empresa": "Humanity & Inclusion",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://apply.workable.com/j/57A12FFF34",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Bogotá Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-01",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": ""
+  },
+  {
+   "id_unica": "hi:7519ea0bac",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "Psicólogo/a (SMAPS)",
+   "empresa": "Humanity & Inclusion",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://apply.workable.com/j/7519EA0BAC",
+   "paises": [
+    "Venezuela"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "CARACAS Venezuela, Bolivarian Republic of",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-30",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": ""
+  },
+  {
+   "id_unica": "hi:530957bcc8",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "TRABAJADOR SOCIAL- CARACAS",
+   "empresa": "Humanity & Inclusion",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://apply.workable.com/j/530957BCC8",
+   "paises": [
+    "Venezuela"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "CARACAS Venezuela, Bolivarian Republic of",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-26",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": ""
+  },
+  {
+   "id_unica": "bid:1455826300",
    "fuente": "BID (IDB)",
-   "vacante": "Consultoria de Suporte Local de TI",
+   "vacante": "Consultoría en Modernización del Estado",
    "empresa": "BID (IDB)",
    "tipo_organizacion": "Multilateral / Banco de Desarrollo",
    "vertical_sugerida": [
     "Finanzas"
    ],
-   "link": "https://jobs.iadb.org/job/Brasilia-Consultoria-de-Suporte-Local-de-TI/1455396400/",
+   "link": "https://jobs.iadb.org/job/La-Paz-Consultor%C3%ADa-en-Modernizaci%C3%B3n-del-Estado-14973/1455826300/",
    "paises": [
-    "Brasil"
+    "Bolivia"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Brasilia · Brasilia Consultoria de Suporte Local de TI",
+   "ubicacion_original": "La Paz · La Paz Consultoría en Modernización del Estado 14973",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-11-28",
    "publicacion_aproximada": true,
-   "deadline": "2026-12-09",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Job Description \n Apply now\n Start applying with LinkedIn\n Apply Now\n Start \n Please wait... \n Consultoria de Suporte Local de TI\n City: \n Brasilia\n Company: \n IDB\n Posting End Date: \n 9 December, 2026\n Melhoramos vidas  \n O Grupo BID é uma comunidade de pessoas diversas, versáteis e apaixonadas, unidas para melhorar vidas na América Latina e no Caribe. Aqueles que trabalham conosco encontram propósito e fazem o que mais amam em um ambiente inclusivo, colaborativo, ágil e gratificante.  \n Sobre a posição  \n O Departamento de Tecnologia e Transformação (TTD/TDS) está buscando um(a) profissional da área de Tecnologia da Informação, técnico, proativo e orientado ao atendimento ao usuário , para prestar suporte local de TI no escritório de representação do BID no Brasil, localizado em Brasília. \n Você trabalhará como parte da equipe de suporte local, que integra o departamento TTD. Esta equipe é responsável por fornecer suporte técnico presencial nos escritórios do Grupo BID. \n O que você fará \n Em conjunto com o ponto de contato (POC) de TI local: \n Prestar suporte aos funcionários do Grupo BID no escritório de Brasília, maximizando o uso de ferramentas de TI (hardware, software, conectividade, treinamento, etc.). \n Apoiar na manutenção da infraestrutura de TI, incluindo estações de trabalho, servidores, serviços audiovisuais, telecomunicações e fornecedores locais. \n Colaborar na implementação de iniciativas atuando como elo com outras áreas de TI. \n Garantir que a documentação operacional esteja atualizada e devidamente registrada em tickets, relatórios e outros documentos conforme necessário. \n O que você vai precisar  \n Educação: Graduação (ou equivalente) em Ciência da Computação ou outras áreas relevantes para as responsabilidades da função.   \n Conhecimentos em: \n MS Windows 11, MS O365, plataformas de comunicação, dispositivos móveis (Android/iOS), Active Directory/Azure, ambientes virtuais (VDI) e manutenção de computadores. \n Processos ITIL para gestão de incidentes, requisições de serviço e base de conhecimento (certificação é um diferencial). \n ISO 9001:2015 e frameworks de melhoria contínua (diferencial). \n Experiência: Mínimo de 2 anos na área de TI com experiência comprovável em atendimento ao cliente e suporte. Experiência em gestão de projetos baseada no padrão PMI é um diferencial. Conhecimentos adicionais:  1) Competência em IA e tecnologias de IA generativa e suas aplicações.; e 2) Compreensão das considerações éticas e do uso responsável "
-  },
-  {
-   "id_unica": "cip:268451000033523032",
-   "fuente": "CIP – Centro Internacional de la Papa (CGIAR)",
-   "vacante": "Auxiliar de Investigación – San Ramón, Junín (N-26-52)",
-   "empresa": "CIP (CGIAR)",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Agro"
-   ],
-   "link": "https://cgiar.zohorecruit.com/jobs/CIP-Jobs/268451000033523032",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "San Ramón, Junin, Peru",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-03",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Full time",
-   "descripcion": "El Centro Internacional de la Papa (CIP) busca un(a) Auxiliar de Investigación proactivo(a) para unirse al área del Banco de Germoplasma en nuestra sede de San Ramón, Junín. Acerca del puesto: El Auxiliar de Investigación desempeñará un papel operativo en actividades orientadas principalmente al manejo agronómico y la regeneración de semillas de camote silvestre en invernaderos, cobertores y campo, además de apoyar el registro de datos del material vegetal y el mantenimiento de las instalaciones, con apego a las normas de seguridad del CIP. Responsabilidades Clave: Realizar labores de manejo agronómico de plantas de camote silvestre en invernaderos, cobertores y campo, incluyendo riego, fertilización, guiado de plantas y otras actividades que aseguren su buen desarrollo y estado fitosanitario. Preparar abonos y mezclas para la aplicación de productos agrícolas orgánicos y químicos, siguiendo las indicaciones técnicas y normas de seguridad. Apoyar en el registro y seguimiento del material vegetal mediante censos y el uso de dispositivos de registro de datos. Colaborar en las actividades de regeneración de semillas de camote silvestre, incluyendo polinización manual, inducción de floración, cosecha de frutos, limpieza y empaque para envío a Lima. Colaborar con el orden y limpieza de invernaderos y cobertores. Cumplir estrictamente con las políticas, procedimientos y normas de Seguridad y Salud en el Trabajo del CIP, participando en las capacitaciones programadas y utilizando adecuadamente los Equipos. Requirements ¿Qué estamos buscando? Educación: Secundaria completa. Deseable experiencia en labores agrícolas, incluyendo manejo y control de plagas, trabajo en viveros e invernaderos, actividades de campo, manejo de cultivos y otras actividades relacionadas. Disponibilidad para trabajar con plantas, semillas y material vegetal en campo e invernaderos. Disponibilidad para realizar viajes ocasionales a Lima, Huancayo u otras sedes cuando las actividades del Banco de Germoplasma lo requieran. Conocimientos básicos en el uso de dispositivos electrónicos para registro de información (celular). Competencias personales: proactividad, responsabilidad, organización, actitud de servicio, disposición para aprender y trabajo en equipo. Benefits ¿Qué ofrecemos? · Contrato por 1 año, con posibilidad de renovación. · Excelente ambiente de trabajo en la sede de San Ramón."
-  },
-  {
-   "id_unica": "ciat:11911000017111063",
-   "fuente": "Alliance Bioversity-CIAT",
-   "vacante": "(RFP301521) Estudiante en Práctica - Forrajes Tropicales",
-   "empresa": "Alliance Bioversity-CIAT",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Agro"
-   ],
-   "link": "https://bioversityinternational.zohorecruit.eu/jobs/Careers/11911000017111063",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Palmira, Valle del Cauca, Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-02",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Full time",
-   "descripcion": "Acerca de la posición El Programa de Forrajes Tropicales busca un/a estudiante en práctica con interés en la gestión, organización y análisis de datos, así como en el desarrollo de herramientas que contribuyan a optimizar los procesos de manejo de información científica. El/la estudiante tendrá la oportunidad de fortalecer sus conocimientos y habilidades en estadística aplicada, programación y gestión de datos, mediante su participación en actividades de investigación relacionadas con la calidad de forrajes, nutrición animal y ganadería sostenible bajo la orientación y acompañamiento del equipo de investigación. La posición tendrá su sede de trabajo en el Centro de Operaciones de las Américas, situado en el Campus de Palmira, Colombia. Responsabilidades • Apoyar la consolidación, organización, limpieza y estandarización de bases de datos experimentales siguiendo los lineamientos del equipo de investigación. • Apoyar la implementación de procedimientos de control de calidad, validación y trazabilidad de datos. • Identificar oportunidades de mejora en los procesos de captura, almacenamiento, procesamiento y análisis de información. • Participar en el desarrollo y prueba de herramientas,, scripts y aplicaciones interactivas (Shiny apps) que permitan automatizar tareas recurrentes y optimizar los flujos de trabajo. • Apoyar el procesamiento y análisis estadísticos de datos de acuerdo con los objetivos de investigación y los diseños experimentales. • Apoyar el desarrollo de herramientas de visualización, dashboards y reportes que faciliten la consulta, interpretación y comunicación de resultados. • Contribuir a la organización de repositorios, diccionarios de datos y metadatos, siguiendo las políticas institucionales de gestión de información. • Documentar los procedimientos, códigos y metodologías implementados, promoviendo la reproducibilidad y continuidad de los procesos. • Participar en reuniones del equipo de investigación para comprender las necesidades de gestión y análisis de datos y contribuir a la búsqueda de soluciones. • Participar en espacios de formación y acompañamiento técnico que fortalezcan sus conocimientos y competencias profesionales. Requirements Educación y requerimientos • Estudiante de últimos semestres, habilitado/a para realizar prácticas profesionales de pregrado en Estadística, Ciencia de Datos, Matemáticas, Ingeniería de Sistemas, Ingeniería Industrial o áreas afines. • Conocimientos básicos en estadística descriptiva e inferencial"
-  },
-  {
-   "id_unica": "ciat:11911000017111018",
-   "fuente": "Alliance Bioversity-CIAT",
-   "vacante": "(RFP301519) Trabajador de Campo  - Banco de Germoplasma - Tibaitata",
-   "empresa": "Alliance Bioversity-CIAT",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Agro"
-   ],
-   "link": "https://bioversityinternational.zohorecruit.eu/jobs/Careers/11911000017111018",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Palmira, Valle del Cauca, Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-03",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Full time",
-   "descripcion": "Acerca de la posición El programa de Banco de Germoplasma se encuentra en la búsqueda de un Trabajador para realizar labores de preparación de suelo y semillas, siembra, establecimiento, mantenimiento y cosecha de fríjol y otros cultivos, siguiendo las instrucciones del equipo de Regeneración. La posición también comprende el cuidado de plantas en vivero e invernadero, la recolección de muestras vegetales y el registro de datos agronómicos básicos, asegurando la correcta identificación y trazabilidad del material vegetal durante las actividades asignadas. La posición tendrá su sede de trabajo presencial en Tibaitata, Cundinamarca. Responsabilidades • Preparar el suelo, los medios de germinación y las semillas para las actividades de siembra, de acuerdo con las instrucciones recibidas. • Realizar la germinación, siembra y trasplante de semillas y plantas de fríjol y otras especies asignadas. • Ejecutar labores de mantenimiento de cultivos en vivero, invernadero y campo, incluyendo riego, fertilización, limpieza y control de arvenses, según las indicaciones del supervisor. • Apoyar el establecimiento y cuidado de plantas de fríjol, incluyendo especies silvestres y materiales adaptados a condiciones de altura. • Recolectar muestras de material vegetal para su entrega a los laboratorios, verificando su identificación, marcación, empaque y trazabilidad conforme a los procedimientos establecidos. • Tomar y registrar datos agronómicos y de caracterización de las plantas, utilizando los formatos o herramientas indicados. • Mantener la correcta identificación de las plantas y accesiones durante la germinación, el trasplante, el establecimiento y la caracterización. • Observar e informar al supervisor sobre la presencia de plagas, enfermedades u otras condiciones que puedan afectar el desarrollo de los cultivos. • Realizar labores de riego y limpieza en el invernadero y en las demás áreas asignadas. • Apoyar la producción y cosecha de semillas, siguiendo los procedimientos establecidos para contribuir a su calidad y conservación. Requirements Educación y requerimientos • Bachiller académico. • Experiencia en labores de cultivo y trabajo de campo, incluyendo manejo de diferentes especies vegetales y toma de datos en actividades agrícolas o experimentales. • Deseable experiencia en germinación y manejo de semillas, preferiblemente de fríjol. • Conocimiento básico de labores agrícolas, incluyendo siembra, germinación, trasplante, riego y mantenimiento de cultivos. • Ma"
-  },
-  {
-   "id_unica": "ciat:11911000017111001",
-   "fuente": "Alliance Bioversity-CIAT",
-   "vacante": "(RFP301518) Trabajador de Campo  - Banco de Germoplasma - Dapa",
-   "empresa": "Alliance Bioversity-CIAT",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Agro"
-   ],
-   "link": "https://bioversityinternational.zohorecruit.eu/jobs/Careers/11911000017111001",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Palmira, Valle del Cauca, Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-03",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Full time",
-   "descripcion": "Acerca de la posición El programa de Banco de Germoplasma se encuentra en la búsqueda de un Trabajador para realizar labores de preparación de suelo y semillas, siembra, establecimiento, mantenimiento y cosecha de fríjol y otros cultivos, siguiendo las instrucciones del equipo de Regeneración. La posición también comprende el cuidado de plantas en vivero e invernadero, la recolección de muestras vegetales y el registro de datos agronómicos básicos, asegurando la correcta identificación y trazabilidad del material vegetal durante las actividades asignadas. La posición tendrá su sede de trabajo presencial en Dapa, Valle del Cauca. Responsabilidades • Preparar el suelo, los medios de germinación y las semillas para las actividades de siembra, de acuerdo con las instrucciones recibidas. • Realizar la germinación, siembra y trasplante de semillas y plantas de fríjol y otras especies asignadas. • Ejecutar labores de mantenimiento de cultivos en vivero, invernadero y campo, incluyendo riego, fertilización, limpieza y control de arvenses, según las indicaciones del supervisor. • Apoyar el establecimiento y cuidado de plantas de fríjol, incluyendo especies silvestres y materiales adaptados a condiciones de altura. • Recolectar muestras de material vegetal para su entrega a los laboratorios, verificando su identificación, marcación, empaque y trazabilidad conforme a los procedimientos establecidos. • Tomar y registrar datos agronómicos y de caracterización de las plantas, utilizando los formatos o herramientas indicados. • Mantener la correcta identificación de las plantas y accesiones durante la germinación, el trasplante, el establecimiento y la caracterización. • Observar e informar al supervisor sobre la presencia de plagas, enfermedades u otras condiciones que puedan afectar el desarrollo de los cultivos. • Realizar labores de riego y limpieza en el invernadero y en las demás áreas asignadas. • Apoyar la producción y cosecha de semillas, siguiendo los procedimientos establecidos para contribuir a su calidad y conservación. Requirements Educación y requerimientos • Bachiller académico. • Experiencia en labores de cultivo y trabajo de campo, incluyendo manejo de diferentes especies vegetales y toma de datos en actividades agrícolas o experimentales. • Deseable experiencia en germinación y manejo de semillas, preferiblemente de fríjol. • Conocimiento básico de labores agrícolas, incluyendo siembra, germinación, trasplante, riego y mantenimiento de cultivos. • Mane"
-  },
-  {
-   "id_unica": "prosper:oxiabfwk",
-   "fuente": "Prosper Global (ex Mercy Corps)",
-   "vacante": "LAC Regional Operations Director - Colombia, Guatemala, or flexible US locations",
-   "empresa": "Prosper Global",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://jobs.jobvite.com/prosperglobal/job/oxIaBfwK",
-   "paises": [
-    "Colombia",
-    "Guatemala"
-   ],
-   "region_sugerida": "LATAM",
-   "ubicacion_original": "2 Locations · Colombia, Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-02",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Location: Preferred: Guatemala or Colombia, Possible : US east-coast including Puerto Rico \n Position Status: Full-time, on-going \n Salary: pending benchmark on local scales for Colombia and Guatemala; US range: $90,000 - $114,000 - offer commensurate on professional experience \n Closing date: Please submit applications by end of December 22nd \n ** Candidates must hold independent right to work in country of location at time of application. \n Risk Level: ☐ Level 3 X Level 2 ☐Level 1 \n (Level 3: Frequent contact with participants, direct contact with children, access to sensitive data, and/or high level of accountability.\n Level 2: Some contact with participants; unplanned non-direct contact with children.\n Level 1: Likely to have no contact with participants or sensitive data)\n About Prosper Global\n Barely enough is not enough for anyone. Prosper Global is a humanitarian organization working alongside communities facing conflict, climate change, and economic hardship to meet urgent needs and create the conditions for lasting progress. Today's challenges demand new solutions, so we pair local knowledge with global resources to help communities build what's needed, test what's possible, and scale what's proven so that people everywhere can pursue a full life on their own terms. In 2026, we changed our name from Mercy Corps to Prosper Global, to reflect our belief that when every community can prosper, all of humanity moves forward.\n The Position\n Prosper Global’s expanding operations in the Latin America and Caribbean (LAC) region currently focus on the countries of Haiti, Guatemala, Colombia, Venezuela, and several Caribbean Island nations and territories. Prosper Global LAC’s strategic programmatic priorities encompass addressing issues related to addressing urgent needs, accelerating climate solutions and driving economic and food security throughout the region. Prosper Global LAC works with local leaders from civil society, government and the private sector to find and implement solutions that foster sustainable growth and thus contribute to Prosper Global’s global commitment of creating a better world for all.\n The Regional Operations Director is a senior leader providing significant strategic support to Prosper Global country offices in the region. They work closely with the Regional Vice President, Country Directors, as well as Finance, Supply Chain, Safety & Security and Human Resources focal points to improve coordination of global support …"
-  },
-  {
-   "id_unica": "onu:289455",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "Arise Private Sector Alliance and Partnerships Intern",
-   "empresa": "United Nations Office for Disaster Risk Reduction",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/289455?language=en",
-   "paises": [
-    "Panamá"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "PANAMA CITY",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-03",
-   "publicacion_aproximada": false,
    "deadline": "2026-12-17",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
-   "extra": "Affiliate Personnel – Internships · I-1",
-   "descripcion": "Work Location Home based \n Expected duration 6 months \n Duties and Responsibilities Backgroud Created in December 1999, the United Nations Office for Disaster Risk Reduction (UNDRR) is the designated focal point in the United Nations system for the coordination of efforts to reduce disasters and to ensure synergies among the disaster reduction activities of the United Nations and regional organizations and activities in both developed and less developed countries. Led by the United Nations Special Representative of the Secretary-General for Disaster Risk Reduction (SRSG), UNDRR has over 160 staff located in its headquarters in Geneva, Switzerland, and in regional offices. Specifically, UNDRR guides, monitors, analyses and reports on progress in the implementation of the Sendai Framework for Disaster Risk Reduction 2015-2030, supports regional and national implementation of the Framework and catalyses action and increases global awareness to reduce disaster risk working with U.N. Member States and a broad range of partners and stakeholders, including civil society, the private sector, parliamentarians and the science and technology community. The UNDRR Regional Office for the Americas and the Caribbean (ROAC) hosts the global coordination of the ARISE Private Sector Alliance for Disaster Resilient Society and plays a central role in strengthening private sector and other stakeholder partnership engagement across strategic workstreams and platforms including the Sendai Framework Voluntary Commitments mechanism and the Sendai Stakeholder Engagement Mechanism (SEM) to enable partners and stakeholder to ensure disaster risk reduction is a cross-cutting priority in sustainable development efforts. Duties and Responsibilities The internship is for a duration of six (6) months. The internship is UNPAID and designed to be full-time and remote. This internship is located in the United Nations Office for Disaster Risk Reduction (UNDRR), Regional Office for the Americas and the Caribbean. Under the supervision of the Global Coordinator of the ARISE Private Sector Alliance & Partnerships Advisor from the Regional Office for the Americas and the Caribbean, the intern will: - Support the programme management of ARISE aimed at strengthening private sector engagement for disaster risk reduction and resilience, in cooperation with the Corporate Chief Resilience Officers (CCRO) network and other relevant partners and private sector initiatives. - Develop or coordinate …"
+   "extra": null,
+   "descripcion": "Job Description \n Apply now\n Start applying with LinkedIn\n Apply Now\n Start \n Please wait... \n Consultoría en Modernización del Estado\n City: \n La Paz\n Company: \n IDB\n Posting End Date: \n Diciembre 17, 2026\n Mejoramos vidas \n El Grupo BID es una comunidad diversa de personas versátiles y apasionadas, unidas para mejorar vidas en América Latina y el Caribe. Quienes trabajan con nosotros encuentran un propósito y hacen lo que aman en un entorno inclusivo, colaborativo, ágil y gratificante. \n Sobre este puesto \n Estamos en la búsqueda de un consultor en modernización del estado que sea dinámico, con sólidas capacidades técnicas y de gestión, que brinde apoyo técnico y operativo a la agenda de fortalecimiento de las capacidades institucionales en Bolivia. El consultor contribuirá a la identificación, diseño, ejecución y supervisión de operaciones de préstamo y cooperaciones técnicas, así como al diálogo con las contrapartes gubernamentales, la coordinación intersectorial y la generación de conocimiento. Asimismo, contribuirá al fortalecimiento de capacidades del equipo, la aplicación consistente de las políticas y procedimientos del Banco, y el desarrollo de herramientas y metodologías que puedan utilizarse en futuras operaciones de ICS.\n Trabajará en la Representación del Banco Interamericano de Desarrollo en Bolivia, como punto focal de la División de Capacidad Institucional del Estado (ICS) que hace parte del Departamento de Instituciones para el Desarrollo (IFD), apoyando la implementación de su programa de trabajo en Bolivia y contribuyendo al fortalecimiento de las capacidades del sector público\n Lo que harás \n El objetivo general de la consultoría es apoyar la gestión de la cartera de ICS en Bolivia desde el diseño hasta la evaluación, realizando tareas de preparación, apoyo a la supervisión de operaciones de préstamos y cooperaciones técnicas, gestión del conocimiento y diálogo técnico de política sectorial.\n Las actividades que desarrollará, bajo la supervisión del especialista de ICS a cargo de Bolivia, son las siguientes:\n Apoyar la identificación, diseño y preparación de nuevas operaciones de préstamo y cooperaciones técnicas en las áreas de trabajo de ICS en Bolivia, incluyendo la elaboración de diagnósticos, indicadores y documentos técnicos. Desarrollar y adaptar herramientas, metodologías, procedimientos e instrumentos de análisis para mejorar el diseño, la ejecución, el seguimiento y la evaluación de las intervenciones de ICS. \n Apoyar la gest"
   },
   {
-   "id_unica": "onu:289749",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "CCAC Air Quality and Health Specialist for the Super Pollutants Accelerator in Mexico (re-advertised)",
-   "empresa": "United Nations Environment Programme",
-   "tipo_organizacion": "ONU",
+   "id_unica": "bid:1455847200",
+   "fuente": "BID (IDB)",
+   "vacante": "IDB Invest - Credit Risk Management Consultant",
+   "empresa": "BID Invest",
+   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
    "vertical_sugerida": [
-    "Desarrollo Social"
+    "Finanzas"
    ],
-   "link": "https://careers.un.org/jobSearchDescription/289749?language=en",
+   "link": "https://jobs.iadb.org/job/San-Salvador-IDB-Invest-Credit-Risk-Management-Consultant/1455847200/",
    "paises": [
-    "México"
+    "El Salvador"
    ],
-   "region_sugerida": "México",
-   "ubicacion_original": "PARIS",
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "Guatemala City, San Salvador, Tegucigalpa · San Salvador IDB Invest Credit Risk Management Consultant",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-03",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-23",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
-   "descripcion": "Result of Service The CCAC Air Quality and Health Specialist for the Super Pollutants Accelerator in Mexico will contribute to enhance Government’s capacity to provide scientific expertise on the interlinkages between SLCPs, ambient and household air pollution, and human health, ensuring that mitigation strategies are designed, implemented, and evaluated to deliver measurable improvements in air quality and public health. \n Work Location Mexico City, Mexico \n Expected duration 12 months \n Duties and Responsibilities The Climate and Clean Air Coalition (CCAC) is a partnership of governments, intergovernmental organizations, and representatives of the private sector, the environmental community, and other members of civil society. The CCAC is the only international initiative working on integrated climate and clean air solutions to reduce the rate of near-term warming. It focuses on fast action to reduce emissions of short-lived climate pollutants (SLCPs) including methane, black carbon, HFCs and tropospheric ozone. The United Nations Environment Programme (UNEP) hosts the Secretariat at the Economy Division in Paris. More information about the CCAC is here: www.ccacoalition.org. Mexico has demonstrated sustained leadership on super pollutants for more than a decade. As a founding partner of the Climate and Clean Air Coalition (CCAC) and a signatory to the Global Methane Pledge, the country has embedded ambitious targets within its Nationally Determined Contribution (NDC), including a commitment to reduce methane emissions by 30% and black carbon emissions by 51% by 2030. These commitments are reinforced through national legislation and sectoral strategies. Recognizing Mexico’s leadership on the SLCP agenda, Mexico is now part of the CCAC Super Pollutant Country Action Accelerator (‘Accelerator’). The CCAC Country Action Accelerator in Mexico (2026–2029) aims is to accelerate implementation of Mexico’s super pollutant commitments by strengthening institutional systems and deploying integrated, scalable mitigation models in priority sectors. This will be achieved through the coordinated implementation of multisectoral strategies, scalable mitigation projects, and institutional strengthening, with the support of a specialized national team and technical assistance projects. To support these efforts, the CCAC is seeking an Air Quality and Health Specialist for the Super Pollutants Accelerator in Mexico to enhance Government’s capacity to provide scientific …"
-  },
-  {
-   "id_unica": "onu:289238",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "Datos, indicadores y seguimiento de la educación escolar indígena para la garantía de los derechos de los pueblos indígenas en Brasil",
-   "empresa": "Economic Commission for Latin America and the Caribbean",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/289238?language=en",
-   "paises": [
-    "Brasil"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "BRASILIA",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-03",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-10",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
-   "descripcion": "Result of Service Como resultado del estudio, se pretende presentar un diagnóstico y análisis sobre la oferta y el financiamiento de la educación escolar indígena, así como aportar insumos para la implementación y el seguimiento de la política, el perfeccionamiento de la información pública, el fortalecimiento de la participación y el control social por parte de los pueblos indígenas, y la reducción de las desigualdades sociales. \n Work Location Consultoria remota con horario parcial flexible. \n Expected duration 330 días \n Duties and Responsibilities La consultoría evaluará en qué medida los datos de acceso público permiten obtener una comprensión fiable de las escuelas indígenas en Brasil, sus condiciones de funcionamiento, sus necesidades insatisfechas y las respuestas gubernamentales. El trabajo combinará análisis jurídicos e institucionales, microdatos públicos y registros administrativos, además de entrevistas con actores clave seleccionados, adoptando la interculturalidad como enfoque metodológico. El estudio se basará principalmente en los conjuntos de datos del Censo Escolar de 2019, 2022 y 2025, en el Censo de Población de 2022 —siempre que sea metodológicamente compatible— y en registros administrativos vinculados al Fondo para el Mantenimiento y Desarrollo de la Educación Básica y al Programa de Transferencia Directa de Recursos a las Escuelas. Asimismo, se incorporarán datos e indicadores pertinentes disponibles a través de CEPALSTAT y de la plataforma de seguimiento del Consenso de Montevideo sobre Población y Desarrollo. Al final se entregará un informe consolidado, una base de datos organizada, visualizaciones específicas y recomendaciones orientadas a fortalecer la planificación de políticas, la transparencia, el seguimiento y la supervisión por parte de los pueblos indígenas. La consultoría deberá realizar las siguientes actividades: a) Definir el diseño de la investigación, sus marcos jurídicos y conceptuales, las fuentes de datos, los procedimientos de análisis y el cronograma de ejecución; b) sistematizar el marco jurídico e institucional de la educación escolar indígena, evaluar las fuentes públicas seleccionadas y definir criterios para la articulación entre las bases de datos y la delimitación del universo de la investigación; c) analizar la evolución y las condiciones de oferta de la educación escolar indígena, identificando desigualdades relacionadas con el acceso, la distribución territorial de las escuelas, la infraestructura, …"
-  },
-  {
-   "id_unica": "onu:289067",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "Life Support Individual Contractor",
-   "empresa": "United Nations Verification Mission in Colombia",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/289067?language=en",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "BOGOTA",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-02",
-   "publicacion_aproximada": false,
-   "deadline": "2027-12-01",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
-   "descripcion": "Result of Service • Accurate and timely logistics data collection and consolidation for Umoja processing. • Up-to-date data and analytics for dashboards that reflect key supplies, services and key performance indicators. • Organized documentation and regular inventory status reports. • Reliable coordination with regional offices and other stakeholders in support of the Life Support Unit's operational performance. \n Work Location Bogota, Colombia \n Expected duration As soon as possible and up to 9 months. \n Duties and Responsibilities Within the limits of delegated authority, the Life Support Individual Contractor is responsible for the completion of a variety of specialized activities enabling a smooth flow of supplies and services provision to and from the Mission in the field. • Receives authorized on-line requisitions for stores' supplies from Chief Life Support Unit; verifies requisitions in accordance with units' monthly requirements. Ensures that supplies are issued to requesting offices/sections as per approved requisitions without delay. • Monitors stock of supplies in the stores; conducts regular stock taking of expendable items in the supply stores; informs the supervisor on discrepancies observed and on supplies which require stock replenishment/rotation in a timely manner. Ensures that items in the supply stores are arranged in an orderly manner and rotated using the appropriate methodology making sure that supplies are issued to requestors before expiration date of the products. • Assists in raising requisitions for services and goods required by the supply Stores; coordinates with the respective offices and sections about the received requests. Provides updates of requisition status on a regular basis to Clients. • Assists in Technical Inspections regarding goods and services delivered by vendors. Processes reports using tools such as Power BI platform or similar applications. Updates and monitors stock cards for acquired products. • Participates in the drafting of preliminary Terms of Reference for requirements; participates in technical evaluation committees and presentations to Local Committee on Contracts. • Assists in conducting periodic inventory of serialized and no-serialized materials and critical items issued by the Centralized Warehouse Unit and updates records in the system by processing issue vouchers to individual end users of UN property for purpose of transparency and accountability in the Systems, Applications, Products in …"
-  },
-  {
-   "id_unica": "onu:289237",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "ASSOCIATE LEGAL OFFICER, NOB",
-   "empresa": "United Nations Mission Integrated Office in Haiti",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/289237?language=en",
-   "paises": [
-    "Haití"
-   ],
-   "region_sugerida": "Caribe",
-   "ubicacion_original": "PORT-AU-PRINCE",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-02",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-16",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "National Professional Officers · NO-B",
-   "descripcion": "Org. Setting and Reporting The United Nations Integrated Office in Haiti (BINUH) was established by Security Council resolution 2476 and is mandated to promote and strengthen political stability and good governance, including the rule of law, preserving, and advancing a peaceful and stable environment, supporting an inclusive inter-Haitian national dialogue, and protecting and promoting human rights in Haiti. This position is in the DDR/CVR, Corrections and Rehabilitation Service within the United Nations Integrated Office in Haiti (BINUH), in Port-au-Prince. The Associate Legal Officer reports to the Senior Corrections Officer. \n Responsibilities Within delegated authority, the Associate Legal Officer will be responsible for the following duties: • Provides support to BINUH’s DDR/CVR and Corrections and Rehabilitation Service in handling matters involving international, public, private and administrative law, including the interpretation and application of legislative and other legal instruments governing the activities and operations of the PNH/DAP and Weapon and Ammunition Management (WAM). • Contributes to the preparation of drafts of background papers, studies, reports, etc. • Contributes to the preparation of legal opinions/advice on diverse substantive and procedural questions, which may include legal opinion related to administration and management, procurement and contracts, and any other aspect requested by the national counterpart, including operational matters. • Provides legal advice on human resources matters. • Serves on standing boards and committees as required. • Assists the national counterpart in the analysis and development of the legal framework and in the administration of legal technical assistance programs. • Provides support to the leadership of the relevant national regulatory bodies and to Chiefs of Services in servicing diplomatic conferences, commissions, committees, task forces and other bodies, including preparation of background materials, preparation of summaries on key issues and views of delegations, etc. • Performs other duties as assigned. \n Competencies Professionalism: Shows pride in work and achievements; demonstrates professional competence and mastery of subject matter; is conscientious and efficient in meeting commitments, observing deadlines, and achieving results; is motivated by professional rather than personal concerns; shows persistence when faced with difficult problems or challenges; remains calm in …"
-  },
-  {
-   "id_unica": "unicef:00137317",
-   "fuente": "UNICEF",
-   "vacante": "Child Protection Officer, (NO-2), FT, #00137317, Santo Domingo, Dominican Republic –LACR",
-   "empresa": "UNICEF",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://jobs.unicef.org/jobs/child-protection-officer-no-2-ft-00137317-santo-domingo-dominican-republic-lacr-dominican-republic",
-   "paises": [
-    "República Dominicana"
-   ],
-   "region_sugerida": "Caribe",
-   "ubicacion_original": "child protection officer no 2 ft 00137317 santo domingo dominican republic lacr dominican republic · Dominican Republic, DO",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-02",
-   "publicacion_aproximada": false,
-   "deadline": null,
+   "publicacion": "2026-11-28",
+   "publicacion_aproximada": true,
+   "deadline": "2026-12-17",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to Care \n UNICEF Dominican Republic Country Programme (2023-2027) contributes with the national priorities laid out in the 2030 National Development Strategy, the Multi-year Plan for the Public Sector 2021-2024 and the Sustainable Development Goals. The programme strongly aligns with the United Nations Sustainable Development Cooperation Framework 2023-2027 (UNSDCF) in three cooperation areas: Equality and Social Inclusion; Climate Change, Risk and Environmental Sustainability; Human Rights, Citizen Security and Institutionality.\n Violence against children and adolescents remains a critical barrier to their protection, wellbeing, and development. UNICEF Dominican Republic works to strengthen the systems, policies, services and social environments that prevent and respond to violence, while addressing the social norms and behaviours that contribute to its persistence.\n How can you make a difference? \n As a Child Protection Officer, you will have the opportunity to contribute to this broader child protection agenda, with particular attention to preventing violence against children and adolescents. This includes promoting evidence-based prevention approaches, strengthening protective environments, supporting positive and non-violent parenting practices, and working with government, civil society, communities and other partners to advance sustainable changes in policies, systems and practices.\n Under the supervision of the Deputy Representative, the Child Protection Officer will support the planning, implementation, monitoring and delivery of UNICEF Dominican Republic’s child protection programme, contributing to stronger systems and protective environments "
-  },
-  {
-   "id_unica": "unicef:00139702",
-   "fuente": "UNICEF",
-   "vacante": "Programme Assistant (G-5), Temporary, (364 days), #00139702, Santo Domingo – Dominican Republic, LACR",
-   "empresa": "UNICEF",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://jobs.unicef.org/jobs/programme-assistant-g-5-temporary-364-days-00139702-santo-domingo-dominican-republic-lacr-dominican-republic",
-   "paises": [
-    "República Dominicana"
-   ],
-   "region_sugerida": "Caribe",
-   "ubicacion_original": "programme assistant g 5 temporary 364 days 00139702 santo domingo dominican republic lacr dominican republic · Dominican Republic, DO",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-03",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to results \n UNICEF Dominican Republic Country Programme (2023-2027) contributes to the national priorities laid out in the 2030 National Development Strategy, the Multi-year Public Sector Plan (2021-2024), and the Sustainable Development Goals. The programme is strongly aligned with the United Nations Sustainable Development Cooperation Framework 2023-2027 (UNSDCF) in three cooperation areas: Equality and Social Inclusion; Climate Change, Risk and Environmental Sustainability; Human Rights, Citizen Security and Institutionality. \n Violence against children and adolescents remains a critical barrier to their protection, wellbeing, and development. UNICEF Dominican Republic works to strengthen the systems, policies, services and social environments that prevent and respond to violence, while addressing the social norms and behaviours that contribute to its persistence.\n How can you make a difference? \n As a Programme Assistant in the Programme Section, you will play a pivotal role in ensuring the smooth implementation of UNICEF’s results for children. You will provide essential administrative, operational, and programme support that strengthens coordination across teams, supports partners, and enables timely delivery of activities. Your work will contribute directly to programme efficiency, compliance, and overall impact.\n Key functions/accountabilities include: \n Support programme planning and implementation by monitoring workplans, assisting with transactions in our systems, tracking expenditures, preparing documentation, and ensuring data accuracy.\n Ensure effective budget and financial monitoring by tracking utilization, supporting revisions, …"
-  },
-  {
-   "id_unica": "pnud:38417",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "Asistente de Gestión de Proyectos de Cooperación - NPSA4",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38417",
-   "paises": [
-    "Chile"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Santiago, Chile (CL) · National PSA- Regular · Full time · Santiago, Chile",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-03",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-11",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "1. Enfoque por niveles (Tiered Approach) para el reclutamiento. \n En línea con el compromiso de salvaguardar la capacidad y apoyar al personal que ya forma parte de la Organización, la mayoría de las vacantes de UNDP/UNCDF/UNV se publican utilizando un proceso de postulación por niveles, mediante el cual:\n Nivel 0 (Tier 0): Personal internacional (IP) de UNDP/UNCDF/UNV con contratos permanentes (PA) y de plazo fijo (FTA), cuyos puestos serán abolidos o cuyos contratos serán terminados o no renovados durante 2026.\n Nivel 1 (Tier 1): Otros funcionarios de UNDP/UNCDF/UNV con contratos permanentes (PA) y de plazo fijo (FTA).\n Nivel 2 (Tier 2): Personal de UNDP/UNCDF/UNV con contratos temporales (TA), personal con contratos PSA regulares, así como Voluntarios de la ONU en las categorías de Expertos y Especialistas.\n Nivel 3 (Tier 3) o sin nivel indicado: Todos los demás tipos de contrato de UNDP/UNCDF/UNV y de otras agencias, así como candidatos externos.\n Por favor, tome nota del(los) nivel(es) indicado(s) en el título de la vacante, si corresponde, y asegúrese de cumplir con los criterios de elegibilidad para postular.\n 2. Oficina/Unidad/Descripción del Proyecto \n El área de Reducción de Pobreza y Desarrollo Inclusivo de la oficina del PNUD en Chile es una de las áreas de Programa que desarrolla una serie de proyectos centrados en las personas y su buen vivir. La cartera de proyectos es diversa y se agrupa en dos ámbitos. Por una parte, proyectos que apoyan la movilización de recursos de los ministerios y el desarrollo de iniciativas con impacto social y, por otra parte, proyectos con un fuerte componente de asistencia y apoyo técnico que permite la posibilidad de hacer aportes sustantivos más directos, entre éstos Fondo Chile. Para esto, el área dispone de profesionales que puedan desempeñarse en los distintos proyectos.\n El Fondo Chile contra el Hambre y la Pobreza fue establecido por el Gobierno de Chile y el PNUD en noviembre del 2011 con el objetivo de potenciar la política de cooperación chilena, a través de la creación e implementación de un fondo de cooperación internacional para combatir el hambre y la pobreza, aportando al cumplimiento del compromiso del país, en su momento, con los Objetivos de Desarrollo del Milenio. Desde sus orígenes, la creación de este Fondo buscó promover acciones y proyectos de Cooperación Sur-Sur (CSS), compartiendo las experiencias chilenas en diversas áreas sociales, económicas y de fortalecimiento democrático, y en el di"
-  },
-  {
-   "id_unica": "pnud:38406",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "Administrative Clerk - Common Back-Office (1 vaga) (Office Based) [Open to Tier 1 & 2 applicants]",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38406",
-   "paises": [
-    "Brasil"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Brasilia, Brazil (BR) · FTA Local · Full time · Brasilia, Brazil",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-02",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-10",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Tiered Approach \n In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby:\n Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed during 2026.\n Tier 1 : Other UNDP/UNCDF/UNV staff holding permanent (PA) and fixed-term (FTA) appointments\n Tier 2 : UNDP/UNCDF/UNV staff holding temporary appointments (TA), personnel on regular PSA contracts, and Expert and Specialist UN Volunteers\n Tier 3 or no tier indicated : All other contract types from UNDP/UNCDF/UNV and other agencies, and other external candidates\n Please make note of the Tier(s) indicated in the vacancy title, if any, and ensure that you satisfy the eligibility to apply.\n Background and Organizational Context \n As all countries around the globe are seeking new ways to address complex and interconnected challenges such as shocks from crises, economic stagnation, inequality and poverty, providing access to clean and affordable energy, protect the environment, or mitigating and adapting to climate change, UNDP aims to develop integrated responses to these issues.\n UNDP is the knowledge frontier organization for sustainable development in the UN Development System and serves as the integrator for collective action to realize the Sustainable Development Goals (SDGs). In addition to multi-lateral and bi-lateral partnerships, UNDP provides countries with specialized integrated technical services for eligibility assessment, programme/project formulation and implementation, capacity development, policy advice, technical assistance, training and technology transfer, mobilization of co-financing, implementation oversight, results management and evaluation, performance-based payments and knowledge management services.\n The UNDP Country Office (CO) in Brazil is a key development partner of the Brazilian government and supports national and sub-national public and private sector institutions and civil society to achieve a more sustainable and inclusive society by strengthening democratic institutions, improvement of governance effectiveness, reduction of poverty and inequalities and addressing climate change and biodiversity issues. \n In the pursuit of aligning organizational resources with UNDP strategic objectives and serving as the overarching framework to pro"
+   "descripcion": "Job Description \n Apply now\n Start applying with LinkedIn\n Apply Now\n Start \n Please wait... \n IDB Invest - Credit Risk Management Consultant\n City: \n Guatemala City, San Salvador, Tegucigalpa\n Company: \n IDB Invest\n Posting End Date: \n December 17th, 2026\n We improve lives \n IDB Invest is the private sector arm of the IDB Group committed to supporting the sustainable development of Latin America and the Caribbean through the private sector. Our mission is to finance, structure, and mobilize capital for companies and projects that support economic growth, resilience, and long-term development across the region. \n IDB Invest operates in 26 countries, structured across four geographic regions and three industry verticals: Infrastructure and Energy, Financial Institutions, and Corporates. \n As part of its evolving business model, “Originate to Share,” IDB Invest is expanding its capacity to mobilize private capital and scale development impact across Latin America and the Caribbean, supported by a $3.5 billion capitalization from its shareholders. The model strengthens IDB Invest’s ability to originate high-quality assets, structure innovative financial solutions, and connect global capital with opportunities across the region. \n About this position \n We are looking for an experienced Credit Risk management professional with a solid and proven experience in Project Finance and Corporate Finance, including in sectors such as energy, water and sanitation, social infrastructure, transportation and experience in State Owned Entities (SOEs).\n The Credit Risk Management (MCR) Division, part of the Risk Management Department of IDB Invest. The MCR Division, is responsible for developing and overseeing credit risk policies, parameters and procedures; articulating best practices and credit risk training, reviewing credit and investment proposals with a view to assessing risk and supporting the internal credit approval process; participating in the project portfolio supervision process to validate risk rating assessments; and strengthening the Institution’s capacity to identify and manage the credit risk present in its lending operations and treasury activities (including investments and financial derivatives portfolios). This Division covers Infrastructure, Corporates, Financial Intermediaries and Funds; and Equity.The MCR Division works closely with investment officers and clients to identify opportunities to proactively add value, beyond compliance and risk mitigati"
   }
  ],
  "paginas_con_cambios": [],
- "fao_ultimos_2_dias": [
-  {
-   "titulo": "Laboratory Support",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602467",
-   "publicado": "2026-12-03",
-   "latam": false
-  },
-  {
-   "titulo": "One Health Strategic Planning Specialist (Zoonotic and Transboundary Animal Diseases)",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602466",
-   "publicado": "2026-12-03",
-   "latam": false
-  },
-  {
-   "titulo": "Technical Specialist (FOLUR)",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602464",
-   "publicado": "2026-12-03",
-   "latam": false
-  },
-  {
-   "titulo": "Technical Specialist (FOLUR)",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602463",
-   "publicado": "2026-12-03",
-   "latam": false
-  },
-  {
-   "titulo": "National One Health Strategic Planning Specialist",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602460",
-   "publicado": "2026-12-03",
-   "latam": false
-  },
-  {
-   "titulo": "Animal Health Specialist (Epidemiology)",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602458",
-   "publicado": "2026-12-03",
-   "latam": false
-  },
-  {
-   "titulo": "National Value Chain Analyst",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602456",
-   "publicado": "2026-12-03",
-   "latam": false
-  },
-  {
-   "titulo": "Agronomist",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602334",
-   "publicado": "2026-12-03",
-   "latam": false
-  },
-  {
-   "titulo": "Senior Communication Officer (Head of the Global and Technical Coordination Branch)",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602455",
-   "publicado": "2026-12-03",
-   "latam": false
-  },
-  {
-   "titulo": "Cocoa Value Chain Specialist",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602453",
-   "publicado": "2026-12-02",
-   "latam": true
-  }
- ],
+ "fao_ultimos_2_dias": [],
  "fuentes": [
   {
    "fuente": "Enveritas",
    "prefijo": "enveritas",
-   "total": 3,
+   "total": 4,
    "error": null,
    "fuera": 0,
    "antiguas": 3,
    "duplicadas": 0,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -844,9 +525,9 @@
   {
    "fuente": "Preferred by Nature",
    "prefijo": "pbn",
-   "total": 8,
+   "total": 9,
    "error": null,
-   "fuera": 8,
+   "fuera": 9,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -888,9 +569,9 @@
   {
    "fuente": "Kiwa",
    "prefijo": "kiwa",
-   "total": 172,
+   "total": 174,
    "error": null,
-   "fuera": 169,
+   "fuera": 171,
    "antiguas": 0,
    "duplicadas": 3,
    "candidatas": 0,
@@ -987,10 +668,10 @@
   {
    "fuente": "GGGI – Global Green Growth Institute",
    "prefijo": "gggi",
-   "total": 21,
+   "total": 16,
    "error": null,
-   "fuera": 17,
-   "antiguas": 4,
+   "fuera": 16,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1031,9 +712,9 @@
   {
    "fuente": "IFPRI – International Food Policy Research Institute",
    "prefijo": "ifpri",
-   "total": 8,
+   "total": 9,
    "error": null,
-   "fuera": 7,
+   "fuera": 8,
    "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1044,10 +725,10 @@
    "prefijo": "wri",
    "total": 26,
    "error": null,
-   "fuera": 19,
-   "antiguas": 0,
-   "duplicadas": 6,
-   "candidatas": 1,
+   "fuera": 20,
+   "antiguas": 2,
+   "duplicadas": 4,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1123,8 +804,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 18,
-   "duplicadas": 1,
-   "candidatas": 1,
+   "duplicadas": 2,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1156,8 +837,8 @@
    "error": null,
    "fuera": 14,
    "antiguas": 0,
-   "duplicadas": 2,
-   "candidatas": 1,
+   "duplicadas": 3,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1167,8 +848,8 @@
    "error": null,
    "fuera": 27,
    "antiguas": 17,
-   "duplicadas": 2,
-   "candidatas": 1,
+   "duplicadas": 3,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1183,11 +864,44 @@
    "cerradas": 0
   },
   {
+   "fuente": "Humanity & Inclusion",
+   "prefijo": "hi",
+   "total": 74,
+   "error": null,
+   "fuera": 38,
+   "antiguas": 20,
+   "duplicadas": 1,
+   "candidatas": 15,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Equality Now",
+   "prefijo": "equalitynow",
+   "total": 6,
+   "error": null,
+   "fuera": 4,
+   "antiguas": 1,
+   "duplicadas": 1,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Teach For All",
+   "prefijo": "teachforall",
+   "total": 8,
+   "error": null,
+   "fuera": 3,
+   "antiguas": 5,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
    "fuente": "Heifer International",
    "prefijo": "heifer",
-   "total": 17,
+   "total": 15,
    "error": null,
-   "fuera": 15,
+   "fuera": 13,
    "antiguas": 2,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1200,8 +914,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 9,
-   "duplicadas": 1,
-   "candidatas": 8,
+   "duplicadas": 9,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1244,8 +958,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 14,
-   "duplicadas": 5,
-   "candidatas": 1,
+   "duplicadas": 6,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1262,12 +976,12 @@
   {
    "fuente": "BID (IDB)",
    "prefijo": "bid",
-   "total": 22,
+   "total": 23,
    "error": null,
    "fuera": 10,
    "antiguas": 0,
    "duplicadas": 11,
-   "candidatas": 1,
+   "candidatas": 2,
    "cerradas": 0
   },
   {
@@ -1277,19 +991,19 @@
    "error": null,
    "fuera": 15,
    "antiguas": 25,
-   "duplicadas": 2,
-   "candidatas": 1,
+   "duplicadas": 3,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Alliance Bioversity-CIAT",
    "prefijo": "ciat",
-   "total": 52,
+   "total": 51,
    "error": null,
-   "fuera": 29,
+   "fuera": 28,
    "antiguas": 16,
-   "duplicadas": 4,
-   "candidatas": 3,
+   "duplicadas": 7,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1332,8 +1046,8 @@
    "error": null,
    "fuera": 24,
    "antiguas": 3,
-   "duplicadas": 2,
-   "candidatas": 1,
+   "duplicadas": 3,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1443,94 +1157,6 @@
    "fuera": 52,
    "antiguas": 0,
    "duplicadas": 1,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "ONU (careers.un.org)",
-   "prefijo": "onu",
-   "total": 485,
-   "error": null,
-   "fuera": 439,
-   "antiguas": 6,
-   "duplicadas": 35,
-   "candidatas": 5,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UNICEF",
-   "prefijo": "unicef",
-   "total": 7,
-   "error": null,
-   "fuera": 0,
-   "antiguas": 1,
-   "duplicadas": 4,
-   "candidatas": 2,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UN Women",
-   "prefijo": "unwomen",
-   "total": 44,
-   "error": null,
-   "fuera": 34,
-   "antiguas": 0,
-   "duplicadas": 10,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "PNUD (UNDP)",
-   "prefijo": "pnud",
-   "total": 119,
-   "error": null,
-   "fuera": 95,
-   "antiguas": 1,
-   "duplicadas": 21,
-   "candidatas": 2,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UNESCO",
-   "prefijo": "unesco",
-   "total": 58,
-   "error": null,
-   "fuera": 54,
-   "antiguas": 0,
-   "duplicadas": 4,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "OIM (IOM)",
-   "prefijo": "oim",
-   "total": 176,
-   "error": null,
-   "fuera": 166,
-   "antiguas": 0,
-   "duplicadas": 10,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "WMO – Organización Meteorológica Mundial",
-   "prefijo": "wmo",
-   "total": 11,
-   "error": null,
-   "fuera": 3,
-   "antiguas": 0,
-   "duplicadas": 8,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "FAO",
-   "prefijo": "fao",
-   "total": 11,
-   "error": null,
-   "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   }

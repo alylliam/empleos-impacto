@@ -1,11 +1,11 @@
 {
  "resumen": {
-  "fecha": "2026-12-04 10:08",
-  "bloque_onu": "omitido (mañana)",
-  "fuentes_revisadas": 60,
-  "fuentes_caidas": 5,
-  "conocidas_en_notion": 1661,
-  "candidatas": 18,
+  "fecha": "2026-12-04 16:08",
+  "bloque_onu": "procesado",
+  "fuentes_revisadas": 68,
+  "fuentes_caidas": 6,
+  "conocidas_en_notion": 1679,
+  "candidatas": 16,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
@@ -13,492 +13,498 @@
  },
  "candidatas": [
   {
-   "id_unica": "enveritas:5498672008",
-   "fuente": "Enveritas",
-   "vacante": "Junior Data Analyst – Latin America",
-   "empresa": "Enveritas",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Agro"
-   ],
-   "link": "https://job-boards.greenhouse.io/enveritas/jobs/5498672008",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Global - Remote Work",
-   "motivo_ubicacion": "region",
-   "publicacion": "2026-12-03",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "<p><span style=\"font-size: 12pt;\">Smallholder farmers grow most of the world’s coffee and cocoa, yet they remain largely invisible to the supply chains they support and rarely share in the value they create. Enveritas exists to change that. We measure the sustainability of production on farms and build interventions to make smallholder agriculture more sustainable and improve farmer livelihoods. Working across more than 20 countries, we combine machine learning, remote sensing and rigorous fieldwork to understand supply chain sustainability and farmer livelihoods, and we use that knowledge to design and run interventions that move the needle. We are remote-first, with a dedicated team drawn from consultancies, tech companies, commodity traders, development organizations and data science.</span></p>\n<p><span style=\"font-size: 12pt;\">In Latin America, our Operations team verifies the sustainability of coffee supply chains, and our Impact team runs programs and pilots that support coffee farmers, schoolchildren and the broader community. This is demanding, meaningful work, and we are looking for someone early in their career who gets energy from working on hard problems and delivering measurable impact on the ground.</span></p>\n<h2><span style=\"font-size: 14pt;\"><strong>The role</strong></span></h2>\n<p><span style=\"font-size: 12pt;\">As a Junior Data Analyst in Latin America, you will work at the intersection of data, technology and fieldwork to drive better outcomes for smallholder farmers and their communities. Depending on team needs, you will join either our Americas Operations team, focusing on data quality and insights for our verification work, or our Impact team, focusing on farm and community interventions. We will confirm the placement during the recruiting process. You will report to a central/regional team and work closely with field teams across countries. In practice, this means:</span></p>\n<ul>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\"><strong>Analyzing and quantifying:</strong> running analyses on survey and program data to track KPIs and outcomes, and turning them into insights on farm practices, sustainability performance and, for Impact programs, farmer adoption and return on investment, with rigor and a view to practical recommendations</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\"><strong>Building and maintaining dashboards and trackers</strong> (e.g., Looker, Google Sheets, AI) that give …"
-  },
-  {
-   "id_unica": "hi:80f3e6b9f9",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "Gerente Logistica Colombia",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/80F3E6B9F9",
+   "id_unica": "pegas:753587",
+   "fuente": "Pegas con Sentido",
+   "vacante": "Coordinador de Comunicaciones",
+   "empresa": "Rewilding Chile",
+   "tipo_organizacion": null,
+   "vertical_sugerida": [],
+   "link": "https://www.pegasconsentido.cl/ofertas-laborales/753587-coordinador-de-comunicaciones",
    "paises": [
-    "Colombia"
+    "Chile"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Bogotá Colombia",
+   "ubicacion_original": "Chile",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-28",
+   "publicacion": "2026-12-04",
    "publicacion_aproximada": false,
    "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
-   "agregador": false,
+   "agregador": true,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": ""
+   "descripcion": "coordinador de comunicaciones rewilding chile rol: es el apoyo directo de la directora del area, aportando en el diseno de la estrategia comunicacional, planes de comunicacion por proyecto y el seguimiento a la ejecucion…  tiempo completo presencial"
   },
   {
-   "id_unica": "hi:a8d0da1025",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "OFICIAL CONTABLE - FED BOGOTA",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/A8D0DA1025",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Bogotá Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-24",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": ""
-  },
-  {
-   "id_unica": "hi:c2c31bbd81",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "Oficial Contable y de Tesoreria",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/C2C31BBD81",
-   "paises": [
-    "Honduras"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Tegucigalpa Honduras",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-22",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": ""
-  },
-  {
-   "id_unica": "hi:2a011af509",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "OFICIAL DE INCLUSIÓN - Acción Humanitaria Inclusiva (AHI)",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/2A011AF509",
-   "paises": [
-    "Venezuela"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Caracas Venezuela, Bolivarian Republic of",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-20",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": ""
-  },
-  {
-   "id_unica": "hi:e045101664",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "OFICIAL DE RECURSOS HUMANOS / FORMACIÓN Y DESARROLLO DE TALENTO HUMANO",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/E045101664",
-   "paises": [
-    "Honduras"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Tegucigalpa Honduras",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-01",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": ""
-  },
-  {
-   "id_unica": "hi:203210895a",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "Oficial de Rehabilitación - Caracas",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/203210895A",
-   "paises": [
-    "Venezuela"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "CARACAS Venezuela, Bolivarian Republic of",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-30",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": ""
-  },
-  {
-   "id_unica": "hi:d39ae00a2b",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "OFICIAL DE REHABILITACIÓN - Puerto Cabello",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/D39AE00A2B",
-   "paises": [
-    "Venezuela"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Puerto cabello Venezuela, Bolivarian Republic of",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-30",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": ""
-  },
-  {
-   "id_unica": "hi:cd4605abcb",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "Oficial de Salud Inclusiva / Amazonas",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/CD4605ABCB",
-   "paises": [
-    "Venezuela"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "amazonas Venezuela, Bolivarian Republic of",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-24",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": ""
-  },
-  {
-   "id_unica": "hi:b058774d4b",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "OFICIAL DE TERAPIA OCUPACIONAL- CARACAS",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/B058774D4B",
-   "paises": [
-    "Venezuela"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "CARACAS Venezuela, Bolivarian Republic of",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-30",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": ""
-  },
-  {
-   "id_unica": "hi:dc3b3b2a78",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "OFICIAL DE TERAPIA OCUPACIONAL- PUERTO CABELLO",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/DC3B3B2A78",
-   "paises": [
-    "Venezuela"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Puerto Cabello Venezuela, Bolivarian Republic of",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-30",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": ""
-  },
-  {
-   "id_unica": "hi:9ab6b78351",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "Oficial M&E (Monitoreo y Evaluación)",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/9AB6B78351",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Bogotá Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-02",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": ""
-  },
-  {
-   "id_unica": "hi:f9693ef2c0",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "Oficial Senior de Finanzas",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/F9693EF2C0",
-   "paises": [
-    "Honduras"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Tegucigalpa Honduras",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-03",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": ""
-  },
-  {
-   "id_unica": "hi:57a12fff34",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "OFICIAL SENIOR DE RECURSOS HUMANOS / HRBP",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/57A12FFF34",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Bogotá Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-01",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": ""
-  },
-  {
-   "id_unica": "hi:7519ea0bac",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "Psicólogo/a (SMAPS)",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/7519EA0BAC",
-   "paises": [
-    "Venezuela"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "CARACAS Venezuela, Bolivarian Republic of",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-30",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": ""
-  },
-  {
-   "id_unica": "hi:530957bcc8",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "TRABAJADOR SOCIAL- CARACAS",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/530957BCC8",
-   "paises": [
-    "Venezuela"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "CARACAS Venezuela, Bolivarian Republic of",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-26",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": ""
-  },
-  {
-   "id_unica": "bid:1455826300",
+   "id_unica": "bid:1452525100",
    "fuente": "BID (IDB)",
-   "vacante": "Consultoría en Modernización del Estado",
+   "vacante": "",
    "empresa": "BID (IDB)",
    "tipo_organizacion": "Multilateral / Banco de Desarrollo",
    "vertical_sugerida": [
     "Finanzas"
    ],
-   "link": "https://jobs.iadb.org/job/La-Paz-Consultor%C3%ADa-en-Modernizaci%C3%B3n-del-Estado-14973/1455826300/",
+   "link": "https://jobs.iadb.org/job/Lima-Consultor%C3%ADa-en-Operaciones-de-Financiamiento-Sostenible/1452525100/",
    "paises": [
-    "Bolivia"
+    "Perú"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "La Paz · La Paz Consultoría en Modernización del Estado 14973",
+   "ubicacion_original": "Lima Consultoría en Operaciones de Financiamiento Sostenible",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-11-28",
    "publicacion_aproximada": true,
-   "deadline": "2026-12-17",
+   "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "Job Description \n Apply now\n Start applying with LinkedIn\n Apply Now\n Start \n Please wait... \n Consultoría en Modernización del Estado\n City: \n La Paz\n Company: \n IDB\n Posting End Date: \n Diciembre 17, 2026\n Mejoramos vidas \n El Grupo BID es una comunidad diversa de personas versátiles y apasionadas, unidas para mejorar vidas en América Latina y el Caribe. Quienes trabajan con nosotros encuentran un propósito y hacen lo que aman en un entorno inclusivo, colaborativo, ágil y gratificante. \n Sobre este puesto \n Estamos en la búsqueda de un consultor en modernización del estado que sea dinámico, con sólidas capacidades técnicas y de gestión, que brinde apoyo técnico y operativo a la agenda de fortalecimiento de las capacidades institucionales en Bolivia. El consultor contribuirá a la identificación, diseño, ejecución y supervisión de operaciones de préstamo y cooperaciones técnicas, así como al diálogo con las contrapartes gubernamentales, la coordinación intersectorial y la generación de conocimiento. Asimismo, contribuirá al fortalecimiento de capacidades del equipo, la aplicación consistente de las políticas y procedimientos del Banco, y el desarrollo de herramientas y metodologías que puedan utilizarse en futuras operaciones de ICS.\n Trabajará en la Representación del Banco Interamericano de Desarrollo en Bolivia, como punto focal de la División de Capacidad Institucional del Estado (ICS) que hace parte del Departamento de Instituciones para el Desarrollo (IFD), apoyando la implementación de su programa de trabajo en Bolivia y contribuyendo al fortalecimiento de las capacidades del sector público\n Lo que harás \n El objetivo general de la consultoría es apoyar la gestión de la cartera de ICS en Bolivia desde el diseño hasta la evaluación, realizando tareas de preparación, apoyo a la supervisión de operaciones de préstamos y cooperaciones técnicas, gestión del conocimiento y diálogo técnico de política sectorial.\n Las actividades que desarrollará, bajo la supervisión del especialista de ICS a cargo de Bolivia, son las siguientes:\n Apoyar la identificación, diseño y preparación de nuevas operaciones de préstamo y cooperaciones técnicas en las áreas de trabajo de ICS en Bolivia, incluyendo la elaboración de diagnósticos, indicadores y documentos técnicos. Desarrollar y adaptar herramientas, metodologías, procedimientos e instrumentos de análisis para mejorar el diseño, la ejecución, el seguimiento y la evaluación de las intervenciones de ICS. \n Apoyar la gest"
+   "descripcion": "Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Search Jobs \n The system can't display the job at this time. Please try again later. \n Our Life and Culture \n Types of opportunities \n Students and recent graduates \n How we hire \n All Jobs \n Privacy Notice \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n × \n Cookie Consent Manager\n When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.\n Required Cookies\n These cookies are required to use this website and can't be turned off.\n Required Cookies \n Show More Details\n Required Cookies \n Provider \n Description \n Enabled \n SAP as service provider \n We use the following session cookies, which are all required to enable the website to function:\n \"route\" is used for session stickiness\n \"careerSiteCompanyId\" is used to send the request to the correct data center\n \"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor\n \"Load balancer cookie\" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another\n Cookies from provider SAPasserviceprovider are required and cannot be turned off \n Advertisi"
   },
   {
-   "id_unica": "bid:1455847200",
+   "id_unica": "bid:1453840400",
    "fuente": "BID (IDB)",
-   "vacante": "IDB Invest - Credit Risk Management Consultant",
-   "empresa": "BID Invest",
+   "vacante": "",
+   "empresa": "BID (IDB)",
    "tipo_organizacion": "Multilateral / Banco de Desarrollo",
    "vertical_sugerida": [
     "Finanzas"
    ],
-   "link": "https://jobs.iadb.org/job/San-Salvador-IDB-Invest-Credit-Risk-Management-Consultant/1455847200/",
+   "link": "https://jobs.iadb.org/job/Montevideo-Consultor-PEC-Mapeo-de-programas-y-servicios-de-apoyo-al-empleo-femenino-111000/1453840400/",
    "paises": [
-    "El Salvador"
+    "Uruguay"
    ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Guatemala City, San Salvador, Tegucigalpa · San Salvador IDB Invest Credit Risk Management Consultant",
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Montevideo Consultor PEC Mapeo de programas y servicios de apoyo al empleo femenino 111000",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-11-28",
    "publicacion_aproximada": true,
-   "deadline": "2026-12-17",
+   "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "Job Description \n Apply now\n Start applying with LinkedIn\n Apply Now\n Start \n Please wait... \n IDB Invest - Credit Risk Management Consultant\n City: \n Guatemala City, San Salvador, Tegucigalpa\n Company: \n IDB Invest\n Posting End Date: \n December 17th, 2026\n We improve lives \n IDB Invest is the private sector arm of the IDB Group committed to supporting the sustainable development of Latin America and the Caribbean through the private sector. Our mission is to finance, structure, and mobilize capital for companies and projects that support economic growth, resilience, and long-term development across the region. \n IDB Invest operates in 26 countries, structured across four geographic regions and three industry verticals: Infrastructure and Energy, Financial Institutions, and Corporates. \n As part of its evolving business model, “Originate to Share,” IDB Invest is expanding its capacity to mobilize private capital and scale development impact across Latin America and the Caribbean, supported by a $3.5 billion capitalization from its shareholders. The model strengthens IDB Invest’s ability to originate high-quality assets, structure innovative financial solutions, and connect global capital with opportunities across the region. \n About this position \n We are looking for an experienced Credit Risk management professional with a solid and proven experience in Project Finance and Corporate Finance, including in sectors such as energy, water and sanitation, social infrastructure, transportation and experience in State Owned Entities (SOEs).\n The Credit Risk Management (MCR) Division, part of the Risk Management Department of IDB Invest. The MCR Division, is responsible for developing and overseeing credit risk policies, parameters and procedures; articulating best practices and credit risk training, reviewing credit and investment proposals with a view to assessing risk and supporting the internal credit approval process; participating in the project portfolio supervision process to validate risk rating assessments; and strengthening the Institution’s capacity to identify and manage the credit risk present in its lending operations and treasury activities (including investments and financial derivatives portfolios). This Division covers Infrastructure, Corporates, Financial Intermediaries and Funds; and Equity.The MCR Division works closely with investment officers and clients to identify opportunities to proactively add value, beyond compliance and risk mitigati"
+   "descripcion": "Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Search Jobs \n The system can't display the job at this time. Please try again later. \n Our Life and Culture \n Types of opportunities \n Students and recent graduates \n How we hire \n All Jobs \n Privacy Notice \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n × \n Cookie Consent Manager\n When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.\n Required Cookies\n These cookies are required to use this website and can't be turned off.\n Required Cookies \n Show More Details\n Required Cookies \n Provider \n Description \n Enabled \n SAP as service provider \n We use the following session cookies, which are all required to enable the website to function:\n \"route\" is used for session stickiness\n \"careerSiteCompanyId\" is used to send the request to the correct data center\n \"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor\n \"Load balancer cookie\" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another\n Cookies from provider SAPasserviceprovider are required and cannot be turned off \n Advertisi"
+  },
+  {
+   "id_unica": "bid:1446706000",
+   "fuente": "BID (IDB)",
+   "vacante": "",
+   "empresa": "BID (IDB)",
+   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
+   "vertical_sugerida": [
+    "Finanzas"
+   ],
+   "link": "https://jobs.iadb.org/job/San-Jose-Consultor-PEC-Evaluaci%C3%B3n-De-Impacto-Socioecon%C3%B3mico-De-Sobrevivientes-De-Trata-De-Personas/1446706000/",
+   "paises": [
+    "Costa Rica"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "San Jose Consultor PEC Evaluación De Impacto Socioeconómico De Sobrevivientes De Trata De Personas",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-28",
+   "publicacion_aproximada": true,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Search Jobs \n The system can't display the job at this time. Please try again later. \n Our Life and Culture \n Types of opportunities \n Students and recent graduates \n How we hire \n All Jobs \n Privacy Notice \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n × \n Cookie Consent Manager\n When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.\n Required Cookies\n These cookies are required to use this website and can't be turned off.\n Required Cookies \n Show More Details\n Required Cookies \n Provider \n Description \n Enabled \n SAP as service provider \n We use the following session cookies, which are all required to enable the website to function:\n \"route\" is used for session stickiness\n \"careerSiteCompanyId\" is used to send the request to the correct data center\n \"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor\n \"Load balancer cookie\" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another\n Cookies from provider SAPasserviceprovider are required and cannot be turned off \n Advertisi"
+  },
+  {
+   "id_unica": "bid:1453858700",
+   "fuente": "BID (IDB)",
+   "vacante": "",
+   "empresa": "BID (IDB)",
+   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
+   "vertical_sugerida": [
+    "Finanzas"
+   ],
+   "link": "https://jobs.iadb.org/job/Bogot%C3%A1-National-Specialist-in-Social-Protection-and-Labor-Markets/1453858700/",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Bogotá National Specialist in Social Protection and Labor Markets",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-28",
+   "publicacion_aproximada": true,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Search Jobs \n The system can't display the job at this time. Please try again later. \n Our Life and Culture \n Types of opportunities \n Students and recent graduates \n How we hire \n All Jobs \n Privacy Notice \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n × \n Cookie Consent Manager\n When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.\n Required Cookies\n These cookies are required to use this website and can't be turned off.\n Required Cookies \n Show More Details\n Required Cookies \n Provider \n Description \n Enabled \n SAP as service provider \n We use the following session cookies, which are all required to enable the website to function:\n \"route\" is used for session stickiness\n \"careerSiteCompanyId\" is used to send the request to the correct data center\n \"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor\n \"Load balancer cookie\" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another\n Cookies from provider SAPasserviceprovider are required and cannot be turned off \n Advertisi"
+  },
+  {
+   "id_unica": "ciat:11911000016867092",
+   "fuente": "Alliance Bioversity-CIAT",
+   "vacante": "(RFP301461)- Trabajador de Campo - Operaciones de Campo",
+   "empresa": "Alliance Bioversity-CIAT",
+   "tipo_organizacion": "Investigación / universidad",
+   "vertical_sugerida": [
+    "Agro"
+   ],
+   "link": "https://bioversityinternational.zohorecruit.eu/jobs/Careers/11911000016867092",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Palmira, Valle del Cauca, Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-04",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Full time",
+   "descripcion": "Acerca de la posición En la unidad de Operaciones de Campo, iniciamos la búsqueda de un/a trabajador/a de campo, con el objetivo principal de apoyar labores de campo relacionadas con el riego, drenaje, fertilización, la aplicación de agroquímicos y el mantenimiento de cultivos, de acuerdo con las instrucciones del supervisor, los cronogramas establecidos y las normas de seguridad, en apoyo a las necesidades operativas del área. La posición tendrá su sede de trabajo en el centro de operaciones de las Américas, situado en el Campus de Palmira, Colombia. Responsabilidades Aplicar agroquímicos en los alrededores y zona interna de los cultivos de acuerdo con las instrucciones recibidas. Ejecutar labores de riego en los cultivos de investigación del campus, de acuerdo con la programación y los requerimientos establecidos por el área. Realizar labores de resiembra y control de malezas en los cultivos de caña. Realizar labores de limpieza en el sistema de drenaje del campus bajo los lineamientos del área. Ejecutar labores de mantenimiento básico en equipos manuales como guadañas, fumigadores y motosierras Apoyar en la ejecución de tareas relacionadas con el sistema de riego que sean requeridas por el área, según los cronogramas establecidos y las instrucciones recibidas. Registrar diariamente en la plataforma definida por el área la información básica de las actividades de campo ejecutadas, de acuerdo con las instrucciones del supervisor. Realizar el despaje manual en lotes de caña conforme a los cronogramas establecidos. Aplicar compostaje y/o fertilizante de forma manual en cultivos, siguiendo los protocolos internos establecidos y los procedimientos de rutina. Ejecutar el mantenimiento manual con guadaña o uso de agroquímico en las vías y canales de los sistemas de riego y drenaje del campus, bajo los lineamientos definidos del área. Ejecutar actividades de instalación y desmontaje de los diferentes sistemas de riego que se tienen en el área, siguiendo las instrucciones del supervisor. Realizar labores de mantenimiento de linderos, zonas arborizadas y guaduales, con guadaña manual y/o de tractor. Operar el tractor para el acarreo de equipos de riego, cumpliendo las directrices de seguridad establecidas para su uso. Requirements Educación y Requerimientos Bachiller Disponibilidad para trabajar en campo Conocimiento básico en manejo de sistemas de irrigación y drenaje en cultivos. Experiencia en labores manuales, como uso de guadaña y aplicación con bomba de agro"
+  },
+  {
+   "id_unica": "onu:289760",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Communication and Social Media Intern",
+   "empresa": "United Nations Office for Disaster Risk Reduction",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/289760?language=en",
+   "paises": [
+    "Panamá"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "PANAMA CITY",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-04",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-18",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Internships · I-1",
+   "descripcion": "Work Location Home based \n Expected duration 6 months \n Duties and Responsibilities Backgroud Created in December 1999, the United Nations Office for Disaster Risk Reduction (UNDRR) is the designated focal point in the United Nations system for the coordination of efforts to reduce disasters and to ensure synergies among the disaster reduction activities of the United Nations and regional organizations and activities in both developed and less developed countries. Led by the United Nations Special Representative of the Secretary-General for Disaster Risk Reduction (SRSG), UNDRR has over 160 staff located in its headquarters in Geneva, Switzerland, and in regional offices. Specifically, UNDRR guides, monitors, analyses and reports on progress in the implementation of the Sendai Framework for Disaster Risk Reduction 2015-2030, supports regional and national implementation of the Framework and catalyses action and increases global awareness to reduce disaster risk working with U.N. Member States and a broad range of partners and stakeholders, including civil society, the private sector, parliamentarians and the science and technology community. At the regional level, the internship will support ROAC communications priorities to increase engagement with and visibility of UNDRR's work and impact, particularly in the run-up to the Regional Platform for Disaster Risk Reduction (RP27). This includes support to Making Cities Resilient 2030 (MCR2030), the International Day in Memory of the Victims of Earthquakes and the IX Regional Platform for Disaser Risk Reduction (RP27). Duties and Responsibilities The internship is for a duration of six (6) months. The internship is UNPAID and designed to be full-time and remote. This remote internship is with the Communications Team of the United Nations Office for Disaster Risk Reduction (UNDRR), Regional Office for the Americas and the Caribbean. Under the supervision of the External Relations Officer, the intern will: • Assist in drafting, editing, proofreading and formatting communication products, including news articles, web stories, press materials, key messages, speeches, biographies, reports, presentations and other public information materials. • Support the compilation, review, copyediting and publication of impact stories, good practices, success stories, lessons learned and knowledge products highlighting disaster risk reduction achievements across the Americas and the Caribbean. • Assist in social media …"
+  },
+  {
+   "id_unica": "onu:289052",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Graphic Designer and Visual Communication Specialist for the GCF Readiness Project “Aligning financial flows of the financial sector in Costa Rica with the Paris agreement climate change goals”",
+   "empresa": "United Nations Environment Programme",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/289052?language=en",
+   "paises": [
+    "Panamá",
+    "Costa Rica"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "PANAMA CITY",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-03",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-23",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "descripcion": "Result of Service The purpose of this consultancy is to deliver the final versions of diagrammed documents and visual communication materials for the project deliverables, events, webinars, and activities related to the project and its components. This report must contain: layout and formatting of reports, manuals, guidelines, invitations, presentations and technical publications requested by the Coordination Unit and under the supervision of UNEP’s Programme Management Officer on Sustainable Finance for the LAC region. Corresponding to Outcome 2.4 “Strategies for transforming and attracting private sector investment for low emissions and resilient to climate change” of the GCF Readiness Project “Aligning financial flows of the financial sector in Costa Rica with the Paris Agreement climate change goals”: The consultant will work in close collaboration with the Project Coordination Unit, the Ministry of Environment and Energy of Costa Rica, and the National Superintendencies and under the supervision of UNEP’s Programme Management Officer on Sustainable Finance for the LAC region. The consultant shall perform the following activities related to the output 2.4 “Strategies for transforming and attracting private sector investment for low emissions and resilient to climate change” of the GCF Readiness Project “Aligning financial flows of the financial sector in Costa Rica with the Paris Agreement climate change goals”: a. A diagrammed and layout final guideline for the application of the Sustainable Finance Taxonomy in the asset managers working group. As well as the report for the Financial Superintendency and the resume of the pilot. b. A diagrammed and layout guideline for the application of the Sustainable Finance Taxonomy in the financial intermediaries’ managers working group. As well as the report for the Financial Superintendency and the resume of the pilot. c. A diagrammed and layout guideline of application of the Sustainable Finance Taxonomy in the insurers working group. As well as the report for the Financial Superintendency and the resume of the pilot. d. Diagrammed and layout presentations, reports, events, manuals, technical publications, press releases, invitations and any other digital communication and design material needed for the closing events of the project. e. Documents and materials related to the project, review and improve presentations, reports, invitations, events and any other material needed for the project Coordination Unit …"
+  },
+  {
+   "id_unica": "unicef:administrative-finance-officer-no-2-ft-138704-mexico-city-mexico-lacr-mexico",
+   "fuente": "UNICEF",
+   "vacante": "Administrative & Finance Officer (NO-2), FT, #138704, Mexico City - Mexico, LACR",
+   "empresa": "UNICEF",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://jobs.unicef.org/jobs/administrative-finance-officer-no-2-ft-138704-mexico-city-mexico-lacr-mexico",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "administrative finance officer no 2 ft 138704 mexico city mexico lacr mexico · Mexico, MX",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-04",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling. UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to Access \n UNICEF Mexico’s 2026–2031 Country Programme aims to advance results for children through strong programme delivery, evidence-based approaches, strategic partnerships and scalable interventions, supported by a decentralized presence across the country and an ambitious sustainable fundraising strategy. In this evolving context, effective financial and administrative management is essential to ensure operational efficiency, accountability and compliance.\n For more information related to the work of our office in Mexico, please visit our website: UNICEF Mexico, our commitments for a six‑year term for children: A good six-year term for children: Un buen sexenio para la niñez or read our Annual Report 2025 - UNICEF México. \n How can you make a difference? \n The Administrative and Finance Officer (NO-2) will provide technical expertise and day-to-day coordination of financial and administrative operations, supporting timely and compliant service delivery, strengthening internal controls, identifying operational risks and opportunities for improvement, and contributing to greater efficiency and quality across the function.\n Summary of key functions/accountabilities :\n Support to financial planning and management \n Financial Accounting and Control \n Treasury and cash management \n Administrative Management and Office Support Services \n Knowledge and capacity building \n If you would like to know more about this position, please review the complete Job Description here: Job Description - Admin&Finance Officer NO-2.pdf \n To qualify as an advocate for every child you will have… \n Minimum requirements: \n Education : A completed first level university degree "
+  },
+  {
+   "id_unica": "unicef:child-protection-officer-information-systems-and-public-budget-no-2-temporary-364-days-139664-mexico-city-mexico-lacr-mexico",
+   "fuente": "UNICEF",
+   "vacante": "Child Protection Officer (Information Systems and Public Budget), (NO-2), Temporary, 364 days, #139664, Mexico City – Mexico, LACR",
+   "empresa": "UNICEF",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://jobs.unicef.org/jobs/child-protection-officer-information-systems-and-public-budget-no-2-temporary-364-days-139664-mexico-city-mexico-lacr-mexico",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "child protection officer information systems and public budget no 2 temporary 364 days 139664 mexico city mexico lacr mexico · Mexico, MX",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-04",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to Commitment \n The UNICEF Mexico Country Programme 2026–2031 aims to strengthen Mexico’s child protection system so that more children and adolescents whose rights have been violated can access timely, coordinated and quality specialized services. By 2031, UNICEF aims to double access to specialized protection services from 12.5% to 25%, reaching approximately 500,000 children annually, while advancing the maturity and institutionalization of the special protection system.\n For more information related to the work of our office in Mexico, please visit our website: UNICEF Mexico, our commitments for a six‑year term for children: A good six-year term for children: Un buen sexenio para la niñez or read our Annual Report 2025 - UNICEF México. \n To learn more about UNICEF Mexico’s Child Protection Programme and its strategic priorities, explore our Child Protection Programme Brief CPD 2026-2031.pdf \n How can you make a difference? \n The Child Protection Officer (Information Systems and Public Budget), NO-2, will support the strengthening and scale-up of national child protection information systems across states; co-lead implementation of MOGEC and the nationwide roll-out of Primero CPIMS+; strengthen violence-related statistics and evidence; and support increased and better-informed public budget allocations for the child protection system and Child Protection Authorities.\n The role will also contribute to planning, monitoring, reporting and evaluation of the Child Protection Outcome, working closely across Child Protection, Poverty, PME and Field Offices to support evidence-based programme implementation and progress toward the 2031 targets, including at …"
+  },
+  {
+   "id_unica": "unwomen:38412",
+   "fuente": "UN Women",
+   "vacante": "Consultant on WEPs Implementation and Private Sector Engagement, SSA, Home-based",
+   "empresa": "ONU Mujeres",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38412",
+   "paises": [],
+   "region_sugerida": null,
+   "ubicacion_original": "Home Based (U2) · Local Consultancy (IC/SSA) · Part time · Home Based",
+   "motivo_ubicacion": "remoto",
+   "publicacion": "2026-12-04",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-12",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Background: \n UN Women, grounded in the vision of equality enshrined in the Charter of the United Nations, works for the elimination of discrimination against women and girls; the empowerment of women; and the achievement of equality between women and men as partners and beneficiaries of development, human rights, humanitarian action and peace and security.\n In Ukraine, UN Women supports women’s economic empowerment as an integral part of inclusive and sustainable recovery. Engagement with the private sector is essential to advancing gender-responsive employment practices, expanding women’s access to economic opportunities, strengthening women’s entrepreneurship, and promoting gender equality across business operations and value chains. \n Women’s Empowerment Principles (WEPs), established by UN Global Compact and UN Women, provides a practical framework through which businesses can advance gender equality across the workplace, marketplace and community. As of November 2026, 83 companies and organizations in Ukraine are WEPs signatories. UN Women’s engagement increasingly focuses on translating these commitments into practice through: supporting companies to use the WEPs Gender Gap Analysis Tool and develop Gender Action Plans; providing tailored technical assistance and capacity development; and facilitating awareness-raising, peer learning, and engagement with business networks to strengthen the practical implementation of the WEPs. \n Building on this work, UN Women seeks to further strengthen implementation among existing the WEPs signatories, support prospective signatories, and provide tailored technical assistance that helps businesses translate WEPs commitments into measurable policies, practices, and initiatives. \n UN Women is looking for a National Consultant to support current and prospective WEPs signatories among private companies and business associations in implementing women’s empowerment initiatives. The consultant will also help build new partnerships with private companies, business associations, and civil society organizations to advocate for gender equality and women’s economic empowerment. \n Description of Responsibilities / Scope of Work \n Under the guidance of Head of Women’s Economic Empowerment and the direct supervision of the Programme Analyst, the Consultant will provide specialized technical and advisory services to strengthen the implementation of the Women’s Empowerment Principles (WEPs) and support private-sector initiatives "
+  },
+  {
+   "id_unica": "pnud:38425",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Asociado/a de Administración (3 puestos) (En Oficina) (Abierto a candidatos/as internos y externos)",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38425",
+   "paises": [
+    "Bolivia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "La Paz, Bolivia (Plurinational State of) (BO) · National PSA- Regular · Full time · La Paz, Bolivia (Plurinational State of)",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-04",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-18",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Descripción Oficina/Unidad/Proyecto \n El Programa de las Naciones Unidas para el Desarrollo (PNUD) apoya el fortalecimiento de las capacidades nacionales y subnacionales en Bolivia y promueve el alcance de los Objetivos de Desarrollo Sostenible (ODS) los derechos humanos y la igualdad de género, a través de asistencia técnica a fin de alcanzar un desarrollo humano sostenible a través del cierre de brechas para que nadie se quede atrás. El PNUD forja alianzas con todos los niveles de la sociedad para ayudar a construir naciones que puedan resistir a la crisis; promueve y sostiene un tipo de crecimiento que mejora la calidad de vida de todos y todas. Presentes sobre el terreno en unos 170 países y territorios, ofrece una perspectiva global y un conocimiento local al servicio de las personas y las naciones.\n El PNUD fue designado como receptor principal de los Fondos de los proyectos de Tuberculosis, VIH/TB y Malaria, los cuales son administradores a través de la Unidad de salud del PNUD Bolivia.\n A través de la Unidad de Salud, el PNUD busca promover el cumplimiento de los proyectos anteriormente mencionados y establecer como base sobre la cual se construya las estrategias de lucha contra la pobreza, la reducción de la vulnerabilidad de la población y el desarrollo de las actividades centrales de la economía nacional boliviana.\n PNUD es Receptor Principal de estos recursos desde 2006, donde en los inicios ha sido electo por el Mecanismo de Coordinación País y el Fondo Mundial como Transitorio para las enfermedades de Malaria, Tuberculosis y VIH/SIDA. La última propuesta de país enviada por el MCP Bolivia, fusiona dos componentes en uno TB y VIH, es así como luego de un proceso de selección, se designa al PNUD Bolivia como receptor principal de esta propuesta para el periodo 2026-2027, mientras que Malaria se mantiene como un proyecto separado para el periodo 2025-2027.\n Alcance del Trabajo \n Bajo la supervisión directa de el/la Analista de Salud, el/la titular del cargo Asociado/a de Administración prestará sus funciones al Proyecto asignado en todas las áreas administrativas, financieras y operativas relacionadas con su implementación. Sus funciones se orientan al logro de las siguientes actividades y/o resultados: (1) Administración e implementación de actividades del proyecto y estrategias de gestión financiera, (2) Apoyo eficaz a las actividades del proyecto y la administración de presupuestos, (3) Soporte contable, financiero y administrativo a todo el "
+  },
+  {
+   "id_unica": "pnud:38436",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Associado(a) Técnico(a) - Sistema Penal (1 vaga) (Home Based) - [Open to internal and external applicants]",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38436",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Brasilia, Brazil (BR) · National PSA- Regular · Full time · Brasilia, Brazil",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-04",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-12",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Tiered Approach \n In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby:\n Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed during 2026.\n Tier 1 : Other UNDP/UNCDF/UNV staff holding permanent (PA) and fixed-term (FTA) appointments\n Tier 2 : UNDP/UNCDF/UNV staff holding temporary appointments (TA), personnel on regular PSA contracts, and Expert and Specialist UN Volunteers\n Tier 3 or no tier indicated : All other contract types from UNDP/UNCDF/UNV and other agencies, and other external candidates\n Please make note of the Tier(s) indicated in the vacancy title, if any, and ensure that you satisfy the eligibility to apply.\n Background \n Diversity, Equity and Inclusion are core principles at UNDP: we value diversity as an expression of the multiplicity of nations and cultures where we operate, we foster inclusion as a way of ensuring all personnel are empowered to contribute to our mission, and we ensure equity and fairness in all our actions. Taking a ‘leave no one behind’ approach to our diversity efforts means increasing representation of underserved populations. People who identify as belonging to marginalized or excluded populations are strongly encouraged to apply. Learn more about working at UNDP including our values and inspiring stories. \n UNDP does not tolerate sexual exploitation and abuse, any kind of harassment, including sexual harassment, and discrimination. All selected candidates will, therefore, undergo rigorous reference and background checks. \n Objetivo do Cargo e Contexto Organizacional \n O projeto “Fortalecimento e monitoramento das ações de inovação e aperfeiçoamento dos sistemas penal e socioeducativo, em linha com princípios e diretrizes nacionais e internacionais de direitos humanos”, tem por objetivo atuar no desenvolvimento de metodologias e ações inovadoras com foco em restabelecer o regular e adequado funcionamento do sistema prisional e socioeducativo, além de produzir subsídios para fortalecer o monitoramento e a fiscalização das intervenções oficiais sobre esses sistemas, alinhado aos princípios e diretrizes nacionais e internacionais de direitos humanos. Em especial, o projeto atuará de forma a instrumentalizar o Conselho Nacional de Justiça – CNJ para: (i) o fomento a"
+  },
+  {
+   "id_unica": "pnud:38437",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Associado(a) Técnico(a) - Sistema Penal (2 vagas) (Office Based) - [Open to internal and external applicants]",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38437",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Brasilia, Brazil (BR) · National PSA- Regular · Full time · Brasilia, Brazil",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-04",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-12",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Tiered Approach \n In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby:\n Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed during 2026.\n Tier 1 : Other UNDP/UNCDF/UNV staff holding permanent (PA) and fixed-term (FTA) appointments\n Tier 2 : UNDP/UNCDF/UNV staff holding temporary appointments (TA), personnel on regular PSA contracts, and Expert and Specialist UN Volunteers\n Tier 3 or no tier indicated : All other contract types from UNDP/UNCDF/UNV and other agencies, and other external candidates\n Please make note of the Tier(s) indicated in the vacancy title, if any, and ensure that you satisfy the eligibility to apply.\n Background \n Diversity, Equity and Inclusion are core principles at UNDP: we value diversity as an expression of the multiplicity of nations and cultures where we operate, we foster inclusion as a way of ensuring all personnel are empowered to contribute to our mission, and we ensure equity and fairness in all our actions. Taking a ‘leave no one behind’ approach to our diversity efforts means increasing representation of underserved populations. People who identify as belonging to marginalized or excluded populations are strongly encouraged to apply. Learn more about working at UNDP including our values and inspiring stories. \n UNDP does not tolerate sexual exploitation and abuse, any kind of harassment, including sexual harassment, and discrimination. All selected candidates will, therefore, undergo rigorous reference and background checks. \n Objetivo do Cargo e Contexto Organizacional \n O projeto “Fortalecimento e monitoramento das ações de inovação e aperfeiçoamento dos sistemas penal e socioeducativo, em linha com princípios e diretrizes nacionais e internacionais de direitos humanos”, tem por objetivo atuar no desenvolvimento de metodologias e ações inovadoras com foco em restabelecer o regular e adequado funcionamento do sistema prisional e socioeducativo, além de produzir subsídios para fortalecer o monitoramento e a fiscalização das intervenções oficiais sobre esses sistemas, alinhado aos princípios e diretrizes nacionais e internacionais de direitos humanos. Em especial, o projeto atuará de forma a instrumentalizar o Conselho Nacional de Justiça – CNJ para: (i) o fomento a"
+  },
+  {
+   "id_unica": "pnud:38441",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Asistente administrativo/a de proyecto (convocatoria a Roster)",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38441",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Lima, Peru (PE) · National PSA- Regular · Full time · Lima, Peru",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-04",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-18",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Background \n Desde nuestra creación por parte de la ONU en 1965, en el Programa de las Naciones Unidas para el Desarrollo (PNUD) nos hemos concentrado en apoyar el fortalecimiento de las capacidades nacionales alrededor del planeta. Contamos con una red global que promueve los Objetivos de Desarrollo Sostenible (ODS), los derechos humanos y la equidad de género, y brindamos asistencia técnica a fin de alcanzar un desarrollo humano sostenible teniendo en cuenta las prioridades de cada país. Planteamos las estrategias para el desarrollo de capacidades nacionales a través de la asistencia técnica y el apoyo a políticas públicas. \n Dentro de este marco de acción se requiere un/a profesional Asistente Administrativo/a con la finalidad de brindar asistencia en los aspectos administrativos, logísticos y financieros llevados a cabo en los proyectos que desarrolla el PNUD. \n Duties and Responsibilities \n Asegurar la eficiencia en la ejecución de tareas administrativas, financieras y operativas enfocadas en las actividades del Proyecto. El/la Asistente administrativo/a apoyará en el adecuado funcionamiento del proyecto, garantizado la aplicación de las normas y procedimientos del PNUD. \n En el marco de esta posición la persona realizará las siguientes actividades sin limitarse solo a ellas: \n 1.Apoyo a la administración financiera y control presupuestario \n Apoyar en el registro, seguimiento y control de los fondos y gastos del proyecto, asegurando el cumplimiento de las normas y procedimientos financieros del PNUD. \n Apoyar en la preparación de reportes financieros periódicos del proyecto. \n Apoyar en la elaboración y seguimiento de formularios FACE y otros instrumentos financieros. \n 2. Apoyo en los procesos de adquisiciones y contrataciones \n Apoyar en los procesos administrativos vinculados a adquisiciones y contrataciones, incluyendo la preparación de documentación, seguimiento de procesos y coordinación con las unidades correspondientes. \n Apoyar en la revisión documental de los procesos para que se desarrollen conforme a las normas y procedimientos del PNUD. \n 3.Apoyo en la gestión administrativa y logística \n Apoyar en la planificación y ejecución de actividades administrativas y logísticas del proyecto (eventos, talleres, misiones, viajes, entre otros). \n Apoyar la gestión de viajes, viáticos y logística operativa del equipo del proyecto. \n Brindar apoyo en la gestión de bienes, suministros y servicios requeridos para la implementación del proyecto. \n 4.Bri"
+  },
+  {
+   "id_unica": "pnud:38446",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Asociado/a administrativo/a de proyecto (convocatoria a Roster)",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38446",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Lima, Peru (PE) · National PSA- Regular · Full time · Lima, Peru",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-04",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-18",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Background \n Desde nuestra creación por parte de la ONU en 1965, en el Programa de las Naciones Unidas para el Desarrollo (PNUD) nos hemos concentrado en apoyar el fortalecimiento de las capacidades nacionales alrededor del planeta. Contamos con una red global que promueve los Objetivos de Desarrollo Sostenible (ODS), los derechos humanos y la equidad de género, y brindamos asistencia técnica a fin de alcanzar un desarrollo humano sostenible teniendo en cuenta las prioridades de cada país. Planteamos las estrategias para el desarrollo de capacidades nacionales a través de la asistencia técnica y el apoyo a políticas públicas. \n Dentro de este marco de acción se requiere un/a profesional Asociado/a Administrativo/a con la finalidad de brindar asistencia en los aspectos administrativos, logísticos y financieros llevados a cabo en los proyectos que desarrolla el PNUD. \n Duties and Responsibilities \n Asegurar la eficiencia en la ejecución de tareas administrativas, financieras y operativas enfocadas en las actividades del Proyecto. El/la Asociado/a administrativo/a colaborará en el adecuado funcionamiento del proyecto, garantizado la aplicación de las normas y procedimientos del PNUD. \n En el marco de esta posición la persona realizará las siguientes actividades sin limitarse solo a ellas: \n 1. Gestión financiera y presupuestaria \n Apoyar en la formulación, gestión y monitoreo del presupuesto anual y multianual del proyecto, incluyendo ajustes presupuestarios conforme a regulaciones del donante y del PNUD. \n Gestionar actividades financieras del proyecto: elaboración de APR, reportes financieros periódicos, CDR, informes de cumplimiento, proyecciones trimestrales y otros mecanismos de control financiero, en concordancia con el Documento de Proyecto aprobado. \n Brindar asistencia administrativa y financiera a la Unidad de Programas para garantizar la aplicación de normas y procedimientos del PNUD. \n 2. Coordinación y seguimiento de la gestión de compras y contrataciones: \n Coordinar y dar seguimiento en los procesos de adquisición de bienes y servicios según el plan de adquisiciones, así como la contratación de consultores, asegurando el cumplimiento de pautas y procedimientos del PNUD. \n Monitorear el estado, fechas y pagos de contratos y proveedores. \n 3. Gestión administrativa integral \n Elaborar solicitudes de pago, contratos, cotizaciones, requisiciones, creación de proveedores, cuadros comparativos, actas de reuniones, microcompras, pólizas de seguro, con"
   }
  ],
  "paginas_con_cambios": [],
- "fao_ultimos_2_dias": [],
+ "fao_ultimos_2_dias": [
+  {
+   "titulo": "Information Technology Assistant",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602475",
+   "publicado": "2026-12-04",
+   "latam": false
+  },
+  {
+   "titulo": "Fire Remote Sensing Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602474",
+   "publicado": "2026-12-04",
+   "latam": false
+  },
+  {
+   "titulo": "Communication Officer (Forestry Initiatives and Programmes)",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602465",
+   "publicado": "2026-12-04",
+   "latam": false
+  },
+  {
+   "titulo": "Administrative and Financial Assistant",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602470",
+   "publicado": "2026-12-04",
+   "latam": false
+  },
+  {
+   "titulo": "National Mitigation and Nationally Determined Contribution (NDC) Tracking Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602469",
+   "publicado": "2026-12-04",
+   "latam": false
+  },
+  {
+   "titulo": "Low Value Grant Management Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602468",
+   "publicado": "2026-12-04",
+   "latam": false
+  },
+  {
+   "titulo": "Laboratory Support",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602467",
+   "publicado": "2026-12-03",
+   "latam": false
+  },
+  {
+   "titulo": "One Health Strategic Planning Specialist (Zoonotic and Transboundary Animal Diseases)",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602466",
+   "publicado": "2026-12-03",
+   "latam": false
+  },
+  {
+   "titulo": "Technical Specialist (FOLUR)",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602464",
+   "publicado": "2026-12-03",
+   "latam": false
+  },
+  {
+   "titulo": "Technical Specialist (FOLUR)",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602463",
+   "publicado": "2026-12-03",
+   "latam": false
+  }
+ ],
  "fuentes": [
   {
    "fuente": "Enveritas",
@@ -507,16 +513,16 @@
    "error": null,
    "fuera": 0,
    "antiguas": 3,
-   "duplicadas": 0,
-   "candidatas": 1,
+   "duplicadas": 1,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "FSC International",
    "prefijo": "fsc",
-   "total": 2,
+   "total": 3,
    "error": null,
-   "fuera": 2,
+   "fuera": 3,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -712,9 +718,9 @@
   {
    "fuente": "IFPRI – International Food Policy Research Institute",
    "prefijo": "ifpri",
-   "total": 9,
+   "total": 8,
    "error": null,
-   "fuera": 8,
+   "fuera": 7,
    "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
@@ -723,11 +729,11 @@
   {
    "fuente": "WRI – World Resources Institute",
    "prefijo": "wri",
-   "total": 26,
-   "error": null,
-   "fuera": 20,
-   "antiguas": 2,
-   "duplicadas": 4,
+   "total": 0,
+   "error": "HTTP 429 (https://wri.wd501.myworkdayjobs.com/wday/cxs/wri/WRI/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -866,12 +872,12 @@
   {
    "fuente": "Humanity & Inclusion",
    "prefijo": "hi",
-   "total": 74,
+   "total": 73,
    "error": null,
-   "fuera": 38,
+   "fuera": 37,
    "antiguas": 20,
-   "duplicadas": 1,
-   "candidatas": 15,
+   "duplicadas": 16,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -899,10 +905,10 @@
   {
    "fuente": "Heifer International",
    "prefijo": "heifer",
-   "total": 15,
+   "total": 14,
    "error": null,
    "fuera": 13,
-   "antiguas": 2,
+   "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -954,12 +960,12 @@
   {
    "fuente": "Pegas con Sentido",
    "prefijo": "pegas",
-   "total": 20,
+   "total": 21,
    "error": null,
    "fuera": 0,
    "antiguas": 14,
    "duplicadas": 6,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -980,8 +986,8 @@
    "error": null,
    "fuera": 10,
    "antiguas": 0,
-   "duplicadas": 11,
-   "candidatas": 2,
+   "duplicadas": 9,
+   "candidatas": 4,
    "cerradas": 0
   },
   {
@@ -998,24 +1004,24 @@
   {
    "fuente": "Alliance Bioversity-CIAT",
    "prefijo": "ciat",
-   "total": 51,
+   "total": 54,
    "error": null,
-   "fuera": 28,
+   "fuera": 30,
    "antiguas": 16,
    "duplicadas": 7,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
    "fuente": "IPA (Innovations for Poverty Action)",
    "prefijo": "ipa",
-   "total": 25,
+   "total": 21,
    "error": null,
    "fuera": 19,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
-   "cerradas": 6
+   "cerradas": 2
   },
   {
    "fuente": "SIG (Spatial Informatics Group)",
@@ -1075,11 +1081,11 @@
   {
    "fuente": "CCCCC – Centro de Cambio Climático de la Comunidad del Caribe",
    "prefijo": "ccccc",
-   "total": 0,
+   "total": 1,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 0,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1157,6 +1163,94 @@
    "fuera": 52,
    "antiguas": 0,
    "duplicadas": 1,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "ONU (careers.un.org)",
+   "prefijo": "onu",
+   "total": 477,
+   "error": null,
+   "fuera": 432,
+   "antiguas": 5,
+   "duplicadas": 38,
+   "candidatas": 2,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNICEF",
+   "prefijo": "unicef",
+   "total": 7,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 1,
+   "duplicadas": 4,
+   "candidatas": 2,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UN Women",
+   "prefijo": "unwomen",
+   "total": 45,
+   "error": null,
+   "fuera": 34,
+   "antiguas": 0,
+   "duplicadas": 10,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PNUD (UNDP)",
+   "prefijo": "pnud",
+   "total": 113,
+   "error": null,
+   "fuera": 89,
+   "antiguas": 1,
+   "duplicadas": 18,
+   "candidatas": 5,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNESCO",
+   "prefijo": "unesco",
+   "total": 59,
+   "error": null,
+   "fuera": 55,
+   "antiguas": 0,
+   "duplicadas": 4,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIM (IOM)",
+   "prefijo": "oim",
+   "total": 170,
+   "error": null,
+   "fuera": 160,
+   "antiguas": 4,
+   "duplicadas": 6,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "prefijo": "wmo",
+   "total": 8,
+   "error": null,
+   "fuera": 3,
+   "antiguas": 0,
+   "duplicadas": 5,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "FAO",
+   "prefijo": "fao",
+   "total": 11,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   }

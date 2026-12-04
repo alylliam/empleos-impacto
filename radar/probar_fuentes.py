@@ -1,0 +1,36 @@
+"""Prueba las fuentes que fallan en GitHub, de forma normal y "con calma".
+No usa Notion ni guarda nada: solo imprime qué respondió. Lo corre .github/workflows/probar-fuentes.yml."""
+import json
+import subprocess
+import time
+
+from util import UA
+
+CALMA = ["Accept-Language: es-ES,es;q=0.9,en;q=0.8",
+         "Accept: text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8"]
+CUERPO = json.dumps({"limit": 20, "offset": 0, "searchText": "", "appliedFacets": {}})
+
+PRUEBAS = [
+    ("TNC", "https://nature.wd108.myworkdayjobs.com/wday/cxs/nature/ExternalCareers/jobs", CUERPO),
+    ("Pew", "https://pewtrusts.wd5.myworkdayjobs.com/wday/cxs/pewtrusts/TrustsExternal/jobs", CUERPO),
+    ("WRI", "https://wri.wd501.myworkdayjobs.com/wday/cxs/wri/WRI/jobs", CUERPO),
+    ("WWF México", "https://www.wwf.org.mx/el_panda/convocatorias_y_bolsa_de_trabajo/", None),
+    ("WWF Paraguay", "https://www.wwf.org.py/informate/convocatorias/", None),
+    ("WWF Chile", "https://www.wwf.cl/quienes_somos/trabaja_con_nosotros/", None),
+    ("CBF", "https://caribbeanbiodiversityfund.org/join-our-team/", None),
+]
+
+
+def pedir(url, cuerpo, calma):
+    cmd = ["curl", "-s", "-L", "--compressed", "-m", "40", "-o", "/dev/null", "-w", "%{http_code}", "-A", UA]
+    for c in (CALMA if calma else []):
+        cmd += ["-H", c]
+    if cuerpo:
+        cmd += ["-H", "Content-Type: application/json", "--data-binary", cuerpo]
+    return subprocess.run(cmd + [url], capture_output=True, text=True).stdout or "sin respuesta"
+
+
+for modo, calma, pausa in (("normal", False, 0), ("con calma", True, 30)):
+    for nombre, url, cuerpo in PRUEBAS:
+        time.sleep(pausa)
+        print("%-10s %-13s %s" % (modo, nombre, pedir(url, cuerpo, calma)), flush=True)

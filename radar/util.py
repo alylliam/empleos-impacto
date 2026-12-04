@@ -26,8 +26,9 @@ def hoy():
     return datetime.now(CHILE).date()
 
 
-def bajar(url, metodo="GET", datos=None, cabeceras=None, tiempo=40, intentos=2):
-    """Descarga una URL y devuelve el texto. Reintenta una vez tras 5 segundos."""
+def bajar(url, metodo="GET", datos=None, cabeceras=None, tiempo=40, intentos=2, con_url=False):
+    """Descarga una URL y devuelve el texto. Reintenta una vez tras 5 segundos.
+    Con con_url=True devuelve (texto, link final después de las redirecciones)."""
     cab = {"User-Agent": UA, "Accept-Encoding": "gzip", "Accept": "*/*"}
     if cabeceras:
         cab.update(cabeceras)
@@ -44,7 +45,8 @@ def bajar(url, metodo="GET", datos=None, cabeceras=None, tiempo=40, intentos=2):
                 if r.headers.get("Content-Encoding") == "gzip" or raw[:2] == b"\x1f\x8b":
                     raw = gzip.decompress(raw)
                 cs = r.headers.get_content_charset() or "utf-8"
-                return raw.decode(cs, errors="replace")
+                t = raw.decode(cs, errors="replace")
+                return (t, r.geturl()) if con_url else t
         except urllib.error.HTTPError as e:
             ultimo = "HTTP %s" % e.code
             if e.code in (404, 410):
@@ -54,7 +56,7 @@ def bajar(url, metodo="GET", datos=None, cabeceras=None, tiempo=40, intentos=2):
             if "SSL" in str(e) or "TLS" in str(e):
                 r = _con_curl(url, metodo, cuerpo, cab, tiempo)
                 if r is not None:
-                    return r
+                    return (r, url) if con_url else r
         if i + 1 < intentos:
             time.sleep(5)
     raise FalloFuente("%s (%s)" % (ultimo, url[:90]))

@@ -132,7 +132,12 @@ def sitemap_successfactors(dominio, formato_cierre):
 
 def _detalle_sf(url, formato_cierre):
     def f(a):
-        t = bajar(url)
+        t, final = bajar(url, con_url=True)
+        # El BID tiene dos links por aviso: el del sitemap (número interno) redirige al oficial
+        # ".../3816-en_US/". Se usa el oficial como ID y link para no cargar la misma vacante dos veces.
+        n = re.search(r"jobs\.iadb\.org/.*/(\d+)-[a-z]{2}_[A-Z]{2}/?$", final)
+        if n:
+            a["clave_id"], a["url"] = n.group(1), final
         m = re.search(r'<title>([^<]+)</title>', t)
         if m:
             a["titulo"] = re.sub(r"\s*Job Details\s*$", "", htmlmod.unescape(m.group(1)).split("|")[0]).strip()

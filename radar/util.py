@@ -231,7 +231,7 @@ PAISES = {
     "Jamaica": ("JM", "Caribe"), "Trinidad y Tobago": ("TT", "Caribe"), "Barbados": ("BB", "Caribe"),
     "Bahamas": ("BS", "Caribe"), "Santa Lucía": ("LC", "Caribe"), "San Vicente y las Granadinas": ("VC", "Caribe"),
     "Granada": ("GD", "Caribe"), "Antigua y Barbuda": ("AG", "Caribe"), "Dominica": ("DM", "Caribe"),
-    "San Cristóbal y Nieves": ("KN", "Caribe"), "Puerto Rico": ("PR", "Caribe"),
+    "San Cristóbal y Nieves": ("KN", "Caribe"), "Puerto Rico": ("PR", "Caribe"), "Curaçao": ("CW", "Caribe"),
 }
 ISO_A_PAIS = {v[0]: k for k, v in PAISES.items()}
 
@@ -271,6 +271,7 @@ _ALIAS = {
     "Dominica": ["dominica"],
     "San Cristóbal y Nieves": ["saint kitts", "st kitts", "nevis"],
     "Puerto Rico": ["puerto rico", "san juan pr"],
+    "Curaçao": ["curacao", "willemstad"],
 }
 _REGION_TXT = ["latin america", "latam", "america latina", "latinoamerica", "lac region", "caribbean", "caribe",
                "central america", "centroamerica", "south america", "sudamerica", "americas", "mesoamerica", "amazon", "amazonia"]

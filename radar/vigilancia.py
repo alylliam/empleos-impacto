@@ -38,6 +38,15 @@ PAGINAS = [
     ("VOICE Network", "voice", "https://voicenetwork.cc/news-updates/hiring-latin-america/", ONG, ["Agro"], None),
     ("WCS Belize (Wildlife Conservation Society)", "wcs-bz", "https://belize.wcs.org/en-us/About-Us/Career-Opportunities.aspx", ONG, ["Naturaleza"], "Belice"),
     ("Ya'axché Conservation Trust", "yaaxche", "https://www.yaaxche.org/careers/", ONG, ["Naturaleza"], "Belice"),
+    # Universidades y centros de investigación (4/12/2026, pedido de Lily)
+    ("CANARI (Caribbean Natural Resources Institute)", "canari", "https://canari.org/job-openings/", INV, ["Naturaleza"], "Trinidad y Tobago"),
+    ("EARTH University", "earth", "https://www.earth.ac.cr/about-earth/jobs/administrative-positions/", INV, ["Agro"], "Costa Rica"),
+    ("Fundación Charles Darwin", "darwin", "https://www.darwinfoundation.org/en/get-involved/vacancies", INV, ["Naturaleza"], "Ecuador"),
+    ("Fundar", "fundar", "https://fund.ar/busquedas/", INV, ["Desarrollo Social"], "Argentina"),
+    ("Instituto Igarapé", "igarape", "https://igarape.org.br/oportunidades/", INV, ["Desarrollo Social"], "Brasil"),
+    ("OTS – Organization for Tropical Studies", "ots", "https://tropicalstudies.org/wp_off/careers.php", INV, ["Naturaleza"], "Costa Rica"),
+    ("UPEACE – Universidad para la Paz", "upeace", "https://upeace.org/jobs/", INV, ["Desarrollo Social"], "Costa Rica"),
+    ("Zamorano – Escuela Agrícola Panamericana", "zamorano", "https://zamorano.edu/trabaja-con-nosotros/", INV, ["Agro"], "Honduras"),
 ]
 
 _EMPLEO = re.compile(

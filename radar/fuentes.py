@@ -124,6 +124,10 @@ FUENTES = [
     F("WWF Chile", "wwf-cl", "WWF Chile", ONG, [NAT], lambda: S.panda("https://www.wwf.cl/quienes_somos/trabaja_con_nosotros/", "https://www.wwf.cl/", "Chile")),
     F("WWF Bolivia", "wwf-bo", "WWF Bolivia", ONG, [NAT], lambda: S.panda("https://www.wwf.org.bo/convocatorias_wwf_bolivia/", "https://www.wwf.org.bo/", "Bolivia")),
     F("J-PAL LAC", "jpal", "J-PAL LAC", INV, [DS], S.jpal),
+    # Universidades y centros de investigación (4/12/2026, pedido de Lily)
+    F("CATIE – Centro Agronómico Tropical de Investigación y Enseñanza", "catie", "CATIE", INV, [AGRO, CLIMA, NAT],
+      S.catie, pais="Costa Rica"),
+    F("CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)", "cimmyt", "CIMMYT (CGIAR)", INV, [AGRO], lambda: S.workable("cimmyt-1")),
 
     # --- C. ONU (solo en la tarde) ---
     F("ONU (careers.un.org)", "onu", "Naciones Unidas", ONU, [DS], S.onu, onu=True),

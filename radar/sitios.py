@@ -583,6 +583,18 @@ def wp_convocatorias(url, ubicacion):
     return out
 
 
+def catie():
+    """CATIE (Costa Rica): avisos en la categoría Empleos (86) de WordPress. La fecha límite va en el título
+    ("Fecha límite 02 de octubre 2026"), a veces con "setiembre"."""
+    import plataformas as P
+    out = wp_convocatorias("https://www.catie.ac.cr/wp-json/wp/v2/posts?categories=86&per_page=20", "")
+    for a in out:
+        if not a["cierre"]:
+            t = re.sub(r"(?i)setiembre", "septiembre", a["titulo"] + " " + a["descripcion"][:1500])
+            a["cierre"] = P.cierre_en_texto(t)
+    return out
+
+
 def fcds():
     """FCDS (Colombia): la API trae título y fecha; el cierre y el objeto solo salen en la página de la lista."""
     out = wp_convocatorias("https://fcds.org.co/wp-json/wp/v2/oportunidad?per_page=20&_fields=id,date,link,title", "Colombia")

@@ -36,6 +36,7 @@ nav .btn{background:var(--navy);color:var(--papel);padding:11px 18px;border-radi
 nav .btn:hover{background:var(--verde);color:#fff;text-decoration:none}
 nav .li{display:grid;place-items:center;margin-left:-10px}
 nav .li:hover{color:var(--verde)}
+.menu{display:none;background:none;border:1px solid var(--linea);border-radius:3px;width:44px;height:40px;cursor:pointer;color:var(--navy);place-items:center}
 
 /* Resumen, variante franja */
 .franja{background:var(--navy);color:#F3ECDD}
@@ -116,7 +117,9 @@ form.busca button:hover{background:var(--verde-2)}
 .vac .pill.nueva{background:var(--verde);color:#fff}
 .vac h3{font-family:var(--serif);font-size:20px;font-weight:500;line-height:1.3;margin:4px 0 0}
 .vac .org{color:var(--suave);font-size:15px}
-.vac .cierre{grid-row:2/4;grid-column:2;align-self:center;text-align:right;font-size:14px;white-space:nowrap;color:var(--suave)}
+.vac .cierre{grid-row:2/3;grid-column:2;align-self:end;text-align:right;font-size:14px;white-space:nowrap;color:var(--suave)}
+.vac .ir{grid-row:3;grid-column:2;justify-self:end;align-self:start;font-size:14px;font-weight:600;color:var(--verde);border:1px solid var(--verde);border-radius:3px;padding:5px 12px;white-space:nowrap;transition:background .15s,color .15s}
+.vac:hover .ir{background:var(--verde);color:#fff}
 .vac .cierre b{display:block;font-family:var(--serif);font-size:22px;font-weight:600;line-height:1.1;color:var(--navy)}
 .vac .cierre.pronto,.vac .cierre.pronto b{color:var(--alerta)}
 .todas{text-align:center;margin:8px 0 0}
@@ -218,10 +221,13 @@ body.fopen{overflow:hidden}
   .wrap{padding:0 18px}
   header .wrap{height:66px}
   .marca b{font-size:16px}
-  nav{gap:14px}
-  nav a:not(.btn):not(.li){display:none}
-  nav .li{margin-left:-4px}
-  nav .btn{font-size:14px;padding:9px 12px;white-space:nowrap}
+  .menu{display:grid}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--papel);border-bottom:1px solid var(--linea);box-shadow:0 10px 20px rgba(27,42,65,.12);padding:6px 18px 14px}
+  header.abierto nav{display:flex}
+  nav a{padding:13px 2px;border-bottom:1px solid var(--linea);font-size:17px}
+  nav .btn{margin-top:12px;text-align:center;border-bottom:0;padding:13px}
+  nav .li{margin:8px 0 0;display:flex;gap:8px;justify-content:flex-start;border-bottom:0}
+  nav .li::after{content:"LinkedIn"}
   .marca b{white-space:nowrap}
   .marca svg{width:34px;height:34px}
   .franja .wrap{gap:2px 16px;font-size:13.5px;padding-top:9px;padding-bottom:9px}
@@ -232,11 +238,20 @@ body.fopen{overflow:hidden}
   form.busca button{height:52px;grid-row:3}
   form.busca .sels{grid-template-columns:1fr}
   form.busca .sels label + label{border-left:0;border-top:1px solid var(--linea)}
-  .grilla{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:140px}
+  .portada figure{min-height:210px}
+  .acerca img{aspect-ratio:16/9}
+  .grilla{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 -18px;padding:0 18px 6px;scroll-padding:0 18px;scrollbar-width:none}
+  .grilla::-webkit-scrollbar{display:none}
+  .tema{flex:0 0 64%;height:150px;scroll-snap-align:start}
   .tema:first-child{grid-column:auto}
+  .tema .in{padding:12px}
+  .tema b{font-size:28px}
+  .tema[aria-pressed="true"]{outline-offset:-3px}
   .toolbar label{display:none}
-  .vac{grid-template-columns:1fr}
-  .vac .cierre{grid-row:auto;grid-column:auto;text-align:left}
+  .vac{grid-template-columns:1fr auto;column-gap:12px}
+  .vac h3,.vac .org{grid-column:1/-1}
+  .vac .cierre{grid-row:auto;grid-column:1;align-self:center;text-align:left}
+  .vac .ir{grid-row:auto;grid-column:2;align-self:center}
   .vac .cierre b{display:inline;font-size:16px;margin-right:6px}
   .pager{justify-content:center}
   .sus .campo{flex-direction:column}
@@ -260,7 +275,8 @@ body.fopen{overflow:hidden}
     <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="6" fill="#0E6655"/><path d="M14 31a10 10 0 0 1 20 0z" fill="#F3ECDD"/><path d="M24 17v-4M32 19.5l2.3-3.2M16 19.5l-2.3-3.2M37.2 26.2l3.7-1.4M10.8 26.2l-3.7-1.4" stroke="#F3ECDD" stroke-width="2.8" stroke-linecap="round"/><path d="M8 36h32" stroke="#F3ECDD" stroke-width="2.8" stroke-linecap="round"/></svg>
     <span><b>Empleos con Impacto</b><small>LATAM</small></span>
   </a>
-  <nav aria-label="Principal">
+  <button class="menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPrincipal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav aria-label="Principal" id="menuPrincipal">
     <a href="#vacantes">Vacantes</a>
     <a href="#acerca">Acerca de</a>
     <a class="btn" href="#suscripcion">Recibir vacantes</a>
@@ -488,6 +504,7 @@ body.fopen{overflow:hidden}
       <h3>${esc(j.t)}</h3>
       <span class="org">${esc(j.o)} · publicada el ${corta(j.fd)}</span>
       <span class="cierre ${pronto ? 'pronto' : ''}">${cierre}</span>
+      <span class="ir" aria-hidden="true">Postular →</span>
     </a>`;
   }
 
@@ -679,6 +696,13 @@ body.fopen{overflow:hidden}
   const flot = $('flotante');
   addEventListener('scroll', () => flot.classList.toggle('ver', scrollY > 900), { passive: true });
   flot.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
+
+  // Menú de celular: abre y cierra; se cierra al elegir una opción o tocar fuera.
+  const cab = document.querySelector('header'), menu = cab.querySelector('.menu');
+  const menuMovil = si => { cab.classList.toggle('abierto', si); menu.setAttribute('aria-expanded', si); menu.setAttribute('aria-label', si ? 'Cerrar menú' : 'Abrir menú'); };
+  menu.addEventListener('click', () => menuMovil(!cab.classList.contains('abierto')));
+  cab.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => menuMovil(false)));
+  document.addEventListener('click', e => { if (!cab.contains(e.target)) menuMovil(false); });
 
   // Cuenta los clics en las vacantes (sin cookies): avisa al Worker empleos-clics.
   const contarClic = e => {

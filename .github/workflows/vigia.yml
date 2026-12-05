@@ -3,6 +3,7 @@ name: Vigía del Radar
 # Después de cada turno del Radar (lunes a viernes) revisa en Notion si la corrida salió bien.
 # Solo si algo falló abre un aviso (issue) en GitHub, y GitHub se lo manda a Lily por correo.
 # Si el aviso del mismo turno ya existe, no repite.
+# En el turno de la tarde también revisa si la Bandeja (que corre en el Mac) quedó sin procesar.
 # Horario: 11:15 y 17:15 hora de Chile (dos crons por hora para verano e invierno; GitHub suele atrasarlos).
 on:
   schedule:
@@ -50,4 +51,26 @@ jobs:
               gh issue create -R "$GITHUB_REPOSITORY" --title "$titulo" --body-file cuerpo.txt --assignee alylliam
               ;;
             *) echo "Todo bien: no se avisa." ;;
+          esac
+      - name: Revisar la Bandeja (solo en el turno de la tarde)
+        if: ${{ always() }}
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: python3 radar/vigia_bandeja.py ${{ github.event_name == 'workflow_dispatch' && '--forzar' || '' }}
+      - name: Avisar si la Bandeja se atrasó
+        if: ${{ always() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f bandeja.txt ] || exit 0
+          primera=$(head -1 bandeja.txt)
+          case "$primera" in
+            PROBLEMA:*)
+              titulo="Bandeja: ${primera#PROBLEMA: }"
+              ya=$(gh issue list -R "$GITHUB_REPOSITORY" --state all --search "\"$titulo\" in:title" --json title --jq ".[] | select(.title == \"$titulo\") | .title")
+              if [ -n "$ya" ]; then echo "El aviso ya existe: $titulo"; exit 0; fi
+              tail -n +2 bandeja.txt > cuerpo-bandeja.txt
+              gh issue create -R "$GITHUB_REPOSITORY" --title "$titulo" --body-file cuerpo-bandeja.txt --assignee alylliam
+              ;;
+            *) echo "Bandeja al día." ;;
           esac

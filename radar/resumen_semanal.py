@@ -61,6 +61,19 @@ def corridas_mac():
     return sorted(out)
 
 
+def dias_mac_sin_corrida(mac, hoy=None):
+    """Lunes y jueves de los últimos 7 días (hasta ayer) en que la tarea de la Mac no dejó corrida."""
+    hoy = hoy or datetime.date.today()
+    hechas = {t[:10] for t, _ in mac}
+    nombres = {0: "lunes", 3: "jueves"}
+    faltan = []
+    for i in range(7, 0, -1):
+        d = hoy - datetime.timedelta(days=i)
+        if d.weekday() in nombres and d.isoformat() not in hechas:
+            faltan.append("%s %s" % (nombres[d.weekday()], d.strftime("%d/%m")))
+    return faltan
+
+
 def main():
     fallas, revisadas, corridas, ultimo = fallas_github()
     lineas = []
@@ -72,10 +85,12 @@ def main():
     try:
         mac = corridas_mac()
         malas = [(t, c) for t, c in mac if c and c.lower() not in ("ninguna", "-")]
-        if not mac:
+        faltan = dias_mac_sin_corrida(mac)
+        if faltan:
             lineas += ["## Fuentes que se leen desde tu Mac", "",
-                       "La tarea de la Mac no dejó ninguna corrida esta semana (%s)." % ", ".join(NOMBRES_MAC), ""]
-        elif malas:
+                       "No se leyeron el %s: ese día el Mac estaba apagado o la app de Claude cerrada (%s)."
+                       % (" ni el ".join(faltan), ", ".join(NOMBRES_MAC)), ""]
+        if malas:
             lineas += ["## Fallas leyendo desde tu Mac", ""] + ["- %s: %s" % m for m in malas] + [""]
     except Exception as e:
         lineas += ["No pude leer Radar · Corridas: %s" % e, ""]

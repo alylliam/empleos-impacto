@@ -491,6 +491,24 @@ body.fopen{overflow:hidden}
     </a>`;
   }
 
+  // La portada muestra de cada sección una mezcla: se turnan los tipos de organización y las organizaciones,
+  // para que un solo tipo (por ejemplo la ONU) no ocupe todos los lugares. Con "Ver las N" siguen todas, en su orden.
+  function mezcla(l, n) {
+    const quedan = [...l], elegidas = [], porTipo = new Map(), porOrg = new Map();
+    const veces = (m, x) => m.get(x) || 0;
+    while (elegidas.length < n && quedan.length) {
+      let mejor = 0;
+      for (let i = 1; i < quedan.length; i++) {
+        const a = quedan[i], b = quedan[mejor];
+        if ((veces(porOrg, a.o) - veces(porOrg, b.o) || veces(porTipo, a.to) - veces(porTipo, b.to)) < 0) mejor = i;
+      }
+      const [j] = quedan.splice(mejor, 1);
+      elegidas.push(j);
+      porTipo.set(j.to, veces(porTipo, j.to) + 1); porOrg.set(j.o, veces(porOrg, j.o) + 1);
+    }
+    return elegidas.sort((a, b) => l.indexOf(a) - l.indexOf(b));
+  }
+
   function secciones() {
     const bloques = [];
     const nuevas = jobs.filter(j => j.nueva).sort(porRecientes);
@@ -504,7 +522,7 @@ body.fopen{overflow:hidden}
     return bloques.map(b => `<div class="bloque">
         <div class="bhead"><div><h2>${esc(b.t)}</h2>${b.s ? `<p>${b.s}</p>` : ''}</div>
         <button class="lnk" type="button" data-g="${b.a[0]}" data-v="${esc(b.a[1])}">Ver las ${b.l.length} →</button></div>
-        ${b.l.slice(0, POR_SECCION).map(fila).join('')}
+        ${mezcla(b.l, POR_SECCION).map(fila).join('')}
         <div class="arriba chica"><a href="#arriba">↑ Volver arriba</a></div>
       </div>`).join('') +
       `<div class="todas"><button class="bnavy" type="button" data-todas>Ver todas las vacantes (${jobs.length})</button></div>`;

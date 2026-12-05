@@ -680,6 +680,16 @@ body.fopen{overflow:hidden}
   addEventListener('scroll', () => flot.classList.toggle('ver', scrollY > 900), { passive: true });
   flot.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
 
+  // Cuenta los clics en las vacantes (sin cookies): avisa al Worker empleos-clics.
+  const contarClic = e => {
+    const a = e.target.closest && e.target.closest('a.vac');
+    if (!a || (e.type === 'auxclick' && e.button !== 1)) return;
+    const datos = JSON.stringify({ t: a.querySelector('h3')?.textContent || '', o: (a.querySelector('.org')?.textContent || '').split(' · ')[0], u: a.href });
+    try { navigator.sendBeacon('https://empleos-clics.alylliam.workers.dev', datos); } catch {}
+  };
+  document.addEventListener('click', contarClic);
+  document.addEventListener('auxclick', contarClic);
+
   const conFiltros = leerURL();
   pintar();
   if (conFiltros) irVacantes();

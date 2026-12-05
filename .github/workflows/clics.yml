@@ -1,0 +1,16 @@
+name: Publicar contador de clics
+on:
+  push:
+    branches: [main]
+    paths: ['clics/**']
+  workflow_dispatch:
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: e97560b832e3c28fc32926b4469e1a13
+          workingDirectory: clics

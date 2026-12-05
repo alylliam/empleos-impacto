@@ -1,0 +1,9 @@
+# Contador de clics en "Postular" de empleosconimpacto.com (sin cookies).
+name = "empleos-clics"
+main = "index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[[analytics_engine_datasets]]
+binding = "CLICS"
+dataset = "clics_postular"

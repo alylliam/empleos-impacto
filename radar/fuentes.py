@@ -129,6 +129,17 @@ FUENTES = [
       S.catie, pais="Costa Rica"),
     F("CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)", "cimmyt", "CIMMYT (CGIAR)", INV, [AGRO], lambda: S.workable("cimmyt-1")),
 
+    # ONG de EE.UU. y Canadá con vacantes en LATAM (4/12/2026, pedido de Lily)
+    F("FHI 360", "fhi360", "FHI 360", ONG, [DS], lambda: P.workday("fhi.wd1.myworkdayjobs.com", "fhi", "FHI_360_External_Career_Portal")),
+    F("Ipas", "ipas", "Ipas", ONG, [DS], lambda: P.workday("ipas.wd5.myworkdayjobs.com", "ipas", "Ipas")),
+    F("WUSC – World University Service of Canada", "wusc", "WUSC", ONG, [DS], lambda: P.bamboohr("wusc")),
+    F("Cuso International", "cuso", "Cuso International", ONG, [DS], S.cuso),
+    F("Rainforest Alliance", "rainforest", "Rainforest Alliance", ONG, [AGRO, NAT],
+      lambda: S.ultipro("RAI1015FORES", ["82609d43-a7fe-4523-abd0-0237b1a37596", "7a1c3d86-f0fa-4e0e-a501-dcfedd4f7d8c"])),
+    # Bienestar animal y certificadoras (4/12/2026, pedido de Lily)
+    F("Mercy For Animals", "mfa", "Mercy For Animals", ONG, [AGRO], lambda: P.greenhouse("mercyforanimals")),
+    F("SGS", "sgs", "SGS", EMP, [CLIMA, AGRO], S.sgs),
+
     # --- C. ONU (solo en la tarde) ---
     F("ONU (careers.un.org)", "onu", "Naciones Unidas", ONU, [DS], S.onu, onu=True),
     F("UNICEF", "unicef", "UNICEF", ONU, [DS], S.unicef, onu=True),

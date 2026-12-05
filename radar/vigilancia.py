@@ -47,6 +47,11 @@ PAGINAS = [
     ("OTS – Organization for Tropical Studies", "ots", "https://tropicalstudies.org/wp_off/careers.php", INV, ["Naturaleza"], "Costa Rica"),
     ("UPEACE – Universidad para la Paz", "upeace", "https://upeace.org/jobs/", INV, ["Desarrollo Social"], "Costa Rica"),
     ("Zamorano – Escuela Agrícola Panamericana", "zamorano", "https://zamorano.edu/trabaja-con-nosotros/", INV, ["Agro"], "Honduras"),
+    # ONG de EE.UU. y bienestar animal (4/12/2026, pedido de Lily)
+    ("Rainforest Trust", "rainforesttrust", "https://www.rainforesttrust.org/about-us/careers/", ONG, ["Naturaleza"], None),
+    ("Animal Equality (Igualdad Animal)", "animalequality", "https://animalequality.org/jobs/", ONG, ["Agro"], None),
+    ("Sinergia Animal", "sinergia", "https://sinergiaanimal.org/careers", ONG, ["Agro"], None),
+    ("World Animal Protection (Proteção Animal Mundial)", "wap", "https://careers.worldanimalprotection.org/WorldAnimalProtection/", ONG, ["Agro"], None),
 ]
 
 _EMPLEO = re.compile(

@@ -595,6 +595,80 @@ def catie():
     return out
 
 
+def ultipro(tenant, tableros):
+    """UKG / UltiPro (recruiting.ultipro.com): lista pública por tablero. `tableros`: ids de JobBoard."""
+    out, vistos = [], set()
+    for tb in tableros:
+        base = "https://recruiting.ultipro.com/%s/JobBoard/%s" % (tenant, tb)
+        d = bajar_json(base + "/JobBoardView/LoadSearchResults", metodo="POST", datos={"opportunitySearch": {
+            "Top": 200, "Skip": 0, "QueryString": "", "Filters": [],
+            "OrderBy": [{"Value": "postedDateDesc", "PropertyName": "PostedDate", "Ascending": False}]}})
+        for o in d.get("opportunities", []):
+            if o["Id"] in vistos:
+                continue
+            vistos.add(o["Id"])
+            lugares = []
+            for l in o.get("Locations") or []:
+                ad = l.get("Address") or {}
+                lugares.append(", ".join(filter(None, [ad.get("City"), (ad.get("State") or {}).get("Name"), (ad.get("Country") or {}).get("Name"), l.get("LocalizedDescription")])))
+            out.append({"id": o["Id"], "titulo": o.get("Title"), "url": base + "/OpportunityDetail?opportunityId=" + o["Id"],
+                        "ubicacion": " | ".join(lugares), "remoto": "remote" in " ".join(lugares).lower(),
+                        "publicado": fecha_iso(o.get("PostedDate")), "cierre": None, "descripcion": texto(o.get("BriefDescription"), 2500)})
+    return out
+
+
+def workable_v3(cuenta):
+    """Workable, lista paginada (api/v3). Sirve cuando la entrada /widget responde 429."""
+    out, token = [], None
+    for _ in range(10):
+        d = bajar_json("https://apply.workable.com/api/v3/accounts/%s/jobs" % cuenta, metodo="POST",
+                       datos={"token": token} if token else {})
+        for j in d.get("results", []):
+            locs = ", ".join(filter(None, [((l.get("city") or "") + " " + (l.get("country") or "")).strip() for l in j.get("locations") or []]))
+            out.append({"id": j.get("shortcode"), "titulo": j.get("title"),
+                        "url": "https://apply.workable.com/%s/j/%s/" % (cuenta, j.get("shortcode")),
+                        "ubicacion": locs + (" (remote)" if j.get("remote") else ""), "remoto": bool(j.get("remote")),
+                        "publicado": fecha_iso(j.get("published")), "cierre": None, "descripcion": ""})
+        token = d.get("nextPage")
+        if not token:
+            break
+    return out
+
+
+def cuso():
+    """Cuso International (Workable): se dejan fuera los voluntariados (casi todo lo que publica)."""
+    out = []
+    for a in workable_v3("cuso-international"):
+        if re.search(r"(?i)volunt|volontari|b[ée]n[ée]vol|talent pool", a["titulo"] or ""):
+            continue
+        if not paises_en(a["ubicacion"] + " " + (a["titulo"] or "")):
+            continue  # fuera de LATAM: no vale la pena bajar el detalle
+        d = bajar_json("https://apply.workable.com/api/v2/accounts/cuso-international/jobs/%s" % a["id"])
+        cuerpo = texto(" ".join(d.get(k) or "" for k in ("description", "requirements", "benefits")), 6000)
+        # Casi todos los "Advisor" son voluntariados solo para personas de Canadá: esos no van
+        if re.search(r"(?i)volunteer placement|as a volunteer|canadian citizens|permanent residents? of canada", cuerpo):
+            continue
+        a["descripcion"] = cuerpo[:2500]
+        out.append(a)
+    return out
+
+
+_SGS_TEMA = re.compile(r"(?i)ambient|environment|sosten|sustent|sustain|\bagr[oi]|agr[ií]col|forest|florest|clima|climate|carbono|\besg\b|biodivers")
+
+
+def sgs():
+    """SGS (SmartRecruiters, más de 3.000 avisos): solo se buscan avisos ambientales, agro, forestales y de sostenibilidad."""
+    import plataformas as P
+    out, vistos = [], set()
+    for q in ["ambiental", "environmental", "sostenibilidad", "sustentabilidad", "sustainability", "sustentabilidade",
+              "agro", "agricultura", "agriculture", "forestal", "forestry", "florestal", "climate", "carbono", "ESG"]:
+        for a in P.smartrecruiters_buscar("sgs", q):
+            if a["id"] not in vistos and _SGS_TEMA.search(a["titulo"] or ""):
+                vistos.add(a["id"])
+                out.append(a)
+    return out
+
+
 def fcds():
     """FCDS (Colombia): la API trae título y fecha; el cierre y el objeto solo salen en la página de la lista."""
     out = wp_convocatorias("https://fcds.org.co/wp-json/wp/v2/oportunidad?per_page=20&_fields=id,date,link,title", "Colombia")

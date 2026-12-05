@@ -92,6 +92,28 @@ def smartrecruiters(empresa, nombre_url=None):
     return out
 
 
+def smartrecruiters_buscar(empresa, q, nombre_url=None):
+    """Como smartrecruiters(), pero solo los avisos que coinciden con la palabra `q` (para empresas muy grandes)."""
+    from urllib.parse import quote
+    nombre_url = nombre_url or empresa
+    d = bajar_json("https://api.smartrecruiters.com/v1/companies/%s/postings?limit=100&q=%s" % (empresa, quote(q)))
+    out = []
+    for j in d.get("content", []):
+        loc = j.get("location") or {}
+        iso = (loc.get("country") or "").upper()
+        aviso = {
+            "id": j["id"], "ref": j.get("refNumber"), "titulo": j.get("name"),
+            "url": "https://jobs.smartrecruiters.com/%s/%s" % (nombre_url, j["id"]),
+            "ubicacion": ", ".join(filter(None, [loc.get("city"), loc.get("region"), iso])) + (" (remote)" if loc.get("remote") else ""),
+            "paises": [ISO_A_PAIS[iso]] if iso in ISO_A_PAIS else None,
+            "remoto": bool(loc.get("remote")),
+            "publicado": fecha_iso(j.get("releasedDate")), "cierre": None, "descripcion": "",
+        }
+        aviso["detalle"] = _sr_detalle(empresa, j["id"])
+        out.append(aviso)
+    return out
+
+
 def _sr_detalle(empresa, id_):
     def f(a):
         d = bajar_json("https://api.smartrecruiters.com/v1/companies/%s/postings/%s" % (empresa, id_))

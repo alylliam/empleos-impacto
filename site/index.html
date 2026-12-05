@@ -4,7 +4,7 @@
 <style>
 /* Empleos con Impacto LATAM · diseño "Desde el territorio" (diciembre 2026).
    Editorial cálido con fotos de la región: encabezado sólido, resumen en franja, buscador por país o región,
-   tema y modalidad, filtros en panel lateral, listado en secciones al entrar y lista paginada (15/25/50/100) al buscar.
+   tema y modalidad, filtros en panel lateral, listado en secciones al entrar y lista paginada (10/20/50/100) al buscar.
    Este archivo es solo el cuerpo: scripts/actualizar.mjs le agrega <head> (título, íconos, og) y lo publica con vacantes.json. */
 :root{
   --papel:#F3ECDD; --blanco:#FFFDF8; --navy:#1B2A41; --verde:#0E6655; --verde-2:#0A4F42;
@@ -147,9 +147,9 @@ form.busca button:hover{background:var(--verde-2)}
 
 /* Acerca de */
 .acerca{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:80px 0 0}
-.acerca figure{margin:0}
+.acerca figure{margin:0;position:relative}
 .acerca img{width:100%;aspect-ratio:5/4;object-fit:cover;display:block;border-radius:4px}
-.acerca figcaption{font-size:13px;color:var(--suave);margin-top:8px}
+.acerca figcaption{position:absolute;left:14px;bottom:14px;margin-right:14px;background:rgba(27,42,65,.85);color:#F3ECDD;font-size:13px;padding:6px 10px;border-radius:2px}
 .acerca h2{font-family:var(--serif);font-size:40px;font-weight:600;line-height:1.08;margin:8px 0 18px;letter-spacing:-.01em}
 .acerca p{font-size:17px;line-height:1.65;color:#2E3A50;margin:0 0 14px}
 .acerca .horario{border-top:1px solid var(--linea);padding-top:14px;margin-top:22px;font-size:15px;color:var(--suave)}
@@ -253,7 +253,9 @@ body.fopen{overflow:hidden}
   .vac .cierre{grid-row:auto;grid-column:1;align-self:center;text-align:left}
   .vac .ir{grid-row:auto;grid-column:2;align-self:center}
   .vac .cierre b{display:inline;font-size:16px;margin-right:6px}
-  .pager{justify-content:center}
+  .pager{flex-direction:column;align-items:center}
+  .pnums{order:1}
+  .ptam{order:2;text-align:center}
   .sus .campo{flex-direction:column}
   .sus button{padding:12px}
 }
@@ -334,7 +336,7 @@ body.fopen{overflow:hidden}
     <div class="acerca">
       <figure>
         <img src="fotos/guatemala.jpg" alt="Dos mujeres con huipiles bordados en el mercado de Chichicastenango">
-        <figcaption>Mercado de Chichicastenango, Guatemala. Foto: Bruno Rijsman/Wikimedia Commons.</figcaption>
+        <figcaption>Chichicastenango, Guatemala. Foto: Bruno Rijsman</figcaption>
       </figure>
       <div>
         <span class="eti">Acerca de</span>
@@ -417,7 +419,7 @@ body.fopen{overflow:hidden}
   const SUB = ['LATAM', 'Sudamérica', 'Centroamérica', 'México', 'Caribe'];
   const INCLUYE = { 'LATAM': SUB, 'Américas': ['Américas', ...SUB] };
   const enRegion = (r, elegida) => (INCLUYE[elegida] || [elegida]).includes(r);
-  const TAMANOS = [15, 25, 50, 100];
+  const TAMANOS = [10, 20, 50, 100];
   const POR_SECCION = 5;
 
   const $ = id => document.getElementById(id);
@@ -456,7 +458,7 @@ body.fopen{overflow:hidden}
   const abiertos = new Set();
   const vals = (j, k) => Array.isArray(j[k]) ? j[k] : [j[k]];
   const nombre = (g, x) => guion(x);
-  let modo = 'portada', pagina = 1, porPagina = 15;
+  let modo = 'portada', pagina = 1, porPagina = 10;
 
   const texto = () => sinTilde($('q').value.trim());
   function cumple(j, salvo) {
@@ -557,7 +559,7 @@ body.fopen{overflow:hidden}
     return `<div class="bhead"><div><h2>${l.length === 1 ? '1 vacante' : l.length + ' vacantes'}</h2></div>${volver}</div>
       ${l.length ? l.slice(ini, ini + porPagina).map(fila).join('') : '<p class="vacio">No encontramos vacantes con estos filtros. Prueba quitando alguno.</p>'}
       ${l.length ? `<nav class="pager" aria-label="Paginación">
-        <span><label for="porPagina">Vacantes por página</label><select id="porPagina">${TAMANOS.map(n => `<option${n === porPagina ? ' selected' : ''}>${n}</option>`).join('')}</select>
+        <span class="ptam"><label for="porPagina">Vacantes por página</label><select id="porPagina">${TAMANOS.map(n => `<option${n === porPagina ? ' selected' : ''}>${n}</option>`).join('')}</select>
         &nbsp;·&nbsp; ${ini + 1}-${Math.min(l.length, ini + porPagina)} de ${l.length}</span>
         <span class="pnums"><button type="button" class="pg" data-p="${pagina - 1}"${pagina === 1 ? ' disabled' : ''} aria-label="Página anterior">‹</button>${bot}<button type="button" class="pg" data-p="${pagina + 1}"${pagina === paginas ? ' disabled' : ''} aria-label="Página siguiente">›</button></span>
       </nav>` : ''}`;

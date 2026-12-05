@@ -29,13 +29,13 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .marca svg{flex:none}
 .marca b{font-family:var(--serif);font-weight:600;font-size:21px;line-height:1}
 .marca small{display:block;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--verde);margin-top:3px}
-nav{display:flex;align-items:center;gap:28px;font-weight:600;font-size:16px}
-nav a{text-decoration:none;color:var(--navy)}
-nav a:hover{color:var(--verde);text-decoration:underline;text-underline-offset:5px}
-nav .btn{background:var(--navy);color:var(--papel);padding:11px 18px;border-radius:3px}
-nav .btn:hover{background:var(--verde);color:#fff;text-decoration:none}
-nav .li{display:grid;place-items:center;margin-left:-10px}
-nav .li:hover{color:var(--verde)}
+header nav{display:flex;align-items:center;gap:28px;font-weight:600;font-size:16px}
+header nav a{text-decoration:none;color:var(--navy)}
+header nav a:hover{color:var(--verde);text-decoration:underline;text-underline-offset:5px}
+header nav .btn{background:var(--navy);color:var(--papel);padding:11px 18px;border-radius:3px}
+header nav .btn:hover{background:var(--verde);color:#fff;text-decoration:none}
+header nav .li{display:grid;place-items:center;margin-left:-10px}
+header nav .li:hover{color:var(--verde)}
 .menu{display:none;background:none;border:1px solid var(--linea);border-radius:3px;width:44px;height:40px;cursor:pointer;color:var(--navy);place-items:center}
 
 /* Resumen, variante franja */
@@ -228,12 +228,12 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   header .wrap{height:66px}
   .marca b{font-size:16px}
   .menu{display:grid}
-  nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--papel);border-bottom:1px solid var(--linea);box-shadow:0 10px 20px rgba(27,42,65,.12);padding:6px 18px 14px}
+  header nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--papel);border-bottom:1px solid var(--linea);box-shadow:0 10px 20px rgba(27,42,65,.12);padding:6px 18px 14px}
   header.abierto nav{display:flex}
-  nav a{padding:13px 2px;border-bottom:1px solid var(--linea);font-size:17px}
-  nav .btn{margin-top:12px;text-align:center;border-bottom:0;padding:13px}
-  nav .li{margin:8px 0 0;display:flex;gap:8px;justify-content:flex-start;border-bottom:0}
-  nav .li::after{content:"LinkedIn"}
+  header nav a{padding:13px 2px;border-bottom:1px solid var(--linea);font-size:17px}
+  header nav .btn{margin-top:12px;text-align:center;border-bottom:0;padding:13px}
+  header nav .li{margin:8px 0 0;display:flex;gap:8px;justify-content:flex-start;border-bottom:0}
+  header nav .li::after{content:"LinkedIn"}
   .marca b{white-space:nowrap}
   .marca svg{width:34px;height:34px}
   .franja .wrap{gap:2px 16px;font-size:13.5px;padding-top:9px;padding-bottom:9px}
@@ -270,10 +270,10 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
 @media (max-width:430px){
   .marca{gap:9px}
   .marca b{white-space:normal;font-size:15px;line-height:1.1}
-  nav{gap:10px}
-  nav .li{margin-left:0}
-  nav{flex:none}
-  nav .btn{font-size:13.5px;padding:9px 11px;flex:none}
+  header nav{gap:10px}
+  header nav .li{margin-left:0}
+  header nav{flex:none}
+  header nav .btn{font-size:13.5px;padding:9px 11px;flex:none}
 }
 </style>
 

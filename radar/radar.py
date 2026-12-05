@@ -108,6 +108,8 @@ def _dominio(u):
 # Se descartan siempre (regla de la sección 4)
 EXCLUIR = ["general application", "future opportunities", "talent pool", "talent community", "base de talento",
            "banco de talentos", "internal call", "internal only", "convocatoria interna", "roster call",
+           # convocatorias Roster (bancos de postulantes), decisión de Lily 4/12/2026
+           "roster", "rosters",
            # pasantías y fellows (decisión de Lily, 4/12/2026)
            "practica profesional", "practicas profesionales", "intern", "interns", "pasante", "practicante", "estagiario", "estagiaria", "pessoa estagiaria", "fellow", "fellows"]
 # Solo se marcan para que Claude decida

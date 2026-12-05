@@ -52,7 +52,7 @@ Para cada candidata, una de tres:
 - Tiene link propio (`sin_link_propio` = false).
 - La organización es de impacto (importa sobre todo en los agregadores: Pegas con Sentido y matteria).
 
-**B. Descartar**: no cumple lo anterior. Se anota en "Radar · Descartadas" (paso 4) para que el programa no la vuelva a mostrar.
+**B. Descartar**: no cumple lo anterior. Las convocatorias "Roster" (bancos de postulantes) se descartan siempre, sin dejarlas en duda: Motivo "No es empleo". Se anota en "Radar · Descartadas" (paso 4) para que el programa no la vuelva a mostrar.
 
 **C. Por revisar**: duda real que debe decidir Lily (ubicación ambigua, no se sabe si es empleo o licitación, `alerta` con link roto). Cárgala en Vacantes igual que una A (paso 3, con todos los campos que se puedan llenar), pero con **Estado = Por revisar** y Notas que empiecen con tu recomendación: "Recomiendo publicar: <motivo en pocas palabras>." o "Recomiendo descartar: <motivo>.", y después la duda en una línea. La web no muestra "Por revisar". Lily la ve en la vista "Para decidir" y cambia el Estado a Nueva (se publica) o Descartar.
 

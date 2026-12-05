@@ -1,0 +1,139 @@
+// Métricas semanales de empleosconimpacto.com → Notion ("Métricas semanales").
+// Corre los lunes (GitHub Actions). Mira la semana anterior, de lunes a domingo, hora de Chile.
+// Lee: visitas de Cloudflare Web Analytics y clics en vacantes del Worker empleos-clics.
+// Si la fila de esa semana ya existe, no hace nada (así puede correr dos veces sin duplicar).
+// Uso manual: node scripts/metricas.mjs [AAAA-MM-DD del lunes] [--simular]
+
+const CF_TOKEN = process.env.CLOUDFLARE_API_TOKEN;
+const NOTION_TOKEN = process.env.NOTION_TOKEN;
+const CUENTA = 'e97560b832e3c28fc32926b4469e1a13';
+const SITIO = 'empleosconimpacto.com';
+const DB = '42d576618de08170a5e0f565b6f1b1c2';
+const SIMULAR = process.argv.includes('--simular');
+
+const dia = d => d.toISOString().slice(0, 10);
+const sumar = (s, n) => { const d = new Date(s + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return dia(d); };
+const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+const corta = s => { const [, m, d] = s.split('-'); return `${+d} ${MESES[m - 1]}`; };
+const PAISES = new Intl.DisplayNames(['es'], { type: 'region' });
+const pais = c => { try { return c && c.length === 2 ? PAISES.of(c) : (c || '¿?'); } catch { return c; } };
+
+// Lunes de la semana anterior, en hora de Chile.
+function lunesAnterior() {
+  const hoy = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Santiago' }));
+  const s = dia(new Date(Date.UTC(hoy.getFullYear(), hoy.getMonth(), hoy.getDate())));
+  const dow = (new Date(s + 'T12:00:00Z').getUTCDay() + 6) % 7; // 0 = lunes
+  return sumar(s, -dow - 7);
+}
+
+async function graphql(query, variables) {
+  const r = await fetch('https://api.cloudflare.com/client/v4/graphql', {
+    method: 'POST', headers: { Authorization: `Bearer ${CF_TOKEN}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ query, variables }),
+  });
+  const j = await r.json();
+  if (j.errors?.length) throw new Error('Cloudflare GraphQL: ' + JSON.stringify(j.errors));
+  return j.data.viewer.accounts[0];
+}
+
+async function sql(q) {
+  const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${CUENTA}/analytics_engine/sql`, {
+    method: 'POST', headers: { Authorization: `Bearer ${CF_TOKEN}` }, body: q,
+  });
+  const t = await r.text();
+  if (!r.ok) {
+    if (/unable to find table|does not exist/i.test(t)) return []; // aún no hay clics guardados
+    throw new Error('Analytics Engine: ' + t);
+  }
+  return JSON.parse(t).data;
+}
+
+async function notion(ruta, cuerpo, metodo = 'POST') {
+  const r = await fetch(`https://api.notion.com/v1/${ruta}`, {
+    method: metodo,
+    headers: { Authorization: `Bearer ${NOTION_TOKEN}`, 'Notion-Version': '2022-06-28', 'Content-Type': 'application/json' },
+    body: JSON.stringify(cuerpo),
+  });
+  const j = await r.json();
+  if (!r.ok) throw new Error('Notion: ' + JSON.stringify(j));
+  return j;
+}
+
+// Visitas (sin robots) entre dos fechas UTC [desde, hasta).
+async function visitas(desde, hasta) {
+  const f = { requestHost: SITIO, bot: 0, datetime_geq: desde, datetime_lt: hasta };
+  const q = `query($c:String!,$f:AccountRumPageloadEventsAdaptiveGroupsFilter_InputObject){viewer{accounts(filter:{accountTag:$c}){
+    total: rumPageloadEventsAdaptiveGroups(limit:1, filter:$f){count sum{visits}}
+    paises: rumPageloadEventsAdaptiveGroups(limit:5, filter:$f, orderBy:[sum_visits_DESC]){sum{visits} dimensions{countryName}}
+    fuentes: rumPageloadEventsAdaptiveGroups(limit:6, filter:$f, orderBy:[sum_visits_DESC]){sum{visits} dimensions{refererHost}}
+  }}}`;
+  const a = await graphql(q, { c: CUENTA, f });
+  const t = a.total[0] || { count: 0, sum: { visits: 0 } };
+  const fuente = h => !h ? 'Directo' : /linkedin|lnkd/.test(h) ? 'LinkedIn' : /google/.test(h) ? 'Google' : h.replace(/^www\./, '');
+  const fuentes = new Map();
+  for (const x of a.fuentes) {
+    const h = x.dimensions.refererHost || '';
+    if (h.endsWith(SITIO)) continue; // navegación dentro del mismo sitio
+    const k = fuente(h); fuentes.set(k, (fuentes.get(k) || 0) + x.sum.visits);
+  }
+  return {
+    visitas: t.sum.visits, paginas: t.count,
+    paises: a.paises.map(x => `${pais(x.dimensions.countryName)} ${x.sum.visits}`).join(', '),
+    fuentes: [...fuentes].sort((a, b) => b[1] - a[1]).slice(0, 5).map(([k, n]) => `${k} ${n}`).join(', '),
+  };
+}
+
+async function clics(desde, hasta) {
+  const donde = `FROM clics_postular WHERE timestamp >= toDateTime('${desde.replace('T', ' ').slice(0, 19)}') AND timestamp < toDateTime('${hasta.replace('T', ' ').slice(0, 19)}') AND blob2 != 'PRUEBA'`;
+  const [total] = await sql(`SELECT SUM(_sample_interval) AS n ${donde} FORMAT JSON`);
+  const vac = await sql(`SELECT blob1 AS t, blob2 AS o, SUM(_sample_interval) AS n ${donde} GROUP BY t, o ORDER BY n DESC LIMIT 5 FORMAT JSON`);
+  const pai = await sql(`SELECT blob4 AS p, SUM(_sample_interval) AS n ${donde} GROUP BY p ORDER BY n DESC LIMIT 5 FORMAT JSON`);
+  return {
+    total: Number(total?.n || 0),
+    vacantes: vac.map((x, i) => `${i + 1}. ${x.t} (${x.o}) - ${x.n}`).join('\n'),
+    paises: pai.map(x => `${pais(x.p)} ${x.n}`).join(', '),
+  };
+}
+
+const texto = s => ({ rich_text: s ? [{ text: { content: s.slice(0, 1900) } }] : [] });
+
+async function main() {
+  const lunes = process.argv.slice(2).find(a => /^\d{4}-\d{2}-\d{2}$/.test(a)) || lunesAnterior();
+  const domingo = sumar(lunes, 6);
+  // Chile en verano es UTC-3 y en invierno UTC-4: usamos 03:00 UTC (diferencia de una hora como máximo).
+  const desde = `${lunes}T03:00:00Z`, hasta = `${sumar(lunes, 7)}T03:00:00Z`;
+  const titulo = `${corta(lunes)} - ${corta(domingo)} ${domingo.slice(0, 4)}`;
+  console.log('Semana:', titulo);
+
+  if (!SIMULAR) {
+    const ya = await notion(`databases/${DB}/query`, { filter: { property: 'Inicio', date: { equals: lunes } } });
+    if (ya.results.length) { console.log('Ya existe la fila de esta semana. Nada que hacer.'); return; }
+  }
+
+  const v = await visitas(desde, hasta);
+  const antes = await visitas(`${sumar(lunes, -7)}T03:00:00Z`, desde);
+  const c = await clics(desde, hasta);
+  let abiertas = null;
+  try { abiertas = (await (await fetch(`https://${SITIO}/vacantes.json`)).json()).vacantes.length; } catch {}
+
+  const fila = {
+    Semana: { title: [{ text: { content: titulo } }] },
+    Inicio: { date: { start: lunes } },
+    Visitas: { number: v.visitas },
+    'Cambio visitas': { number: antes.visitas ? Math.round((v.visitas / antes.visitas - 1) * 1000) / 1000 : null },
+    'Páginas vistas': { number: v.paginas },
+    'Clics en Postular': { number: c.total },
+    'Tasa de clic': { number: v.visitas ? Math.round((c.total / v.visitas) * 1000) / 1000 : null },
+    'Vacantes abiertas': { number: abiertas },
+    'Top países': texto(v.paises),
+    'Top fuentes': texto(v.fuentes),
+    'Top vacantes': texto(c.vacantes),
+    'Países de los clics': texto(c.paises),
+  };
+  console.log(JSON.stringify({ visitas: v, semanaAnterior: antes.visitas, clics: c, abiertas }, null, 2));
+  if (SIMULAR) { console.log('Simulación: no se escribió en Notion.'); return; }
+  await notion('pages', { parent: { database_id: DB }, properties: fila });
+  console.log('Fila creada en Notion.');
+}
+
+main().catch(e => { console.error(e.message || e); process.exit(1); });

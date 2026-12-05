@@ -1,0 +1,33 @@
+name: Métricas semanales
+
+on:
+  schedule:
+    # Lunes 9:00 Chile. Dos líneas por el cambio de horario; si la fila ya existe, la segunda no hace nada.
+    # Ojo: GitHub suele atrasar estas corridas entre 1 y 2,5 horas.
+    - cron: '0 12 * * 1'   # 9:00 Chile en verano (UTC-3)
+    - cron: '0 13 * * 1'   # 9:00 Chile en invierno (UTC-4)
+  workflow_dispatch:
+    inputs:
+      lunes:
+        description: 'Lunes de la semana a medir (AAAA-MM-DD). Vacío = la semana pasada'
+        default: ''
+      simular:
+        description: 'true = solo muestra los números, no escribe en Notion'
+        default: 'false'
+
+permissions:
+  contents: read
+
+jobs:
+  metricas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Calcular y escribir en Notion
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: node scripts/metricas.mjs ${{ github.event.inputs.lunes }} ${{ github.event.inputs.simular == 'true' && '--simular' || '' }}

@@ -562,6 +562,139 @@ def ids_brasil():
     return out
 
 
+_PLAZO = re.compile(r"(?i)(?:fecha l[ií]mite[^:.]{0,60}:?|fecha de cierre:?|plazo[^.]{0,60}?hasta el|hasta el d[ií]a|"
+                    r"at[eé] o dia|prazo[^:.]{0,40}:|inscri[çc][õo]es at[eé]:?)\s*(.{0,45})")
+
+
+def _plazo(t):
+    m = _PLAZO.search(" ".join((t or "").split()))
+    return fecha_texto(m.group(1)) if m else None
+
+
+def wp_convocatorias(url, ubicacion):
+    """Convocatorias publicadas como entradas de WordPress (API pública /wp-json)."""
+    out = []
+    for j in bajar_json(url):
+        titulo = texto((j.get("title") or {}).get("rendered"))
+        cuerpo = texto((j.get("content") or {}).get("rendered"))
+        out.append({"id": str(j["id"]), "titulo": titulo, "url": j.get("link"), "ubicacion": ubicacion,
+                    "publicado": fecha_iso(j.get("date")), "cierre": _plazo(titulo) or _plazo(cuerpo),
+                    "descripcion": cuerpo[:2500]})
+    return out
+
+
+def fcds():
+    """FCDS (Colombia): la API trae título y fecha; el cierre y el objeto solo salen en la página de la lista."""
+    out = wp_convocatorias("https://fcds.org.co/wp-json/wp/v2/oportunidad?per_page=20&_fields=id,date,link,title", "Colombia")
+    pagina = " ".join(texto(bajar("https://fcds.org.co/oportunidades-laborales/")).split())
+    for a in out:
+        i = pagina.find(" ".join(a["titulo"].split())[:60])
+        if i < 0:
+            continue
+        trozo = pagina[i:i + 6000]
+        m = re.search(r"Fecha de Cierre:\s*(.{0,45})", trozo)
+        a["cierre"] = fecha_texto(m.group(1)) if m else None
+        a["descripcion"] = trozo[:2500]
+    return out
+
+
+def _periodo(t):
+    """'Período de inscrição: De 30 de novembro a 10 de dezembro de 2026' o '11/11 a 26/11/2026' -> (inicio, fin).
+    Si hay prórroga, el fin es la última fecha."""
+    m = re.search(r"(?i)per[ií]odo de inscri[çc][ãa]o:?(.{0,220})", t)
+    if not m:
+        return None, None
+    trozo = re.split(r"(?i)errata|loca(?:l|is) |h[ií]brido|presencial", m.group(1))[0]
+    trozo = re.sub(r"(?i)\b(\d{1,2}) (janeiro|fevereiro|mar[çc]o|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\b", r"\1 de \2", trozo)
+    trozo = re.sub(r"(?i)\b(\d{1,2}) (a|at[eé]) (\d{1,2})( de [a-zç]+)", r"\1\4 \2 \3\4", trozo)
+    hallazgos = re.findall(r"(?i)\b(\d{1,2}/\d{1,2}(?:/\d{4})?|\d{1,2} de [a-zç]+(?: de \d{4})?)", trozo)
+    if not hallazgos:
+        return None, None
+    con_anio = [re.search(r"\d{4}", h).group(0) for h in hallazgos if re.search(r"\d{4}", h)]
+    anio = con_anio[-1] if con_anio else str(hoy().year)
+    fechas = []
+    for h in hallazgos:
+        if not re.search(r"\d{4}", h):
+            h += ("/" if "/" in h else " de ") + anio
+        fechas.append(fecha_texto(h))
+    ini, fin = fechas[0], fechas[-1]
+    if len(fechas) < 2:
+        return None, fin
+    if ini and fin and ini > fin:
+        ini = "%d%s" % (int(ini[:4]) - 1, ini[4:])
+    return ini, fin
+
+
+def factorial(base):
+    """Bolsas de Factorial (factorialhr): la lista viene en la página; las fechas, en el texto de cada aviso."""
+    t = bajar(base)
+    out, vistos = [], set()
+    for m in re.finditer(r"<li class='job-offer-item.*?</li>", t, re.S):
+        li = m.group(0)
+        u = re.search(r"data-job-postings-url='([^']+)'", li)
+        titulo = re.search(r'<div class="[^"]*font-bold[^"]*">(.*?)</div>', li, re.S)
+        if not u or not titulo or u.group(1) in vistos:
+            continue
+        vistos.add(u.group(1))
+        ciudad = re.search(r"data-location-key='city:([^']*)'", li)
+        n = re.search(r"-(\d+)$", u.group(1))
+        out.append({"id": n.group(1) if n else u.group(1), "titulo": texto(titulo.group(1)), "url": u.group(1),
+                    "ubicacion": ", ".join(filter(None, [ciudad.group(1).title() if ciudad else None, "Brasil"])),
+                    "remoto": "data-is-remote='true'" in li, "descripcion": "", "detalle": _factorial_detalle})
+    return out
+
+
+def _factorial_detalle(a):
+    t = " ".join(texto(bajar(a["url"])).split())
+    ini, fin = _periodo(t)
+    if fin:
+        a["publicado"], a["cierre"] = ini, fin
+    a["cierre"] = a.get("cierre") or _plazo(t)
+    i = t.find("Ofertas de trabalho >")
+    a["descripcion"] = t[i if i > 0 else 0:][:2500]
+
+
+def isa():
+    """Instituto Socioambiental: lista de enlaces; el plazo suele venir en el título. No publican fecha de publicación."""
+    t = bajar("https://www.socioambiental.org/vagas-e-editais")
+    out, vistos = [], set()
+    for m in re.finditer(r'<a href="\s*(https://www\.socioambiental\.org/o-isa/vagas-editais/[^"]+?)\s*">(.*?)</a>', t, re.S):
+        url, titulo = m.group(1), texto(m.group(2))
+        if url in vistos or not titulo or "banco de vagas" in titulo.lower():
+            continue
+        vistos.add(url)
+        p = re.search(r"(?i)prazo\s*:?\s*(\d{1,2}/\d{1,2}/\d{4})", titulo)
+        out.append({"id": url.rsplit("/", 1)[1], "titulo": titulo, "url": url, "ubicacion": "Brasil",
+                    "cierre": fecha_texto(p.group(1)) if p else None, "descripcion": ""})
+    return out
+
+
+def humboldt():
+    """Instituto Humboldt (Colombia): convocatorias abiertas en una sola página, sin link propio por aviso."""
+    pagina = "https://www.humboldt.org.co/trabaja-con-nosotros-instituto-humboldt"
+    t = bajar(pagina)
+    if "trabaja-convocatorias" not in t:
+        raise FalloFuente("cambió el diseño de la página de convocatorias")
+    t = t[t.index("trabaja-convocatorias"):]
+    corte = re.search(r"(?i)>\s*publicaciones anteriores", t)
+    t = t[:corte.start()] if corte else t
+    out = []
+    for bloque in t.split('class="div-convocatorias"')[1:]:
+        plano = " ".join(texto(bloque).split())
+        titulo = re.search(r'class="body-text bold">(.*?)</div>', bloque, re.S)
+        titulo = texto(titulo.group(1)) if titulo else ""
+        if not titulo or re.search(r"(?i)\bacta\b|adenda|comunicaci[oó]n no|informe|respuesta|resultado", titulo):
+            continue
+        ini = re.search(r"Fecha de apertura:\s*(\d{1,2}/\d{1,2}/\d{4})", plano)
+        fin = re.search(r"Fecha de finalizaci[oó]n:\s*(\d{1,2}/\d{1,2}/\d{4})", plano)
+        n = re.search(r"\d{2}\s*-\s*\d{3}", titulo)
+        clave_id = n.group(0).replace(" ", "") if n else re.sub(r"\W+", "-", titulo.lower())[:60]
+        out.append({"id": clave_id, "titulo": titulo, "url": "%s#tdr-%s" % (pagina, clave_id), "sin_link_propio": True,
+                    "ubicacion": "Colombia", "publicado": fecha_texto(ini.group(1)) if ini else None,
+                    "cierre": fecha_texto(fin.group(1)) if fin else None, "descripcion": plano[:2500]})
+    return out
+
+
 def panda(url, raiz, pais):
     """Páginas de oficinas WWF (CMS de panda.org)."""
     t = bajar(url)

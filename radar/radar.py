@@ -109,7 +109,7 @@ def _dominio(u):
 EXCLUIR = ["general application", "future opportunities", "talent pool", "talent community", "base de talento",
            "banco de talentos", "internal call", "internal only", "convocatoria interna", "roster call",
            # pasantías y fellows (decisión de Lily, 4/12/2026)
-           "intern", "interns", "pasante", "practicante", "estagiario", "estagiaria", "pessoa estagiaria", "fellow", "fellows"]
+           "practica profesional", "practicas profesionales", "intern", "interns", "pasante", "practicante", "estagiario", "estagiaria", "pessoa estagiaria", "fellow", "fellows"]
 # Solo se marcan para que Claude decida
 PALABRAS_FUERA = ["fellowship", "internship", "pasantia", "pasantias", "estagio", "practicas profesionales", "beca", "scholarship", "grant", "premio", "award", "licitacion", "request for proposal",
                   "call for proposals", "expression of interest", "reoi", "auditoria externa", "tender"]

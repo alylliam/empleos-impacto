@@ -86,6 +86,18 @@ FUENTES = [
     F("Human Rights Watch", "hrw", "Human Rights Watch", ONG, [DS], lambda: P.greenhouse("humanrightswatch")),
     F("Watershed", "watershed", "Watershed", EMP, [CLIMA], lambda: P.ashby("watershed")),
     F("Sylvera", "sylvera", "Sylvera", EMP, [CLIMA], lambda: P.ashby("sylvera")),
+    # Mejora 4, segunda tanda (4/12/2026): ONG locales
+    F("FAS – Fundação Amazônia Sustentável", "fas", "Fundação Amazônia Sustentável (FAS)", ONG, [NAT, DS], lambda: S.factorial("https://fas-amazonia.factorialhr.com/"), pais="Brasil"),
+    F("Idesam", "idesam", "Idesam", ONG, [NAT], lambda: S.factorial("https://idesam.factorialhr.com.br/"), pais="Brasil"),
+    F("ISA – Instituto Socioambiental", "isa", "Instituto Socioambiental (ISA)", ONG, [NAT, DS], S.isa, pais="Brasil"),
+    F("ICV – Instituto Centro de Vida", "icv", "Instituto Centro de Vida (ICV)", ONG, [NAT, AGRO], lambda: S.wp_convocatorias("https://www.icv.org.br/wp-json/wp/v2/posts?categories=1099&per_page=20", "Brasil"), pais="Brasil"),
+    F("SPDA – Sociedad Peruana de Derecho Ambiental", "spda", "SPDA", ONG, [NAT], lambda: S.wp_convocatorias("https://spda.org.pe/wp-json/wp/v2/oportunidad_laboral?per_page=20", "Perú"), pais="Perú"),
+    F("FCDS – Fundación para la Conservación y el Desarrollo Sostenible", "fcds", "FCDS", ONG, [NAT], S.fcds, pais="Colombia"),
+    F("Fundación Natura Colombia", "naturacol", "Fundación Natura Colombia", ONG, [NAT], lambda: S.wp_convocatorias("https://natura.org.co/wp-json/wp/v2/posts?categories=45&per_page=20", "Colombia"), pais="Colombia"),
+    F("Fundación ProAves", "proaves", "Fundación ProAves", ONG, [NAT], lambda: S.wp_convocatorias("https://www.proaves.org/wp-json/wp/v2/posts?categories=1483&per_page=20", "Colombia"), pais="Colombia"),
+    F("Instituto Humboldt", "humboldt", "Instituto Humboldt", INV, [NAT], S.humboldt, pais="Colombia"),
+    F("Endeavor", "endeavor", "Endeavor", ONG, [DS], lambda: P.teamtailor("https://endeavor.teamtailor.com/jobs.json")),
+    F("Fundación Ciudad del Saber", "ciudaddelsaber", "Fundación Ciudad del Saber", FUN, [DS], lambda: P.bamboohr("fcds"), pais="Panamá"),
     F("matteria", "matteria", None, None, [], lambda: _matteria(), agregador=True),
 
     # --- B. HTML y sitemaps ---

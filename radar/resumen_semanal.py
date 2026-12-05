@@ -88,7 +88,7 @@ def main():
         faltan = dias_mac_sin_corrida(mac)
         if faltan:
             lineas += ["## Fuentes que se leen desde tu Mac", "",
-                       "No se leyeron el %s: ese día el Mac estaba apagado o la app de Claude cerrada (%s)."
+                       "No se leyeron el %s: lo más probable es que el Mac estuviera apagado o la app de Claude cerrada (%s)."
                        % (" ni el ".join(faltan), ", ".join(NOMBRES_MAC)), ""]
         if malas:
             lineas += ["## Fallas leyendo desde tu Mac", ""] + ["- %s: %s" % m for m in malas] + [""]

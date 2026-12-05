@@ -70,6 +70,22 @@ FUENTES = [
     F("Equality Now", "equalitynow", "Equality Now", ONG, [DS], lambda: P.bamboohr("equalitynow")),
     F("Teach For All", "teachforall", "Teach For All", ONG, [DS], lambda: P.greenhouse("teachforall")),
     F("Heifer International", "heifer", "Heifer International", ONG, [AGRO, DS], lambda: S.jobvite("heifer")),
+    # Mejora 4 (4/12/2026): más fundaciones, empresas de impacto, ONG e investigación
+    F("Fundação Itaú", "itau", "Fundação Itaú", FUN, [DS], lambda: _itau(), pais="Brasil"),
+    F("Fundación Avina", "avina", "Fundación Avina", FUN, [DS, NAT], lambda: P.bamboohr("avina"), americas=True),
+    F("Open Society Foundations", "osf", "Open Society Foundations", FUN, [DS], lambda: P.workday("osfglobal.wd5.myworkdayjobs.com", "osfglobal", "OSF")),
+    F("Ford Foundation", "ford", "Ford Foundation", FUN, [DS], lambda: P.workday("fordfoundation.wd1.myworkdayjobs.com", "fordfoundation", "FordFoundationCareerPage")),
+    F("Luminate", "luminate", "Luminate", FUN, [DS], lambda: P.greenhouse("luminate")),
+    F("Fondo Acción", "fondoaccion", "Fondo Acción", FUN, [NAT, DS], S.fondo_accion, pais="Colombia"),
+    F("IPAM Amazônia", "ipam", "IPAM Amazônia", INV, [NAT, CLIMA], lambda: S.gupy("ipam"), pais="Brasil"),
+    F("IDS – Instituto Democracia e Sustentabilidade", "idsbrasil", "IDS Brasil", INV, [CLIMA], S.ids_brasil, pais="Brasil"),
+    F("re.green", "regreen", "re.green", EIM, [NAT], lambda: S.gupy("regreen"), pais="Brasil"),
+    F("Cumplo", "cumplo", "Cumplo", EIM, [FIN], lambda: P.breezy("https://cumplo.breezy.hr/json")),
+    F("Amazon Watch", "amazonwatch", "Amazon Watch", ONG, [NAT], lambda: P.bamboohr("amazonwatch")),
+    F("Kiva", "kiva", "Kiva", ONG, [FIN], lambda: P.greenhouse("kivaorg")),
+    F("Human Rights Watch", "hrw", "Human Rights Watch", ONG, [DS], lambda: P.greenhouse("humanrightswatch")),
+    F("Watershed", "watershed", "Watershed", EMP, [CLIMA], lambda: P.ashby("watershed")),
+    F("Sylvera", "sylvera", "Sylvera", EMP, [CLIMA], lambda: P.ashby("sylvera")),
     F("matteria", "matteria", None, None, [], lambda: _matteria(), agregador=True),
 
     # --- B. HTML y sitemaps ---
@@ -107,6 +123,11 @@ FUENTES = [
     F("WMO – Organización Meteorológica Mundial", "wmo", "OMM (WMO)", ONU, [CLIMA], lambda: P.oracle_hcm("estm.fa.em2.oraclecloud.com", "CX_5001"), onu=True),
     F("FAO", "fao", "FAO", ONU, [AGRO], S.fao, onu=True, aviso=True),
 ]
+
+
+def _itau():
+    # La bolsa de Fundação Itaú trae a veces avisos de OCA (empresa de tarjetas del banco en Uruguay): no son de la fundación.
+    return [a for a in S.gupy("fundacaoitau") + S.gupy("itausocial") if not (a["titulo"] or "").upper().startswith("OCA")]
 
 
 def _fairtrade():

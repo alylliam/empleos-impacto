@@ -513,7 +513,52 @@ def gupy(sub):
                     "sin_link_propio": not propio,
                     "ubicacion": ", ".join(filter(None, [ad.get("city"), ad.get("state"), ad.get("country"), (j.get("workplace") or {}).get("workplaceType")])),
                     "publicado": fecha_iso(j.get("publishedDate")), "cierre": fecha_iso(j.get("applicationDeadline")),
-                    "descripcion": j.get("type") or ""})
+                    "descripcion": j.get("type") or "",
+                    "detalle": _gupy_detalle if propio else None})
+    return out
+
+
+def _gupy_detalle(a):
+    """La lista de Gupy no trae fechas: salen de la página de cada aviso."""
+    t = bajar(a["url"])
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', t, re.S)
+    if not m:
+        return
+    j = ((json.loads(m.group(1)).get("props") or {}).get("pageProps") or {}).get("job") or {}
+    a["publicado"] = a.get("publicado") or fecha_iso(j.get("publishedAt"))
+    a["cierre"] = a.get("cierre") or fecha_iso(j.get("registerEndDate"))
+    cuerpo = texto(" ".join(filter(None, [j.get("description"), j.get("responsibilities"), j.get("prerequisites")])), 2500)
+    if cuerpo:
+        a["descripcion"] = cuerpo
+
+
+def fondo_accion():
+    """Fondo Acción (Colombia): sus convocatorias son entradas de WordPress de la categoría 20."""
+    posts = bajar_json("https://fondoaccion.org/wp-json/wp/v2/posts?categories=20&per_page=30&_fields=id,date,link,title,content")
+    out = []
+    for j in posts:
+        cuerpo = texto((j.get("content") or {}).get("rendered"))
+        plano = " ".join(cuerpo.split())
+        m = re.search(r"(?i)(?:fecha l[ií]mite[^:]{0,60}:|cierre[^:]{0,60}:|\bdel \d{1,2} de [a-z]+(?: de \d{4})? al)\s*(.{0,50})", plano)
+        out.append({"id": str(j["id"]), "titulo": texto((j.get("title") or {}).get("rendered")), "url": j.get("link"),
+                    "ubicacion": "Colombia", "publicado": fecha_iso(j.get("date")),
+                    "cierre": fecha_texto(m.group(1)) if m else None,
+                    "nota_radar": 'La página dice "Convocatoria cerrada": confirmar.' if "convocatoria cerrada" in plano.lower() else None,
+                    "descripcion": texto((j.get("content") or {}).get("rendered"), 2500)})
+    return out
+
+
+def ids_brasil():
+    """IDS Brasil: tipo de contenido "vagas" de WordPress; marcan en el título las cerradas."""
+    posts = bajar_json("https://www.idsbrasil.org/wp-json/wp/v2/vagas?per_page=20&_fields=id,date,link,title,content")
+    out = []
+    for j in posts:
+        titulo = texto((j.get("title") or {}).get("rendered"))
+        if "encerrad" in titulo.lower():
+            continue
+        out.append({"id": str(j["id"]), "titulo": titulo, "url": j.get("link"),
+                    "ubicacion": "Brasil", "publicado": fecha_iso(j.get("date")),
+                    "descripcion": texto((j.get("content") or {}).get("rendered"), 2500)})
     return out
 
 

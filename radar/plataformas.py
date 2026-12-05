@@ -32,6 +32,24 @@ def greenhouse(board):
     return out
 
 
+def ashby(tablero):
+    d = bajar_json("https://api.ashbyhq.com/posting-api/job-board/%s" % tablero)
+    out = []
+    for j in d.get("jobs", []):
+        if j.get("isListed") is False:
+            continue
+        lugares = [j.get("location")] + [x.get("location") for x in j.get("secondaryLocations") or []]
+        remoto = bool(j.get("isRemote"))
+        out.append({
+            "id": j["id"], "titulo": j.get("title"), "url": j.get("jobUrl"),
+            "ubicacion": " / ".join(filter(None, lugares)) + (" (remote)" if remoto else ""),
+            "remoto": remoto,
+            "publicado": fecha_iso(j.get("publishedAt")),
+            "descripcion": texto(j.get("descriptionHtml"), 2500),
+        })
+    return out
+
+
 def lever(empresa):
     d = bajar_json("https://api.lever.co/v0/postings/%s?mode=json" % empresa)
     out = []

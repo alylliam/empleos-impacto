@@ -595,28 +595,6 @@ def catie():
     return out
 
 
-def ultipro(tenant, tableros):
-    """UKG / UltiPro (recruiting.ultipro.com): lista pública por tablero. `tableros`: ids de JobBoard."""
-    out, vistos = [], set()
-    for tb in tableros:
-        base = "https://recruiting.ultipro.com/%s/JobBoard/%s" % (tenant, tb)
-        d = bajar_json(base + "/JobBoardView/LoadSearchResults", metodo="POST", datos={"opportunitySearch": {
-            "Top": 200, "Skip": 0, "QueryString": "", "Filters": [],
-            "OrderBy": [{"Value": "postedDateDesc", "PropertyName": "PostedDate", "Ascending": False}]}})
-        for o in d.get("opportunities", []):
-            if o["Id"] in vistos:
-                continue
-            vistos.add(o["Id"])
-            lugares = []
-            for l in o.get("Locations") or []:
-                ad = l.get("Address") or {}
-                lugares.append(", ".join(filter(None, [ad.get("City"), (ad.get("State") or {}).get("Name"), (ad.get("Country") or {}).get("Name"), l.get("LocalizedDescription")])))
-            out.append({"id": o["Id"], "titulo": o.get("Title"), "url": base + "/OpportunityDetail?opportunityId=" + o["Id"],
-                        "ubicacion": " | ".join(lugares), "remoto": "remote" in " ".join(lugares).lower(),
-                        "publicado": fecha_iso(o.get("PostedDate")), "cierre": None, "descripcion": texto(o.get("BriefDescription"), 2500)})
-    return out
-
-
 def workable_v3(cuenta):
     """Workable, lista paginada (api/v3). Sirve cuando la entrada /widget responde 429."""
     out, token = [], None

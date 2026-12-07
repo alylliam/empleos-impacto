@@ -1,11 +1,11 @@
 {
  "resumen": {
-  "fecha": "2026-12-04 16:08",
-  "bloque_onu": "procesado",
-  "fuentes_revisadas": 68,
-  "fuentes_caidas": 6,
-  "conocidas_en_notion": 1679,
-  "candidatas": 16,
+  "fecha": "2026-12-07 10:08",
+  "bloque_onu": "omitido (mañana)",
+  "fuentes_revisadas": 94,
+  "fuentes_caidas": 10,
+  "conocidas_en_notion": 1699,
+  "candidatas": 39,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
@@ -13,155 +13,650 @@
  },
  "candidatas": [
   {
-   "id_unica": "pegas:753587",
-   "fuente": "Pegas con Sentido",
-   "vacante": "Coordinador de Comunicaciones",
-   "empresa": "Rewilding Chile",
-   "tipo_organizacion": null,
-   "vertical_sugerida": [],
-   "link": "https://www.pegasconsentido.cl/ofertas-laborales/753587-coordinador-de-comunicaciones",
+   "id_unica": "tnc:jr104532",
+   "fuente": "The Nature Conservancy",
+   "vacante": "Data Science Specialist I - Especialista Ciências I",
+   "empresa": "The Nature Conservancy",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Naturaleza"
+   ],
+   "link": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remote-Brazil/Data-Science-Specialist-I---Especialista-Cincias-I_JR104532",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Remote, Brazil / Brazil",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-04",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-18",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Location: Preferencialmente em São Paulo ou Belém\n Especialista Ciências I \n Applied Scientist I \n 1 - Um Resumo do que buscamos \n Na The Nature Conservancy (TNC), buscamos um(a) profissional com sólida formação científica e experiência no desenvolvimento de metodologias e análises avançadas de dados, capaz de transformar evidências em soluções para os desafios da conservação.\n O/A Especialista de Ciências I – Dados será responsável por conduzir análises complexas, desenvolver e testar abordagens metodológicas e orientar tecnicamente a implementação de soluções analíticas. Espera-se autonomia, rigor científico e capacidade de colaboração com equipes multidisciplinares, em alinhamento com os valores institucionais e os princípios da Cultura Viva da TNC , contribuindo para a qualidade das análises e para a tomada de decisões baseada em evidências.\n 2 – Descrição de Cargo \n Geral\n O/A Especialista de Ciências I atua como especialista técnico(a) no apoio às iniciativas de conservação da TNC Brasil, contribuindo para a aplicação do modelo Conservation by Design (CbD), sistemas de Business Intelligence e processos de Monitoramento, Avaliação e Aprendizado da TNC.\n O cargo concentra-se na produção, análise e interpretação de dados científicos, apoiando a classificação de alvos, a priorização de áreas e a avaliação de alternativas técnicas para conservação. Atua em colaboração com equipes internas de Ciências e Conservação, bem como com parceiros externos, como universidades e institutos de pesquisa. O/A Especialista I conduz análises e interpretações técnicas com base em evidências, formulando recomendações qualificadas que subsidiam a tomada de decisão, por meio de informações confiáveis, rastreáveis e tecnicamente sólidas, em alinhamento com as diretrizes institucionais estabelecidas pela liderança.\n Específica\n O/A Especialista de Ciências I – Dados atuará na elaboração e execução de planos de análise de dados , na seleção e aplicação de métodos estatísticos e geoespaciais e no desenvolvimento de modelos analíticos voltados aos desafios da conservação. Seu escopo inclui a aplicação de métodos quantitativos para avaliação de impacto de políticas públicas e programas de larga escala, a integração de dados secundários de diferentes fontes e o desenvolvimento de modelos de priorização espacial, análises temporais e machine learning .\n Em alinhamento com as diretrizes metodológicas estabelecidas pelo/a Coordenador/a de Ciência de Dados , será responsável pela …"
+  },
+  {
+   "id_unica": "tnc:jr104454",
+   "fuente": "The Nature Conservancy",
+   "vacante": "Director, Global Marketing Integration",
+   "empresa": "The Nature Conservancy",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Naturaleza"
+   ],
+   "link": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remote-Washington-DC/Director--Global-Marketing-Integration_JR104454",
+   "paises": [
+    "Brasil",
+    "México"
+   ],
+   "region_sugerida": "LATAM",
+   "ubicacion_original": "Remote, Washington D.C. / GEO / Remote - Brazil / GEO / Remote - Hong Kong / GEO / Remote - Mexico / GEO / Remote - United Kingdom / GEO / Remote - Kenya / United States of America (Remote)",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-03",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "What We Can Achieve Together \n The Director of Global Marketing Integration provides direction and leadership to connect TNC's global brand, marketing, and audience strategies across regions, acting as a bridge between global priorities and local market realities.\n Reporting to the Senior Director of Global Marketing and Communications, the Director will partner with senior leaders and colleagues across the organisation to turn the vision of a more connected marketing and communications function into practical, effective ways of working. By strengthening collaboration across markets, they will help build a function that is globally aligned, locally relevant, and better equipped to deliver results.\n This role will ensure that campaigns, brand initiatives, audience engagement strategies, and key activations are shaped by local insight, adapted for diverse audiences, and delivered in ways that advance TNC's revenue, influence, and conservation goals around the world.\n The Director will work closely with Regional Marketing and Communications Directors for Africa, Asia Pacific, Europe, Latin America, and their teams to strengthen capabilities, share ideas, and identify opportunities that increase brand recognition and support TNC's revenue, influence, and conservation ambitions.\n The Director will play a key role in implementing and championing systems, processes, and practices that enable Global Marketing and Communications (GMC) to work with greater clarity, consistency, and effect. They will help connect regional, country, and global teams around shared priorities while protecting the local knowledge, relationships, and expertise that make TNC successful around the world.\n Responsibilities & Scope: \n Strengthens TNC’s global brand by helping teams deploy resources to consistently articulate a clear, compelling and unified story about the organisation’s success, expertise and value to audiences around the world.\n Supports the teams around the world to develop marketing-centred objectives, clearly linking marketing and communications activity to audiences and outcomes.\n Uses shared brand principles, audience insights, and marketing practices to build recognition, trust, and relevance for TNC globally while enabling regional and local teams to adapt approaches for their markets and cultures.\n Leads the design and implementation of practical integration approaches that strengthen collaboration across Global Marketing and Communications, regional marketing and …"
+  },
+  {
+   "id_unica": "gggi:4010086201",
+   "fuente": "GGGI – Global Green Growth Institute",
+   "vacante": "NDC Investment Associate, Latin America and the Caribbean",
+   "empresa": "GGGI",
+   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
+   "vertical_sugerida": [
+    "Clima"
+   ],
+   "link": "https://job-boards.anz.greenhouse.io/globalgreengrowthinstitute/jobs/4010086201",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-06",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-03",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "<div class=\"content-intro\"><h1>INTRODUCTION TO GGGI</h1>\n<p>The Global Green Growth Institute (GGGI) is a treaty-based international, inter-governmental organization dedicated to supporting and promoting strong, inclusive and sustainable economic growth in developing countries and emerging economies. To learn more please visit <a href=\"https://gggi.org/about/\" target=\"_blank\">about GGGI</a> web page. </p>\n<p> </p>\n<p><em><strong>Application Deadline: </strong>Shown in the bottom of the page. All applications must be submitted by 10:00 PM (KST) on the closing date.</em></p>\n<p> </p></div><p><strong>Position Grade: </strong><span style=\"color: rgb(22, 145, 121);\">G6</span></p>\n<p><strong>Position Scale:</strong> <span style=\"color: rgb(22, 145, 121);\">Country Scale</span></p>\n<p><span style=\"color: rgb(22, 145, 121);\"><strong><span style=\"color: rgb(0, 0, 0);\">End date of appointment:</span></strong> 12/11/2030</span></p>\n<p> </p>\n<p><strong>Salary:<span style=\"color: rgb(22, 145, 121);\"> Applicable salary will depend on the selected duty station. </span></strong></p>\n<p><strong>Application Deadline:</strong> <strong><span style=\"color: rgb(22, 145, 121);\">Country 03/01/2027 22:00 (KST)</span></strong></p>\n<p> </p>\n<p> </p>\n<p><strong>Introduction</strong></p>\n<p><span data-contrast=\"auto\">In partnership with the European Commission, GGGI will implement the Global Gateway Climate Investment Facility. The four-year, EUR 10 million Facility will provide flexible, demand-driven technical assistance to EU partner countries to accelerate implementation of Nationally Determined Contributions (NDCs) by transforming climate commitments into investment-ready opportunities and financed implementation pathways.</span> <span data-contrast=\"none\">The Facility will operate through an integrated Policy–Project–Finance model, supporting enabling policy and institutional frameworks, project preparation and investment structuring, and developing financing solutions to mobilize public and private capital. It is expected to support up to 15 partner countries and contribute to mobilizing at least EUR 1 billion in NDC- and Global Gateway-aligned investment, including at least EUR 750 million in private capital.</span><span data-ccp-props=\"{\"335559738\":240,\"335559739\":240}\"> </span></p>\n<p> </p>\n<p><strong>Position Summary</strong></p>\n<p><span data-contrast=\"auto\">The NDC Investment Associate will support the identification, preparation, and implementation of technical …"
+  },
+  {
+   "id_unica": "itau:12964137",
+   "fuente": "Fundação Itaú",
+   "vacante": "Advogado(a) Pleno | Propriedade Intelectual",
+   "empresa": "Fundação Itaú",
+   "tipo_organizacion": "Fundación / fondo filantrópico",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fundacaoitau.gupy.io/jobs/12964137?jobBoardSource=gupy_public_page",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "São Paulo, São Paulo, Brasil, on-site",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-01",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-18",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "A Coordenação de Direitos Imateriais, Culturais e de Entretenimento atua dedicada à proteção e promoção de direitos relacionados à propriedade intelectual, direitos autorais, projetos e programas culturais e de entretenimento. \n A pessoa advogada atua em propriedade intelectual, especialmente em direitos autorais, para atuação consultiva e preventiva. \n ● Analisar, revisar e elaborar os mais variados tipos de contratos necessários para a segurança jurídica da Fundação; \n ● Realizar suporte jurídico adequado às áreas internas e aos diferentes tipos de projeto da Fundação; \n ● Acompanhar agenda normativa relacionada às atividades da Fundação; \n ● Negociar cláusulas contratuais, especialmente as relacionadas aos direitos autorais e direitos de imagem; \n ● Acompanhamento e registro de marcas; \n ● Analisar estratégias e riscos nas atuações da Fundação; \n ● Analisar e elaborar pareceres jurídicos, especialmente quando envolver propriedade intelectual; \n ● Realizar classificação indicativa de obras audiovisuais, cênicas, exposições e outras. \n Formação: Superior Completo - Direito , Pós-Graduação Completa - Outros \n Certificação: OAB \n Competências Técnicas: Amplo conhecimento em direitos autorais e conhecimento em direitos culturais , Conhecimento na legislação e procedimentos de classificação indicativa , Conhecimento e/ou vivência em terceiro setor é um diferencial , Pós-Graduação/MBA/Especialização na área de propriedade intelectual e/ou outras correlatas."
+  },
+  {
+   "id_unica": "itau:12942704",
+   "fuente": "Fundação Itaú",
+   "vacante": "Analista de Planejamento e Controladoria Pleno",
+   "empresa": "Fundação Itaú",
+   "tipo_organizacion": "Fundación / fondo filantrópico",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fundacaoitau.gupy.io/jobs/12942704?jobBoardSource=gupy_public_page",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "São Paulo, São Paulo, Brasil, on-site",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-30",
+   "publicacion_aproximada": false,
+   "deadline": "2027-02-23",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "A coordenação da Controladoria é responsável por contribuir com o planejamento e a sustentabilidade financeira da fundação, apoiando o atingimento dos objetivos estratégicos por meio do fornecimento de informações confiáveis para a tomada de decisão, ao longo das diferentes etapas do ciclo financeiro.\n A pessoa analista de Planejamento e Controle, apoia nas análises, envolvendo a rotina de acompanhamento do fechamento e monitoramento contábil, estruturação de controles e indicadores de gestão.\n • Executar e acompanhar o processo de fechamento contábil e gerencial, realizando análises, conciliações, validação de saldos em controles e relatórios, bem como identificando e propondo correções para inconsistências encontradas;\n • Desenvolver e implementar melhorias e customizações em relatórios e controles de média complexidade, conforme modelagem definida pela área, visando ampliar a qualidade das informações e apoiar o processo de tomada de decisão;\n • Atuar em conjunto com as áreas Contábil e Fiscal no atendimento a auditorias internas e externas, fiscalizações e órgãos reguladores, consolidando informações, elaborando análises e acompanhando o atendimento das demandas;\n • Atuar em interface com a área Financeira para acompanhamento e regularização de pendências financeiras e contábeis, contribuindo para a consistência das informações gerenciais e contábeis;\n • Apoiar e executar o processo de planejamento orçamentário, orientando as áreas em relação a dúvidas, projeções, consolidação das informações e reportando pontos de atenção;\n • Monitorar a execução orçamentária e analisar desvios entre realizado e planejado, contribuindo com recomendações e apoiando a tomada de decisão das áreas gestoras;\n • Elaborar análises gerenciais, estudos e projeções financeiras para suporte ao acompanhamento dos resultados institucionais;\n • Propor e implementar melhorias, simplificações e automatizações em processos, controles e indicadores da área, contribuindo para o fortalecimento da governança e da gestão financeira;\n • Atuar como ponto focal da área em temas relacionados ao planejamento orçamentário, relatórios gerenciais, indicadores e acurácia das informações reportadas.\n Formação: Superior Completo - Ciências Contábeis , Superior Completo - Finanças , Superior Completo - Administração , Superior Completo - Ciências Atuariais\n Tecnologia: Excel , Powerpoint , Power BI \n Certificação: CRC"
+  },
+  {
+   "id_unica": "itau:12963366",
+   "fuente": "Fundação Itaú",
+   "vacante": "Analista de Projetos de Tecnologia Pleno",
+   "empresa": "Fundação Itaú",
+   "tipo_organizacion": "Fundación / fondo filantrópico",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fundacaoitau.gupy.io/jobs/12963366?jobBoardSource=gupy_public_page",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "São Paulo, São Paulo, Brasil, on-site",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-30",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-31",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "A gerência de MediaLab tem o objetivo de organizar e estimular espaços de experimentação, realizar protótipos e prospecções de linguagem, assim como desenvolver e executar soluções diretamente dedicadas a programas e projetos das frentes de Educação e de Cultura, essa gerência compõe a área de TI da Fundação Itaú, com o objetivo de planejar e executar os projetos de Tecnologia propondo metodologias e processos, agregando valor e garantindo a criação e sustentação das soluções tecnológicas com o objetivo de apoiar as estratégias da Fundação e da Superintendência.\n Realizar gestão dos projetos com autonomia sob supervisão da liderança, apoiando gestores através de análises técnicas de segurança, viabilidade dos projetos, definição de escopo, assegurando as melhores práticas definidas, visando garantir a qualidade das entregas;\n Acompanhar o cronograma, orçamento e as etapas do fluxo dos projetos, sugerindo melhorias e ajustes no escopo dos projetos desde da etapa de estudo (pré-projeto) até sua finalização;\n Participar ativamente da estratégia da Fundação, garantindo o desdobramento das ações com os times de projetos, articulando com pares, áreas internas, parceiros e fornecedores para avaliação dos projetos.\n Atuar de forma crítica e propositiva contribuindo com sugestões de melhoria diretas e estratégicas sobre os processos da área, garantindo conformidade às diretrizes da Fundação Itaú. \n Realizar análises dos requisitos, desenhos dos fluxos e estimativas de desenvolvimento;\n Pesquisar novas tecnologias e softwares para propor novas possibilidades;\n Apoiar no desenvolvimento de projetos e softwares, verificação de possíveis erros, riscos e vulnerabilidades;\n Apoiar o time de projetos no acompanhamento dos projetos, ajudando a identificar riscos, e reportar o andamento do projeto;\n Propor melhorias nos fluxos de processos que podem ser automatizados ou transformados.\n Acompanhar a priorização de novos projetos para o portfólio;\n Prover metodologias e revisar processos de gestão de projetos adequadas para a realidade da Fundação Itaú.\n Realizar suporte de projetos, disseminando as ferramentas e metodologias de projetos e apoiando na realização de treinamentos; atuando na formação dos times em relação à governança ágil e tradicional;\n Apoiar os times de tecnologia no encerramento do projeto, garantindo as rotinas de documentação e passagem de conhecimento para o time de Sustentação;\n Analisar indicadores de tecnologia, consolidar backlog e andamento dos …"
+  },
+  {
+   "id_unica": "itau:12954042",
+   "fuente": "Fundação Itaú",
+   "vacante": "Analista de Segurança da Informação Sênior",
+   "empresa": "Fundação Itaú",
+   "tipo_organizacion": "Fundación / fondo filantrópico",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fundacaoitau.gupy.io/jobs/12954042?jobBoardSource=gupy_public_page",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "São Paulo, São Paulo, Brasil, on-site",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-30",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-14",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "A gerência de tecnologia lidera as frentes de infraestrutura e segurança da informação, sendo responsável por toda a operação estratégica de infraestrutura, cibersegurança, desenvolvimento e acompanhamento de sistemas de gestão e governança, gestão de riscos e incidentes e monitoria de indicadores.\n Implementar medidas de segurança da informação por meio das ferramentas disponíveis, com autonomia sob supervisão da liderança, propondo soluções e planos de ação alinhados às diretrizes da Fundação;\n Identificar vulnerabilidades, ameaças e riscos de segurança da informação, aplicando ações e correções para garantir a segurança dos dados e ativos da fundação;\n Monitorar e controlar os processos de segurança, identificando adequações necessárias para conformidade das medidas e políticas de segurança da informação;\n Participar de projetos de TI, contribuindo com a definição da arquitetura de segurança e com sugestões para implementação de soluções que atendam às necessidades da Fundação.\n Atuar na verificação e liberação de acessos aos colaboradores;\n Acompanhar e conduzir contratos e processos de pagamentos relacionados aos projetos de média complexidade, conduzindo o relacionamento com fornecedores de TI.\n Fazer a gestão dos fornecedores fornecedores de TI; assegurando o cumprimento das normas internas de segurança e garantindo o cumprimento de contratos e SLAs, buscando a melhoria contínua dos serviç os.Manter atualizações e organização de documentos,políticas e procedimentos relacionadas à segurança da informação.\n Formação - Ensino Superior Completo em: Tecnologia da Informação, Análise e Desenvolvimento de Sistemas, Segurança da Informação, Engenharia de Software ou áreas afins.\n Certificação: Itil Foundation v.3\n Competências Técnicas: Conhecimento em Governança, Habilidades com gestão de incidentes, ameaças e vulnerabilidade, Conhecimento em ferramenta de gerenciamento de usuários de rede (ex. Microsoft Active Directory). Conhecimento em gestão de ferramentas antivírus e EDR"
+  },
+  {
+   "id_unica": "itau:12953894",
+   "fuente": "Fundação Itaú",
+   "vacante": "Coordenação de Advocacy em Informação e Integração entre Arte, Cultura e Educação",
+   "empresa": "Fundação Itaú",
+   "tipo_organizacion": "Fundación / fondo filantrópico",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fundacaoitau.gupy.io/jobs/12953894?jobBoardSource=gupy_public_page",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "São Paulo, São Paulo, Brasil, on-site",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-27",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-31",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "A Gerência Executiva de Relações Governamentais atua na articulação estratégica com o poder público e organizações da sociedade civil para o desenho, o fortalecimento e a consolidação de políticas públicas de arte, cultura e educação, promovendo a integração transversal entre as diferentes frentes de atuação da Fundação Itaú.\n A pessoa responsável pela Coordenação de Informação e Integração entre Arte, Cultura e Educação atuará na Fundação Itaú com o propósito de antecipar agendas, qualificar posicionamentos e ampliar a incidência institucional em políticas públicas. A posição lidera e desenvolve a equipe da área, conectando inteligência de contexto, evidências e relacionamento institucional às prioridades estratégicas da organização. Além disso, promove a articulação com os poderes Executivo, Legislativo e Judiciário (nas diferentes esferas federativas) e constrói coalizões e alianças nas pautas de arte, cultura, educação e trabalho. \n Liderar e desenvolver pessoas : Coordenar a equipe da área por meio de rituais de acompanhamento e feedback contínuo, organizando fluxos de trabalho, alinhando prioridades e promovendo o desenvolvimento profissional.\n Monitorar o debate público e a conjuntura : Acompanhar notícias e cenários relativos aos temas da área, realizando a curadoria de informações estratégicas para identificar oportunidades de atuação.\n Subsidiar posicionamentos institucionais : Apoiar a Gerência Executiva na construção de linhas argumentativas ancoradas em sínteses de dados, evidências e marcos normativos legais.\n Promover a transversalidade de agendas : Integrar as temáticas de arte, cultura, educação e trabalho a outros temas contemporâneos relevantes para a atuação da Fundação.\n Coordenar a gestão da informação : Estruturar e organizar dados, pesquisas e evidências (internas e públicas) para apoiar decisões estratégicas e realizar interface com as Superintendências de Conhecimento e Estratégia Institucional e de Governança e Transformação Digital (GTD).\n Liderar a produção de materiais de incidência : Transformar pesquisas e dados técnicos em relatórios executivos, notas técnicas e apresentações visuais para reuniões, audiências públicas e espaços de relações governamentais.\n Gerenciar rotinas administrativas e orçamentárias : Conduzir o planejamento e controle orçamentário da coordenação, acompanhando contratos, pagamentos e o relacionamento com fornecedores.\n Formação superior completa em Gestão Pública, Comunicação, Ciências Sociais, …"
+  },
+  {
+   "id_unica": "itau:12534645",
+   "fuente": "Fundação Itaú",
+   "vacante": "Analista de Desenvolvimento e Estudos Pleno",
+   "empresa": "Fundação Itaú",
+   "tipo_organizacion": "Fundación / fondo filantrópico",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://itausocial.gupy.io/jobs/12534645?jobBoardSource=gupy_public_page",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "São Paulo, São Paulo, Brasil, on-site",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-04",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-17",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "A coordenação de Desenvolvimento e Estudos tem como objetivo desenvolver e disseminar conteúdos educacionais por meio de pesquisas aplicadas, estudos e projetos pilotos visando apoiar o poder público e demais agentes educativos na redução das desigualdades de aprendizagem e das trajetórias educacionais de crianças e adolescentes no país. \n Realizar gestão dos projetos sob sua responsabilidade com média supervisão da liderança envolvendo a interface com parceiros e secretarias da educação, acompanhando o cronograma, orçamento e as etapas do fluxo dos projetos e sinalizando oportunidades de melhoria e possíveis ajustes no escopo dos projetos. \n Articular com parceiros, fornecedores e representantes do poder público (secretarias de educação, gestores escolares e professores), com apoio da liderança. \n Acompanhar contratos e processos de pagamento relacionados aos projetos de média a alta complexidade. \n Apoiar na gestão de projetos piloto envolvendo recursos didático-pedagógicos a partir de conteúdos distintos voltados para os diferentes públicos; \n Contribuir para o monitoramento e avaliação dos projetos. \n Atuar na elaboração e desenvolvimento de estudos, mapeamentos e pesquisas alinhadas aos desafios das frentes prioritárias do Itaú Social, com foco na educação infantil e nos anos finais do ensino fundamental (6º ao 9º ano). \n Produzir e analisar relatórios de estudos e pesquisa de média complexidade. \n Sistematizar informações e conteúdos para divulgação dos projetos da Fundação Itaú. \n Graduação completa em Administração Pública, Políticas Públicas, Administração, Ciências Sociais, Economia, Educação, Relações Internacionais ou áreas afins;\n Experiência com p rojetos de pesquisa e estudos aplicados; \n Conhecimento dos marcos legais e políticas da área da Educação Básica como PNE, LDB, BNCC, SAEB, FUNDEB, Leis 10.639 e 11.645; \n Experiência de interlocução com o poder público; \n Conhecimento das políticas públicas de educação no Brasil; Marcos legais da Educação Básica, Sistema Nacional de Educação e regime de colaboração;\n Habilidades com metodologias de gestão de projetos, dados e indicadores; \n Disponibilidade para viagens. \n Desejável: \n Conhecimento em linguagens de programação \n Habilidades de monitoramento e avaliação de políticas públicas de educação; \n Experiência com gestão pública ou Investimento Social Privado (ISP); \n Inglês e/ou espanhol a nível intermediário."
+  },
+  {
+   "id_unica": "avina:236",
+   "fuente": "Fundación Avina",
+   "vacante": "Consultoría: Elaboración de índice de vulnerabilidad social ante olas de calor y generación de insumos para su integración en las plataformas SIMARCC y SNIC",
+   "empresa": "Fundación Avina",
+   "tipo_organizacion": "Fundación / fondo filantrópico",
+   "vertical_sugerida": [
+    "Desarrollo Social",
+    "Naturaleza"
+   ],
+   "link": "https://avina.bamboohr.com/careers/236",
+   "paises": [
+    "Argentina"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Argentina, Argentina, Argentina",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-26",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "TÉRMINOS DE REFERENCIA \n Consultoría: Elaboración de índice de vulnerabilidad social ante olas de calor y generación de insumos para su integración en las plataformas SIMARCC y SNIC \n Fecha de Inicio: diciembre de 2026 \n Ubicación: Argentina \n Referente de Contacto: Coordinadora del componente 4 sobre gobernanza y financiamiento climático del proyecto IKI “Promoting low-carbon and climate resilient development pathways for Argentina (ProCLIM-AR)”- \n Proyecto: Promoción de vías de desarrollo bajas en carbono y resilientes al clima para Argentina (ProCLIM-AR). \n Organismo Financiador: Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH Dag-Hammarskjöld--Weg 1 - 5 65760 Eschborn República Federal de Alemania. \n Organización: Fundación AVINA \n Con sus raíces en América Latina, Fundación Avina es una fundación global que conecta, orienta y moviliza recursos (financieros y no financieros) para promover esfuerzos colaborativos, diseñados para abordar los desequilibrios del sistema que afectan a las personas más vulnerables en el Sur global. Nuestra visión es un mundo sostenible, próspero, democrático y justo inspirado en su diversidad. Para ello, promovemos el impacto colaborativo, enfocándonos en estos tres pilares interconectados del desarrollo sostenible: 1) Acción Climática; 2) Economía Justa y Regenerativa; 3) Innovación Democrática. www.avina.net . \n Uno de los procesos colaborativos que Fundación Avina dinamiza es la agenda de Resiliencia y Transición Climática en la cual articula esfuerzos con empresas, gobiernos, la academia y otros actores para promover cambios sistémicos en las ciudades. Avina desarrolla esta estrategia regional con el objetivo de implementar soluciones para mitigar la desigualdad social y los impactos ambientales, climáticos y económicos, contribuyendo a la sustentabilidad y resiliencia urbana. En este marco, forma parte del consorcio de organizaciones a cargo de la implementación del Proyecto “Promover vías de desarrollo bajas en carbono y resilientes al clima para Argentina – ProCLIM-AR”. \n Como parte de las actividades del componente 4 de ProCLIM-AR, se busca apoyar el diseño, desarrollo e implementación del Sistema Nacional de Información de Cambio Climático (SNICC), herramienta clave para garantizar la transparencia climática y potenciar la transversalización del cambio climático en la toma de decisiones. El SNIC, establecido en el artículo 17 de la Ley de presupuestos mínimos 27.520, se encuentra operativo …"
+  },
+  {
+   "id_unica": "hrw:8959190002",
+   "fuente": "Human Rights Watch",
+   "vacante": "Senior Researcher, Human Rights and Artificial Intelligence",
+   "empresa": "Human Rights Watch",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8959190002",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Amsterdam; Berlin, Berlin, Germany; Brussels, Belgium; Johannesburg, Gauteng, South Africa; London, England, United Kingdom; Los Angeles, California, United States; Nairobi, Nairobi, Kenya; New York, New York, United States; San Francisco, California, United States; Stockholm, Stockholms län, Sweden",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-23",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "<p><strong>FULL-TIME JOB VACANCY</strong><br><strong>Senior Researcher on Human Rights and Artificial Intelligence</strong><br><strong>Technology, Rights and Investigations Division</strong><br><strong>Multiple Office Locations Considered</strong><br><strong>Application Deadline: December 13, 2026</strong><br> <br>Human Rights Watch (HRW) is seeking a highly qualified Senior Researcher on Human Rights and Artificial Intelligence to investigate, analyze, and advocate against human rights abuses worldwide related to artificial intelligence. The role of the Senior Researcher will include documenting and conveying the rights implications of various forms of artificial intelligence and other algorithmic decision-making being developed and deployed by governments and private sector actors around the world for exclusion and repression, including information control and censorship and discriminatory decision making, especially in high-risk contexts, for example by law enforcement and immigration authorities. Experience working on the impact of AI or other technology issues in Asia is preferred.</p>\n<p>The role sits in the Tech and Human Rights team within the broader Technology, Rights and Investigations Division and will report to the Deputy Director based in New York. The Senior Researcher on Human Rights and Artificial Intelligence will collaborate with other team members in the Technology, Rights and Investigations Division, and colleagues in regional and thematic divisions, and other relevant departments of HRW, including media, legal and policy team, and the advocacy department.</p>\n<p>The successful candidate will have deep domain expertise, as well as a track record of conducting research and investigations at the intersection of human rights abuses and AI. The role will be based in any of the following locations where HRW has an office, and will be expected to work from the office on an as-needed basis: New York, Washington DC, Los Angeles, San Francisco, Toronto, Sao Paulo, London, Brussels, Amsterdam, Berlin, Nairobi, Johannesburg, Beirut, or Stockholm. </p>\n<p><span style=\"text-decoration: underline;\"><strong>Responsibilities:</strong></span><br>1. Develop a plan for strategic research and advocacy for influencing the development, application, and regulation of artificial intelligence and similar technologies by governments and the private sector to ensure respect for internationally recognized human rights, including non-discrimination and …"
+  },
+  {
+   "id_unica": "watershed:4c961d45-cc3b-4dd6-9b4a-59e793679ef7",
+   "fuente": "Watershed",
+   "vacante": "Senior accountant",
+   "empresa": "Watershed",
+   "tipo_organizacion": "Empresa",
+   "vertical_sugerida": [
+    "Clima"
+   ],
+   "link": "https://jobs.ashbyhq.com/Watershed/4c961d45-cc3b-4dd6-9b4a-59e793679ef7",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "Mexico City (remote)",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-01",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "About Watershed\n Watershed is the enterprise sustainability platform. Companies like Airbnb, Carlyle Group, FedEx, Visa, and Dr. Martens use Watershed to manage climate and ESG data, produce audit-ready metrics for voluntary and regulatory reporting including CSRD, and drive real decarbonization. We are looking for team members who love product-building, want to work hard at a mission-oriented startup, and will collaborate with us in shaping the culture of a growing team.\n We have offices in San Francisco, New York, Denver, London, Paris, Berlin, Sydney, Mexico City, and remote team members across the US and Europe. We hope that you'll be interested in joining us!\n The role\n We are looking for a hands-on, tech-forward Senior Accountant to own key pillars of our Corporate General Ledger, month-end financial close, and financial reporting engine.\n This is a US GAAP-based role supporting our global, consolidated reporting; knowledge of Mexican statutory/monthly reporting requirements or UK GAAP is a plus, not a requirement.\n In this role, you will take ownership of critical areas of our balance sheet and P&L. Beyond standard corporate accounting, you will own the complex accounting for our carbon credits offerings to ensure audit-ready accuracy and tracking.\n This is a build-and-scale role for someone who thrives in complexity and cares deeply about accuracy. You will partner cross-functionally with FP&A, Sales, Accounting Systems, and Payroll to turn evolving business needs into scalable, audit-ready accounting frameworks.\n We are heavily focused on close acceleration and modernizing our accounting operations. You will partner with our team to help evaluate, test, and implement AI tools, data automation, and modern workflows to transition manual close mechanics into automated subledgers while maintaining an audit-ready standard.\n What You’ll Do \n Core GL Close, Financial Reporting & Flux Analysis \n Own the GL close for core balance sheet accounts, including Cash, Prepaids, Fixed Assets, Leases, Accruals, Payroll Liabilities, and short/long-term account classifications.\n Record monthly Stock-based Compensation (“SBC”) journal entries, track early exercise activity, and reconcile equity-related balance sheet accounts.\n Assist in building monthly US GAAP Financial Statements while maintaining period-end cutoff discipline.\n Perform monthly flux analysis to explain business drivers, spot trends or anomalies, and ensure financial accuracy.\n Identify close …"
+  },
+  {
+   "id_unica": "watershed:e93b9fbb-ae51-4b81-b6b4-79ac01fe55a0",
+   "fuente": "Watershed",
+   "vacante": "Accounting manager",
+   "empresa": "Watershed",
+   "tipo_organizacion": "Empresa",
+   "vertical_sugerida": [
+    "Clima"
+   ],
+   "link": "https://jobs.ashbyhq.com/Watershed/e93b9fbb-ae51-4b81-b6b4-79ac01fe55a0",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "Mexico City (remote)",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-01",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "About Watershed\n Watershed is the enterprise sustainability platform. Companies like Airbnb, Carlyle Group, FedEx, Visa, and Dr. Martens use Watershed to manage climate and ESG data, produce audit-ready metrics for voluntary and regulatory reporting including CSRD, and drive real decarbonization. We are looking for team members who love product-building, want to work hard at a mission-oriented startup, and will collaborate with us in shaping the culture of a growing team.\n We have offices in San Francisco, New York, Denver, London, Paris, Berlin, Sydney, Mexico City, and remote team members across the US and Europe. We hope that you'll be interested in joining us!\n The role\n Watershed is seeking an experienced Accounting Manager to own our global general ledger accounting, financial close, and audit preparation as we scale. This role will be responsible for accurate financial reporting, strong internal controls, and full audit cycle execution. You'll also directly manage and mentor accounting team members as our accounting team grows.\n This is a US GAAP-based role supporting our global, consolidated reporting; knowledge of Mexican statutory/monthly reporting requirements or UK GAAP is a plus, not a requirement.\n As Accounting Manager, you'll be the engine behind our financial close process and the point person for audit execution and statutory compliance across all Watershed entities and geographies. You'll own complex technical accounting areas including lease accounting, equity transactions, and tax compliance, while building scalable processes and controls to support our ambitious growth trajectory. Working closely with our Technical Accounting team, external auditors, and cross-functional partners, you'll ensure our financial reporting is accurate, timely, and audit-ready.\n This is an exceptional opportunity for someone who thrives in high-growth environments, loves building systems and processes from the ground up, and wants to make a meaningful impact on both our business and global climate action.\n What You'll Do \n GL Management & Financial Close \n Manage the global general ledger, chart of accounts, and intercompany accounting.\n Lead and mentor a growing accounting team, providing technical review and coaching, and building a high-performing, inclusive team dynamic that thrives in a fast-paced environment.\n Drive the monthly, quarterly, and annual close process end-to-end across all Watershed entities and geographies, ensuring accuracy, …"
+  },
+  {
+   "id_unica": "watershed:41cabfed-b596-4369-8d12-e069d19d74dd",
+   "fuente": "Watershed",
+   "vacante": "Recruiting operations and program manager",
+   "empresa": "Watershed",
+   "tipo_organizacion": "Empresa",
+   "vertical_sugerida": [
+    "Clima"
+   ],
+   "link": "https://jobs.ashbyhq.com/Watershed/41cabfed-b596-4369-8d12-e069d19d74dd",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "Mexico City (remote)",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-04",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "About Watershed\n Watershed is the enterprise sustainability platform. Companies like Airbnb, Carlyle Group, FedEx, Visa, and Dr. Martens use Watershed to manage climate and ESG data, produce audit-ready metrics for voluntary and regulatory reporting including CSRD, and drive real decarbonization. We are looking for team members who love product-building, want to work hard at a mission-oriented startup, and will collaborate with us in shaping the culture of a growing team.\n We have offices in San Francisco, New York, Denver, London, Paris, Berlin, Sydney, Mexico City, and remote team members across the US and Europe. We hope that you'll be interested in joining us!\n The role\n Watershed is building the enterprise sustainability platform that helps companies measure, report, and act on their emissions. As we grow, our recruiting team needs an operating system that makes hiring clear, predictable, and measurable for recruiters, hiring managers, and company leaders.\n We’re looking for a Recruiting Operations and Program Manager to build and improve the processes, systems, and operating rhythms that support hiring across Watershed. You’ll work at the intersection of Recruiting, People, Finance, and business leaders to turn ambiguous recruiting challenges into clear processes and measurable outcomes.\n This role will own the operating infrastructure behind recruiting, from headcount request and role approval through kickoff, funnel management, offer approval, and forecasting. You’ll help make sure that the right information is captured at the right time, that stakeholders understand their responsibilities, and that leaders have a trusted view of recruiting health.\n It will also own enablement programs e.g. AI in recruiting, Interviewer and Hiring Manager training, as well as talent channel development programs i.e. locally relevant but globally informed employer branding and recruiting marketing.\n The role is based in our Mexico City office. Where we have offices, employees are generally expected to work from the office four days per week, with Wednesday as the typical work-from-home day.\n You will\n Own the recruiting operations roadmap, translating business needs and recruiting team priorities into sequenced programs with clear owners, milestones, and success measures.\n Own our recruiting enablement roadmap including branding, training and candidate channel development.\n Build and maintain a recruiting metrics framework to inform stakeholders, support …"
+  },
+  {
+   "id_unica": "watershed:0e118db6-d5a4-47f8-8f17-5b3240039631",
+   "fuente": "Watershed",
+   "vacante": "Recruiting coordinator",
+   "empresa": "Watershed",
+   "tipo_organizacion": "Empresa",
+   "vertical_sugerida": [
+    "Clima"
+   ],
+   "link": "https://jobs.ashbyhq.com/Watershed/0e118db6-d5a4-47f8-8f17-5b3240039631",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "Mexico City (remote)",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-23",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "About Watershed\n Watershed is the enterprise sustainability platform. Companies like Airbnb, Carlyle Group, FedEx, Visa, and Dr. Martens use Watershed to manage climate and ESG data, produce audit-ready metrics for voluntary and regulatory reporting including CSRD, and drive real decarbonization. We are looking for team members who love product-building, want to work hard at a mission-oriented startup, and will collaborate with us in shaping the culture of a growing team.\n We have offices in San Francisco, New York, Denver, London, Paris, Berlin, Sydney, Mexico City, and remote team members across the US and Europe. We hope that you'll be interested in joining us!\n The role\n We are looking for a Recruiting Coordinator to join our team in Mexico City and support our Global talent organization. Our team is responsible for bringing the very best talent to Watershed in order to power the teams working to accelerate the climate economy. It's a rare opportunity to channel your skills into solving one of the most challenging and impactful problems of our generation. We value individuals who are excited to own the coordination process while always striving for excellence and a world class candidate experience.\n This position is a 6 month contract with the goal of converting to full time. It is based in our Mexico City office 4 days per week.\n You will: \n Schedule complex phone, virtual, and in-person interviews working across multiple time zones with multiple recruiting partners\n Manage logistics for the recruiting process, including room bookings, travel arrangements, and greeting candidates onsite in the Mexico City office\n Build strong relationships with our recruiting team and hiring managers to drive an exceptional recruiting process\n Own the end-to-end candidate experience while always having an input on improving the recruiting process\n Proactively address inefficiencies, leverage our tools/technologies, and implement process improvements\n Master our applicant tracking system, scheduling tools, and organizational products, including Ashby, Notion, Google Workspace and Dust\n You might be a fit if you: \n Have previous experience in a Recruiting Coordinator or other relevant project management or customer service role\n Have strong attention to detail with proven operational and systems thinking\n Have proven ability to manage and prioritize multiple tasks in a high-demand environment while demonstrating professionalism\n Are excited to use AI to drive …"
+  },
+  {
+   "id_unica": "fas:326348",
+   "fuente": "FAS – Fundação Amazônia Sustentável",
+   "vacante": "Especialista em Salvaguardas - Vaga nº 159/2026",
+   "empresa": "Fundação Amazônia Sustentável (FAS)",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Naturaleza",
+    "Desarrollo Social"
+   ],
+   "link": "https://fas-amazonia.factorial.com/job_posting/especialista-em-salvaguardas-vaga-n-159-2026-326348",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Brasília, Brasil",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-30",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-10",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Ofertas de trabalho > Especialista em Salvaguardas - Vaga nº 159/2026 Especialista em Salvaguardas - Vaga nº 159/2026 Clt Tempo integral Brasília, DF, Brasil Sociobioeconomia na Amazônia (SBA) Área/programa: Sociobioeconomia na Amazônia Tipo de contratação: CLT por tempo determinado Período de inscrição: De 30 de novembro a 10 de dezembro de 2026, até as 9h (horário de Manaus) Local de atuação: Brasília/DF, Ministério do Meio Ambiente e Mudança do Clima (MMA) SOBRE A FAS Criada em 2008, a Fundação Amazônia Sustentável (FAS) é uma organização da sociedade civil, sem fins lucrativos, que promove o desenvolvimento sustentável na Amazônia. Reconhecida como entidade de assistência social, a FAS trabalha para garantir direitos de populações tradicionais — como comunidades ribeirinhas, povos indígenas, quilombolas e populações periféricas — por meio de um olhar sistêmico, atuação contextualizada, empoderamento social, desenvolvimento e inovação. Saiba mais (aqui). DESCRIÇÃO DA VAGA A Fundação Amazônia Sustentável (FAS) está contratando uma pessoa Especialista em Salvaguardas Socioambientais para (i) apoiar na implantação e operacionalização dos processos e instrumentos estabelecidos no Sistema de Gestão de Riscos Ambientais e Sociais da FAS (SGAS FAS) no nível do programa, (ii) contribuir para o pleno atendimento do Plano de Compromisso Ambiental e Social (PCAS) do Projeto Sociobioeconomia na Amazônia, (iii) para promover a compatibilização e integração dos processos de A&S no âmbito do projeto Sociobioeconomia na Amazônia VINCULAÇÃO INSTITUCIONAL E LOCAL DE ATUAÇÃO A pessoa profissional será contratada pela FAS, à qual estará vinculada técnica e administrativamente. A posição terá base em Brasília/DF, com atuação presencial ou híbrida, conforme as necessidades do projeto. A atuação será em articulação com o MMA no âmbito da execução do projeto, sem qualquer vínculo funcional ou subordinação administrativa ao Ministério. A supervisão técnica, definição de prioridades, validação de entregas e acompanhamento de desempenho serão de responsabilidade exclusiva da FAS, por meio da Gerência de Cooperação Internacional. PRINCIPAIS RESPONSABILIDADES E FUNÇÕES • Implementar e acompanhar os procedimentos de salvaguardas socioambientais do projeto. Realizar análises de riscos ambientais e sociais de projetos, atividades e contratações. Elaborar pareceres, notas técnicas, checklists e relatórios de salvaguardas. Analisar Planos de Ação Ambiental e Social (PAAS) e acompanhar s"
+  },
+  {
+   "id_unica": "fas:336539",
+   "fuente": "FAS – Fundação Amazônia Sustentável",
+   "vacante": "Contratação de Pessoa Física – Consultoria para Serviço de Apoio Técnico de Aplicação de Linha de Base Final para o Projeto DICARA em Eirunepé/AM|nº 204/2026",
+   "empresa": "Fundação Amazônia Sustentável (FAS)",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Naturaleza",
+    "Desarrollo Social"
+   ],
+   "link": "https://fas-amazonia.factorial.com/job_posting/contratacao-de-pessoa-fisica-consultoria-para-servico-de-apoio-tecnico-de-aplicacao-de-linha-de-base-final-para-o-projeto-dicara-em-eirunepe-am-n-204-2026-336539",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Eirunepé, Brasil",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-30",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-15",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Ofertas de trabalho > Contratação de Pessoa Física – Consultoria para Serviço de Apoio Técnico de Aplicação de Linha de Base Final para o Projeto DICARA em Eirunepé/AM|nº 204/2026 Contratação de Pessoa Física – Consultoria para Serviço de Apoio Técnico de Aplicação de Linha de Base Final para o Projeto DICARA em Eirunepé/AM|nº 204/2026 Híbrido (Eirunepé, Amazonas, Brasil) Gerência do Programa de Educação para Sustentabilidade (PES) Área/programa: Programa Educação para a Sustentabilidade (PES) Tipo de contratação: Pessoa Física Prazo de vigência do contrato: 45 dias Período de inscrição: De 30 de novembro a 15 de dezembro de 2026, até as 09h00 (Horário de Manaus). LINK TDR: LINK SOBRE A FAS Criada em 2008, a Fundação Amazônia Sustentável (FAS) é uma organização da sociedade civil e sem fins lucrativos que promove o desenvolvimento sustentável na Amazônia. Reconhecida como uma entidade de assistência social, a FAS trabalha para garantir direitos de populações tradicionais de comunidades ribeirinhas, povos indígenas, quilombolas e periféricos por olhar sistêmico, atuação contextualizada, empoderamento social, desenvolvimento e inovação. Saiba mais (aqui) DESCRIÇÃO DA VAGA A Fundação Amazônia Sustentável (FAS) está contratando Pessoa Física para prestação de serviços de consultoria para execução da Linha de Base Final do Projeto DICARA, em Eirunepé/AM. A atuação compreende a aplicação de formulários diagnósticos junto às famílias residentes na área de abrangência da Reserva Extrativista do Rio Gregório e Alto Rio Juruá, além da sistematização das informações coletadas, incluindo tabulação de dados, elaboração de gráficos, apresentações em PowerPoint e análises comparativas entre as Linhas de Base Inicial e Final. O serviço terá duração de 45 dias, com recursos provenientes do FUMCAD PRINCIPAIS RESPONSABILIDADES E FUNÇOES Aplicação do formulário da Linha de Base em locais predeterminados, em coordenação com as comunidades da RESEX Gregório e Alto Rio Juruá; Utilização de formulário digital do programa KoBo, em tablets disponibilizados pelo Projeto DICARA; Entrega dos tablets com as informações coletadas à equipe DICARA; Sistematização dos dados coletados; Tabulação e disponibilização dos dados dos formulários; Apresentação dos dados em formato PPT, conforme modelo apresentado pela equipe; Participação em reuniões para organização das informações e dos dados; Suporte à equipe de coordenação com os dados da Linha de Base; Elaboração de relatórios; Apoio e partic"
+  },
+  {
+   "id_unica": "fas:336816",
+   "fuente": "FAS – Fundação Amazônia Sustentável",
+   "vacante": "Contratação de Pessoa Jurídica para Prestação de Serviços de Apoio Técnico-Administrativo à Gestão de Projetos – Oportunidade nº 205/2026",
+   "empresa": "Fundação Amazônia Sustentável (FAS)",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Naturaleza",
+    "Desarrollo Social"
+   ],
+   "link": "https://fas-amazonia.factorial.com/job_posting/contratacao-de-pessoa-juridica-para-prestacao-de-servicos-de-apoio-tecnico-administrativo-a-gestao-de-projetos-oportunidade-n-205-2026-336816",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Manaus, Brasil",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-04",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-24",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Ofertas de trabalho > Contratação de Pessoa Jurídica para Prestação de Serviços de Apoio Técnico-Administrativo à Gestão de Projetos – Oportunidade nº 205/2026 Contratação de Pessoa Jurídica para Prestação de Serviços de Apoio Técnico-Administrativo à Gestão de Projetos – Oportunidade nº 205/2026 Pj Tempo integral Híbrido (Manaus, AM, Brasil) GCI - Gerência de Cooperação Internacional Área/programa: Gerência Cooperação Internacional (GCI) Tipo de contratação: Pessoa Jurídica Prazo de vigência do contrato: 12 meses Período de inscrição: De 4 a 24 de dezembro de 2026, até as 09h00 (Horário de Manaus). Link do TDR SOBRE A FAS Criada em 2008, a Fundação Amazônia Sustentável (FAS) é uma organização da sociedade civil e sem fins lucrativos que promove o desenvolvimento sustentável na Amazônia. Reconhecida como uma entidade de assistência social, a FAS trabalha para garantir direitos de populações tradicionais de comunidades ribeirinhas, povos indígenas, quilombolas e periféricos por olhar sistêmico, atuação contextualizada, empoderamento social, desenvolvimento e inovação. Saiba mais (aqui) DESCRIÇÃO DA VAGA A Fundação Amazônia Sustentável (FAS), por meio da Gerência de Cooperação Internacional, busca profissional, mediante contratação de pessoa jurídica (PJ), para prestação de serviços de apoio técnico-administrativo à gestão de projetos. A oportunidade tem como objetivo contribuir para o planejamento, a organização e o acompanhamento das atividades dos projetos, abrangendo a gestão documental, a consolidação de informações, o monitoramento de prazos e entregas, o apoio aos processos administrativos e financeiros, bem como a organização de agendas, reuniões e eventos institucionais. Espera-se que o profissional contribua para o aprimoramento dos fluxos de trabalho, a organização e a confiabilidade das informações e o cumprimento dos compromissos institucionais, atuando de forma colaborativa com as diferentes equipes e unidades executoras dos projetos. A prestação dos serviços será realizada em modalidade híbrida, com atuação em Manaus/AM e previsão contratual de 12 meses, condicionada à avaliação técnica satisfatória dos três primeiros meses de execução. PRINCIPAIS RESPONSABILIDADES E FUNÇOES Assessoria em planejamento e acompanhamento das atividades previstas pelo Programa e unidades executoras contempladas em Manaus, Belém e Brasília; Organização da agenda dos compromissos do Gerente, tais como: reuniões, oficinas, debates, eventos e seminários (presenciais e"
+  },
+  {
+   "id_unica": "fas:336106",
+   "fuente": "FAS – Fundação Amazônia Sustentável",
+   "vacante": "Contratação de Pessoa Jurídica Consultora para Atividades Administrativo-Financeiras/Controladoria DICARA Manicoré| nº 203/2026",
+   "empresa": "Fundação Amazônia Sustentável (FAS)",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Naturaleza",
+    "Desarrollo Social"
+   ],
+   "link": "https://fas-amazonia.factorial.com/job_posting/contratacao-de-pessoa-juridica-consultora-para-atividades-administrativo-financeiras-controladoria-dicara-manicore-n-203-2026-336106",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Manaus, Brasil",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-30",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-15",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Ofertas de trabalho > Contratação de Pessoa Jurídica Consultora para Atividades Administrativo-Financeiras/Controladoria DICARA Manicoré| nº 203/2026 Contratação de Pessoa Jurídica Consultora para Atividades Administrativo-Financeiras/Controladoria DICARA Manicoré| nº 203/2026 Outro Tempo integral Manaus, AM, Brasil Gerência do Programa de Educação para Sustentabilidade (PES) Área/programa: Programa Educação para a Sustentabilidade (PES) Tipo de contratação: Pessoa Jurídica Prazo de vigência do contrato: 40 dias Período de inscrição: De 30 de novembro a 15 dezembro de 2026, até as 09h00 (Horário de Manaus). Link TDR : LINK SOBRE A FAS Criada em 2008, a Fundação Amazônia Sustentável (FAS) é uma organização da sociedade civil e sem fins lucrativos que promove o desenvolvimento sustentável na Amazônia. Reconhecida como uma entidade de assistência social, a FAS trabalha para garantir direitos de populações tradicionais de comunidades ribeirinhas, povos indígenas, quilombolas e periféricos por olhar sistêmico, atuação contextualizada, empoderamento social, desenvolvimento e inovação. Saiba mais (aqui) DESCRIÇÃO DA VAGA A Fundação Amazônia Sustentável (FAS) está contratando Pessoa Jurídica Prestadora de Serviço para executar atividades relacionadas à área Administrativa-Financeira/Controladoria, em conjunto com a equipe da instituição, no âmbito do Projeto DICARA Manicoré, com recursos provenientes do FUMCAD. PRINCIPAIS RESPONSABILIDADES E FUNÇOES Realizar análises de conciliação bancária; Elaborar relatórios de prestação de contas das doações; Realizar o fechamento de dados financeiros e orçamentários; Analisar e organizar documentos e informações necessários para a prestação de contas parcial e final junto ao parceiro. REQUISITOS E HABILIDADES Área de formação: Nível superior completo em Administração, Contabilidade ou áreas afins. Competências e qualificações: Habilidade em informática (Word, Excel, PowerPoint e Internet); Capacidade de análise crítica e planejamento; Facilidade de comunicação oral e escrita para elaboração de documentos; Facilidade de relacionamento interpessoal e trabalho em equipe; Iniciativa e comprometimento institucional; Habilidade na elaboração de correspondências; Capacidade de elaborar relatórios técnicos das atividades desenvolvidas; Pontualidade e comprometimento com prazos e metas; Boa capacidade analítica, com habilidade para resolver problemas e propor soluções; Proatividade para lidar com fluxos dinâmicos; Comprometimento inst"
+  },
+  {
+   "id_unica": "fas:336426",
+   "fuente": "FAS – Fundação Amazônia Sustentável",
+   "vacante": "Oportunidade Nº 209/ 2026 - Contratação De Serviços De Infraestrutura Hídrica Comunitária, Energia Solar Fotovoltaica E Irrigação Na Floresta Estadual De Maués (Am)",
+   "empresa": "Fundação Amazônia Sustentável (FAS)",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Naturaleza",
+    "Desarrollo Social"
+   ],
+   "link": "https://fas-amazonia.factorial.com/job_posting/oportunidade-n-209-2026-contratacao-de-servicos-de-infraestrutura-hidrica-comunitaria-energia-solar-fotovoltaica-e-irrigacao-na-floresta-estadual-de-maues-am-336426",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Maués, Brasil",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-27",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-12",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Ofertas de trabalho > Oportunidade Nº 209/ 2026 - Contratação De Serviços De Infraestrutura Hídrica Comunitária, Energia Solar Fotovoltaica E Irrigação Na Floresta Estadual De Maués (Am) Oportunidade Nº 209/ 2026 - Contratação De Serviços De Infraestrutura Hídrica Comunitária, Energia Solar Fotovoltaica E Irrigação Na Floresta Estadual De Maués (Am) Fornecedor/Contratado Tempo integral Maués, Amazonas, Brasil Gestão de Aquisição e Contratos (GAC) ­ Oportunidade Nº 209/ 2026 - Contratação De Serviços De Infraestrutura Hídrica Comunitária, Energia Solar Fotovoltaica E Irrigação Na Floresta Estadual De Maués (Am) Área / Programa Superintendência de Desenvolvimento Sustentável de Comunidades Tipo de Compra Serviços de implantação, manutenção e adequação de sistemas comunitários de captação, tratamento, reservação e distribuição de água, bombeamento com energia solar fotovoltaica e irrigação por gotejamento em três comunidades da Floresta Estadual de Maués. Período de Inscrição 27/11 a 12/12/2026, às 23:59 (horário de Manaus) Locais de Entrega Comunidade Paraíso, Comunidade São José do Cicantar e Comunidade Monte Sinai — Município de Maués, AM (situadas na Reserva Floresta Estadual de Maués). E-mail para Envio das Propostas: [email protected] Link para acessar o documento completo: https://drive.google.com/file/d/1wtHkvumv_BQ0FvxgsUEoCgEM4Iz9Ydjj/view?usp=sharing Sobre a FAS A FAS é uma organização sem fins lucrativos que trabalha pelo desenvolvimento sustentável da Amazônia. Sua missão é contribuir para a conservação do bioma amazônico, valorizando a floresta em pé e sua biodiversidade, ao mesmo tempo em que promove a melhoria da qualidade de vida das populações locais. A FAS atua por meio de programas e projetos voltados à conservação ambiental, ao empoderamento comunitário, à educação, à saúde, à geração de renda e ao empreendedorismo sustentável. Em seus 18 anos de atuação, a FAS alcançou resultados expressivos, como o aumento de 202% na renda média das famílias beneficiadas e a contribuição para a conservação de mais de 14,6 milhões de hectares em sua área de atuação. A organização está comprometida em atuar de forma integrada e transparente em todas as suas atividades institucionais. Para saber mais sobre nossa atuação, visite nosso site . Contexto e Objetivo O objetivo do presente Termo de Referência (TDR) é a seleção de empresa especializada para executar serviços de infraestrutura hídrica e energética comunitária em três comunidades situadas na Reserva"
+  },
+  {
+   "id_unica": "idesam:335899",
+   "fuente": "Idesam",
+   "vacante": "TDR Nº 36/2026 PJ - Implantação de SAFs e Enriquecimento Florestal",
+   "empresa": "Idesam",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Naturaleza"
+   ],
+   "link": "https://idesam.factorialhr.com.br/job_posting/tdr-n-36-2026-pj-implantacao-de-safs-e-enriquecimento-florestal-335899",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Manaus, Brasil",
+   "motivo_ubicacion": "latam",
+   "publicacion": null,
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-07",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Ofertas de trabalho > TDR Nº 36/2026 PJ - Implantação de SAFs e Enriquecimento Florestal TDR Nº 36/2026 PJ - Implantação de SAFs e Enriquecimento Florestal Pj Tempo integral Manaus, Amazonas, Brasil Serviços Ambientais e Programa Carbono Neutro TERMO DE REFERÊNCIA Nº 36/2026 Implantação de Sistemas Agroflorestais (SAFs) e Enriquecimento Florestal – Projeto Amazônia Mais Robusta: Paisagens Produtivas O Instituto de Conservação e Desenvolvimento Sustentável da Amazônia (IDESAM) é uma Organização da Sociedade Civil de Interesse Público (OSCIP) que atua no desenvolvimento de soluções inovadoras para a Amazônia, promovendo alternativas sustentáveis de uso da terra, conservação ambiental e fortalecimento das populações locais. Por meio de iniciativas estratégicas, buscamos promover a restauração ecológica, a geração de renda e o desenvolvimento sustentável, valorizando a floresta em pé e os povos amazônicos. Contexto da oportunidade O IDESAM busca a contratação de Pessoa Jurídica especializada para execução de serviços técnicos e operacionais de implantação de Sistemas Agroflorestais (SAFs) e enriquecimento florestal , no âmbito do projeto Amazônia Mais Robusta: Paisagens Produtivas , aprovado pelo Edital nº 02/2025 – Restaura Amazônia – Macrorregião 1. A iniciativa é realizada pelo Instituto Brasileiro de Administração Municipal (IBAM), com recursos do Fundo Amazônia/BNDES, e tem como objetivo apoiar ações de restauração ecológica produtiva e fortalecimento da cadeia produtiva da restauração na Amazônia. Sobre o projeto O projeto Amazônia Mais Robusta: Paisagens Produtivas tem como objetivo restaurar 200 hectares de áreas degradadas nos Projetos de Assentamento Matupi, Acari e Rio Juma, localizados nos municípios de Apuí, Novo Aripuanã e Manicoré, no sul do Amazonas. Para o ciclo de implantação de 2026, estão previstas intervenções em aproximadamente 50,3 hectares , nos Projetos de Assentamento Rio Juma e Matupi: 23,5 hectares de Sistemas Agroflorestais (SAFs), com café robusta amazônico e espécies florestais nativas; 26,8 hectares de enriquecimento florestal em áreas de vegetação secundária. Objetivo da contratação Contratar empresa especializada para executar a implantação de 50,3 hectares de restauração ecológica produtiva, abrangendo: Disponibilização e coordenação das equipes de campo; Execução das atividades de preparo manual e plantio; Registro e documentação das intervenções; Preenchimento do Banco de Dados de Implantação do IDESAM; Elaboração do Relató"
+  },
+  {
+   "id_unica": "humboldt:26-209",
+   "fuente": "Instituto Humboldt",
+   "vacante": "TDR 26-209: términos de Referencia de la Convocatoria abierta No. 26-209",
+   "empresa": "Instituto Humboldt",
+   "tipo_organizacion": "Investigación / universidad",
+   "vertical_sugerida": [
+    "Naturaleza"
+   ],
+   "link": "https://www.humboldt.org.co/trabaja-con-nosotros-instituto-humboldt#tdr-26-209",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-02",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-15",
+   "posible_no_empleo": null,
+   "sin_link_propio": true,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "> TDR 26-209: términos de Referencia de la Convocatoria abierta No. 26-209 Fecha de apertura: 2/12/2026 5:30 PM Fecha de finalización: 15/12/2026 9:00 AM Prestar servicios de consultoría especializada, con autonomía técnica, administrativa y financiera, para la formulación de la Estrategia Integral de Gestión Territorial y Gobernanza del Distrito de Conservación de Suelos y Aguas del Caquetá (DCSAC). 1. Términos de Referencia 26-209. 2. Formulario No. 1: Carta de presentación de la propuesta. 3. Formulario No. 2: Formato de Lista Restrictiva Lavado de Activos Persona Jurídica. 4. Anexo No. 1: Formato de requisitos técnicos habilitantes. 5. Anexo No. 2: Formato de reporte de los criterios de calificación. 6. Anexo No. 3: Formato de propuesta económica. 7. Anexo No, 4: Documento técnico zonificación DCASC. Más información: https://bit.ly/4tDlfdt Aplicar Aplicar Ver detalle <h2 class=\"title-display-copy\""
+  },
+  {
+   "id_unica": "bid:3854",
+   "fuente": "BID (IDB)",
+   "vacante": "Consultoría en Concesiones y Asociaciones Público-Privadas",
+   "empresa": "BID (IDB)",
+   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
+   "vertical_sugerida": [
+    "Finanzas"
+   ],
+   "link": "https://jobs.iadb.org/job/Santiago-Consultor%C3%ADa-en-Concesiones-y-Asociaciones-P%C3%BAblico-Privadas/3854-en_US/",
    "paises": [
     "Chile"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Chile",
+   "ubicacion_original": "Santiago · Santiago Consultoría en Concesiones y Asociaciones Público Privadas",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-04",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": true,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "coordinador de comunicaciones rewilding chile rol: es el apoyo directo de la directora del area, aportando en el diseno de la estrategia comunicacional, planes de comunicacion por proyecto y el seguimiento a la ejecucion…  tiempo completo presencial"
-  },
-  {
-   "id_unica": "bid:1452525100",
-   "fuente": "BID (IDB)",
-   "vacante": "",
-   "empresa": "BID (IDB)",
-   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
-   "vertical_sugerida": [
-    "Finanzas"
-   ],
-   "link": "https://jobs.iadb.org/job/Lima-Consultor%C3%ADa-en-Operaciones-de-Financiamiento-Sostenible/1452525100/",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima Consultoría en Operaciones de Financiamiento Sostenible",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-28",
+   "publicacion": "2026-12-05",
    "publicacion_aproximada": true,
-   "deadline": null,
+   "deadline": "2026-12-11",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Search Jobs \n The system can't display the job at this time. Please try again later. \n Our Life and Culture \n Types of opportunities \n Students and recent graduates \n How we hire \n All Jobs \n Privacy Notice \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n × \n Cookie Consent Manager\n When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.\n Required Cookies\n These cookies are required to use this website and can't be turned off.\n Required Cookies \n Show More Details\n Required Cookies \n Provider \n Description \n Enabled \n SAP as service provider \n We use the following session cookies, which are all required to enable the website to function:\n \"route\" is used for session stickiness\n \"careerSiteCompanyId\" is used to send the request to the correct data center\n \"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor\n \"Load balancer cookie\" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another\n Cookies from provider SAPasserviceprovider are required and cannot be turned off \n Advertisi"
+   "descripcion": "Job Description \n Apply now\n Start applying with LinkedIn\n Apply Now\n Start \n Please wait... \n Consultoría en Concesiones y Asociaciones Público-Privadas\n City: \n Santiago\n Company: \n IDB\n Posting End Date: \n 11 de Diciembre, 2026\n Mejoramos vidas \n El Grupo BID es una comunidad diversa de personas versátiles y apasionadas, unidas para mejorar vidas en América Latina y el Caribe. Quienes trabajan con nosotros encuentran un propósito y hacen lo que aman en un entorno inclusivo, colaborativo, ágil y gratificante. \n Sobre este puesto \n Estamos buscando una persona estratégica, rigurosa y orientada a resultados para el puesto de Consultoría en Concesiones y y Asociaciones Público-Privadas (APP). Como Consultor/a serás el principal apoyo en terreno del Especialista Líder de APP del Banco en Santiago: ayudarás a ejecutar una cooperación técnica que busca acelerar la preparación, estructuración y financiamiento de proyectos concesionados prioritarios, ampliar la base de operadores, inversionistas y financiadores, extender el modelo a nuevos sectores y fortalecer la planificación de la cartera de infraestructura del país. \n Trabajarás en el equipo de Asociaciones Público-Privadas (PPP), que forma parte del Departamento de Infraestructura y Energía (INE). Este equipo es responsable de apoyar a los países de la región en el diseño, la preparación y la estructuración de APP, en el fortalecimiento de sus marcos regulatorios e institucionales y en la generación de conocimiento para movilizar inversión privada en infraestructura, en coordinación con la Oficina del BID en el país y con el conjunto del Grupo BID. En Chile, uno de los mercados de concesiones más sofisticados de la región, el equipo acompaña una agenda ambiciosa: cuadruplicar la inversión anual movilizada mediante concesiones, destrabar proyectos ya adjudicados y llevar el modelo a nuevos sectores como el agua, la infraestructura penitenciaria y social y los activos ambientales. \n Lo que harás \n Apoyar al Especialista Líder en la coordinación y ejecución diaria en terreno de la cooperación técnica y de la agenda de APP y concesiones en Chile, y mantener un diálogo técnico fluido con las contrapartes del Gobierno. \n Colaborar en terreno, con el equipo de trabajo conjunto (task force) con el Gobierno para acelerar la preparación, estructuración, licitación y financiamiento de proyectos concesionados prioritarios en transporte, infraestructura penitenciaria, agua y saneamiento y otros sectores estratégicos. \n "
   },
   {
-   "id_unica": "bid:1453840400",
-   "fuente": "BID (IDB)",
-   "vacante": "",
-   "empresa": "BID (IDB)",
-   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
-   "vertical_sugerida": [
-    "Finanzas"
-   ],
-   "link": "https://jobs.iadb.org/job/Montevideo-Consultor-PEC-Mapeo-de-programas-y-servicios-de-apoyo-al-empleo-femenino-111000/1453840400/",
-   "paises": [
-    "Uruguay"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Montevideo Consultor PEC Mapeo de programas y servicios de apoyo al empleo femenino 111000",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-28",
-   "publicacion_aproximada": true,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Search Jobs \n The system can't display the job at this time. Please try again later. \n Our Life and Culture \n Types of opportunities \n Students and recent graduates \n How we hire \n All Jobs \n Privacy Notice \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n × \n Cookie Consent Manager\n When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.\n Required Cookies\n These cookies are required to use this website and can't be turned off.\n Required Cookies \n Show More Details\n Required Cookies \n Provider \n Description \n Enabled \n SAP as service provider \n We use the following session cookies, which are all required to enable the website to function:\n \"route\" is used for session stickiness\n \"careerSiteCompanyId\" is used to send the request to the correct data center\n \"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor\n \"Load balancer cookie\" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another\n Cookies from provider SAPasserviceprovider are required and cannot be turned off \n Advertisi"
-  },
-  {
-   "id_unica": "bid:1446706000",
-   "fuente": "BID (IDB)",
-   "vacante": "",
-   "empresa": "BID (IDB)",
-   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
-   "vertical_sugerida": [
-    "Finanzas"
-   ],
-   "link": "https://jobs.iadb.org/job/San-Jose-Consultor-PEC-Evaluaci%C3%B3n-De-Impacto-Socioecon%C3%B3mico-De-Sobrevivientes-De-Trata-De-Personas/1446706000/",
-   "paises": [
-    "Costa Rica"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "San Jose Consultor PEC Evaluación De Impacto Socioeconómico De Sobrevivientes De Trata De Personas",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-28",
-   "publicacion_aproximada": true,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Search Jobs \n The system can't display the job at this time. Please try again later. \n Our Life and Culture \n Types of opportunities \n Students and recent graduates \n How we hire \n All Jobs \n Privacy Notice \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n × \n Cookie Consent Manager\n When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.\n Required Cookies\n These cookies are required to use this website and can't be turned off.\n Required Cookies \n Show More Details\n Required Cookies \n Provider \n Description \n Enabled \n SAP as service provider \n We use the following session cookies, which are all required to enable the website to function:\n \"route\" is used for session stickiness\n \"careerSiteCompanyId\" is used to send the request to the correct data center\n \"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor\n \"Load balancer cookie\" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another\n Cookies from provider SAPasserviceprovider are required and cannot be turned off \n Advertisi"
-  },
-  {
-   "id_unica": "bid:1453858700",
-   "fuente": "BID (IDB)",
-   "vacante": "",
-   "empresa": "BID (IDB)",
-   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
-   "vertical_sugerida": [
-    "Finanzas"
-   ],
-   "link": "https://jobs.iadb.org/job/Bogot%C3%A1-National-Specialist-in-Social-Protection-and-Labor-Markets/1453858700/",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Bogotá National Specialist in Social Protection and Labor Markets",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-28",
-   "publicacion_aproximada": true,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Search Jobs \n The system can't display the job at this time. Please try again later. \n Our Life and Culture \n Types of opportunities \n Students and recent graduates \n How we hire \n All Jobs \n Privacy Notice \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n Opens in a new tab. \n × \n Cookie Consent Manager\n When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.\n Required Cookies\n These cookies are required to use this website and can't be turned off.\n Required Cookies \n Show More Details\n Required Cookies \n Provider \n Description \n Enabled \n SAP as service provider \n We use the following session cookies, which are all required to enable the website to function:\n \"route\" is used for session stickiness\n \"careerSiteCompanyId\" is used to send the request to the correct data center\n \"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor\n \"Load balancer cookie\" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another\n Cookies from provider SAPasserviceprovider are required and cannot be turned off \n Advertisi"
-  },
-  {
-   "id_unica": "ciat:11911000016867092",
-   "fuente": "Alliance Bioversity-CIAT",
-   "vacante": "(RFP301461)- Trabajador de Campo - Operaciones de Campo",
-   "empresa": "Alliance Bioversity-CIAT",
+   "id_unica": "cimmyt:5c8eb14c4c",
+   "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
+   "vacante": "M26325- HQ Legal Counsel (Locally Recruited)",
+   "empresa": "CIMMYT (CGIAR)",
    "tipo_organizacion": "Investigación / universidad",
    "vertical_sugerida": [
     "Agro"
    ],
-   "link": "https://bioversityinternational.zohorecruit.eu/jobs/Careers/11911000016867092",
+   "link": "https://apply.workable.com/j/5C8EB14C4C",
    "paises": [
-    "Colombia"
+    "México"
    ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Palmira, Valle del Cauca, Colombia",
+   "region_sugerida": "México",
+   "ubicacion_original": "Texcoco Mexico",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-04",
+   "publicacion": "2026-11-27",
    "publicacion_aproximada": false,
    "deadline": null,
    "posible_no_empleo": null,
@@ -169,79 +664,106 @@
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
-   "extra": "Full time",
-   "descripcion": "Acerca de la posición En la unidad de Operaciones de Campo, iniciamos la búsqueda de un/a trabajador/a de campo, con el objetivo principal de apoyar labores de campo relacionadas con el riego, drenaje, fertilización, la aplicación de agroquímicos y el mantenimiento de cultivos, de acuerdo con las instrucciones del supervisor, los cronogramas establecidos y las normas de seguridad, en apoyo a las necesidades operativas del área. La posición tendrá su sede de trabajo en el centro de operaciones de las Américas, situado en el Campus de Palmira, Colombia. Responsabilidades Aplicar agroquímicos en los alrededores y zona interna de los cultivos de acuerdo con las instrucciones recibidas. Ejecutar labores de riego en los cultivos de investigación del campus, de acuerdo con la programación y los requerimientos establecidos por el área. Realizar labores de resiembra y control de malezas en los cultivos de caña. Realizar labores de limpieza en el sistema de drenaje del campus bajo los lineamientos del área. Ejecutar labores de mantenimiento básico en equipos manuales como guadañas, fumigadores y motosierras Apoyar en la ejecución de tareas relacionadas con el sistema de riego que sean requeridas por el área, según los cronogramas establecidos y las instrucciones recibidas. Registrar diariamente en la plataforma definida por el área la información básica de las actividades de campo ejecutadas, de acuerdo con las instrucciones del supervisor. Realizar el despaje manual en lotes de caña conforme a los cronogramas establecidos. Aplicar compostaje y/o fertilizante de forma manual en cultivos, siguiendo los protocolos internos establecidos y los procedimientos de rutina. Ejecutar el mantenimiento manual con guadaña o uso de agroquímico en las vías y canales de los sistemas de riego y drenaje del campus, bajo los lineamientos definidos del área. Ejecutar actividades de instalación y desmontaje de los diferentes sistemas de riego que se tienen en el área, siguiendo las instrucciones del supervisor. Realizar labores de mantenimiento de linderos, zonas arborizadas y guaduales, con guadaña manual y/o de tractor. Operar el tractor para el acarreo de equipos de riego, cumpliendo las directrices de seguridad establecidas para su uso. Requirements Educación y Requerimientos Bachiller Disponibilidad para trabajar en campo Conocimiento básico en manejo de sistemas de irrigación y drenaje en cultivos. Experiencia en labores manuales, como uso de guadaña y aplicación con bomba de agro"
+   "extra": null,
+   "descripcion": ""
   },
   {
-   "id_unica": "onu:289760",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "Communication and Social Media Intern",
-   "empresa": "United Nations Office for Disaster Risk Reduction",
-   "tipo_organizacion": "ONU",
+   "id_unica": "cimmyt:9126519d4b",
+   "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
+   "vacante": "M26343 Security Manager Mexico & LATAM (Locally Recruited)",
+   "empresa": "CIMMYT (CGIAR)",
+   "tipo_organizacion": "Investigación / universidad",
    "vertical_sugerida": [
-    "Desarrollo Social"
+    "Agro"
    ],
-   "link": "https://careers.un.org/jobSearchDescription/289760?language=en",
+   "link": "https://apply.workable.com/j/9126519D4B",
    "paises": [
-    "Panamá"
+    "México"
    ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "PANAMA CITY",
+   "region_sugerida": "México",
+   "ubicacion_original": "Texcoco Mexico",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-04",
+   "publicacion": "2026-11-26",
    "publicacion_aproximada": false,
-   "deadline": "2026-12-18",
+   "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
-   "extra": "Affiliate Personnel – Internships · I-1",
-   "descripcion": "Work Location Home based \n Expected duration 6 months \n Duties and Responsibilities Backgroud Created in December 1999, the United Nations Office for Disaster Risk Reduction (UNDRR) is the designated focal point in the United Nations system for the coordination of efforts to reduce disasters and to ensure synergies among the disaster reduction activities of the United Nations and regional organizations and activities in both developed and less developed countries. Led by the United Nations Special Representative of the Secretary-General for Disaster Risk Reduction (SRSG), UNDRR has over 160 staff located in its headquarters in Geneva, Switzerland, and in regional offices. Specifically, UNDRR guides, monitors, analyses and reports on progress in the implementation of the Sendai Framework for Disaster Risk Reduction 2015-2030, supports regional and national implementation of the Framework and catalyses action and increases global awareness to reduce disaster risk working with U.N. Member States and a broad range of partners and stakeholders, including civil society, the private sector, parliamentarians and the science and technology community. At the regional level, the internship will support ROAC communications priorities to increase engagement with and visibility of UNDRR's work and impact, particularly in the run-up to the Regional Platform for Disaster Risk Reduction (RP27). This includes support to Making Cities Resilient 2030 (MCR2030), the International Day in Memory of the Victims of Earthquakes and the IX Regional Platform for Disaser Risk Reduction (RP27). Duties and Responsibilities The internship is for a duration of six (6) months. The internship is UNPAID and designed to be full-time and remote. This remote internship is with the Communications Team of the United Nations Office for Disaster Risk Reduction (UNDRR), Regional Office for the Americas and the Caribbean. Under the supervision of the External Relations Officer, the intern will: • Assist in drafting, editing, proofreading and formatting communication products, including news articles, web stories, press materials, key messages, speeches, biographies, reports, presentations and other public information materials. • Support the compilation, review, copyediting and publication of impact stories, good practices, success stories, lessons learned and knowledge products highlighting disaster risk reduction achievements across the Americas and the Caribbean. • Assist in social media …"
+   "extra": null,
+   "descripcion": ""
   },
   {
-   "id_unica": "onu:289052",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "Graphic Designer and Visual Communication Specialist for the GCF Readiness Project “Aligning financial flows of the financial sector in Costa Rica with the Paris agreement climate change goals”",
-   "empresa": "United Nations Environment Programme",
-   "tipo_organizacion": "ONU",
+   "id_unica": "cimmyt:fe07df1bc8",
+   "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
+   "vacante": "M26389 Donor Data and Analytics Specialist (Locally Recruited)",
+   "empresa": "CIMMYT (CGIAR)",
+   "tipo_organizacion": "Investigación / universidad",
    "vertical_sugerida": [
-    "Desarrollo Social"
+    "Agro"
    ],
-   "link": "https://careers.un.org/jobSearchDescription/289052?language=en",
+   "link": "https://apply.workable.com/j/FE07DF1BC8",
    "paises": [
-    "Panamá",
-    "Costa Rica"
+    "México"
    ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "PANAMA CITY",
+   "region_sugerida": "México",
+   "ubicacion_original": "Texcoco Mexico",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-03",
    "publicacion_aproximada": false,
-   "deadline": "2026-12-23",
+   "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
-   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
-   "descripcion": "Result of Service The purpose of this consultancy is to deliver the final versions of diagrammed documents and visual communication materials for the project deliverables, events, webinars, and activities related to the project and its components. This report must contain: layout and formatting of reports, manuals, guidelines, invitations, presentations and technical publications requested by the Coordination Unit and under the supervision of UNEP’s Programme Management Officer on Sustainable Finance for the LAC region. Corresponding to Outcome 2.4 “Strategies for transforming and attracting private sector investment for low emissions and resilient to climate change” of the GCF Readiness Project “Aligning financial flows of the financial sector in Costa Rica with the Paris Agreement climate change goals”: The consultant will work in close collaboration with the Project Coordination Unit, the Ministry of Environment and Energy of Costa Rica, and the National Superintendencies and under the supervision of UNEP’s Programme Management Officer on Sustainable Finance for the LAC region. The consultant shall perform the following activities related to the output 2.4 “Strategies for transforming and attracting private sector investment for low emissions and resilient to climate change” of the GCF Readiness Project “Aligning financial flows of the financial sector in Costa Rica with the Paris Agreement climate change goals”: a. A diagrammed and layout final guideline for the application of the Sustainable Finance Taxonomy in the asset managers working group. As well as the report for the Financial Superintendency and the resume of the pilot. b. A diagrammed and layout guideline for the application of the Sustainable Finance Taxonomy in the financial intermediaries’ managers working group. As well as the report for the Financial Superintendency and the resume of the pilot. c. A diagrammed and layout guideline of application of the Sustainable Finance Taxonomy in the insurers working group. As well as the report for the Financial Superintendency and the resume of the pilot. d. Diagrammed and layout presentations, reports, events, manuals, technical publications, press releases, invitations and any other digital communication and design material needed for the closing events of the project. e. Documents and materials related to the project, review and improve presentations, reports, invitations, events and any other material needed for the project Coordination Unit …"
+   "extra": null,
+   "descripcion": ""
   },
   {
-   "id_unica": "unicef:administrative-finance-officer-no-2-ft-138704-mexico-city-mexico-lacr-mexico",
-   "fuente": "UNICEF",
-   "vacante": "Administrative & Finance Officer (NO-2), FT, #138704, Mexico City - Mexico, LACR",
-   "empresa": "UNICEF",
-   "tipo_organizacion": "ONU",
+   "id_unica": "cimmyt:ce1bb09626",
+   "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
+   "vacante": "M26390 Agente de seguridad",
+   "empresa": "CIMMYT (CGIAR)",
+   "tipo_organizacion": "Investigación / universidad",
    "vertical_sugerida": [
-    "Desarrollo Social"
+    "Agro"
    ],
-   "link": "https://jobs.unicef.org/jobs/administrative-finance-officer-no-2-ft-138704-mexico-city-mexico-lacr-mexico",
+   "link": "https://apply.workable.com/j/CE1BB09626",
    "paises": [
     "México"
    ],
    "region_sugerida": "México",
-   "ubicacion_original": "administrative finance officer no 2 ft 138704 mexico city mexico lacr mexico · Mexico, MX",
+   "ubicacion_original": "Texcoco Mexico",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-03",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": ""
+  },
+  {
+   "id_unica": "sgs:744000165342319",
+   "fuente": "SGS",
+   "vacante": "INSPECTOR SENIOR DE MONITOREO AMBIENTAL",
+   "empresa": "SGS",
+   "tipo_organizacion": "Empresa",
+   "vertical_sugerida": [
+    "Clima",
+    "Agro"
+   ],
+   "link": "https://jobs.smartrecruiters.com/sgs/744000165342319",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Ate, Provincia de Lima, PE",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-04",
    "publicacion_aproximada": false,
@@ -252,23 +774,24 @@
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling. UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to Access \n UNICEF Mexico’s 2026–2031 Country Programme aims to advance results for children through strong programme delivery, evidence-based approaches, strategic partnerships and scalable interventions, supported by a decentralized presence across the country and an ambitious sustainable fundraising strategy. In this evolving context, effective financial and administrative management is essential to ensure operational efficiency, accountability and compliance.\n For more information related to the work of our office in Mexico, please visit our website: UNICEF Mexico, our commitments for a six‑year term for children: A good six-year term for children: Un buen sexenio para la niñez or read our Annual Report 2025 - UNICEF México. \n How can you make a difference? \n The Administrative and Finance Officer (NO-2) will provide technical expertise and day-to-day coordination of financial and administrative operations, supporting timely and compliant service delivery, strengthening internal controls, identifying operational risks and opportunities for improvement, and contributing to greater efficiency and quality across the function.\n Summary of key functions/accountabilities :\n Support to financial planning and management \n Financial Accounting and Control \n Treasury and cash management \n Administrative Management and Office Support Services \n Knowledge and capacity building \n If you would like to know more about this position, please review the complete Job Description here: Job Description - Admin&Finance Officer NO-2.pdf \n To qualify as an advocate for every child you will have… \n Minimum requirements: \n Education : A completed first level university degree "
+   "descripcion": "Realizar inspecciones, muestreos y actividades de monitoreo en campo , de acuerdo con las órdenes de inspección, procedimientos e instructivos SGS.\n Ejecutar las actividades de campo asegurando el cumplimiento de los protocolos, procedimientos de calidad y seguridad establecidos.\n Participar en las reuniones de apertura y cierre de los servicios, cuando corresponda.\n Elaborar y mantener actualizada la documentación y registros propios de las inspecciones y actividades de campo.\n Informar oportunamente al Líder o Coordinador sobre el avance del servicio, desviaciones, no conformidades o situaciones que puedan afectar su desarrollo .\n Verificar y reportar el adecuado uso de equipos y materiales asignados para la ejecución de los servicios.\n Cumplir con el cronograma de servicios , atendiendo inspecciones programadas, solicitudes adicionales y servicios de emergencia.\n Cumplir los lineamientos y estándares de Calidad, Seguridad y Medio Ambiente establecidos por SGS.\n Técnicos o bachiller en Ingeniería Ambiental, Ingeniería Química, Pesquero, Biología o carreras afines.\n Experiencia 2 años (Campo) en dominio en monitoreo de matrices ambientales agua, suelo, aire, ruido.\n Conocimiento y manejo de la matriz de emisiones.\n Uso y conocimiento en protocolos de muestreo, manejo de equipos de monitoreo ambiental y normativa ambiental vigente.\n Disponibilidad para viajar y trabajar en horarios rotativos\n Licencia: A1 o A2B (Deseable)\n Residir en la ciudad de Lima\n Seguro de Vida Ley\n Capacitaciones constantes\n Convenios corporativos\n Línea de carrera"
   },
   {
-   "id_unica": "unicef:child-protection-officer-information-systems-and-public-budget-no-2-temporary-364-days-139664-mexico-city-mexico-lacr-mexico",
-   "fuente": "UNICEF",
-   "vacante": "Child Protection Officer (Information Systems and Public Budget), (NO-2), Temporary, 364 days, #139664, Mexico City – Mexico, LACR",
-   "empresa": "UNICEF",
-   "tipo_organizacion": "ONU",
+   "id_unica": "sgs:744000165342239",
+   "fuente": "SGS",
+   "vacante": "INSPECTOR SENIOR DE MONITOREO AMBIENTAL CAMPO",
+   "empresa": "SGS",
+   "tipo_organizacion": "Empresa",
    "vertical_sugerida": [
-    "Desarrollo Social"
+    "Clima",
+    "Agro"
    ],
-   "link": "https://jobs.unicef.org/jobs/child-protection-officer-information-systems-and-public-budget-no-2-temporary-364-days-139664-mexico-city-mexico-lacr-mexico",
+   "link": "https://jobs.smartrecruiters.com/sgs/744000165342239",
    "paises": [
-    "México"
+    "Perú"
    ],
-   "region_sugerida": "México",
-   "ubicacion_original": "child protection officer information systems and public budget no 2 temporary 364 days 139664 mexico city mexico lacr mexico · Mexico, MX",
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Ate, Provincia de Lima, PE",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-04",
    "publicacion_aproximada": false,
@@ -279,232 +802,291 @@
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to Commitment \n The UNICEF Mexico Country Programme 2026–2031 aims to strengthen Mexico’s child protection system so that more children and adolescents whose rights have been violated can access timely, coordinated and quality specialized services. By 2031, UNICEF aims to double access to specialized protection services from 12.5% to 25%, reaching approximately 500,000 children annually, while advancing the maturity and institutionalization of the special protection system.\n For more information related to the work of our office in Mexico, please visit our website: UNICEF Mexico, our commitments for a six‑year term for children: A good six-year term for children: Un buen sexenio para la niñez or read our Annual Report 2025 - UNICEF México. \n To learn more about UNICEF Mexico’s Child Protection Programme and its strategic priorities, explore our Child Protection Programme Brief CPD 2026-2031.pdf \n How can you make a difference? \n The Child Protection Officer (Information Systems and Public Budget), NO-2, will support the strengthening and scale-up of national child protection information systems across states; co-lead implementation of MOGEC and the nationwide roll-out of Primero CPIMS+; strengthen violence-related statistics and evidence; and support increased and better-informed public budget allocations for the child protection system and Child Protection Authorities.\n The role will also contribute to planning, monitoring, reporting and evaluation of the Child Protection Outcome, working closely across Child Protection, Poverty, PME and Field Offices to support evidence-based programme implementation and progress toward the 2031 targets, including at …"
+   "descripcion": "Realizar inspecciones, muestreos y actividades de monitoreo en campo , de acuerdo con las órdenes de inspección, procedimientos e instructivos SGS.\n Ejecutar las actividades de campo asegurando el cumplimiento de los protocolos, procedimientos de calidad y seguridad establecidos.\n Participar en las reuniones de apertura y cierre de los servicios, cuando corresponda.\n Elaborar y mantener actualizada la documentación y registros propios de las inspecciones y actividades de campo.\n Informar oportunamente al Líder o Coordinador sobre el avance del servicio, desviaciones, no conformidades o situaciones que puedan afectar su desarrollo .\n Verificar y reportar el adecuado uso de equipos y materiales asignados para la ejecución de los servicios.\n Cumplir con el cronograma de servicios , atendiendo inspecciones programadas, solicitudes adicionales y servicios de emergencia.\n Cumplir los lineamientos y estándares de Calidad, Seguridad y Medio Ambiente establecidos por SGS.\n Técnicos o bachiller en Ingeniería Ambiental, Ingeniería Química, Pesquero, Biología o carreras afines.\n Experiencia 2 años (Campo) en dominio en monitoreo de matrices ambientales agua, suelo, aire, ruido.\n Conocimiento y manejo de la matriz de emisiones.\n Uso y conocimiento en protocolos de muestreo, manejo de equipos de monitoreo ambiental y normativa ambiental vigente.\n Disponibilidad para viajar y trabajar en horarios rotativos\n Licencia: A1 o A2B (Deseable)\n Residir en la ciudad de Lima\n Seguro de Vida Ley\n Capacitaciones constantes\n Convenios corporativos\n Línea de carrera"
   },
   {
-   "id_unica": "unwomen:38412",
-   "fuente": "UN Women",
-   "vacante": "Consultant on WEPs Implementation and Private Sector Engagement, SSA, Home-based",
-   "empresa": "ONU Mujeres",
-   "tipo_organizacion": "ONU",
+   "id_unica": "sgs:744000165247732",
+   "fuente": "SGS",
+   "vacante": "INSPECTOR LIDER DE MONITOREO AMBIENTAL",
+   "empresa": "SGS",
+   "tipo_organizacion": "Empresa",
    "vertical_sugerida": [
-    "Desarrollo Social"
+    "Clima",
+    "Agro"
    ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38412",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Home Based (U2) · Local Consultancy (IC/SSA) · Part time · Home Based",
-   "motivo_ubicacion": "remoto",
-   "publicacion": "2026-12-04",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-12",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Background: \n UN Women, grounded in the vision of equality enshrined in the Charter of the United Nations, works for the elimination of discrimination against women and girls; the empowerment of women; and the achievement of equality between women and men as partners and beneficiaries of development, human rights, humanitarian action and peace and security.\n In Ukraine, UN Women supports women’s economic empowerment as an integral part of inclusive and sustainable recovery. Engagement with the private sector is essential to advancing gender-responsive employment practices, expanding women’s access to economic opportunities, strengthening women’s entrepreneurship, and promoting gender equality across business operations and value chains. \n Women’s Empowerment Principles (WEPs), established by UN Global Compact and UN Women, provides a practical framework through which businesses can advance gender equality across the workplace, marketplace and community. As of November 2026, 83 companies and organizations in Ukraine are WEPs signatories. UN Women’s engagement increasingly focuses on translating these commitments into practice through: supporting companies to use the WEPs Gender Gap Analysis Tool and develop Gender Action Plans; providing tailored technical assistance and capacity development; and facilitating awareness-raising, peer learning, and engagement with business networks to strengthen the practical implementation of the WEPs. \n Building on this work, UN Women seeks to further strengthen implementation among existing the WEPs signatories, support prospective signatories, and provide tailored technical assistance that helps businesses translate WEPs commitments into measurable policies, practices, and initiatives. \n UN Women is looking for a National Consultant to support current and prospective WEPs signatories among private companies and business associations in implementing women’s empowerment initiatives. The consultant will also help build new partnerships with private companies, business associations, and civil society organizations to advocate for gender equality and women’s economic empowerment. \n Description of Responsibilities / Scope of Work \n Under the guidance of Head of Women’s Economic Empowerment and the direct supervision of the Programme Analyst, the Consultant will provide specialized technical and advisory services to strengthen the implementation of the Women’s Empowerment Principles (WEPs) and support private-sector initiatives "
-  },
-  {
-   "id_unica": "pnud:38425",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "Asociado/a de Administración (3 puestos) (En Oficina) (Abierto a candidatos/as internos y externos)",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38425",
-   "paises": [
-    "Bolivia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "La Paz, Bolivia (Plurinational State of) (BO) · National PSA- Regular · Full time · La Paz, Bolivia (Plurinational State of)",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-04",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-18",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Descripción Oficina/Unidad/Proyecto \n El Programa de las Naciones Unidas para el Desarrollo (PNUD) apoya el fortalecimiento de las capacidades nacionales y subnacionales en Bolivia y promueve el alcance de los Objetivos de Desarrollo Sostenible (ODS) los derechos humanos y la igualdad de género, a través de asistencia técnica a fin de alcanzar un desarrollo humano sostenible a través del cierre de brechas para que nadie se quede atrás. El PNUD forja alianzas con todos los niveles de la sociedad para ayudar a construir naciones que puedan resistir a la crisis; promueve y sostiene un tipo de crecimiento que mejora la calidad de vida de todos y todas. Presentes sobre el terreno en unos 170 países y territorios, ofrece una perspectiva global y un conocimiento local al servicio de las personas y las naciones.\n El PNUD fue designado como receptor principal de los Fondos de los proyectos de Tuberculosis, VIH/TB y Malaria, los cuales son administradores a través de la Unidad de salud del PNUD Bolivia.\n A través de la Unidad de Salud, el PNUD busca promover el cumplimiento de los proyectos anteriormente mencionados y establecer como base sobre la cual se construya las estrategias de lucha contra la pobreza, la reducción de la vulnerabilidad de la población y el desarrollo de las actividades centrales de la economía nacional boliviana.\n PNUD es Receptor Principal de estos recursos desde 2006, donde en los inicios ha sido electo por el Mecanismo de Coordinación País y el Fondo Mundial como Transitorio para las enfermedades de Malaria, Tuberculosis y VIH/SIDA. La última propuesta de país enviada por el MCP Bolivia, fusiona dos componentes en uno TB y VIH, es así como luego de un proceso de selección, se designa al PNUD Bolivia como receptor principal de esta propuesta para el periodo 2026-2027, mientras que Malaria se mantiene como un proyecto separado para el periodo 2025-2027.\n Alcance del Trabajo \n Bajo la supervisión directa de el/la Analista de Salud, el/la titular del cargo Asociado/a de Administración prestará sus funciones al Proyecto asignado en todas las áreas administrativas, financieras y operativas relacionadas con su implementación. Sus funciones se orientan al logro de las siguientes actividades y/o resultados: (1) Administración e implementación de actividades del proyecto y estrategias de gestión financiera, (2) Apoyo eficaz a las actividades del proyecto y la administración de presupuestos, (3) Soporte contable, financiero y administrativo a todo el "
-  },
-  {
-   "id_unica": "pnud:38436",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "Associado(a) Técnico(a) - Sistema Penal (1 vaga) (Home Based) - [Open to internal and external applicants]",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38436",
-   "paises": [
-    "Brasil"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Brasilia, Brazil (BR) · National PSA- Regular · Full time · Brasilia, Brazil",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-04",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-12",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Tiered Approach \n In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby:\n Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed during 2026.\n Tier 1 : Other UNDP/UNCDF/UNV staff holding permanent (PA) and fixed-term (FTA) appointments\n Tier 2 : UNDP/UNCDF/UNV staff holding temporary appointments (TA), personnel on regular PSA contracts, and Expert and Specialist UN Volunteers\n Tier 3 or no tier indicated : All other contract types from UNDP/UNCDF/UNV and other agencies, and other external candidates\n Please make note of the Tier(s) indicated in the vacancy title, if any, and ensure that you satisfy the eligibility to apply.\n Background \n Diversity, Equity and Inclusion are core principles at UNDP: we value diversity as an expression of the multiplicity of nations and cultures where we operate, we foster inclusion as a way of ensuring all personnel are empowered to contribute to our mission, and we ensure equity and fairness in all our actions. Taking a ‘leave no one behind’ approach to our diversity efforts means increasing representation of underserved populations. People who identify as belonging to marginalized or excluded populations are strongly encouraged to apply. Learn more about working at UNDP including our values and inspiring stories. \n UNDP does not tolerate sexual exploitation and abuse, any kind of harassment, including sexual harassment, and discrimination. All selected candidates will, therefore, undergo rigorous reference and background checks. \n Objetivo do Cargo e Contexto Organizacional \n O projeto “Fortalecimento e monitoramento das ações de inovação e aperfeiçoamento dos sistemas penal e socioeducativo, em linha com princípios e diretrizes nacionais e internacionais de direitos humanos”, tem por objetivo atuar no desenvolvimento de metodologias e ações inovadoras com foco em restabelecer o regular e adequado funcionamento do sistema prisional e socioeducativo, além de produzir subsídios para fortalecer o monitoramento e a fiscalização das intervenções oficiais sobre esses sistemas, alinhado aos princípios e diretrizes nacionais e internacionais de direitos humanos. Em especial, o projeto atuará de forma a instrumentalizar o Conselho Nacional de Justiça – CNJ para: (i) o fomento a"
-  },
-  {
-   "id_unica": "pnud:38437",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "Associado(a) Técnico(a) - Sistema Penal (2 vagas) (Office Based) - [Open to internal and external applicants]",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38437",
-   "paises": [
-    "Brasil"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Brasilia, Brazil (BR) · National PSA- Regular · Full time · Brasilia, Brazil",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-04",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-12",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Tiered Approach \n In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby:\n Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed during 2026.\n Tier 1 : Other UNDP/UNCDF/UNV staff holding permanent (PA) and fixed-term (FTA) appointments\n Tier 2 : UNDP/UNCDF/UNV staff holding temporary appointments (TA), personnel on regular PSA contracts, and Expert and Specialist UN Volunteers\n Tier 3 or no tier indicated : All other contract types from UNDP/UNCDF/UNV and other agencies, and other external candidates\n Please make note of the Tier(s) indicated in the vacancy title, if any, and ensure that you satisfy the eligibility to apply.\n Background \n Diversity, Equity and Inclusion are core principles at UNDP: we value diversity as an expression of the multiplicity of nations and cultures where we operate, we foster inclusion as a way of ensuring all personnel are empowered to contribute to our mission, and we ensure equity and fairness in all our actions. Taking a ‘leave no one behind’ approach to our diversity efforts means increasing representation of underserved populations. People who identify as belonging to marginalized or excluded populations are strongly encouraged to apply. Learn more about working at UNDP including our values and inspiring stories. \n UNDP does not tolerate sexual exploitation and abuse, any kind of harassment, including sexual harassment, and discrimination. All selected candidates will, therefore, undergo rigorous reference and background checks. \n Objetivo do Cargo e Contexto Organizacional \n O projeto “Fortalecimento e monitoramento das ações de inovação e aperfeiçoamento dos sistemas penal e socioeducativo, em linha com princípios e diretrizes nacionais e internacionais de direitos humanos”, tem por objetivo atuar no desenvolvimento de metodologias e ações inovadoras com foco em restabelecer o regular e adequado funcionamento do sistema prisional e socioeducativo, além de produzir subsídios para fortalecer o monitoramento e a fiscalização das intervenções oficiais sobre esses sistemas, alinhado aos princípios e diretrizes nacionais e internacionais de direitos humanos. Em especial, o projeto atuará de forma a instrumentalizar o Conselho Nacional de Justiça – CNJ para: (i) o fomento a"
-  },
-  {
-   "id_unica": "pnud:38441",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "Asistente administrativo/a de proyecto (convocatoria a Roster)",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38441",
+   "link": "https://jobs.smartrecruiters.com/sgs/744000165247732",
    "paises": [
     "Perú"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima, Peru (PE) · National PSA- Regular · Full time · Lima, Peru",
+   "ubicacion_original": "Arequipa, Arequipa, PE",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-04",
    "publicacion_aproximada": false,
-   "deadline": "2026-12-18",
+   "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "Background \n Desde nuestra creación por parte de la ONU en 1965, en el Programa de las Naciones Unidas para el Desarrollo (PNUD) nos hemos concentrado en apoyar el fortalecimiento de las capacidades nacionales alrededor del planeta. Contamos con una red global que promueve los Objetivos de Desarrollo Sostenible (ODS), los derechos humanos y la equidad de género, y brindamos asistencia técnica a fin de alcanzar un desarrollo humano sostenible teniendo en cuenta las prioridades de cada país. Planteamos las estrategias para el desarrollo de capacidades nacionales a través de la asistencia técnica y el apoyo a políticas públicas. \n Dentro de este marco de acción se requiere un/a profesional Asistente Administrativo/a con la finalidad de brindar asistencia en los aspectos administrativos, logísticos y financieros llevados a cabo en los proyectos que desarrolla el PNUD. \n Duties and Responsibilities \n Asegurar la eficiencia en la ejecución de tareas administrativas, financieras y operativas enfocadas en las actividades del Proyecto. El/la Asistente administrativo/a apoyará en el adecuado funcionamiento del proyecto, garantizado la aplicación de las normas y procedimientos del PNUD. \n En el marco de esta posición la persona realizará las siguientes actividades sin limitarse solo a ellas: \n 1.Apoyo a la administración financiera y control presupuestario \n Apoyar en el registro, seguimiento y control de los fondos y gastos del proyecto, asegurando el cumplimiento de las normas y procedimientos financieros del PNUD. \n Apoyar en la preparación de reportes financieros periódicos del proyecto. \n Apoyar en la elaboración y seguimiento de formularios FACE y otros instrumentos financieros. \n 2. Apoyo en los procesos de adquisiciones y contrataciones \n Apoyar en los procesos administrativos vinculados a adquisiciones y contrataciones, incluyendo la preparación de documentación, seguimiento de procesos y coordinación con las unidades correspondientes. \n Apoyar en la revisión documental de los procesos para que se desarrollen conforme a las normas y procedimientos del PNUD. \n 3.Apoyo en la gestión administrativa y logística \n Apoyar en la planificación y ejecución de actividades administrativas y logísticas del proyecto (eventos, talleres, misiones, viajes, entre otros). \n Apoyar la gestión de viajes, viáticos y logística operativa del equipo del proyecto. \n Brindar apoyo en la gestión de bienes, suministros y servicios requeridos para la implementación del proyecto. \n 4.Bri"
+   "descripcion": "Realizar inspecciones, muestreos, supervisiones, visitas técnicas y/o coordinaciones con el cliente en campo , de acuerdo con los requisitos de Orden de Inspección, siguiendo los procedimientos, instructivos e instructivos operativos establecidos por el organismo de inspección.\n Velar por el cumplimiento del cronograma y entrega de los documentos propios de la inspección (entregables), para ser presentados al Coordinador de Operaciones / Coordinador de Proyecto y/o Líder de Proyecto, en los tiempos establecidos de las reuniones iniciales del servicio (máximo de 05 días de acuerdo a la matriz que se desarrolle, salvo excepción identificada en el servicio) .\n Participar de las reuniones de apertura y cierre de servicio asignado. \n Estar a disponibilidad del coordinador de Operaciones, [] Coordinador de Proyectos y/o Líder de Proyectos , para realizar servicios de inspección y muestreo bajo un cronograma de servicios establecidos, atención de solicitudes adicionales y/o emergencias que sean solicitadas por nuestros clientes.\n Asegurar la Verificación [] los equipos y materiales entregados por el [] área de Instrumentación y Preparación de Materiales antes y después de realizado el servicio, reportando los hallazgos y desviaciones de forma oportuna .\n Informar oportunamente el vencimiento de EMOs, documentos de acreditación en los proyectos asignado, así como el seguimiento de la caducidad de las credenciales de manejo para la compañía o de nuestros clientes, suyos o del personal con los que va a desarrollar los servicios.\n Para el caso de los inspectores que cumplen la función de conductor, cumplir con los procedimientos de seguridad implementados por la compañía, es responsable de devolución de las unidades asignadas, limpias y con el tanque de combustible completo.\n Ing. Ambiental, Química, Pesquero, Biología o afines bachiller, titulado\nCompetencia técnica (demostrada) en manejo de equipos para muestreo de calidad ambiental\nTiempo de experiencia en esos trabajos de 3 años como mínimo.\nHabilitación / Competencia en muestreo en las matrices de agua, aire, suelo, ruido y emisiones\nManejo de personal.\nOfimática: Entorno Windows, Excel\n licencia de conducir (deseable AI 3 años de antiguedad)(o AIIB)\n Seguro de Vida Ley\nCapacitaciones constantes\nConvenios corporativos\nLinea de carrera"
   },
   {
-   "id_unica": "pnud:38446",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "Asociado/a administrativo/a de proyecto (convocatoria a Roster)",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "ONU",
+   "id_unica": "sgs:744000165248989",
+   "fuente": "SGS",
+   "vacante": "INSPECTOR SENIOR DE MONITOREO AMBIENTAL",
+   "empresa": "SGS",
+   "tipo_organizacion": "Empresa",
    "vertical_sugerida": [
-    "Desarrollo Social"
+    "Clima",
+    "Agro"
    ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38446",
+   "link": "https://jobs.smartrecruiters.com/sgs/744000165248989",
    "paises": [
     "Perú"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima, Peru (PE) · National PSA- Regular · Full time · Lima, Peru",
+   "ubicacion_original": "Arequipa, Arequipa, PE",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-04",
    "publicacion_aproximada": false,
-   "deadline": "2026-12-18",
+   "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "Background \n Desde nuestra creación por parte de la ONU en 1965, en el Programa de las Naciones Unidas para el Desarrollo (PNUD) nos hemos concentrado en apoyar el fortalecimiento de las capacidades nacionales alrededor del planeta. Contamos con una red global que promueve los Objetivos de Desarrollo Sostenible (ODS), los derechos humanos y la equidad de género, y brindamos asistencia técnica a fin de alcanzar un desarrollo humano sostenible teniendo en cuenta las prioridades de cada país. Planteamos las estrategias para el desarrollo de capacidades nacionales a través de la asistencia técnica y el apoyo a políticas públicas. \n Dentro de este marco de acción se requiere un/a profesional Asociado/a Administrativo/a con la finalidad de brindar asistencia en los aspectos administrativos, logísticos y financieros llevados a cabo en los proyectos que desarrolla el PNUD. \n Duties and Responsibilities \n Asegurar la eficiencia en la ejecución de tareas administrativas, financieras y operativas enfocadas en las actividades del Proyecto. El/la Asociado/a administrativo/a colaborará en el adecuado funcionamiento del proyecto, garantizado la aplicación de las normas y procedimientos del PNUD. \n En el marco de esta posición la persona realizará las siguientes actividades sin limitarse solo a ellas: \n 1. Gestión financiera y presupuestaria \n Apoyar en la formulación, gestión y monitoreo del presupuesto anual y multianual del proyecto, incluyendo ajustes presupuestarios conforme a regulaciones del donante y del PNUD. \n Gestionar actividades financieras del proyecto: elaboración de APR, reportes financieros periódicos, CDR, informes de cumplimiento, proyecciones trimestrales y otros mecanismos de control financiero, en concordancia con el Documento de Proyecto aprobado. \n Brindar asistencia administrativa y financiera a la Unidad de Programas para garantizar la aplicación de normas y procedimientos del PNUD. \n 2. Coordinación y seguimiento de la gestión de compras y contrataciones: \n Coordinar y dar seguimiento en los procesos de adquisición de bienes y servicios según el plan de adquisiciones, así como la contratación de consultores, asegurando el cumplimiento de pautas y procedimientos del PNUD. \n Monitorear el estado, fechas y pagos de contratos y proveedores. \n 3. Gestión administrativa integral \n Elaborar solicitudes de pago, contratos, cotizaciones, requisiciones, creación de proveedores, cuadros comparativos, actas de reuniones, microcompras, pólizas de seguro, con"
+   "descripcion": "Validar indicadores de campo\nRevisión documentaria de los entregables de campo y registrs propios de la inspección\nRealizar inspecciones, muestreos, supervisiones y/o coordinaciones con el cliente, de acuerdo con los requisitos de su área (Orden de Inspección, procedimientos, instructivos, instructivos operativos establecidos por el organismo de inspección).\nParticipar en las reuniones de apertura y cierre del servicio.\nRealizar el cronograma de trabajo del servicio a ejecutar en función a la Orden de Inspección.\nDistribuir las actividades y tareas de campo del grupo de inspectores a su cargo para el desarrollo del servicio.\nVelar por el cumplimiento del cronograma y entrega de los documentos propios de la inspección (entregables), para ser presentados al Coordinador de Operaciones / Coordinador de Proyecto.\nMantener informado al Coordinador de Proyectos, Coordinador de Operaciones y Ejecutivo de Cuentas, sobre el desarrollo de la inspección o sobre los acontecimientos que puedan afectar el desarrollo de sus actividades. Así como mantener informado al cliente sobre los pormenores de su servicio.\nParticipar y asegurar que el personal bajo su cargo esté presente en las Charlas de 5 Minutos.\n Ing. Ambiental, Química, Pesquero, Biología o afines bachiller, titulado\nCompetencia técnica (demostrada) en manejo de equipos para muestreo de calidad ambiental\nTiempo de experiencia en esos trabajos de 3 años como mínimo.\nHabilitación / Competencia en muestreo en las matrices de agua, aire, suelo, ruido y emisiones\nManejo de personal.\nOfimática: Entorno Windows, Excel\n licencia de conducir (deseable AI 3 años de antiguedad)(o AIIB)\n Seguro de Vida Ley\nCapacitaciones constantes\nConvenios corporativos\nLinea de carrera"
+  },
+  {
+   "id_unica": "sgs:744000165097150",
+   "fuente": "SGS",
+   "vacante": "Gestor Ambiental",
+   "empresa": "SGS",
+   "tipo_organizacion": "Empresa",
+   "vertical_sugerida": [
+    "Clima",
+    "Agro"
+   ],
+   "link": "https://jobs.smartrecruiters.com/sgs/744000165097150",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Ate, Provincia de Lima, PE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-03",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Responsable del seguimiento técnico y comercial a los clientes.\nResponsable de la gestión de valorizaciones de servicios de monitoreo y análisis ambiental.\nSeguimiento a la facturación de servicios de monitoreo y análisis ambiental.\n Técnico o universitario de las carreras de medio ambiente, industrial, entre otros.\nExperiencia mínima comprobada de 1 año en gestión de servicios de análisis y/o monitoreo ambiental\nConocimientos en normativa ambiental peruana.\n - Ingreso a planilla con todos los beneficios de ley.\n - Capacitación constante\n - Desarrollo de linea de carrera\n - Trabajo híbrido (remoto y presencial)"
+  },
+  {
+   "id_unica": "sgs:744000164792994",
+   "fuente": "SGS",
+   "vacante": "Inspector de Monitoreo Ambiental",
+   "empresa": "SGS",
+   "tipo_organizacion": "Empresa",
+   "vertical_sugerida": [
+    "Clima",
+    "Agro"
+   ],
+   "link": "https://jobs.smartrecruiters.com/sgs/744000164792994",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Callao, Callao, PE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-02",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Realizar la instalación y desinstalación de equipos de monitoreo ambiental.\n Ejecutar el mantenimiento preventivo y correctivo de la instrumentación de monitoreo.\n Diagnosticar, reparar, configurar y calibrar los equipos e instrumentos de medición.\n Brindar soporte técnico durante las actividades de monitoreo, asegurando la correcta operatividad de la instrumentación en campo.\n Ejecutar instalaciones eléctricas asociadas a los equipos y verificar su correcto funcionamiento.\n Realizar trabajos en altura para la instalación, mantenimiento y retiro de equipos, cumpliendo con los estándares de seguridad.\n Registrar las actividades de instalación, mantenimiento, reparación y calibración realizadas, de acuerdo con los procedimientos internos.\n Técnico titulado o bachiller en Ingeniería Ambiental, Ingeniería Electrónica, Ingeniería Eléctrica, Ingeniería Industrial o carreras afines.\n Experiencia mínima de 1 año en instalación, mantenimiento y/o reparación de equipos de monitoreo ambiental.\n Conocimiento de los procedimientos de monitoreo de matrices ambientales y del funcionamiento de equipos de monitoreo.\n Conocimientos en electrónica, instalaciones eléctricas en campo e informática aplicada a equipos de monitoreo.\n Experiencia en diagnóstico, calibración y mantenimiento preventivo y correctivo de equipos de monitoreo ambiental.\n Disponibilidad para realizar trabajos en altura y desplazarse a campo.\n Licencia de conducir categoría A-I con una antigüedad mínima de 2 años.\n Ingreso a planilla desde el primer día.\n Prima EPS cubierto al 80%.\n Seguro de Vida Ley.\n Capacitaciones constantes.\n Convenios Corporativos."
+  },
+  {
+   "id_unica": "sgs:744000164650720",
+   "fuente": "SGS",
+   "vacante": "Inspector de Monitoreo Ambiental",
+   "empresa": "SGS",
+   "tipo_organizacion": "Empresa",
+   "vertical_sugerida": [
+    "Clima",
+    "Agro"
+   ],
+   "link": "https://jobs.smartrecruiters.com/sgs/744000164650720",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Callao, Callao, PE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-01",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Mantener informado al Coordinador, Inspector Líder, Coordinador o Líder de Proyectos sobre el desarrollo de la inspección.\n Participar en las reuniones de apertura y cierre del servicio.\n Elaboración de documentos propios de la inspección, en caso aplique.\n Participar en las Charlas de 5 Minutos.\n Otras tareas que se le sean asignadas a su cargo y que se encuentren en el marco de las actividades de inspección y muestreo, realizar visitas técnicas, brindar recomendaciones como soporte técnico al cliente e identificar oportunidades de negocio.Otras tareas que se le sean asignadas a su cargo y que se encuentren en el marco de las actividades de inspección y muestreo, realizar visitas técnicas, brindar recomendaciones como soporte técnico al cliente e identificar oportunidades de negocio.\n Estar a disponibilidad del coordinador de Operaciones de I&E / Líder de Proyecto para realizar servicios de inspección y muestreo bajo un cronograma de servicios establecidos, atención de solicitudes adicionales y/o emergencias que sean solicitadas por nuestros clientes.\n Bachiller o Técnico de las siguientes carreras: Ambiental, Química, Pesquero, Biología, o afines.\n Disponibilidad de trabajar en horarios rotativos.\n Disponibilidad para viajar.\n Experiencia minimo 02 año en monitoreo en campo.\n Habilidad para conducir y contar con licencia de conducir A1 (03 años) - A2b (02 años).\n Manejo de office (nivel básico).\n Seguro de Vida Ley\n Capacitaciones constantes\n Convenios corporativos\n Linea de carrera"
+  },
+  {
+   "id_unica": "sgs:744000164614918",
+   "fuente": "SGS",
+   "vacante": "Inspector Junior de Monitoreo Ambiental",
+   "empresa": "SGS",
+   "tipo_organizacion": "Empresa",
+   "vertical_sugerida": [
+    "Clima",
+    "Agro"
+   ],
+   "link": "https://jobs.smartrecruiters.com/sgs/744000164614918",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Ate, Provincia de Lima, PE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-01",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "· Realizar inspecciones, muestreos, supervisiones y/o coordinaciones con el cliente, de acuerdo con los requisitos de su área (Orden de Inspección, procedimientos, instructivos, instructivos operativos establecidos por el organismo de inspección).\n · Participar en las reuniones de apertura y cierre del servicio.\n · Realizar el cronograma de trabajo del servicio a ejecutar en función a la Orden de Inspección.\n · Distribuir las actividades y tareas de campo del grupo de inspectores a su cargo para el desarrollo del servicio.\n · Velar por el cumplimiento del cronograma y entrega de los documentos propios de la inspección (entregables), para ser presentados al Coordinador de Operaciones / Coordinador de Proyecto.\n · Verificar los equipos y materiales entregados por el equipo de Instrumentación y Preparación de Materiales antes y después de realizado el servicio.\n · Mantener informado al Coordinador de Proyectos, Coordinador de Operaciones y Ejecutivo de Cuentas, sobre el desarrollo de la inspección o sobre los acontecimientos que puedan afectar el desarrollo de sus actividades. Así como mantener informado l cliente sobre los pormenores de su servicio.\n · Participar y asegurar que el personal bajo su cargo esté presente en las Charlas de 5 Minutos.\n · Llenar el formato de Análisis Preliminar de Riesgos APR antes de iniciar sus labores.\n · Realizar las supervisiones de Calidad al personal programado al servicio y Seguridad, según los riesgos y peligros asociados a la actividad.\n · Generar un reporte de actos y/o condiciones subestandar en el Intelex mensualmente.\n · Cumplimiento de las 20 Horas mínimas de capacitación en temas de seguridad.\n · Participación de los Safety Tools planteados.\n · Participar del programa anual de capacitaciones en temas de Calidad con el objetivo de alcanzar la habilitación en matrices de muestreo básicas.\n · Brindar las habilitaciones al personal con el que desarrolla servicios en coordinación con el área de Calidad.\n Proponer oportunidades de mejoras para desarrollar el trabajo de una mejor forma, participando en la revisión de los procedimientos e instructivos de las actividades de inspección y muestreo.\n Bachiller o Técnico de las siguientes carreras: Ambiental, Química, Pesquero, Biología, o afines.\n Disponibilidad de trabajar en horario rotativo.\n Disponibilidad para viajar.\n Tiempo de experiencia en esos trabajos de 2 años como mínimo.\n Habilitación / Competencia en muestreo en las matrices de agua, aire, suelo, ruido y …"
+  },
+  {
+   "id_unica": "sgs:744000164393059",
+   "fuente": "SGS",
+   "vacante": "INSPECTOR JUNIOR DE MONITOREO AMBIENTAL",
+   "empresa": "SGS",
+   "tipo_organizacion": "Empresa",
+   "vertical_sugerida": [
+    "Clima",
+    "Agro"
+   ],
+   "link": "https://jobs.smartrecruiters.com/sgs/744000164393059",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Ate, Provincia de Lima, PE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-30",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Asistir en las actividades de inspección y monitoreo ambiental, de acuerdo a los lineamientos internos y normativa vigente aplicable, para contribuir con la prestación de los servicios requeridos por los clientes.\n Recopilar la información recabada de las actividades de monitoreo o inspección en campo.\n Revisar la información de campo antes de enviar al responsable de elaborar el informe.\n Atender las consultas de los clientes asociadas a los servicios contratados.\n Otras funciones similares que indique el Empleador o superior jerárquico en función de sus necesidades y requerimientos.\n Bachiller o Técnico de las siguientes carreras: Ambiental, Química, Pesquero, Biología, o afines.\n Disponibilidad de trabajar en horario rotativo.\n Disponibilidad para viajar.\n Tiempo de experiencia en esos trabajos de 1 año como mínimo.\n Habilitación / Competencia en muestreo en las matrices de agua, aire, suelo, ruido y emisiones.\n Manejo de personal.\n Ofimática: Entorno Windows, Excel\n De preferencia con Licencia de manejo A1 (3 años mín.) o A2b (2 años mín.)"
+  },
+  {
+   "id_unica": "sgs:744000163741860",
+   "fuente": "SGS",
+   "vacante": "Ingeniero de Seguridad y Medio Ambiente - Junin (Minería)",
+   "empresa": "SGS",
+   "tipo_organizacion": "Empresa",
+   "vertical_sugerida": [
+    "Clima",
+    "Agro"
+   ],
+   "link": "https://jobs.smartrecruiters.com/sgs/744000163741860",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "San Juan de Lurigancho, Provincia de Lima, PE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-11-25",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Elaborar, mantener, distribuir y controlar el Programa de Seguridad, Salud Ocupacional y Medio Ambiente.\n Supervisar los trabajos en materia de seguridad, salud y medio ambiente en el trabajo.\n Garantizar el cumplimiento de objetivos del área, dentro del alcance de responsabilidades del puesto.\n Ejecuta del plan de trabajo de la unidad de negocio asignada, así como de los programas anuales de seguridad, salud y medio ambiente de la compañía y clientes.\n Gestionar la atención de las auditorías, inspecciones y fiscalizaciones de las actividades de la compañía y cliente en materia de seguridad y medio ambiente.\n Velar por el cumplimiento y conocimiento de los procedimientos del Sistema integrado de gestión del cliente.\n Capacitar al personal respecto de la aplicación del Programa de Seguridad, Salud ocupacional y Medio Ambiente\n Velar por el cumplimiento de la inducción general de SSMA, en personal nuevo y antiguo\n Elaborar y revisar los procedimientos de trabajo, y la matriz IPERC línea base de las actividades de la unidad de negocio y/o proyecto asignado, con la finalidad de transmitir al trabajador sus riegos y logre alinearse a las mismas.\n Aplicar la suspensión de tareas cuando las condiciones de trabajo no sean seguras y pongan en riesgo al personal, al medio ambiente, al patrimonio o a la comunidad.\n Capacitar a los trabajadores según el programa anual de SSOMA y brindar las charlas de SST según los temas relevantes con la coyuntura actual.\n Realizar reuniones mensuales de seguridad, salud y medio ambiente con las diferentes áreas, así como con contratistas, con el propósito de garantizar que los mismos se alineen con la política de SSMA y normas legales.\n Realizar las investigaciones y análisis de los accidentes de trabajo e incidentes de trabajo presentados en las instalaciones.\n Cumplir con el Reglamento Interno de trabajo, Código de Integridad y Conducta Profesional de SGS.\n Elaborar las estadísticas de SSOMA mensuales con los índices de accidentalidad, frecuencia.\n Realizar el análisis de los KPIs y demás indicadores de gestión de SSOMA.\n Hacer auditorías internas de SSMA a las áreas en general, con el fin de verificar el cumplimiento de todas las herramientas de gestión.\n Ingeniero Titulado y habilitado de las carreras de Ingeniería Mina, ingeniero geólogo, ingeniero químico, ingeniero metalurgista, ingeniero de higiene y seguridad, o ingeniero de seguridad industrial y minera,\n Diplomado en Gestión de Seguridad o afines.\n Experiencia mínima de …"
+  },
+  {
+   "id_unica": "sgs:744000165335039",
+   "fuente": "SGS",
+   "vacante": "Business Development Manager - AGRI",
+   "empresa": "SGS",
+   "tipo_organizacion": "Empresa",
+   "vertical_sugerida": [
+    "Clima",
+    "Agro"
+   ],
+   "link": "https://jobs.smartrecruiters.com/sgs/744000165335039",
+   "paises": [
+    "Argentina"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Rosario, Santa Fe, AR",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-04",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Garantizar la sostenibilidad del negocio, asegurando el cumplimiento de los estándares, mediante la gestión de los recursos con el fin de lograr los objetivos financieros propuestos por la empresa. Desarrollar el negocio detectando oportunidades comerciales.\n Gestionar e implementar los recursos necesarios, con el objetivo de alcanzar la rentabilidad requerida en los objetivos anuales y que el negocio se mantenga en el tiempo.\n Garantizar el mantenimiento de los estándares, normativas y regulaciones acreditados y no acreditados, inherentes al sector.\n Analizar y/o realizar reportes financieros y/o operativos, relacionados con el negocio, para informar a la gerencia, a la región y al global (si corresponde) lo ejecutado por el área cuando sea requerido.\n Aprobar y/o enviar cotizaciones de servicios; aprobar informes de inspección/certificados y facturas, según corresponda.\n Brindar información sobre los servicios a los clientes y potenciales clientes, con el objetivo de ofrecer y vender el servicio y dar respuesta ante consultas.\n Ing. Agrónomo\n Experiencia en el desarrollo de negocios del Agro en compañías multinacionales.\n Residir en San Lorenzo o Rosario.\n Inglés Intermedio\n Skills comerciales\n Horario de lunes a viernes de 8:30 a 17:30 hs\n Modalidad: 100% presencial\n Oficinas en: San Lorenzo\n Beneficios :\n Prepaga de primer nivel para el empleado y grupo familiar directo\n Semana adicional de vacaciones\n Día Free de cumpleaños\n Bonda\n Wellhub"
+  },
+  {
+   "id_unica": "sgs:744000165333873",
+   "fuente": "SGS",
+   "vacante": "Product Manager Forestry",
+   "empresa": "SGS",
+   "tipo_organizacion": "Empresa",
+   "vertical_sugerida": [
+    "Clima",
+    "Agro"
+   ],
+   "link": "https://jobs.smartrecruiters.com/sgs/744000165333873",
+   "paises": [
+    "Argentina"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Ciudad Autónoma de Buenos Aires, Cdad. Autónoma de Buenos Aires, AR",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-04",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Buscamos incorporar un/a Product Manager Forestry para liderar el desarrollo y la gestión de nuestros servicios de certificación forestal.\n La posición tendrá responsabilidad sobre la gestión técnica, operativa y el desarrollo del portfolio Forestry, asegurando el cumplimiento de los requisitos de los esquemas de certificación, acreditaciones y procedimientos corporativos aplicables.\n Principales responsabilidades\n Gestionar el portfolio de servicios de certificación Forestry y asegurar su alineamiento con los requisitos técnicos y de acreditación aplicables.\n Coordinar la calificación, desarrollo, capacitación, monitoreo y disponibilidad del equipo de auditores.\n Supervisar los procesos técnicos de certificación, incluyendo revisión técnica de propuestas y auditorías, seguimiento de no conformidades y soporte a las decisiones de certificación, de acuerdo con las competencias y autorizaciones correspondientes.\n Coordinar auditorías internas y externas, actividades relacionadas con acreditaciones y seguimiento de acciones correctivas.\n Gestionar reclamos y apelaciones vinculados con los servicios de certificación.\n Monitorear los principales indicadores técnicos y operativos del negocio, asegurando el cumplimiento de plazos y estándares de calidad.\n Identificar y desarrollar nuevas oportunidades comerciales y contribuir al crecimiento sostenible del negocio Forestry.\n Trabajar en forma coordinada con equipos locales, regionales y globales para asegurar la disponibilidad de recursos y la correcta prestación de los servicios.\n Requisitos\n Formación universitaria en Ingeniería Forestal, Agronomía, Recursos Naturales, Ciencias Ambientales, Ingeniería Industrial o carreras afines.\n Experiencia previa en certificación, auditoría, industria forestal, cadena de suministro o sistemas de gestión.\n Inglés avanzado.\n Capacidad para gestionar simultáneamente aspectos técnicos, operativos y comerciales.\n Disponibilidad para interactuar con equipos y clientes de distintos países de la región.\n Se valorará especialmente\n Conocimiento de esquemas de certificación FSC y/o PEFC .\n Experiencia en certificación de Cadena de Custodia (CoC) y/o Manejo Forestal (FM) .\n Experiencia como auditor/a, Lead Auditor, Technical Reviewer, Certification Decision Maker, Scheme Manager o Product Manager.\n Conocimiento de ISO/IEC 17065 y del funcionamiento de organismos de certificación acreditados.\n Experiencia en procesos de acreditación, auditorías internas y gestión de competencia de …"
   }
  ],
  "paginas_con_cambios": [],
- "fao_ultimos_2_dias": [
-  {
-   "titulo": "Information Technology Assistant",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602475",
-   "publicado": "2026-12-04",
-   "latam": false
-  },
-  {
-   "titulo": "Fire Remote Sensing Specialist",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602474",
-   "publicado": "2026-12-04",
-   "latam": false
-  },
-  {
-   "titulo": "Communication Officer (Forestry Initiatives and Programmes)",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602465",
-   "publicado": "2026-12-04",
-   "latam": false
-  },
-  {
-   "titulo": "Administrative and Financial Assistant",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602470",
-   "publicado": "2026-12-04",
-   "latam": false
-  },
-  {
-   "titulo": "National Mitigation and Nationally Determined Contribution (NDC) Tracking Specialist",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602469",
-   "publicado": "2026-12-04",
-   "latam": false
-  },
-  {
-   "titulo": "Low Value Grant Management Specialist",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602468",
-   "publicado": "2026-12-04",
-   "latam": false
-  },
-  {
-   "titulo": "Laboratory Support",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602467",
-   "publicado": "2026-12-03",
-   "latam": false
-  },
-  {
-   "titulo": "One Health Strategic Planning Specialist (Zoonotic and Transboundary Animal Diseases)",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602466",
-   "publicado": "2026-12-03",
-   "latam": false
-  },
-  {
-   "titulo": "Technical Specialist (FOLUR)",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602464",
-   "publicado": "2026-12-03",
-   "latam": false
-  },
-  {
-   "titulo": "Technical Specialist (FOLUR)",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602463",
-   "publicado": "2026-12-03",
-   "latam": false
-  }
- ],
+ "fao_ultimos_2_dias": [],
  "fuentes": [
   {
    "fuente": "Enveritas",
@@ -555,8 +1137,8 @@
    "prefijo": "solidaridad",
    "total": 30,
    "error": null,
-   "fuera": 0,
-   "antiguas": 28,
+   "fuera": 4,
+   "antiguas": 24,
    "duplicadas": 2,
    "candidatas": 0,
    "cerradas": 0
@@ -575,9 +1157,9 @@
   {
    "fuente": "Kiwa",
    "prefijo": "kiwa",
-   "total": 174,
+   "total": 175,
    "error": null,
-   "fuera": 171,
+   "fuera": 172,
    "antiguas": 0,
    "duplicadas": 3,
    "candidatas": 0,
@@ -588,9 +1170,9 @@
    "prefijo": "sistemab",
    "total": 1,
    "error": null,
-   "fuera": 0,
+   "fuera": 1,
    "antiguas": 0,
-   "duplicadas": 1,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -619,9 +1201,9 @@
   {
    "fuente": "Assent",
    "prefijo": "assent",
-   "total": 15,
+   "total": 13,
    "error": null,
-   "fuera": 15,
+   "fuera": 13,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -641,9 +1223,9 @@
   {
    "fuente": "Prewave",
    "prefijo": "prewave",
-   "total": 8,
+   "total": 7,
    "error": null,
-   "fuera": 8,
+   "fuera": 7,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -652,12 +1234,12 @@
   {
    "fuente": "The Nature Conservancy",
    "prefijo": "tnc",
-   "total": 0,
-   "error": "HTTP 429 (https://nature.wd108.myworkdayjobs.com/wday/cxs/nature/ExternalCareers/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 0,
+   "total": 72,
+   "error": null,
+   "fuera": 62,
+   "antiguas": 5,
+   "duplicadas": 3,
+   "candidatas": 2,
    "cerradas": 0
   },
   {
@@ -674,22 +1256,22 @@
   {
    "fuente": "GGGI – Global Green Growth Institute",
    "prefijo": "gggi",
-   "total": 16,
+   "total": 21,
    "error": null,
-   "fuera": 16,
+   "fuera": 20,
    "antiguas": 0,
    "duplicadas": 0,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
    "fuente": "Conservation International",
    "prefijo": "ci",
-   "total": 17,
+   "total": 13,
    "error": null,
-   "fuera": 15,
+   "fuera": 12,
    "antiguas": 0,
-   "duplicadas": 2,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -720,8 +1302,8 @@
    "prefijo": "ifpri",
    "total": 8,
    "error": null,
-   "fuera": 7,
-   "antiguas": 1,
+   "fuera": 8,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -729,11 +1311,11 @@
   {
    "fuente": "WRI – World Resources Institute",
    "prefijo": "wri",
-   "total": 0,
-   "error": "HTTP 429 (https://wri.wd501.myworkdayjobs.com/wday/cxs/wri/WRI/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
+   "total": 26,
+   "error": null,
+   "fuera": 20,
+   "antiguas": 2,
+   "duplicadas": 4,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -773,9 +1355,9 @@
   {
    "fuente": "IISD",
    "prefijo": "iisd",
-   "total": 2,
+   "total": 1,
    "error": null,
-   "fuera": 2,
+   "fuera": 1,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -806,11 +1388,11 @@
   {
    "fuente": "Climate Tracker América Latina",
    "prefijo": "climatetracker",
-   "total": 20,
-   "error": null,
+   "total": 0,
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable> (https://climatetrackerlatam.org/wp-json/wp/v2/oportunidades?per_page=20)",
    "fuera": 0,
-   "antiguas": 18,
-   "duplicadas": 2,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -828,20 +1410,20 @@
   {
    "fuente": "CARDI",
    "prefijo": "cardi",
-   "total": 20,
-   "error": null,
+   "total": 0,
+   "error": "respuesta no es JSON (https://www.cardi.org/wp-json/wp/v2/posts?categories=3&per_page=20)",
    "fuera": 0,
-   "antiguas": 18,
-   "duplicadas": 2,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "CARE USA",
    "prefijo": "care",
-   "total": 17,
+   "total": 16,
    "error": null,
-   "fuera": 14,
+   "fuera": 13,
    "antiguas": 0,
    "duplicadas": 3,
    "candidatas": 0,
@@ -872,11 +1454,11 @@
   {
    "fuente": "Humanity & Inclusion",
    "prefijo": "hi",
-   "total": 73,
+   "total": 71,
    "error": null,
-   "fuera": 37,
-   "antiguas": 20,
-   "duplicadas": 16,
+   "fuera": 35,
+   "antiguas": 21,
+   "duplicadas": 15,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -914,13 +1496,299 @@
    "cerradas": 0
   },
   {
-   "fuente": "matteria",
-   "prefijo": "matteria",
-   "total": 18,
+   "fuente": "Fundação Itaú",
+   "prefijo": "itau",
+   "total": 8,
    "error": null,
    "fuera": 0,
-   "antiguas": 9,
-   "duplicadas": 9,
+   "antiguas": 2,
+   "duplicadas": 0,
+   "candidatas": 6,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Fundación Avina",
+   "prefijo": "avina",
+   "total": 1,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Open Society Foundations",
+   "prefijo": "osf",
+   "total": 0,
+   "error": "HTTP 429 (https://osfglobal.wd5.myworkdayjobs.com/wday/cxs/osfglobal/OSF/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Ford Foundation",
+   "prefijo": "ford",
+   "total": 4,
+   "error": null,
+   "fuera": 4,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Luminate",
+   "prefijo": "luminate",
+   "total": 4,
+   "error": null,
+   "fuera": 4,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Fondo Acción",
+   "prefijo": "fondoaccion",
+   "total": 30,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 30,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "IPAM Amazônia",
+   "prefijo": "ipam",
+   "total": 0,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "IDS – Instituto Democracia e Sustentabilidade",
+   "prefijo": "idsbrasil",
+   "total": 0,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "re.green",
+   "prefijo": "regreen",
+   "total": 3,
+   "error": null,
+   "fuera": 1,
+   "antiguas": 2,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Cumplo",
+   "prefijo": "cumplo",
+   "total": 1,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 1,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Amazon Watch",
+   "prefijo": "amazonwatch",
+   "total": 2,
+   "error": null,
+   "fuera": 1,
+   "antiguas": 1,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Kiva",
+   "prefijo": "kiva",
+   "total": 4,
+   "error": null,
+   "fuera": 3,
+   "antiguas": 1,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Human Rights Watch",
+   "prefijo": "hrw",
+   "total": 11,
+   "error": null,
+   "fuera": 10,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Watershed",
+   "prefijo": "watershed",
+   "total": 44,
+   "error": null,
+   "fuera": 33,
+   "antiguas": 7,
+   "duplicadas": 0,
+   "candidatas": 4,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Sylvera",
+   "prefijo": "sylvera",
+   "total": 8,
+   "error": null,
+   "fuera": 7,
+   "antiguas": 1,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "FAS – Fundação Amazônia Sustentável",
+   "prefijo": "fas",
+   "total": 8,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 3,
+   "duplicadas": 0,
+   "candidatas": 5,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Idesam",
+   "prefijo": "idesam",
+   "total": 5,
+   "error": null,
+   "fuera": 4,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "ISA – Instituto Socioambiental",
+   "prefijo": "isa",
+   "total": 2,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 2
+  },
+  {
+   "fuente": "ICV – Instituto Centro de Vida",
+   "prefijo": "icv",
+   "total": 8,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 8,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "SPDA – Sociedad Peruana de Derecho Ambiental",
+   "prefijo": "spda",
+   "total": 20,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 20,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "FCDS – Fundación para la Conservación y el Desarrollo Sostenible",
+   "prefijo": "fcds",
+   "total": 20,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 20,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Fundación Natura Colombia",
+   "prefijo": "naturacol",
+   "total": 4,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 4,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Fundación ProAves",
+   "prefijo": "proaves",
+   "total": 11,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 11,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Instituto Humboldt",
+   "prefijo": "humboldt",
+   "total": 1,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Endeavor",
+   "prefijo": "endeavor",
+   "total": 16,
+   "error": null,
+   "fuera": 12,
+   "antiguas": 4,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Fundación Ciudad del Saber",
+   "prefijo": "ciudaddelsaber",
+   "total": 2,
+   "error": null,
+   "fuera": 1,
+   "antiguas": 1,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "matteria",
+   "prefijo": "matteria",
+   "total": 17,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 10,
+   "duplicadas": 7,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -960,12 +1828,12 @@
   {
    "fuente": "Pegas con Sentido",
    "prefijo": "pegas",
-   "total": 21,
+   "total": 20,
    "error": null,
    "fuera": 0,
    "antiguas": 14,
    "duplicadas": 6,
-   "candidatas": 1,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -982,12 +1850,12 @@
   {
    "fuente": "BID (IDB)",
    "prefijo": "bid",
-   "total": 23,
+   "total": 21,
    "error": null,
-   "fuera": 10,
+   "fuera": 9,
    "antiguas": 0,
-   "duplicadas": 9,
-   "candidatas": 4,
+   "duplicadas": 11,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -995,8 +1863,8 @@
    "prefijo": "cip",
    "total": 43,
    "error": null,
-   "fuera": 15,
-   "antiguas": 25,
+   "fuera": 18,
+   "antiguas": 22,
    "duplicadas": 3,
    "candidatas": 0,
    "cerradas": 0
@@ -1006,10 +1874,10 @@
    "prefijo": "ciat",
    "total": 54,
    "error": null,
-   "fuera": 30,
+   "fuera": 31,
    "antiguas": 16,
    "duplicadas": 7,
-   "candidatas": 1,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1017,11 +1885,11 @@
    "prefijo": "ipa",
    "total": 21,
    "error": null,
-   "fuera": 19,
+   "fuera": 20,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
-   "cerradas": 2
+   "cerradas": 1
   },
   {
    "fuente": "SIG (Spatial Informatics Group)",
@@ -1037,11 +1905,11 @@
   {
    "fuente": "Cosecha Partners",
    "prefijo": "cosecha",
-   "total": 7,
+   "total": 0,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 7,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1081,11 +1949,11 @@
   {
    "fuente": "CCCCC – Centro de Cambio Climático de la Comunidad del Caribe",
    "prefijo": "ccccc",
-   "total": 1,
-   "error": null,
+   "total": 0,
+   "error": "error del lector: ParseError: not well-formed (invalid token): line 1, column 171",
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 1,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1094,9 +1962,9 @@
    "prefijo": "wwf-br",
    "total": 1,
    "error": null,
-   "fuera": 0,
+   "fuera": 1,
    "antiguas": 0,
-   "duplicadas": 1,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1117,8 +1985,8 @@
    "total": 3,
    "error": null,
    "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 3,
+   "antiguas": 1,
+   "duplicadas": 2,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1167,91 +2035,91 @@
    "cerradas": 0
   },
   {
-   "fuente": "ONU (careers.un.org)",
-   "prefijo": "onu",
-   "total": 477,
-   "error": null,
-   "fuera": 432,
-   "antiguas": 5,
-   "duplicadas": 38,
-   "candidatas": 2,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UNICEF",
-   "prefijo": "unicef",
-   "total": 7,
+   "fuente": "CATIE – Centro Agronómico Tropical de Investigación y Enseñanza",
+   "prefijo": "catie",
+   "total": 20,
    "error": null,
    "fuera": 0,
-   "antiguas": 1,
-   "duplicadas": 4,
-   "candidatas": 2,
+   "antiguas": 19,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 1
+  },
+  {
+   "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
+   "prefijo": "cimmyt",
+   "total": 52,
+   "error": null,
+   "fuera": 36,
+   "antiguas": 12,
+   "duplicadas": 0,
+   "candidatas": 4,
    "cerradas": 0
   },
   {
-   "fuente": "UN Women",
-   "prefijo": "unwomen",
-   "total": 45,
-   "error": null,
-   "fuera": 34,
+   "fuente": "FHI 360",
+   "prefijo": "fhi360",
+   "total": 0,
+   "error": "HTTP 429 (https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs)",
+   "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 10,
-   "candidatas": 1,
-   "cerradas": 0
-  },
-  {
-   "fuente": "PNUD (UNDP)",
-   "prefijo": "pnud",
-   "total": 113,
-   "error": null,
-   "fuera": 89,
-   "antiguas": 1,
-   "duplicadas": 18,
-   "candidatas": 5,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UNESCO",
-   "prefijo": "unesco",
-   "total": 59,
-   "error": null,
-   "fuera": 55,
-   "antiguas": 0,
-   "duplicadas": 4,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
   {
-   "fuente": "OIM (IOM)",
-   "prefijo": "oim",
-   "total": 170,
-   "error": null,
-   "fuera": 160,
-   "antiguas": 4,
-   "duplicadas": 6,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "WMO – Organización Meteorológica Mundial",
-   "prefijo": "wmo",
-   "total": 8,
-   "error": null,
-   "fuera": 3,
+   "fuente": "Ipas",
+   "prefijo": "ipas",
+   "total": 0,
+   "error": "HTTP 429 (https://ipas.wd5.myworkdayjobs.com/wday/cxs/ipas/Ipas/jobs)",
+   "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 5,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
   {
-   "fuente": "FAO",
-   "prefijo": "fao",
-   "total": 11,
+   "fuente": "WUSC – World University Service of Canada",
+   "prefijo": "wusc",
+   "total": 18,
+   "error": null,
+   "fuera": 16,
+   "antiguas": 2,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Cuso International",
+   "prefijo": "cuso",
+   "total": 0,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Mercy For Animals",
+   "prefijo": "mfa",
+   "total": 7,
+   "error": null,
+   "fuera": 6,
+   "antiguas": 1,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "SGS",
+   "prefijo": "sgs",
+   "total": 57,
+   "error": null,
+   "fuera": 27,
+   "antiguas": 18,
+   "duplicadas": 0,
+   "candidatas": 12,
    "cerradas": 0
   }
  ],
@@ -1259,6 +2127,14 @@
   {
    "fuente": "Caribbean Biodiversity Fund (CBF)",
    "error": "HTTP 403 (https://caribbeanbiodiversityfund.org/join-our-team/)"
+  },
+  {
+   "fuente": "CCREEE – Centro Caribeño de Energía Renovable y Eficiencia Energética",
+   "error": "URLError: <urlopen error timed out> (https://www.ccreee.org/procurements/tor-me/)"
+  },
+  {
+   "fuente": "VOICE Network",
+   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
   }
  ]
 }

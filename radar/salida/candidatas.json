@@ -1,10 +1,10 @@
 {
  "resumen": {
-  "fecha": "2026-12-08 10:08",
-  "bloque_onu": "omitido (mañana)",
-  "fuentes_revisadas": 94,
-  "fuentes_caidas": 8,
-  "conocidas_en_notion": 1750,
+  "fecha": "2026-12-08 16:08",
+  "bloque_onu": "procesado",
+  "fuentes_revisadas": 102,
+  "fuentes_caidas": 7,
+  "conocidas_en_notion": 1757,
   "candidatas": 6,
   "aviso_notion": null,
   "aviso_ficha": null,
@@ -13,208 +13,276 @@
  },
  "candidatas": [
   {
-   "id_unica": "wwf-smart:r4799",
-   "fuente": "WWF (SmartRecruiters)",
-   "vacante": "Country Programme Coordinator SFL",
-   "empresa": "WWF",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Naturaleza"
-   ],
-   "link": "https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000165836494",
-   "paises": [
-    "Suriname"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Paramaribo, SR",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-07",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "The Country Programme Coordinator is responsible for coordination of the SFL programme in Suriname, ensuring positive relations with stakeholders, implementing safeguards, supervising activities, and delivering project results. Additionally, the role involves donor reporting, managing consultants, collaborating with the WWF-Guianas team, and achieving annual programme outcomes. The programme's current focus is the effective implementation of ongoing Livelihoods projects in Para and Boven Suriname. Key results include the timely execution of project activities, effective support to sub-grantees, and the preparation of high-quality analyses and reports on project achievements, challenges, and lessons learned.\n Major Duties \n Programme coordination \n Serve as the in-country and on-the-ground coordinator for the SFL programme in Suriname, managing day-to-day operations, ensuring smooth communication among stakeholders, and overseeing project activities. \n Supervise the Project Technical Officer(s) for the overall delivery of the programme’s success across. \n Provide technical expert guidance on specific aspects of the programme and especially in-country perspectives and directions. \n Programme execution and planning \n Provide day-to-day supervision and coordination of project activities, including partners grants, and ensure guidance and coordination with programme staff and technical experts, even those based in other countries. \n Support the recruitment and management of consultants, facilitating formal engagement (grant making) of partners to ensure efficient project execution in line with project outcomes and outputs. \n Prepare in-country annual workplans, field trips, and other engagements for the success of the programme. \n Coordinate a successful implementation of the Grant Investment Mechanism within the communities in Suriname.\n Collaboration and Coordination \n Build and maintain positive relations with the project team, partners, consultants, and beneficiaries through regular meetings, updates, and fostering a collaborative environment. \n Collaborate closely with the WWF-Guianas team, supervising team members assigned to the project, providing feedback and advice to the IPM, and integrating into the WWF- Guianas Technical Team to contribute to the programme’s annual outcomes. \n Participate in team meetings, share insights, and support collective goals. \n Maintain a close and strong working relationship with the IPM to ensure clear roles and …"
-  },
-  {
-   "id_unica": "fondoaccion:33198",
-   "fuente": "Fondo Acción",
-   "vacante": "Convocatoria: Asistente técnico SolNatura",
-   "empresa": "Fondo Acción",
+   "id_unica": "osf:lead-enterprise-architect_jr-0003858",
+   "fuente": "Open Society Foundations",
+   "vacante": "Lead Enterprise Architect",
+   "empresa": "Open Society Foundations",
    "tipo_organizacion": "Fundación / fondo filantrópico",
    "vertical_sugerida": [
-    "Naturaleza",
     "Desarrollo Social"
    ],
-   "link": "https://fondoaccion.org/2026/12/07/conv-asistente-tec-solnatura/",
+   "link": "https://osfglobal.wd5.myworkdayjobs.com/OSF/job/Johannesburg/Lead-Enterprise-Architect_JR-0003858",
    "paises": [
-    "Colombia"
+    "Brasil",
+    "Colombia",
+    "México"
    ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Colombia",
+   "region_sugerida": "LATAM",
+   "ubicacion_original": "Johannesburg / Nairobi / Amman / Rio de Janeiro / Bogota / Mexico City / South Africa",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-03",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-05",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Lead Enterprise Architect. Johannesburg. Posting Date: 12/03/2026. Deadline: 01/04/2027 \n Role Title: Lead Enterprise Architect\n Contract Type: Regular\n Workstyle Arrangement: Hybrid\n Reporting To: Deputy CIO\n Program/Department/Unit Name: Information Technology\n Location: Johannesburg, Nairobi, Amman, Bogota, Rio de Janeiro, or Mexico City\n Team Name: IT Governance\n Role Purpose \n The Lead Enterprise Architect role is responsible for designing and managing the overall architecture of an organization’s IT systems and infrastructure. This role involves aligning IT strategy with business goals, creating architectural frameworks, and ensuring that technology solutions are scalable, secure, and efficient. The Lead Enterprise Architect collaborates with various internal and external stakeholders to identify technology needs and guide the implementation of IT initiatives.\n Key responsibilities \n As the Lead Enterprise Architect, your key responsibilities are as follows:\n Establish EA governance, EA frameworks, EA methodology and create EA artifacts, EA standards and best practices.\n Design and promote architectural standards, guidelines, and best practices across the organization.\n Collaborate with stakeholders to identify business requirements and translate them into architectural solutions.\n Evaluate emerging technologies and industry trends to inform architectural decisions and recommendation\n Facilitate architecture review boards and governance processes to ensure compliance with architectural standards.\n Provide guidance and support to project teams in implementing architectural solutions.\n Instruct, manage, and mentor development teams\n Communicate enterprise architecture with other department managers within the organization, outsourcing providers and report on continuous improvement initiatives.\n Oversee Change Control board, participate in Project Review Board to ensure adherence to architectural standards. \n People Responsibilities (Total Team/DRs) \n No\n Key metrics \n EA KPIs such as strategic alignment, business process optimization, innovation enablement, efficiency, architecture compliance and risk management\n Key internal relationships \n CIO, Deputy CIO, Functional leads, Operations leads, GDPR team, Legal, Finance, Global Security, IT Security, Technology Services, System/Application Owners, Program/Opportunity leads.\n Key external relationships \n IT vendors in various markets, external consulting experts, EA colleagues at non-profit institutions "
+  },
+  {
+   "id_unica": "onu:289680",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Specialist of the Geographic Information Systems for the Caribbean Biological Corridor",
+   "empresa": "United Nations Environment Programme",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/289680?language=en",
+   "paises": [
+    "Panamá"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "PANAMA CITY",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-07",
    "publicacion_aproximada": false,
-   "deadline": "2027-01-13",
+   "deadline": "2026-12-16",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
-   "extra": null,
-   "descripcion": "Convocatoria\nAsistente técnico\n Proyecto Promoviendo Soluciones basadas en la Naturaleza para un desarrollo territorial resiliente, bajo en carbono y biodiverso (SolNatura)\n Convocatoria abierta\n Conozca los documentos de la convocatoria aquí \n Objeto \n Prestar servicios como asistente técnico de proyectos para brindar seguimiento y acompañamiento a las organizaciones ejecutoras de los proyectos con enfoque de Soluciones basadas en la Naturaleza (SbN), cofinanciados por el proyecto “Promoviendo Soluciones basadas en la Naturaleza para un desarrollo territorial resiliente, bajo en carbono y biodiverso (SolNatura)”, en el departamento de Santander.\n Formación Académica \n Técnico, tecnólogo o profesional en alguna de las siguientes áreas de conocimiento: (i) ingeniería; (ii) Agronomía y veterinaria; (iii) Ciencias naturales, y iv) administración u otras afines al objeto, actividades y productos de estos términos de referencia. Con disponibilidad para viajar al menos el 70% del tiempo de ejecución del contrato.\n Experiencia específica \n Mínimo dieciocho (18) meses en la implementación, seguimiento y monitoreo de proyectos en el departamento de Santander y en al menos dos (2) de los siguientes temas: \n Acompañamiento técnico a comunidades campesinas y étnicas en la implementación de iniciativas y proyectos de producción sostenible, conservación o desarrollo.\n Evaluación, implementación y seguimiento técnico y financiero a programas o proyectos de restauración, recuperación o conservación de ecosistemas.\n Evaluación, implementación y seguimiento técnico y financiero a programas o proyectos de sistemas productivos sostenibles o soluciones basadas en la naturaleza.\n Es requisito habilitante y de ejecución que la persona seleccionada resida en el departamento de Santander o cuente con la disposición y capacidad de trasladarse y establecer allí su residencia, antes de la suscripción del acta de inicio del contrato.\n Es deseable que el/la aspirante tenga: \n Estudios de pregrado en asuntos ambientales, forestales u otros relacionados con desarrollo y sostenibilidad.\n Experiencia en: \n Acompañamiento técnico a comunidades campesinas y étnicas en la implementación de iniciativas y proyectos de producción sostenible, conservación o desarrollo en Santander.\n Acompañamiento técnico a comunidades campesinas y étnicas en la implementación de iniciativas y proyectos de producción sostenible, conservación o desarrollo en Santander.\n Análisis de datos e información técnica …"
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "descripcion": "Result of Service The objective of the Specialist of the Geographic Information Systems for the Caribbean Biological Corridor (CBC) is to provide technical expertise to enhance the CBC Geographic Information Systems tool (Bioatlas) in updating, integrating new data, and expand its services, ensuring its day-to-day operations. The consultant must compile and organize a pilot set with information derived from at least one study carried out in each area of intervention of the project and integrate it into BioAtlas as georeferenced events that facilitate access to the original report and incorporate new layers of information on climate change into the CBC BioAtlas. Consultant must also participate in the training activities dictated or received by the staff of the project team. The objective of this consultancy is to provide technical expertise for the CBC Geographic Information Systems (GIS) tool Bioatlas, through the integration of new marine environment data and the development of advanced analytical and reporting capabilities to support decision-making. Specific tasks and responsibilities The GIS Specialist must: • Update the CBC BioAtlas spatial analysis tool to include new data on the marine environment and new functionalities and software capabilities for data analysis and reporting to support decision making. • Improve the modularity of BioAtlas web app to increase the flexibility of report generation and handling. • Modernize the interface of BioAtlas analysis tool accounting for youngest public preferences. • Develop new options for information display and dissemination within BioAtlas Web Application or as new applications. • Develop a secure access infrastructure for updating the tables of BioAtlas DB required for dynamic content such as georeferenced documents. • Develop a tool for document georeferencing documents in collaboration with CBC partners. • Develop a dynamic history map module for BioAtlas accessible to all CBC members. • Gather information, data transformation to the required architecture, integration into the BioAtlas platform, and its development and implementation. • Develop materials for capacity building and training seminars. • Ensure the implementation, tuning and operation of the system with its improvements and new geographic and thematic scope of the data. • Collect current monthly temperature information and temperature data for the years 2050 and 2100 for the Shared Socioeconomic Trajectory and selected models, transform …"
   },
   {
-   "id_unica": "rare:2089",
-   "fuente": "Rare",
-   "vacante": "Administrative and Procurement Assistant",
-   "empresa": "Rare",
-   "tipo_organizacion": "ONG / sin fines de lucro",
+   "id_unica": "onu:289943",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "TEAM ASSISTANT, G4",
+   "empresa": "Economic Commission for Latin America and the Caribbean",
+   "tipo_organizacion": "ONU",
    "vertical_sugerida": [
-    "Naturaleza"
+    "Desarrollo Social"
    ],
-   "link": "https://careers-rare.icims.com/jobs/2089/administrative-and-procurement-assistant/job?mode=view",
+   "link": "https://careers.un.org/jobSearchDescription/289943?language=en",
    "paises": [
-    "Honduras"
+    "Chile"
    ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Colon – Honduras · Honduras · UNAVAILABLE, UNAVAILABLE, HN",
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "SANTIAGO",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-11-27",
+   "publicacion": "2026-12-07",
    "publicacion_aproximada": false,
-   "deadline": null,
+   "deadline": "2026-12-13",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "General Service and Related Categories · G-4",
+   "descripcion": "Org. Setting and Reporting This position is located in the Digital Transformation Unit of the Division of Production, Productivity and Management of the Economic Commission for Latin America and the Caribbean (ECLAC), in Santiago, Chile. The position supports the activities that ECLAC carries out within the framework of the EU-LAC Digital Alliance project, funded by the European Union, including regional and high-level policy dialogues, technical meetings, studies and capacity-building activities on digital transformation. The incumbent reports to the Chief of the Digital Transformation Unit and works closely with the team in charge of the implementation of the EU-LAC Digital Alliance project. The Economic Commission for Latin America and the Caribbean is one of the five regional Commissions of the United Nations. It was founded in 1948 with the purpose of contributing to the region's economic and social development. Its mission includes the design, monitoring and evaluation of public policies and the provision of advisory services, expertise and training to Governments, as well as support for regional and international cooperation and coordination activities. Please visit our website at www.eclac.org for further information. \n Responsibilities Within limits of delegated authority, the Team Assistant may be responsible for the following duties: • Performs a wide range of office support and administrative functions. • Responds or drafts responses to routine correspondence and other communications; uses standard word processing package to produce a wide variety of large, complex documents and reports. • Monitors processes and schedules related the unit’s outputs, products, tasks, etc.; where applicable, assists in the verification of receipt and accuracy of requisite documents, approvals, signatures, etc. to ensure compliance with relevant legal, financial and other requirements. • Researches, compiles and organizes information and reference materials from various sources for reports, work plans, studies, briefings, meetings/conferences, etc. • Generates a variety of standard statistical and other reports, work orders, etc., using various databases. • Screens phone calls and visitors; responds to moderately complex information requests and inquiries (e.g. answers requests requiring file search, etc.), and as necessary, refers inquiries to appropriate personnel for handling. • Provides secretarial, administrative and logistics support to meetings, boards, …"
+  },
+  {
+   "id_unica": "onu:289932",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Manœuvre/Casual Labourer",
+   "empresa": "UN Support Office in Haiti",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/289932?language=en",
+   "paises": [
+    "Haití"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "PORT-AU-PRINCE - LOCAL",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-07",
+   "publicacion_aproximada": false,
+   "deadline": "2027-12-06",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "descripcion": "Result of Service Provide reliable, safe and responsive general labour capacity to UNSOH, completing assigned labour tasks independently and on schedule. Ensure that work sites, compounds and drainage are kept clear, clean and safe, that materials, furniture and equipment are moved where and when needed, and that tools are used and kept in good condition. \n Work Location In-Person - Port-au-Prince \n Expected duration Contracts may be up to a maximum of 9 months. \n Duties and Responsibilities Under the supervision of the designated supervisor of UNSOH, the Casual Labourer will independently perform the following duties at any UNSOH-assigned location in Port-au-Prince: 1. Carry out assigned general labour tasks independently, following the instructions of the supervisor. 2. Clear, clean and prepare work sites, compounds and grounds, including removal of debris and waste. 3. Unload and empty containers and trucks, and load, move and stack materials, furniture, equipment, supplies and other items. 4. Assemble, dismantle and install furniture and fittings in offices, accommodation and other facilities. 5. Perform digging, trenching, backfilling and levelling works as directed. 6. Clear drains, culverts and gutters, and carry out vegetation control and grounds upkeep. 7. Fill and place sandbags and assist with temporary flood and erosion protection measures. 8. Mix and carry concrete, mortar and other basic construction materials when required. 9. Support office relocations, furniture movement and equipment installation. 10. Use, clean and safely store hand tools and basic equipment, and report any damage or loss. 11. Report damaged facilities, equipment or safety hazards to the supervisor. 12. Comply fully with health and safety procedures and wear the personal protective equipment provided. 13. Perform other duties as required, including emergency call-out and standby duties. \n Qualifications/special skills Skills: • Ability to follow verbal and written instructions and to work safely and independently is desirable. • Physical fitness to perform manual work, including lifting and carrying heavy items, is required. Academic Qualifications: • High school diploma or equivalent, or a technical or vocational certificate, is desirable. Experience: • A minimum of 1 year of relevant work experience in general labour in building, facilities, grounds or construction works, is required. • Experience working in international operations and/or field missions in complex or "
+  },
+  {
+   "id_unica": "oim:24483",
+   "fuente": "OIM (IOM)",
+   "vacante": "Consultoría para la Elaboración de la Programación Sectorial de la Contribución Determinada a Nivel Nacional (NDC) sobre Desplazamiento Interno por Efectos del Cambio Climático",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24483",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Lima, Peru (PE) · Consultant · Lima, Peru",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-07",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-21",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "Position Overview\n About Rare \n Rare is a global leader in community-led conservation. For more than 50 years, we have partnered with local communities worldwide to strengthen their stewardship of the lands and waters they depend on. \n Today, Rare works in some of the world’s most biodiverse places, where climate risks are high and community-led conservation can deliver the greatest impact. We combine community-driven solutions with behavioral science, partnerships, financing, and practical innovation to create the conditions for conservation to succeed. By helping make local leadership the foundation of conservation, we strengthen resilience for people and nature.\n Role Overview \n The Administrative and Procurement Assistant provides procurement, administrative and logistical support to the Colón team and supports activities under the BAF project and other assigned projects, within approved work plans, budgets and procurement requirements. The role manages procurement processes and supplier payment requests, coordinates services for events and field activities, and follows up on the operational and documentary requirements of infrastructure works through completion and closeout.\n The position coordinates with local stakeholders, contractors, suppliers, the designated technical supervisor and Rare staff, maintaining complete records and promptly escalating delays or unresolved issues to the designated supervisor. Technical supervision, procurement approvals and payment authorization remain with the authorized personnel under Rare procedures.\n Essential Functions \n Procurement Operations \n Process authorized purchases of goods, equipment, materials and services for BAF project activities and the Colón team, in accordance with approved budgets, Rare policies and applicable donor requirements.\n Gather specifications and delivery requirements from requesting staff; obtain quotations, prepare comparison tables and assemble procurement files for review and approval.\n Prepare purchase requests and supporting documentation, obtain required approvals and follow up on purchase orders or contracts with the responsible staff.\n Track orders and deliveries, coordinate documented receipt with the requesting team and report discrepancies, delays or incomplete deliveries.\n Vendor and Supplier Liaison \n Identify and maintain information on local suppliers and service providers, and support their evaluation and qualification under Rare procedures.\n Obtain and negotiate …"
+   "descripcion": "Tipo de consultoría: Consultoría Tipo B\n Lugar de destino de la consultoría: Lima, Perú\n WBL (Presupuesto): NC0249\n Nombre de la consultoría: Consultor(a) para la elaboración de propuesta de documento de Programación Sectorial (PS) de la Contribución Determinada a Nivel Nacional (NDC) de desplazamiento interno por efectos del cambio climático.\n Duración de la consultoría: 180 días calendario\n Naturaleza de la consultoría: \n Consultoría tipo B para el contratar a un(a) profesional a denominarse Consultor(a) de Programación Sectorial (PS) que se encargara de desarrollar una propuesta técnica de programación sectorial de la NDC de desplazamiento interno forzado por efectos del cambio climático para revisión y validación por las autoridades competentes. \n El Objetivo de dicha NDC es fortalecer la gestión adaptativa de la movilidad humana frente al cambio climático, garantizando la incorporación de los enfoques transversales y con especial atención a las mujeres, niñas y personas en situación de vulnerabilidad en los procesos de prevención, protección y atención en la planificación y políticas públicas.\n El servicio se basa en recopilar, analizar, sistematizar, elaborar y validar el documento propuesta de programación sectorial en línea con las disposiciones de carácter técnico establecidas en la Guía para la Formulación y Actualización de Medidas de Adaptación y Mitigación que conforman las Contribuciones Determinadas a Nivel Nacional (NDC) desarrollado por el Ministerio del Ambiente el 2025.\n Contexto y alcance del proyecto: \n El Perú ha registrado un incremento del desplazamiento interno asociado a desastres y a los efectos del cambio climático. Según el Observatorio de Desplazamientos Internos (IDMC, por sus siglas en inglés), en el Perú, entre 2008 y 2024, unos 890,208 nuevos desplazamientos internos se registraron por peligros asociados al clima, principalmente lluvias intensas, inundaciones y deslizamientos. A ello, se suman procesos de evolución lenta como sequías prolongadas, degradación de suelos, retroceso glaciar y estrés hídrico que erosionan progresivamente los medios de vida y pueden influenciar procesos de movilidad humana, especialmente en zonas rurales. Asimismo, el Instituto Nacional de Defensa Civil (INDECI), señala que los peligros hidrometeorológicos han afectado a más de 9.3 millones de personas en el Perú durante la última década, siendo las lluvias intensas, inundaciones, deslizamientos y el Fenómeno El Niño (FEN) los más recurrentes. \n"
   },
   {
-   "id_unica": "cimmyt:f9f695d2e1",
-   "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
-   "vacante": "M26171 Auxiliar de cocina (Localmente reclutado)",
-   "empresa": "CIMMYT (CGIAR)",
-   "tipo_organizacion": "Investigación / universidad",
+   "id_unica": "wmo:38497",
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "vacante": "CONSULTANCY: VLab Technical Support Officer - SSA-2026-SPC-ESDP-18",
+   "empresa": "OMM (WMO)",
+   "tipo_organizacion": "ONU",
    "vertical_sugerida": [
-    "Agro"
+    "Clima"
    ],
-   "link": "https://apply.workable.com/j/F9F695D2E1",
-   "paises": [
-    "México"
-   ],
-   "region_sugerida": "México",
-   "ubicacion_original": "Texcoco Mexico",
-   "motivo_ubicacion": "latam",
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/38497",
+   "paises": [],
+   "region_sugerida": null,
+   "ubicacion_original": "Home Based (U2) · International Consultancy (IC/SSA) · Home Based",
+   "motivo_ubicacion": "remoto",
    "publicacion": "2026-12-08",
    "publicacion_aproximada": false,
-   "deadline": null,
+   "deadline": "2026-12-17",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": ""
-  },
-  {
-   "id_unica": "cimmyt:1c4685913d",
-   "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
-   "vacante": "M26387 Jr. Administrative Assistant (Locally recruited)",
-   "empresa": "CIMMYT (CGIAR)",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Agro"
-   ],
-   "link": "https://apply.workable.com/j/1C4685913D",
-   "paises": [
-    "México"
-   ],
-   "region_sugerida": "México",
-   "ubicacion_original": "Texcoco Mexico",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-08",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": ""
-  },
-  {
-   "id_unica": "cimmyt:5c2a4d43c2",
-   "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
-   "vacante": "M26388 Sr. Administrative Assistant (Locally recruited)",
-   "empresa": "CIMMYT (CGIAR)",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Agro"
-   ],
-   "link": "https://apply.workable.com/j/5C2A4D43C2",
-   "paises": [
-    "México"
-   ],
-   "region_sugerida": "México",
-   "ubicacion_original": "Texcoco Mexico",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-08",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": ""
+   "descripcion": "Background \n Established by the World Meteorological Organization (WMO) and the Coordination Group for Meteorological Satellites (CGMS), the Virtual Laboratory for Training and Education in Satellite Meteorology (VLab) improves weather, climate and water related environmental services by enabling WMO Members to use satellite data and products. \n WMO-CGMS VLab has a twofold objective: to enhance the utilization of data from the space-based component of the WMO Integrated Global Observing System (WIGOS) and to facilitate the exchange of knowledge, experiences, methods, and tools related to satellite data, particularly for Members with limited resources. Through collaborative efforts, the VLab has demonstrated its ability to provide effective, innovative, and cost-efficient training by leveraging national resources. As we move forward, the VLab is tasked with supporting WMO Members with a new generation of satellites with enhanced observation capabilities that will become operational. \n SPC/ESDP requests the support of an expert in the field of education and training, with a strong background and understanding of VLab activities, who should assist VLab Office (VLab Co-Chairs and WMO Secretariat) and VLab Members, especially from less developed countries, with a wide range of tasks as outlined in the Terms of Reference.\n Duties and Responsibilities \n Provide secretariat support to the WMO-CGMS VLab, including preparing reports for VLab meetings and providing supporting materials for VLab representation at various meetings (WMO ET-SSU, CGMS, etc.); \n Support the VLab Office (VLab Co-Chairs and WMO Secretariat) in planning, managing, and implementing activities of the VLab Network; \n Work closely with VLab Centres of Excellence (training centres) and Satellite Operators, providing assistance to planning, managing, and implementing activities related to the VLab Network, as requested; \n Keep the VLab community updated on evolving training technologies; \n Maintain and further develop VLab online resources (VLab Website, VLab Training Calendar, VLab YouTube). Create new online resources, as requested; \n Carry out other relevant duties as required. \n MAINS DELIVERABLES: \n Monthly VLab Office online meetings and the VLMG online meeting(s) falling within the contract period organized, with follow-up of VLMG actions; \n VLab online resources (VLab website, YouTube channel) maintained and updated, and advice provided to EUMETSAT on the Online Calendar of Events; \n Templa"
   }
  ],
  "paginas_con_cambios": [
   {
-   "fuente": "CCREEE – Centro Caribeño de Energía Renovable y Eficiencia Energética",
-   "prefijo": "ccreee",
-   "pagina": "https://www.ccreee.org/procurements/tor-me/",
-   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
-   "vertical_sugerida": [
-    "Clima"
-   ],
-   "pais_sugerido": null,
-   "lineas_nuevas": [
-    "TERMS OF REFERENCE: Project Manager - Marine Energy - CCREEE",
-    "Deadline: Tuesday, Oct 27, 2026",
-    "The Project Manager will oversee project implementation, coordinate technical consultants and regional stakeholders, and monitor deliverables. The role will also support marine energy development through technical assistance, investment readiness, capacity building, and regional partnerships.",
-    "The position is based at the CCREEE Secretariat in Barbados , with approved regional travel. The assignment is expected to last 18 months , with the possibility of extension up to 24 months, subject to programme requirements and funding.",
-    "For detailed information on responsibilities, required qualifications, experience, competencies, and expected deliverables, candidates should review the full Terms of Reference here",
-    "Interested candidates are encouraged to review the full Terms of Reference for details on the position, qualifications, and requirements.",
-    "Applications should be submitted via email to recruitment@ccreee.org no later than Tuesday, 27 October 2026, at 5:00 PM (UTC−4, Barbados time).",
-    "here -> https://www.ccreee.org/wp-content/uploads/2026/10/CCREEE-TOR-Project-Manager-Marine-Energy-1.pdf",
-    "recruitment@ccreee.org -> mailto:recruitment@ccreee.org"
-   ]
-  },
-  {
-   "fuente": "Southern Voice",
-   "prefijo": "southernvoice",
-   "pagina": "https://southernvoice.org/career-opportunity/",
-   "tipo_organizacion": "Investigación / universidad",
+   "fuente": "Vivamos Mejor Guatemala",
+   "prefijo": "vivamosmejor",
+   "pagina": "https://vivamosmejor.org.gt/involucrate/",
+   "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
     "Desarrollo Social"
    ],
-   "pais_sugerido": null,
+   "pais_sugerido": "Guatemala",
    "lineas_nuevas": [
-    "Career Opportunities admin 2026-12-08T08:05:53+00:00",
-    "here. -> https://southernvoice.org/wp-content/uploads/2026/12/Call-CMOfficer.docx-1.pdf",
-    "READ MORE -> https://southernvoice.org/wp-content/uploads/2026/12/Call-CMOfficer.docx-1.pdf"
+    "Convocatoria Abierta 2 facilitadores(as) Detectives de la Naturaleza",
+    "Área: Programa Ambiental – Paisajes Resilientes y Biodiversidad Descripción de la convocatoria: Asociación Vivamos Mejor invita a formar parte de […]",
+    "Read More about Convocatoria Abierta 2 facilitadores(as) Detectives de la Naturaleza",
+    "// Cerrada// Convocatoria para estudio de factibilidad",
+    "Read More about // Cerrada// Convocatoria para estudio de factibilidad",
+    "// CERRADA // Consultoría para investigación sobre los efectos del modelo CEIBI y de la intervención de primera infancia (Crianza)en el aprendizaje y el desarrollo de la niñez",
+    "Read More about // CERRADA // Consultoría para investigación sobre los efectos del modelo CEIBI y de la intervención de primera infancia (Crianza)en el aprendizaje y el desarrollo de la niñez",
+    "Convocatoria Abierta 2 facilitadores(as) Detectives de la Naturaleza -> https://vivamosmejor.org.gt/blog/convocatoria-abierta-2-facilitadoresas-detectives-de-la-naturaleza/",
+    "Read More about Convocatoria Abierta 2 facilitadores(as) Detectives de la Naturaleza -> https://vivamosmejor.org.gt/blog/convocatoria-abierta-2-facilitadoresas-detectives-de-la-naturaleza/",
+    "// Cerrada// Convocatoria para estudio de factibilidad -> https://vivamosmejor.org.gt/blog/convocatoria-abierta-para-estudio-de-factibilidad/",
+    "Read More about // Cerrada// Convocatoria para estudio de factibilidad -> https://vivamosmejor.org.gt/blog/convocatoria-abierta-para-estudio-de-factibilidad/",
+    "// CERRADA // Consultoría para investigación sobre los efectos del modelo CEIBI y de la intervención de primera infancia (Crianza)en el aprendizaje y el desarrollo de la niñez -> https://vivamosmejor.org.gt/blog/consultoria-para-investigacion-sobre-los-efectos-del-modelo-ceibi-y-de-la-intervencion-de-primera-infancia-crianzaen-el-aprendizaje-y-el-desarrollo-de-la-ninez/",
+    "Read More about // CERRADA // Consultoría para investigación sobre los efectos del modelo CEIBI y de la intervención de primera infancia (Crianza)en el aprendizaje y el desarrollo de la niñez -> https://vivamosmejor.org.gt/blog/consultoria-para-investigacion-sobre-los-efectos-del-modelo-ceibi-y-de-la-intervencion-de-primera-infancia-crianzaen-el-aprendizaje-y-el-desarrollo-de-la-ninez/"
+   ]
+  },
+  {
+   "fuente": "OTS – Organization for Tropical Studies",
+   "prefijo": "ots",
+   "pagina": "https://tropicalstudies.org/wp_off/careers.php",
+   "tipo_organizacion": "Investigación / universidad",
+   "vertical_sugerida": [
+    "Naturaleza"
+   ],
+   "pais_sugerido": "Costa Rica",
+   "lineas_nuevas": [
+    "Job Opportunities 5",
+    "Internship",
+    "CBIT2 05-261126\n Survey of the SINAMECC vision – Institutions and technical actors\n Internship -> javascript: void(0)",
+    "Concurso CBIT2 06-261126\n Supporting the raising of the SINAMECC vision – Territories, gender, and participation\n Internship -> javascript: void(0)",
+    "CBIT2 07-281126\n GIS and Geomatics – SINAMECC geospatial viewer\n Internship -> javascript: void(0)",
+    "CBIT2 08-281126\n Inventory Data Automation and Policy Tracking – Computer Engineering\n Internship -> javascript: void(0)",
+    "CBIT2 09-281126\n National Energy Balance Data – fuel profile or electricity profile\n Internship -> javascript: void(0)"
    ]
   }
  ],
- "fao_ultimos_2_dias": [],
+ "fao_ultimos_2_dias": [
+  {
+   "titulo": "Administrative and Finance Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602492",
+   "publicado": "2026-12-08",
+   "latam": false
+  },
+  {
+   "titulo": "STI Data Analytics, Big Data and AI Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602489",
+   "publicado": "2026-12-08",
+   "latam": false
+  },
+  {
+   "titulo": "Partnerships and Program Development Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602486",
+   "publicado": "2026-12-08",
+   "latam": false
+  },
+  {
+   "titulo": "Technical Specialist (Coordination, Partnerships and Reporting)",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602485",
+   "publicado": "2026-12-08",
+   "latam": false
+  },
+  {
+   "titulo": "Temporary Office Support (Multiple profiles)",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2601937",
+   "publicado": "2026-12-08",
+   "latam": false
+  },
+  {
+   "titulo": "Emergency & Resilience Programme Coordinator",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602482",
+   "publicado": "2026-12-07",
+   "latam": false
+  },
+  {
+   "titulo": "Programme Officer (FAO Pandemic Fund Coordinator)",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602481",
+   "publicado": "2026-12-07",
+   "latam": false
+  },
+  {
+   "titulo": "NFI Data Management Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602478",
+   "publicado": "2026-12-06",
+   "latam": false
+  },
+  {
+   "titulo": "Senior Driver",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602477",
+   "publicado": "2026-12-06",
+   "latam": false
+  },
+  {
+   "titulo": "National GHG Inventory Specialists",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602476",
+   "publicado": "2026-12-06",
+   "latam": false
+  }
+ ],
  "fuentes": [
   {
    "fuente": "Enveritas",
@@ -285,9 +353,9 @@
   {
    "fuente": "Kiwa",
    "prefijo": "kiwa",
-   "total": 176,
+   "total": 175,
    "error": null,
-   "fuera": 173,
+   "fuera": 172,
    "antiguas": 0,
    "duplicadas": 3,
    "candidatas": 0,
@@ -362,9 +430,9 @@
   {
    "fuente": "The Nature Conservancy",
    "prefijo": "tnc",
-   "total": 72,
+   "total": 73,
    "error": null,
-   "fuera": 65,
+   "fuera": 66,
    "antiguas": 3,
    "duplicadas": 4,
    "candidatas": 0,
@@ -439,9 +507,9 @@
   {
    "fuente": "WRI – World Resources Institute",
    "prefijo": "wri",
-   "total": 26,
+   "total": 24,
    "error": null,
-   "fuera": 20,
+   "fuera": 18,
    "antiguas": 2,
    "duplicadas": 4,
    "candidatas": 0,
@@ -483,9 +551,9 @@
   {
    "fuente": "IISD",
    "prefijo": "iisd",
-   "total": 1,
+   "total": 2,
    "error": null,
-   "fuera": 1,
+   "fuera": 2,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -564,8 +632,8 @@
    "error": null,
    "fuera": 28,
    "antiguas": 17,
-   "duplicadas": 3,
-   "candidatas": 1,
+   "duplicadas": 4,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -584,8 +652,8 @@
    "prefijo": "hi",
    "total": 71,
    "error": null,
-   "fuera": 35,
-   "antiguas": 22,
+   "fuera": 36,
+   "antiguas": 21,
    "duplicadas": 14,
    "candidatas": 0,
    "cerradas": 0
@@ -648,12 +716,12 @@
   {
    "fuente": "Open Society Foundations",
    "prefijo": "osf",
-   "total": 0,
-   "error": "HTTP 429 (https://osfglobal.wd5.myworkdayjobs.com/wday/cxs/osfglobal/OSF/jobs)",
-   "fuera": 0,
+   "total": 2,
+   "error": null,
+   "fuera": 1,
    "antiguas": 0,
    "duplicadas": 0,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -685,8 +753,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 29,
-   "duplicadas": 0,
-   "candidatas": 1,
+   "duplicadas": 1,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -978,9 +1046,9 @@
   {
    "fuente": "BID (IDB)",
    "prefijo": "bid",
-   "total": 25,
+   "total": 26,
    "error": null,
-   "fuera": 12,
+   "fuera": 13,
    "antiguas": 0,
    "duplicadas": 13,
    "candidatas": 0,
@@ -1044,9 +1112,9 @@
   {
    "fuente": "Prosper Global (ex Mercy Corps)",
    "prefijo": "prosper",
-   "total": 29,
+   "total": 30,
    "error": null,
-   "fuera": 23,
+   "fuera": 24,
    "antiguas": 3,
    "duplicadas": 3,
    "candidatas": 0,
@@ -1059,8 +1127,8 @@
    "error": null,
    "fuera": 4,
    "antiguas": 0,
-   "duplicadas": 2,
-   "candidatas": 1,
+   "duplicadas": 3,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1154,9 +1222,9 @@
   {
    "fuente": "J-PAL LAC",
    "prefijo": "jpal",
-   "total": 53,
+   "total": 52,
    "error": null,
-   "fuera": 52,
+   "fuera": 51,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -1176,12 +1244,12 @@
   {
    "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
    "prefijo": "cimmyt",
-   "total": 65,
+   "total": 82,
    "error": null,
-   "fuera": 46,
-   "antiguas": 12,
-   "duplicadas": 4,
-   "candidatas": 3,
+   "fuera": 65,
+   "antiguas": 11,
+   "duplicadas": 6,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1231,9 +1299,9 @@
   {
    "fuente": "Mercy For Animals",
    "prefijo": "mfa",
-   "total": 7,
+   "total": 5,
    "error": null,
-   "fuera": 6,
+   "fuera": 4,
    "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1249,12 +1317,104 @@
    "duplicadas": 18,
    "candidatas": 0,
    "cerradas": 0
+  },
+  {
+   "fuente": "ONU (careers.un.org)",
+   "prefijo": "onu",
+   "total": 455,
+   "error": null,
+   "fuera": 421,
+   "antiguas": 6,
+   "duplicadas": 25,
+   "candidatas": 3,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNICEF",
+   "prefijo": "unicef",
+   "total": 5,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 1,
+   "duplicadas": 4,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UN Women",
+   "prefijo": "unwomen",
+   "total": 46,
+   "error": null,
+   "fuera": 34,
+   "antiguas": 0,
+   "duplicadas": 12,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PNUD (UNDP)",
+   "prefijo": "pnud",
+   "total": 115,
+   "error": null,
+   "fuera": 96,
+   "antiguas": 1,
+   "duplicadas": 18,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNESCO",
+   "prefijo": "unesco",
+   "total": 57,
+   "error": null,
+   "fuera": 51,
+   "antiguas": 0,
+   "duplicadas": 6,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIM (IOM)",
+   "prefijo": "oim",
+   "total": 187,
+   "error": null,
+   "fuera": 176,
+   "antiguas": 4,
+   "duplicadas": 6,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "prefijo": "wmo",
+   "total": 8,
+   "error": null,
+   "fuera": 3,
+   "antiguas": 0,
+   "duplicadas": 4,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "FAO",
+   "prefijo": "fao",
+   "total": 11,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
   }
  ],
  "paginas_con_error": [
   {
    "fuente": "Caribbean Biodiversity Fund (CBF)",
    "error": "HTTP 403 (https://caribbeanbiodiversityfund.org/join-our-team/)"
+  },
+  {
+   "fuente": "CANARI (Caribbean Natural Resources Institute)",
+   "error": "HTTP 403 (https://canari.org/job-openings/)"
   }
  ]
 }

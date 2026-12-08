@@ -1,11 +1,11 @@
 {
  "resumen": {
-  "fecha": "2026-12-07 16:08",
-  "bloque_onu": "procesado",
-  "fuentes_revisadas": 102,
+  "fecha": "2026-12-08 10:08",
+  "bloque_onu": "omitido (mañana)",
+  "fuentes_revisadas": 94,
   "fuentes_caidas": 8,
-  "conocidas_en_notion": 1738,
-  "candidatas": 10,
+  "conocidas_en_notion": 1750,
+  "candidatas": 6,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
@@ -13,48 +13,20 @@
  },
  "candidatas": [
   {
-   "id_unica": "bid:3864",
-   "fuente": "BID (IDB)",
-   "vacante": "PEC Consultant - Políticas de Ciência, Tecnologia e Inovação para apoio técnico ao Estado do Amapá",
-   "empresa": "BID (IDB)",
-   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
+   "id_unica": "wwf-smart:r4799",
+   "fuente": "WWF (SmartRecruiters)",
+   "vacante": "Country Programme Coordinator SFL",
+   "empresa": "WWF",
+   "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
-    "Finanzas"
+    "Naturaleza"
    ],
-   "link": "https://jobs.iadb.org/job/Brasilia-PEC-Consultant-Pol%C3%ADticas-de-Ci%C3%AAncia,-Tecnologia-e-Inova%C3%A7%C3%A3o-para-apoio-t%C3%A9cnico-ao-Estado-do-Amap%C3%A1/3864-en_US/",
+   "link": "https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000165836494",
    "paises": [
-    "Brasil"
+    "Suriname"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Brasilia · Brasilia PEC Consultant Políticas de Ciência, Tecnologia e Inovação para apoio técnico ao Estado do Amapá",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-05",
-   "publicacion_aproximada": true,
-   "deadline": "2026-12-21",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Job Description \n Apply now\n Start applying with LinkedIn\n Apply Now\n Start \n Please wait... \n PEC Consultant - Políticas de Ciência, Tecnologia e Inovação para apoio técnico ao Estado do Amapá\n City: \n Brasilia\n Company: \n IDB\n Posting End Date: \n 12/21/2026\n Melhoramos vidas \n O Grupo BID é uma comunidade de pessoas diversificadas, versáteis e apaixonadas que se unem em uma jornada para melhorar a vida das pessoas na América Latina e no Caribe. Nossos funcionários encontram um propósito e fazem o que amam em um ambiente inclusivo, colaborativo, ágil e gratificante.\n Sobre esta posição \n O Amapá reúne ativos relevantes para um modelo de desenvolvimento baseado em ciência, tecnologia e inovação (CT&I) e no uso sustentável da biodiversidade, mas seu potencial depende de maior articulação entre conhecimento, empreendedorismo e mercado. No IBID 2025, ocupa a 23ª posição nacional e avançou da 25ª para a 20ª no pilar de Conhecimento e Tecnologia, com aumento de 87,5% na pontuação.\n Persistem, contudo, desafios estruturais: entre 2000 e 2024, os investimentos estaduais em C&T representaram 0,29% das receitas, abaixo das médias da Região Norte (0,84%) e do Brasil (1,74%). Em contrapartida, o Estado concentra quase 7% das startups da Amazônia Legal, embora reúna apenas 2,6% de sua população; 69,2% desses empreendimentos ainda estão em ideação ou validação.\n O Amapá dispõe também de instituições e infraestrutura voltadas à biodiversidade e à inovação, como Embrapa, Unifap, centros de inovação e o Foz do Rio Amazonas Tech Park. A Estratégia Estadual de CT&I busca integrar esses ativos, priorizando bioeconomia, sustentabilidade, infraestrutura tecnológica, economia digital e atração de investimentos.\n Nesse contexto, a SETEC/AP estabeleceu parceria com o BID para fortalecer capacidades institucionais e políticas de CT&I, por meio do Programa de Incorporação da Bioeconomia na Estratégia do Estado do Amapá para o Desenvolvimento Econômico Sustentável e Inovador.\n O objetivo desta consultoria é apoiar a Secretaria de Estado da Ciência, Tecnologia e Inovação do Amapá (SETEC/AP) no planejamento, na coordenação e no acompanhamento da implementação da Estratégia Estadual de Ciência, Tecnologia e Inovação em articulação com as prioridades da agenda estadual de bioeconomia . A consultoria contribuirá para fortalecer as capacidades institucionais de coordenação, monitoramento e articulação da SETEC/AP, de modo a assegurar a execução efetiva e a sustentabilidade, no médio e lon"
-  },
-  {
-   "id_unica": "sgs:744000165813352",
-   "fuente": "SGS",
-   "vacante": "Ejecutivo Técnico Ambiental -  Buenaventura",
-   "empresa": "SGS",
-   "tipo_organizacion": "Empresa",
-   "vertical_sugerida": [
-    "Clima",
-    "Agro"
-   ],
-   "link": "https://jobs.smartrecruiters.com/sgs/744000165813352",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Ate, Provincia de Lima, PE",
+   "ubicacion_original": "Paramaribo, SR",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-07",
    "publicacion_aproximada": false,
@@ -65,227 +37,167 @@
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "Realizar Coordinaciones con el cliente, de acuerdo con los requisitos de su área.\n Generar orden de inspección, preactas y estaciones para los servicios MO - LB según corresponda la solicitud.\n Participar en reuniones de inicio y cierre de servicio.\n Coordinar eficientemente con el supervisor operativo las actualizaciones de campo o adicionales.\n Coordinar envío y recojo de muestras y materiales con cliente LB.\n Gestionar levantamiento de observaciones del ingreso oportunamente, muestras tercerizadas e interdivisiones.\n Realizar seguimiento del reporte de ordenes de laboratorio y compartir informes de ensayo dentro de los plazos.\n Consolidar información para registro de IMA, ECO2BZ y otras plataformas del Cliente.\n Revisar y armar entregables para elaboración de informes de monitoreo\n Informar alertas de excedencia, fuera de histórico, dato atípico\n Compartir informe de monitoreo final en ruta para conformidad del cliente.\n Proponer oportunidades de mejoras para desarrollar el trabajo de una mejor forma.\n Titulado, Bachiller o Técnico de las siguientes carreras: Ambiental, Química o afines.\n Disponibilidad de trabajar en horario rotativo.\n Disponibilidad para reuniones con el cliente.\n Tiempo de experiencia en esos trabajos de 1 a 2 años.\n Conocimiento en muestreo de las matrices de agua, aire, suelo, ruido y emisiones.\n Conocimiento en normatividad ambiental e IGAs. \n Ofimática: Windows, Excel, intermedio.\n Manejo de base de datos, Power BI, nivel intermedio.\n - Ingreso a planilla con todos los beneficios de ley.\n - Capacitación constante\n - Desarrollo de linea de carrera\n - Trabajo híbrido (remoto y presencial)"
+   "descripcion": "The Country Programme Coordinator is responsible for coordination of the SFL programme in Suriname, ensuring positive relations with stakeholders, implementing safeguards, supervising activities, and delivering project results. Additionally, the role involves donor reporting, managing consultants, collaborating with the WWF-Guianas team, and achieving annual programme outcomes. The programme's current focus is the effective implementation of ongoing Livelihoods projects in Para and Boven Suriname. Key results include the timely execution of project activities, effective support to sub-grantees, and the preparation of high-quality analyses and reports on project achievements, challenges, and lessons learned.\n Major Duties \n Programme coordination \n Serve as the in-country and on-the-ground coordinator for the SFL programme in Suriname, managing day-to-day operations, ensuring smooth communication among stakeholders, and overseeing project activities. \n Supervise the Project Technical Officer(s) for the overall delivery of the programme’s success across. \n Provide technical expert guidance on specific aspects of the programme and especially in-country perspectives and directions. \n Programme execution and planning \n Provide day-to-day supervision and coordination of project activities, including partners grants, and ensure guidance and coordination with programme staff and technical experts, even those based in other countries. \n Support the recruitment and management of consultants, facilitating formal engagement (grant making) of partners to ensure efficient project execution in line with project outcomes and outputs. \n Prepare in-country annual workplans, field trips, and other engagements for the success of the programme. \n Coordinate a successful implementation of the Grant Investment Mechanism within the communities in Suriname.\n Collaboration and Coordination \n Build and maintain positive relations with the project team, partners, consultants, and beneficiaries through regular meetings, updates, and fostering a collaborative environment. \n Collaborate closely with the WWF-Guianas team, supervising team members assigned to the project, providing feedback and advice to the IPM, and integrating into the WWF- Guianas Technical Team to contribute to the programme’s annual outcomes. \n Participate in team meetings, share insights, and support collective goals. \n Maintain a close and strong working relationship with the IPM to ensure clear roles and …"
   },
   {
-   "id_unica": "onu:289681",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "Safeguards & Knowledge Management Consultant",
-   "empresa": "United Nations Environment Programme",
-   "tipo_organizacion": "ONU",
+   "id_unica": "fondoaccion:33198",
+   "fuente": "Fondo Acción",
+   "vacante": "Convocatoria: Asistente técnico SolNatura",
+   "empresa": "Fondo Acción",
+   "tipo_organizacion": "Fundación / fondo filantrópico",
    "vertical_sugerida": [
+    "Naturaleza",
     "Desarrollo Social"
    ],
-   "link": "https://careers.un.org/jobSearchDescription/289681?language=en",
+   "link": "https://fondoaccion.org/2026/12/07/conv-asistente-tec-solnatura/",
    "paises": [
-    "Panamá"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "PANAMA CITY",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-07",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-16",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
-   "descripcion": "Result of Service The Consultant will work in close coordination with the UNEP’s Nature and market-based solutions Section/ UN-REDD Team and Coordinator in LAC to ensure the effective integration of financial inclusion and gender considerations, alignment with safeguards frameworks, and the successful delivery of UNEP’s objectives across the relevant programmes and projects. Additionally, the Consultant will contribute to strengthening the UNEP Nature and Market-based Solutions Section LAC team by providing technical input, reports, knowledge management and others related to the UNEP’s role within the UN-REDD Programme, support the closure of the CADC Flagship project and to contribute to UN-REDD technical assistance to Peru. Output No. 1 A practical strategy for completing UNEP's remaining activities under the CADC Flagship project and ensuring an effective project closure. The strategy will identify outstanding deliverables, specific actions required to finalize them, key milestones, responsibilities, resource needs and a timeline for completion. The consultant will be responsible for coordinating and implementing the agreed closure actions, including following up on the finalization of project products and ensuring that the completed project webpage provides access to the finalized Investment Plan and associated tools. Product 1: CADC Flagship results and closure report: A document of Project Closure Strategy document. The document will include the closure strategy, an updated inventory of project products and a link to the finalized webpage. List of outstanding deliverables and required completion actions. Output No. 2 A package of materials to support the dissemination of project results and the organization of a final closure webinar or workshop, building on Deliverable 1. The consultant will be responsible for preparing and coordinating the dissemination activities, including a proposed agenda, list of participants and speakers, key messages and expected outcomes, PowerPoint presentations summarizing project achievements and results, a brochure or summary of project achievements, and links to finalized project products, including the Investment Plan and associated tools. Materials will be prepared in editable formats and reviewed with the UNEP project team. Product 2: DCADC Flagship communication and closure package A comprehensive dissemination package that will include: Proposed agenda for the closure workshop, list of participants and speakers, …"
-  },
-  {
-   "id_unica": "onu:289780",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "Forest and REDD+ Non-Carbon Benefits Expert",
-   "empresa": "United Nations Environment Programme",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/289780?language=en",
-   "paises": [
-    "Panamá"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "PANAMA CITY",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-06",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-15",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
-   "descripcion": "Result of Service The Consultant will work in close coordination with the UNEP Nature and Market-based Solutions Section / UN-REDD Team in LAC to provide specialized technical inputs on safeguards coordination, the integration of non-carbon benefits (NCBs) into REDD+ and nature-based solutions frameworks, and the coordination of the UN-REDD Safeguards and Integrity Working Group for LAC. Additionally, the Consultant will contribute to strengthening the UNEP LAC team by providing technical input, reports, knowledge management products and other contributions related to UNEP's role within the UN-REDD Programme, Results-Based Payments (RBP) initiatives, and regional restoration efforts in Latin America and the Caribbean. Output No. 1 UN-REDD LAC Safeguards and Integrity Working Group. Develop a planning document with options to strengthen the UN-REDD LAC Safeguards and Integrity Working Group in 2027. Formulate recommendations to strengthen the role and performance of the Working Group in 2027. Consolidate all findings, recommendations, schedules, and funding options into a single planning document. Product No. 1: UN-REDD LAC Safeguards and Integrity Working Group. Develop a planning document with options to strengthen the UN-REDD LAC Safeguards and Integrity Working Group in 2027. Formulate recommendations to strengthen the role and performance of the Working Group in 2027. Consolidate all findings, recommendations, schedules, and funding options into a single planning document. Output No. 2 Chile and Costa Rica Review and analyze the technical work, assessments, and outputs developed in Chile and Costa Rica during 2026 on non-carbon benefits from REDD+. Identify priorities, opportunities, challenges, and country-specific needs for advancing work on non-carbon benefits in 2027. Establish proposed activities, milestones, timelines, roles, and resource considerations for technical assistance delivery. Consolidate technical and strategic elements into a single document to guide implementation of the 2027 programme of work. Product No. 2: A document that includes: A document containing a technical and strategic assesment for the implementation of UN-REDD technical assistance on non-carbon benefits from REDD+ in Chile and Costa Rica in 2027. The document will build on the technical work undertaken in 2026 in both countries. Output No. 3 Review and compile all technical inputs, comments, analyses, and recommendations generated during the consultancy related to …"
-  },
-  {
-   "id_unica": "unwomen:38358",
-   "fuente": "UN Women",
-   "vacante": "UN Women: eLearning Campus Consultant, Home-Based",
-   "empresa": "ONU Mujeres",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38358",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Home Based (U2) · International Consultancy (IC/SSA) · Full time · Home Based",
-   "motivo_ubicacion": "remoto",
-   "publicacion": "2026-12-07",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-22",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Background \n UN Women, grounded in the vision of equality enshrined in the Charter of the United Nations, works for the elimination of discrimination against women and girls; the empowerment of women; and the achievement of equality between women and men as partners and beneficiaries of development, human rights, humanitarian action and peace and security. \n Within the UN Women UN System Coordination Division, the UN Women Training Centre (TC) in Nairobi/HQ is dedicated to supporting the UN and other stakeholders to realize commitments to gender equality, women’s empowerment and women’s rights through transformative training and learning. The gender capacity-development programmes range from basic and introductory levels to specialized and advanced levels for diverse audiences with different backgrounds. In terms of capacity-development strategies and techniques, the TC makes maximum use of on-line training techniques, paying special attention to e-learning courses and an active learning approach.\n Toward this end, the Training Centre launched the UN Women Training Centre eLearning Campus in September 2014.\n The eLearning Campus is an online learning platform based on Moodle that allows interactive, experiential, innovative and collaborative learning on gender equality and women’s empowerment. It is the foundation upon which the UN Women Training Centre can effectively function by hosting training courses, products and tools in addition to enhancing the availability, accessibility, outreach and usage of training resources on UN Women priority areas. The eLearning Campus also supports monitoring, evaluation and reporting on results of the Training Centre and facilitates coordination with partners globally and regionally to ensure quality and effectiveness of the Training Centre’s training services and products, as well as an eCommerce function with Stripe Checkout to process enrolments and payments.\n The objective of this consultancy is to ensure the maintenance, smooth management and development of the eLearning Campus. The eLearning Campus consultant will support the current Moodle deployments and add new features and keep the platform up to date. The consultant will also support platform backups and security updates as needed.\n The ideal candidate will have demonstrated experience consulting with peer-review groups, conceptualizing and developing creative solutions.\n In this regard, the consultant is expected to assist in the management and improvement o"
-  },
-  {
-   "id_unica": "unwomen:38482",
-   "fuente": "UN Women",
-   "vacante": "UN Women - Data Visualisation and Social Media Consultant - Home-Based",
-   "empresa": "ONU Mujeres",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38482",
-   "paises": [
-    "Dominica",
-    "Granada",
-    "Santa Lucía",
-    "San Vicente y las Granadinas"
-   ],
-   "region_sugerida": "Caribe",
-   "ubicacion_original": "Home Based (U2) · International Consultancy (IC/SSA) · Part time · Home Based",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-07",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-15",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "descripcion": "Background: \n UN Women, grounded in the vision of equality enshrined in the Charter of the United Nations, works for the elimination of discrimination against women and girls; the empowerment of women; and the achievement of equality between women and men as partners and beneficiaries of development, human rights, humanitarian action and peace and security.\n UN Women, grounded in the vision of equality enshrined in the Charter of the United Nations, works for the elimination of discrimination against women and girls; the empowerment of women; and the achievement of equality between women and men as partners and beneficiaries of development, human rights, humanitarian action and peace and security. The UN Women Multi-Country Office (MCO) – Caribbean covers 22 English and Dutch-speaking countries and territories and is recognised as a leading knowledge broker on gender equality and women’s empowerment in the region.\n Build Back Equal (BBE) is a four-country initiative funded by Global Affairs Canada and led by UN Women MCO-Caribbean in partnership with UNFPA. It is implemented in Dominica, Grenada, Saint Lucia and Saint Vincent and the Grenadines and contributes to women’s economic resilience in the Eastern Caribbean through a comprehensive approach to the barriers women face in achieving economic empowerment. The project concludes in the first quarter of 2027. In this final period, the BBE Communications Strategy 2026–2027 calls for the project to demonstrate quantifiable and qualitative impact, to showcase the value of its inter-related interventions across a woman’s life cycle, to make project knowledge products and evidence more accessible, and to bring women’s own voices and experiences to the forefront.\n BBE’s eight outcomes address the main barriers to women’s economic empowerment: (1) enhanced government ability to develop laws, policies and financing measures that relieve women’s unpaid care work burden; (2) improved access to financing for women-owned micro, small and medium enterprises (MSMEs); (3) improved business skills among women-owned MSMEs; (4) increased access to gender-responsive social protection; (5) increased access to and reliability of shock-responsive GBV referral pathways; (6) strengthened legislative and policy frameworks and inter-sectoral coordination for sexual and reproductive health and rights (SRHR) and GBV; (7) increased ability of government entities and civil society to provide quality SRH and GBV services at scale, inclu"
-  },
-  {
-   "id_unica": "unesco:1379452757",
-   "fuente": "UNESCO",
-   "vacante": "ESPECIALISTA EN RELACIONAM COMUNIT_PROY ED UNESCO_QUELLAVECO_REIMAGINA 2024-2027 MOQ",
-   "empresa": "UNESCO",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.unesco.org/job/Lima-ESPECIALISTA-EN-RELACIONAM-COMUNIT_PROY-ED-UNESCO_QUELLAVECO_REIMAGINA-2024-2027-MOQ/1379452757/",
-   "paises": [
-    "Perú"
+    "Colombia"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima  · Lima ESPECIALISTA EN RELACIONAM COMUNIT_PROY ED UNESCO_QUELLAVECO_REIMAGINA 2024 2027 MOQ",
+   "ubicacion_original": "Colombia",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-07",
    "publicacion_aproximada": false,
-   "deadline": "2026-12-17",
+   "deadline": "2027-01-13",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "ESPECIALISTA EN RELACIONAM COMUNIT_PROY ED UNESCO_QUELLAVECO_REIMAGINA 2024-2027 MOQ Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n ESPECIALISTA EN RELACIONAM COMUNIT_PROY ED UNESCO_QUELLAVECO_REIMAGINA 2024-2027 MOQ\n JOB DETAILS \n Type of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : Education Sector (ED) \n Duty Station : Lima \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−5 Time) : 17/12/2026 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n Applicants must be entitled to work in Perú \n 01 ANTECEDENTES \n La educación es un derecho humano fundamental y un factor clave para el desarrollo sostenible. En este marco, la Oficina de la UNESCO en el Perú y la Asociación Quellaveco suscribieron en 2024 un convenio para implementar el Proyecto UNESCO–Quellaveco–REIMAGINA 2024–2027 en la región Moquegua, orientado a mejorar los aprendizajes y fortalecer la transformación educativa mediante cuatro principios: aprendizaje activo, apropiación tecnológica, alternancia interactiva y proyecto de vida.\n El Proyecto promueve el fortalecimiento de las capacidades de directivos y docentes mediante"
+   "descripcion": "Convocatoria\nAsistente técnico\n Proyecto Promoviendo Soluciones basadas en la Naturaleza para un desarrollo territorial resiliente, bajo en carbono y biodiverso (SolNatura)\n Convocatoria abierta\n Conozca los documentos de la convocatoria aquí \n Objeto \n Prestar servicios como asistente técnico de proyectos para brindar seguimiento y acompañamiento a las organizaciones ejecutoras de los proyectos con enfoque de Soluciones basadas en la Naturaleza (SbN), cofinanciados por el proyecto “Promoviendo Soluciones basadas en la Naturaleza para un desarrollo territorial resiliente, bajo en carbono y biodiverso (SolNatura)”, en el departamento de Santander.\n Formación Académica \n Técnico, tecnólogo o profesional en alguna de las siguientes áreas de conocimiento: (i) ingeniería; (ii) Agronomía y veterinaria; (iii) Ciencias naturales, y iv) administración u otras afines al objeto, actividades y productos de estos términos de referencia. Con disponibilidad para viajar al menos el 70% del tiempo de ejecución del contrato.\n Experiencia específica \n Mínimo dieciocho (18) meses en la implementación, seguimiento y monitoreo de proyectos en el departamento de Santander y en al menos dos (2) de los siguientes temas: \n Acompañamiento técnico a comunidades campesinas y étnicas en la implementación de iniciativas y proyectos de producción sostenible, conservación o desarrollo.\n Evaluación, implementación y seguimiento técnico y financiero a programas o proyectos de restauración, recuperación o conservación de ecosistemas.\n Evaluación, implementación y seguimiento técnico y financiero a programas o proyectos de sistemas productivos sostenibles o soluciones basadas en la naturaleza.\n Es requisito habilitante y de ejecución que la persona seleccionada resida en el departamento de Santander o cuente con la disposición y capacidad de trasladarse y establecer allí su residencia, antes de la suscripción del acta de inicio del contrato.\n Es deseable que el/la aspirante tenga: \n Estudios de pregrado en asuntos ambientales, forestales u otros relacionados con desarrollo y sostenibilidad.\n Experiencia en: \n Acompañamiento técnico a comunidades campesinas y étnicas en la implementación de iniciativas y proyectos de producción sostenible, conservación o desarrollo en Santander.\n Acompañamiento técnico a comunidades campesinas y étnicas en la implementación de iniciativas y proyectos de producción sostenible, conservación o desarrollo en Santander.\n Análisis de datos e información técnica …"
   },
   {
-   "id_unica": "unesco:1379452457",
-   "fuente": "UNESCO",
-   "vacante": "ASISTENTE TÉCNICO PARA LA OFICINA DE LA UNESCO EN PERÚ",
-   "empresa": "UNESCO",
-   "tipo_organizacion": "ONU",
+   "id_unica": "rare:2089",
+   "fuente": "Rare",
+   "vacante": "Administrative and Procurement Assistant",
+   "empresa": "Rare",
+   "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
-    "Desarrollo Social"
+    "Naturaleza"
    ],
-   "link": "https://careers.unesco.org/job/Lima-ASISTENTE-T%C3%89CNICO-PARA-LA-OFICINA-DE-LA-UNESCO-EN-PER%C3%9A/1379452457/",
+   "link": "https://careers-rare.icims.com/jobs/2089/administrative-and-procurement-assistant/job?mode=view",
    "paises": [
-    "Perú"
+    "Honduras"
    ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima  · Lima ASISTENTE TÉCNICO PARA LA OFICINA DE LA UNESCO EN PERÚ",
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "Colon – Honduras · Honduras · UNAVAILABLE, UNAVAILABLE, HN",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-07",
+   "publicacion": "2026-11-27",
    "publicacion_aproximada": false,
-   "deadline": "2026-12-16",
+   "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "ASISTENTE TÉCNICO PARA LA OFICINA DE LA UNESCO EN PERÚ Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n ASISTENTE TÉCNICO PARA LA OFICINA DE LA UNESCO EN PERÚ\n JOB DETAILS \n Type of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : Education Sector (ED) \n Duty Station : Lima \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−5 Time) : 16/12/2026 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n Applicants must be entitled to work in Perú \n 01 ANTECEDENTES \n ASISTENTE TÉCNICO PARA LA OFICINA DE LA UNESCO EN PERÚ \n La educación es un derecho humano fundamental y un bien público mundial con el poder de transformar la vida de las personas, las comunidades y el planeta para mejorarlo a lo largo de las generaciones. El Sector de Educación de la UNESCO ejerce un liderazgo mundial y regional para garantizar que todos los niños, jóvenes y adultos tengan acceso a una educación de calidad a lo largo de toda la vida.\n La educación es el Objetivo 4 de los Objetivos de Desarrollo Sostenible, y es la clave para poder alcanzar los otros dieciséis. De allí que, la inclusión, la equidad y la calidad de la "
+   "descripcion": "Position Overview\n About Rare \n Rare is a global leader in community-led conservation. For more than 50 years, we have partnered with local communities worldwide to strengthen their stewardship of the lands and waters they depend on. \n Today, Rare works in some of the world’s most biodiverse places, where climate risks are high and community-led conservation can deliver the greatest impact. We combine community-driven solutions with behavioral science, partnerships, financing, and practical innovation to create the conditions for conservation to succeed. By helping make local leadership the foundation of conservation, we strengthen resilience for people and nature.\n Role Overview \n The Administrative and Procurement Assistant provides procurement, administrative and logistical support to the Colón team and supports activities under the BAF project and other assigned projects, within approved work plans, budgets and procurement requirements. The role manages procurement processes and supplier payment requests, coordinates services for events and field activities, and follows up on the operational and documentary requirements of infrastructure works through completion and closeout.\n The position coordinates with local stakeholders, contractors, suppliers, the designated technical supervisor and Rare staff, maintaining complete records and promptly escalating delays or unresolved issues to the designated supervisor. Technical supervision, procurement approvals and payment authorization remain with the authorized personnel under Rare procedures.\n Essential Functions \n Procurement Operations \n Process authorized purchases of goods, equipment, materials and services for BAF project activities and the Colón team, in accordance with approved budgets, Rare policies and applicable donor requirements.\n Gather specifications and delivery requirements from requesting staff; obtain quotations, prepare comparison tables and assemble procurement files for review and approval.\n Prepare purchase requests and supporting documentation, obtain required approvals and follow up on purchase orders or contracts with the responsible staff.\n Track orders and deliveries, coordinate documented receipt with the requesting team and report discrepancies, delays or incomplete deliveries.\n Vendor and Supplier Liaison \n Identify and maintain information on local suppliers and service providers, and support their evaluation and qualification under Rare procedures.\n Obtain and negotiate …"
   },
   {
-   "id_unica": "oim:24417",
-   "fuente": "OIM (IOM)",
-   "vacante": "MX007- 2026 Consultoría Individual de Servicios de asesoramiento respecto a Soluciones Duraderas, Planificación Comunitaria y Evidencia sobre Desplazamiento Interno en Oaxaca",
-   "empresa": "OIM (IOM)",
-   "tipo_organizacion": "ONU",
+   "id_unica": "cimmyt:f9f695d2e1",
+   "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
+   "vacante": "M26171 Auxiliar de cocina (Localmente reclutado)",
+   "empresa": "CIMMYT (CGIAR)",
+   "tipo_organizacion": "Investigación / universidad",
    "vertical_sugerida": [
-    "Desarrollo Social"
+    "Agro"
    ],
-   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24417",
+   "link": "https://apply.workable.com/j/F9F695D2E1",
    "paises": [
     "México"
    ],
    "region_sugerida": "México",
-   "ubicacion_original": "Mexico City, Mexico (MX) · Consultant · Mexico City, Mexico",
+   "ubicacion_original": "Texcoco Mexico",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-05",
+   "publicacion": "2026-12-08",
    "publicacion_aproximada": false,
-   "deadline": "2026-12-12",
+   "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "Introduction \n La Organización Internacional para las Migraciones (OIM), creada en 1951, es la principal Organización Internacional en el ámbito de la migración y trabaja en estrecha colaboración con asociados gubernamentales, intergubernamentales y no gubernamentales. La labor de la OIM consiste en contribuir a una gestión ordenada y humana de la migración; promover la cooperación internacional en cuestiones migratorias; ayudar a encontrar soluciones prácticas a los retos que implican los movimientos migratorios y ofrecer asistencia humanitaria a las personas migrantes. \n La OIM está comprometida a la promoción de un ambiente diverso e inclusivo. Candidatos internos y externos son elegibles para postularse a esta vacante. Para el propósito de esta vacante, los candidatos internos serán considerados como candidatos primarios . Conoce más sobre la cultura laboral de la OIM en: IOM workplace culture | International Organization for Migration \n Project Context and Scope \n El proyecto busca fortalecer las capacidades institucionales para prevenir, atender y resolver el desplazamiento interno en México mediante el fortalecimiento de marcos normativos, mecanismos de coordinación, generación de evidencia y promoción de soluciones duraderas. \n En Oaxaca, el proyecto contempla el desarrollo e implementación de un protocolo de coordinación institucional, el fortalecimiento de mecanismos alternativos de resolución de conflictos y alerta temprana, la generación de evidencia de métodos mixtos sobre desplazamiento interno y la elaboración de planes locales de soluciones mediante procesos de Community-Based Planning (CBP).\n Organizational Department / Unit to which the Consultant is contributing Desplazamiento Interno. 1:1:1:001; 1:5:1:001; 2:2:1:001 Tasks to be performed under this contract Bajo la supervisión del Asociado de Protección para personas desplazadas internas, la persona consultora será responsable de desarrollar y entregar los siguientes productos:\n Producto \n Fecha de entrega \n Porcentaje \n Producto 1: Plan de trabajo de la consultorí \n 1 semana después de la fecha de inicio del contrato 10% \n Producto 2: Metodología para análisis integral de eventos priorizados de desplazamiento interno en Oaxaca mediante enfoques cualitativos y cuantitativos \n El documento deberá incluir, al menos: Objetivos, técnicas de levantamiento de información, tipo de muestreo, consideraciones éticas, limitaciones, riesgos y estrategias de mitigación, instrumentos. \n Producto 3: M"
+   "descripcion": ""
   },
   {
-   "id_unica": "oim:24418",
-   "fuente": "OIM (IOM)",
-   "vacante": "MX008-2026 Consultoría Individual de apoyo operativo y técnico para los procesos de generación de evidencia comunitaria, análisis territorial, planificación comunitaria y validación de planes locales de soluciones duraderas en Oaxaca",
-   "empresa": "OIM (IOM)",
-   "tipo_organizacion": "ONU",
+   "id_unica": "cimmyt:1c4685913d",
+   "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
+   "vacante": "M26387 Jr. Administrative Assistant (Locally recruited)",
+   "empresa": "CIMMYT (CGIAR)",
+   "tipo_organizacion": "Investigación / universidad",
    "vertical_sugerida": [
-    "Desarrollo Social"
+    "Agro"
    ],
-   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24418",
+   "link": "https://apply.workable.com/j/1C4685913D",
    "paises": [
     "México"
    ],
    "region_sugerida": "México",
-   "ubicacion_original": "Mexico (MX) · Consultant · Mexico",
+   "ubicacion_original": "Texcoco Mexico",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-05",
+   "publicacion": "2026-12-08",
    "publicacion_aproximada": false,
-   "deadline": "2026-12-12",
+   "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "Introduction \n La Organización Internacional para las Migraciones (OIM), creada en 1951, es la principal Organización Internacional en el ámbito de la migración y trabaja en estrecha colaboración con asociados gubernamentales, intergubernamentales y no gubernamentales. La labor de la OIM consiste en contribuir a una gestión ordenada y humana de la migración; promover la cooperación internacional en cuestiones migratorias; ayudar a encontrar soluciones prácticas a los retos que implican los movimientos migratorios y ofrecer asistencia humanitaria a las personas migrantes. \n La OIM está comprometida a la promoción de un ambiente diverso e inclusivo. Candidatos internos y externos son elegibles para postularse a esta vacante. Para el propósito de esta vacante, los candidatos internos serán considerados como candidatos primarios . Conoce más sobre la cultura laboral de la OIM en: IOM workplace culture | International Organization for Migration \n Project Context and Scope \n El proyecto busca fortalecer las capacidades institucionales para prevenir, atender y resolver el desplazamiento interno en México mediante el fortalecimiento de marcos normativos, mecanismos de coordinación, generación de evidencia y promoción de soluciones duraderas. \n En Oaxaca, el proyecto contempla el desarrollo e implementación de un protocolo de coordinación institucional, el fortalecimiento de mecanismos alternativos de resolución de conflictos y alerta temprana, la generación de evidencia de métodos mixtos sobre desplazamiento interno y la elaboración de planes locales de soluciones mediante procesos de Community-Based Planning (CBP).\n Organizational Department / Unit to which the Consultant is contributing Desplazamiento Interno. DS0254 1:1:1:002; 1:5:2:001; 2:2:1:002 Tasks to be performed under this contract La persona consultora desarrollará sus funciones bajo la supervisión del Asociado de Protección para personas desplazadas internas y en coordinación con la consultora responsable de los Servicios de Asesoramiento en Soluciones Duraderas, Planificación Comunitaria y Evidencia sobre Desplazamiento Interno en Oaxaca, cuyos productos sustantivos recibirán apoyo técnico y operativo a través de esta consultoría. La persona consultora será responsable de desarrollar y entregar los siguientes productos:\n Producto \n Fecha de entrega \n Porcentaje \n Producto 1. Plan de trabajo y esquema de organización de insumos técnicos para el proyecto \n El documento deberá integrar, al menos: Cronogr"
+   "descripcion": ""
+  },
+  {
+   "id_unica": "cimmyt:5c2a4d43c2",
+   "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
+   "vacante": "M26388 Sr. Administrative Assistant (Locally recruited)",
+   "empresa": "CIMMYT (CGIAR)",
+   "tipo_organizacion": "Investigación / universidad",
+   "vertical_sugerida": [
+    "Agro"
+   ],
+   "link": "https://apply.workable.com/j/5C2A4D43C2",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "Texcoco Mexico",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-08",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": ""
   }
  ],
  "paginas_con_cambios": [
+  {
+   "fuente": "CCREEE – Centro Caribeño de Energía Renovable y Eficiencia Energética",
+   "prefijo": "ccreee",
+   "pagina": "https://www.ccreee.org/procurements/tor-me/",
+   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
+   "vertical_sugerida": [
+    "Clima"
+   ],
+   "pais_sugerido": null,
+   "lineas_nuevas": [
+    "TERMS OF REFERENCE: Project Manager - Marine Energy - CCREEE",
+    "Deadline: Tuesday, Oct 27, 2026",
+    "The Project Manager will oversee project implementation, coordinate technical consultants and regional stakeholders, and monitor deliverables. The role will also support marine energy development through technical assistance, investment readiness, capacity building, and regional partnerships.",
+    "The position is based at the CCREEE Secretariat in Barbados , with approved regional travel. The assignment is expected to last 18 months , with the possibility of extension up to 24 months, subject to programme requirements and funding.",
+    "For detailed information on responsibilities, required qualifications, experience, competencies, and expected deliverables, candidates should review the full Terms of Reference here",
+    "Interested candidates are encouraged to review the full Terms of Reference for details on the position, qualifications, and requirements.",
+    "Applications should be submitted via email to recruitment@ccreee.org no later than Tuesday, 27 October 2026, at 5:00 PM (UTC−4, Barbados time).",
+    "here -> https://www.ccreee.org/wp-content/uploads/2026/10/CCREEE-TOR-Project-Manager-Marine-Energy-1.pdf",
+    "recruitment@ccreee.org -> mailto:recruitment@ccreee.org"
+   ]
+  },
   {
    "fuente": "Southern Voice",
    "prefijo": "southernvoice",
@@ -296,59 +208,13 @@
    ],
    "pais_sugerido": null,
    "lineas_nuevas": [
-    "Career Opportunities admin 2026-12-07T15:02:29+00:00",
-    "Title: Communication and Media Officer",
-    "Deadline: 22 December 2026",
-    "For that purpose, we are seeking a qualified and motivated Communication & Media Officer (CMO) to support Southern Voice’s Executive Office to ensure the communications strategy strengthens Southern Voice’s visibility and position in global development debates.",
-    "To apply, kindly complete this form"
-   ]
-  },
-  {
-   "fuente": "Fundación Charles Darwin",
-   "prefijo": "darwin",
-   "pagina": "https://www.darwinfoundation.org/en/get-involved/vacancies",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Naturaleza"
-   ],
-   "pais_sugerido": "Ecuador",
-   "lineas_nuevas": [
-    "Apply now -> /en/documents/1030/Field_Assistant_Vacancy_1_EN_1_1_dTfAKk5.pdf"
+    "Career Opportunities admin 2026-12-08T08:05:53+00:00",
+    "here. -> https://southernvoice.org/wp-content/uploads/2026/12/Call-CMOfficer.docx-1.pdf",
+    "READ MORE -> https://southernvoice.org/wp-content/uploads/2026/12/Call-CMOfficer.docx-1.pdf"
    ]
   }
  ],
- "fao_ultimos_2_dias": [
-  {
-   "titulo": "Emergency & Resilience Programme Coordinator",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602482",
-   "publicado": "2026-12-07",
-   "latam": false
-  },
-  {
-   "titulo": "Programme Officer (FAO Pandemic Fund Coordinator)",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602481",
-   "publicado": "2026-12-07",
-   "latam": false
-  },
-  {
-   "titulo": "NFI Data Management Specialist",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602478",
-   "publicado": "2026-12-06",
-   "latam": false
-  },
-  {
-   "titulo": "Senior Driver",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602477",
-   "publicado": "2026-12-06",
-   "latam": false
-  },
-  {
-   "titulo": "National GHG Inventory Specialists",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602476",
-   "publicado": "2026-12-06",
-   "latam": false
-  }
- ],
+ "fao_ultimos_2_dias": [],
  "fuentes": [
   {
    "fuente": "Enveritas",
@@ -375,9 +241,9 @@
   {
    "fuente": "Preferred by Nature",
    "prefijo": "pbn",
-   "total": 9,
+   "total": 10,
    "error": null,
-   "fuera": 9,
+   "fuera": 10,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -419,9 +285,9 @@
   {
    "fuente": "Kiwa",
    "prefijo": "kiwa",
-   "total": 179,
+   "total": 176,
    "error": null,
-   "fuera": 176,
+   "fuera": 173,
    "antiguas": 0,
    "duplicadas": 3,
    "candidatas": 0,
@@ -463,9 +329,9 @@
   {
    "fuente": "Assent",
    "prefijo": "assent",
-   "total": 13,
+   "total": 12,
    "error": null,
-   "fuera": 13,
+   "fuera": 12,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -496,11 +362,11 @@
   {
    "fuente": "The Nature Conservancy",
    "prefijo": "tnc",
-   "total": 73,
+   "total": 72,
    "error": null,
-   "fuera": 64,
-   "antiguas": 4,
-   "duplicadas": 5,
+   "fuera": 65,
+   "antiguas": 3,
+   "duplicadas": 4,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -529,9 +395,9 @@
   {
    "fuente": "Conservation International",
    "prefijo": "ci",
-   "total": 13,
+   "total": 11,
    "error": null,
-   "fuera": 12,
+   "fuera": 10,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -694,12 +560,12 @@
   {
    "fuente": "WWF (SmartRecruiters)",
    "prefijo": "wwf-smart",
-   "total": 47,
+   "total": 49,
    "error": null,
-   "fuera": 27,
+   "fuera": 28,
    "antiguas": 17,
    "duplicadas": 3,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -716,11 +582,11 @@
   {
    "fuente": "Humanity & Inclusion",
    "prefijo": "hi",
-   "total": 70,
+   "total": 71,
    "error": null,
-   "fuera": 34,
-   "antiguas": 21,
-   "duplicadas": 15,
+   "fuera": 35,
+   "antiguas": 22,
+   "duplicadas": 14,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -749,9 +615,9 @@
   {
    "fuente": "Heifer International",
    "prefijo": "heifer",
-   "total": 15,
+   "total": 17,
    "error": null,
-   "fuera": 14,
+   "fuera": 16,
    "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
@@ -804,9 +670,9 @@
   {
    "fuente": "Luminate",
    "prefijo": "luminate",
-   "total": 5,
+   "total": 6,
    "error": null,
-   "fuera": 5,
+   "fuera": 6,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -818,9 +684,9 @@
    "total": 30,
    "error": null,
    "fuera": 0,
-   "antiguas": 30,
+   "antiguas": 29,
    "duplicadas": 0,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -892,9 +758,9 @@
   {
    "fuente": "Human Rights Watch",
    "prefijo": "hrw",
-   "total": 11,
+   "total": 13,
    "error": null,
-   "fuera": 10,
+   "fuera": 12,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -947,13 +813,13 @@
   {
    "fuente": "ISA – Instituto Socioambiental",
    "prefijo": "isa",
-   "total": 0,
+   "total": 2,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
-   "cerradas": 0
+   "cerradas": 2
   },
   {
    "fuente": "ICV – Instituto Centro de Vida",
@@ -1112,12 +978,12 @@
   {
    "fuente": "BID (IDB)",
    "prefijo": "bid",
-   "total": 24,
+   "total": 25,
    "error": null,
-   "fuera": 11,
+   "fuera": 12,
    "antiguas": 0,
-   "duplicadas": 12,
-   "candidatas": 1,
+   "duplicadas": 13,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1178,9 +1044,9 @@
   {
    "fuente": "Prosper Global (ex Mercy Corps)",
    "prefijo": "prosper",
-   "total": 30,
+   "total": 29,
    "error": null,
-   "fuera": 24,
+   "fuera": 23,
    "antiguas": 3,
    "duplicadas": 3,
    "candidatas": 0,
@@ -1191,10 +1057,10 @@
    "prefijo": "rare",
    "total": 7,
    "error": null,
-   "fuera": 5,
+   "fuera": 4,
    "antiguas": 0,
    "duplicadas": 2,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -1222,9 +1088,9 @@
   {
    "fuente": "WWF-Brasil (Gupy)",
    "prefijo": "wwf-br",
-   "total": 1,
+   "total": 0,
    "error": null,
-   "fuera": 1,
+   "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1310,12 +1176,12 @@
   {
    "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
    "prefijo": "cimmyt",
-   "total": 52,
+   "total": 65,
    "error": null,
-   "fuera": 36,
+   "fuera": 46,
    "antiguas": 12,
    "duplicadas": 4,
-   "candidatas": 0,
+   "candidatas": 3,
    "cerradas": 0
   },
   {
@@ -1380,95 +1246,7 @@
    "error": null,
    "fuera": 25,
    "antiguas": 17,
-   "duplicadas": 17,
-   "candidatas": 1,
-   "cerradas": 0
-  },
-  {
-   "fuente": "ONU (careers.un.org)",
-   "prefijo": "onu",
-   "total": 444,
-   "error": null,
-   "fuera": 411,
-   "antiguas": 7,
-   "duplicadas": 24,
-   "candidatas": 2,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UNICEF",
-   "prefijo": "unicef",
-   "total": 6,
-   "error": null,
-   "fuera": 0,
-   "antiguas": 1,
-   "duplicadas": 5,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UN Women",
-   "prefijo": "unwomen",
-   "total": 47,
-   "error": null,
-   "fuera": 34,
-   "antiguas": 0,
-   "duplicadas": 11,
-   "candidatas": 2,
-   "cerradas": 0
-  },
-  {
-   "fuente": "PNUD (UNDP)",
-   "prefijo": "pnud",
-   "total": 112,
-   "error": null,
-   "fuera": 91,
-   "antiguas": 1,
-   "duplicadas": 20,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UNESCO",
-   "prefijo": "unesco",
-   "total": 61,
-   "error": null,
-   "fuera": 55,
-   "antiguas": 0,
-   "duplicadas": 4,
-   "candidatas": 2,
-   "cerradas": 0
-  },
-  {
-   "fuente": "OIM (IOM)",
-   "prefijo": "oim",
-   "total": 181,
-   "error": null,
-   "fuera": 170,
-   "antiguas": 4,
-   "duplicadas": 5,
-   "candidatas": 2,
-   "cerradas": 0
-  },
-  {
-   "fuente": "WMO – Organización Meteorológica Mundial",
-   "prefijo": "wmo",
-   "total": 8,
-   "error": null,
-   "fuera": 4,
-   "antiguas": 0,
-   "duplicadas": 4,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "FAO",
-   "prefijo": "fao",
-   "total": 11,
-   "error": null,
-   "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
+   "duplicadas": 18,
    "candidatas": 0,
    "cerradas": 0
   }

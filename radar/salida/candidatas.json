@@ -1,63 +1,110 @@
 {
  "resumen": {
-  "fecha": "2026-12-09 10:08",
-  "bloque_onu": "omitido (mañana)",
-  "fuentes_revisadas": 94,
-  "fuentes_caidas": 9,
-  "conocidas_en_notion": 1764,
-  "candidatas": 3,
+  "fecha": "2026-12-09 16:08",
+  "bloque_onu": "procesado",
+  "fuentes_revisadas": 102,
+  "fuentes_caidas": 7,
+  "conocidas_en_notion": 1772,
+  "candidatas": 12,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
-  "paginas_con_cambios": 2
+  "paginas_con_cambios": 0
  },
  "candidatas": [
   {
-   "id_unica": "gggi:4010228201",
-   "fuente": "GGGI – Global Green Growth Institute",
-   "vacante": "Senior Green Housing Officer",
-   "empresa": "GGGI",
-   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
+   "id_unica": "tnc:jr104582",
+   "fuente": "The Nature Conservancy",
+   "vacante": "Data Science Analyst (Analista Ciências I)",
+   "empresa": "The Nature Conservancy",
+   "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
-    "Clima"
+    "Naturaleza"
    ],
-   "link": "https://job-boards.anz.greenhouse.io/globalgreengrowthinstitute/jobs/4010228201",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Caribbean",
-   "motivo_ubicacion": "region",
-   "publicacion": "2026-12-08",
+   "link": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remote-Brazil/Data-Science-Analyst--Analista-Cincias-I-_JR104582-1",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Remote, Brazil / Brazil (Remote)",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-09",
    "publicacion_aproximada": false,
-   "deadline": "2026-12-31",
+   "deadline": "2026-12-22",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "<div class=\"content-intro\"><h1>INTRODUCTION TO GGGI</h1>\n<p>The Global Green Growth Institute (GGGI) is a treaty-based international, inter-governmental organization dedicated to supporting and promoting strong, inclusive and sustainable economic growth in developing countries and emerging economies. To learn more please visit <a href=\"https://gggi.org/about/\" target=\"_blank\">about GGGI</a> web page. </p>\n<p> </p>\n<p><em><strong>Application Deadline: </strong>Shown in the bottom of the page. All applications must be submitted by 10:00 PM (KST) on the closing date.</em></p>\n<p> </p></div><p><strong>Position Grade: </strong><span style=\"color: rgb(22, 145, 121);\">G9</span></p>\n<p><strong>Position Scale:</strong> <span style=\"color: rgb(22, 145, 121);\">Country Scale / National Scale</span></p>\n<p><span style=\"color: rgb(22, 145, 121);\"><strong><span style=\"color: rgb(0, 0, 0);\">End date of appointment:</span></strong> 05/04/2029</span></p>\n<p><span style=\"color: rgb(0, 0, 0);\"><strong>Salary:</strong> <span style=\"color: rgb(22, 145, 121);\">Starting from USD 46, 994 per annum</span></span></p>\n<p> </p>\n<p><strong>Position Summary</strong></p>\n<p>The Senior Green Housing Officer will support the Caribbean Representative and GGGI teams in the EC to deliver the ongoing and upcoming resilient housing projects in the Eastern Caribbean.</p>\n<p>The Senior Green Housing Officer will be responsible for managing the delivery of defined outputs and activities of GGGI's Green Affordable Housing project in the Eastern Caribbean, supported by technical guidance and inputs from the GGGI Sustainable Finance team; using required inputs to analyze, develop and deliver , work programs and activities that meet the unique situations and needs of the housing sector for resilient, green housing in the EC countries aligned to the particularly Catalyzing Climate-Resilient, Inclusive Housing Systems in the Caribbean project, funded by the Government of Ireland; organizing and delivering stakeholder engagement, capacity building, communication and outreach strategies in support of effective delivery of project plans; maintaining effective program reporting and communication internally and externally in line with GGGI corporate policies, standards and protocols.</p>\n<p> </p>\n<p><strong>Purpose</strong></p>\n<p>• Implement specific project tasks, including budget, project monitoring and evaluation of the resilient, green housing workstreams in the EC</p>\n<p>• Lead/support the development "
+   "descripcion": "Localização: São Paulo ou Belém (preferencialmente), Brasil.\n Descrição de Cargo \n Geral \n O/A Analista de Ciências I atua no apoio técnico-operacional às iniciativas de conservação da TNC Brasil, contribuindo para a coleta, organização, processamento e análise básica de dados científicos utilizados no planejamento e no monitoramento de estratégias de conservação.\n Trabalha em estreita colaboração com outros membros da equipe de Ciências e Conservação, apoiando a elaboração de diagnósticos ambientais, mapas, relatórios técnicos e bases de dados. Atua sob orientação de profissionais mais experientes, sem responsabilidade por decisões estratégicas ou institucionais, apoiando a tomada de decisão por meio da organização e da confiabilidade das informações produzidas.\n Específica \n O/A Analista de Ciências I – Dados atuará na execução de procedimentos de Governança de Dados, como controle e garantia da qualidade, incluindo verificações de consistência, integridade e completude das informações. Será responsável pela organização e atualização de bases de dados, manutenção de metadados e documentação técnica, além do registro e acompanhamento de alterações nos conjuntos de dados utilizados pela equipe de Ciência de Dados.\n Também apoiará a execução dos processos internos de Ciência de Dados, incluindo a consolidação e verificação de informações para o reporte das metas de conservação 2030, a aplicação de checklists de qualidade e atividades de data stewardship. Sua atuação seguirá os procedimentos e padrões estabelecidos pela Coordenação de Ciência de Dados, contribuindo para a padronização, rastreabilidade e confiabilidade das informações.\n Responsabilidades e Escopo \n Gerai s \n • Executar atividades de coleta, organização e processamento de dados espaciais e ambientais, conforme orientações técnicas estabelecidas.\n • Apoiar a elaboração de análises básicas, mapas temáticos, relatórios técnicos e bancos de dados georreferenciados.\n • Colaborar no monitoramento de cobertura vegetal, uso do solo e outros indicadores ambientais em áreas estratégicas de conservação.\n • Apoiar levantamentos de campo e atividades de monitoramento ambiental, quando necessário.\n • Produzir materiais técnicos e analíticos de suporte a projetos e iniciativas da TNC.\n • Apoiar o desenvolvimento e a manutenção de aplicativos, mapas históricos e bases de dados, sob orientação.\n • Monitorar e apoiar a avaliação de produtos contratados (ex.: mapas temáticos, análises de paisagens).\n • Tratar …"
   },
   {
-   "id_unica": "teachforall:8229512003",
-   "fuente": "Teach For All",
-   "vacante": "Director, Projects & Programmes  - Technology & Innovation",
-   "empresa": "Teach For All",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://teachforall.org/jobs/?gh_jid=8229512003",
+   "id_unica": "matteria:5f6e959f-e162-4de4-b14f-4d8c61b16fc0",
+   "fuente": "matteria",
+   "vacante": "Programme Officer",
+   "empresa": "Climate Justice",
+   "tipo_organizacion": null,
+   "vertical_sugerida": [],
+   "link": "https://jobs.matteria.co/jobs/756662-programme-officer-climate-justice",
    "paises": [
-    "Chile",
-    "Colombia",
-    "República Dominicana",
-    "Ecuador",
-    "México",
-    "Perú",
-    "Puerto Rico"
+    "Colombia"
    ],
-   "region_sugerida": "LATAM",
-   "ubicacion_original": "Remote locations: Australia, Bangladesh, Belgium, Canada, Chile, Colombia, Cote D'lvoire , Dominican Republic , Ecuador, Ghana, Hong Kong SAR, India, Indonesia, Italy, Jordan, Kenya, Malawi, Malaysia, Mauritius, Mexico, Morocco, New Zealand, Nigeria , Pakistan, Peru, Philippines, Puerto Rico , Qatar",
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Colombia, CO",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-09",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": true,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Selection process developed by matteria \n Bogotá, Colombia. On-site.\n Who we are\n A civil society organization operating in Colombia that works alongside grassroots and allied organizations to reduce inequality and advance social and climate justice in the country.\n Purpose of the Position\n The role provides technical leadership for the climate and environmental justice line of work: it sets thematic direction, conducts context analysis and contributes to the influencing strategy. Its immediate focus is managing two projects at different stages, one closing and one starting, and supporting around seven partner organizations, ranging from small grassroots collectives to national organizations. Its work ensures that projects meet institutional standards and donor commitments, and that the organization has a voice in the country’s climate conversations.\n Key Responsibilities\n Strategy, analysis and influencing \n Contribute to strategic planning for the climate and environmental justice line of work.\n Monitor and analyze the political context and socio-environmental conflicts in the country, and turn that analysis into inputs for project design and implementation.\n Provide technical inputs to the advocacy, communications and influencing processes of the organization and its partners, and represent the agenda in climate dialogue spaces (e.g., working groups on energy transition or climate solutions).\n Project cycle management \n Manage assigned projects end to end, currently two: closing one and launching another, meeting the content, format and deadline requirements set by donors.\n Support the development of new proposals, ensuring they respond to the country’s needs and to strategic planning.\n Track implementation against each project’s budget, in coordination with the administration and finance team, and monitor indicators.\n Coordinate the internal areas involved in each project, in agreement with the Project Coordination team.\n Partner organization support \n Provide technical support and capacity strengthening to around seven partner organizations, from grassroots territorial organizations to national ones.\n Thoroughly review the narrative reports, deliverables and assessments submitted by partners, and be accountable for their quality and consistency.\n Reporting and knowledge management \n Prepare the technical inputs that the Project Coordination team uses to report to donors.\n Generate, systematize and disseminate lessons learned and good practices from …"
+  },
+  {
+   "id_unica": "matteria:c32c9e97-f854-4705-b561-6eb306071594",
+   "fuente": "matteria",
+   "vacante": "Dirección de Alianzas Estratégicas y Procuración de fondos",
+   "empresa": "Fundación Forge",
+   "tipo_organizacion": null,
+   "vertical_sugerida": [],
+   "link": "https://jobs.matteria.co/jobs/756658-direccion-de-alianzas-estrategicas-y-procuracion-de-fondos-fundacion-forge",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "Ciudad de México, MX",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-09",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": true,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Proceso de selección desarrollado por matteria \n Ubicación y Modalidad de Trabajo\n Ciudad de México - Híbrido (2 días en oficina)\n Quiénes somos\n Fundación Forge es una organización sin fines de lucro fundada en 2005 que trabaja para acompañar a jóvenes de 17 a 24 años en el desarrollo de sus proyectos de vida. A través de experiencias educativas, busca fortalecer sus habilidades para acceder al mundo laboral, continuar su formación y desarrollar un compromiso con los demás, priorizando a jóvenes en situación de vulnerabilidad. \n Nuestro impacto\n Fundación Forge trabaja por una transformación sistémica que amplíe las oportunidades de jóvenes en América Latina. \n 1.2 millones de jóvenes impactados en América Latina a lo largo de 20 años. \n Presencia en 8 países: Argentina, Brasil, Colombia, Chile, Ecuador, México, Perú y Uruguay. \n 64% de inserción laboral entre jóvenes participantes. \n 57% de participación de mujeres en sus programas. \n 7,388 docentes formados con la metodología Forge, alcanzando a 305,182 jóvenes en sus escuelas. \n 114,395 jóvenes han interactuado con experiencias digitales on demand. \n Propósito del cargo\n Liderar la estrategia de desarrollo y alianzas de Fundación Forge en México, asegurando el crecimiento sostenible de ingresos, la generación de nuevas oportunidades estratégicas y el fortalecimiento de relaciones de largo plazo con actores clave del ecosistema.\n Principales Responsabilidades\n Estrategia y captación de fondos (Fundraising) \n Liderar la estrategia de captación de fondos en México con responsabilidad directa sobre metas anuales. \n Desarrollar y ejecutar un pipeline activo de nuevos aliados estratégicos (empresas principalmente). \n Generar nuevas oportunidades de financiamiento (rol altamente “hunter”). \n Diseñar, estructurar y presentar propuestas de valor a empresas. \n Liderar negociaciones y cierre de alianzas con tomadores de decisión. \n Asegurar la fidelización y crecimiento de los aliados actuales. \n Desarrollo y gestión de alianzas estratégicas \n Identificar, mapear y priorizar actores clave del ecosistema (empresas, cámaras, sector público, ONGs). \n Construir relaciones de largo plazo con stakeholders de alto nivel (C-level, gerencias de sostenibilidad, RRHH, fundaciones corporativas). \n Posicionar a Fundación Forge como socio estratégico en temas de empleabilidad juvenil. \n Articular propuestas colaborativas que generen valor compartido entre aliados y la organización. \n Representar institucionalmente a Forge en …"
+  },
+  {
+   "id_unica": "sgs:744000166290199",
+   "fuente": "SGS",
+   "vacante": "Analista de Atención Técnica al Cliente – Laboratorio Ambiental",
+   "empresa": "SGS",
+   "tipo_organizacion": "Empresa",
+   "vertical_sugerida": [
+    "Clima",
+    "Agro"
+   ],
+   "link": "https://jobs.smartrecruiters.com/sgs/744000166290199",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Callao, Callao, PE",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-09",
    "publicacion_aproximada": false,
@@ -68,26 +115,215 @@
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "<p><strong>Position Summary</strong></p>\n<p>The Director, Projects & Programmes leads delivery across Teach For All's technology portfolio, turning strategic priorities into sequenced, resourced work with real impact across the organization. You will own assigned projects end to end: shaping requests from across the global organization and network into clear scope and requirements, working with the CTO and the Head of AI Solutions & Engineering to direct engineering capacity to the highest-value work, managing schedule, budget, vendors, dependencies and risk, and holding quality through launch and adoption.</p>\n<p>The portfolio spans knowledge sharing, enterprise search, cross-network learning and generative AI. Its flagship is the Cross-Border Learning initiative, Technology & Innovation's top priority for FY27, which expands AI-powered learning tools and advances the network’s knowledge-sharing and collaboration roadmap. The portfolio also includes the Transformational Teaching Assistant helping new teachers navigate and apply our Teaching as Collective Leadership Framework, a customizable survey platform for use by our network partners, a Global Data System data collection pilot, and the organization's knowledge management and enterprise search work.</p>\n<p>You will be the person who turns a request into a scoped plan with clear owners, timelines and trade-offs, and keeps it moving through launch and adoption. You will also be the person the engineering team relies on for well-defined requirements, timely decisions and protected focus. </p>\n<p><strong>About the Team </strong></p>\n<p>Technology & Innovation sets and stewards Teach For All’s 3–5 year technology strategy, designs and delivers AI-forward products for the global organization and the network, runs the enterprise platforms the organization depends on, and provides systems, security and user support to 200+ staff across 28+ countries. The team sits within the Global Operations Circle and is organized into three subteams: AI Solutions & Engineering; Projects, Platforms & Delivery; and Global Technology Operations. </p>\n<p>This role sits in Projects, Platforms & Delivery, and works most closely with the engineers in AI Solutions & Engineering and with the team members who own Salesforce architecture, the web estate and the enterprise platforms. You own delivery, requirements, stakeholder alignment, launch readiness and adoption and partner closely with the Head of AI Solutions & Engineering owns "
+   "descripcion": "Atender y gestionar las consultas de clientes interesados en adquirir servicios analíticos a través de SmartLab.\n Identificar y calificar técnicamente la necesidad del cliente, levantando información sobre tipo de muestra o matriz, parámetros requeridos, número de muestras, finalidad del análisis, normativa aplicable, procedencia y condiciones particulares del servicio.\n Orientar al cliente sobre matrices, categorías, parámetros, normativas y alternativas de análisis disponibles en SmartLab, dentro de su nivel de competencia.\n Identificar requerimientos que necesiten validación especializada y coordinarlos con Laboratorio, Operaciones u otras áreas técnicas antes de comprometer una alternativa al cliente.\n Acompañar al cliente, mediante llamada, videollamada, WhatsApp, correo u otros canales, durante el registro, cotización y compra en SmartLab.\n Orientar al cliente en los aspectos operativos de la compra, incluyendo cantidad de muestras, materiales, envío o recojo de muestras, cadena de custodia, TAT y medios de pago cuando corresponda.\n Resolver consultas e incidencias funcionales vinculadas con el uso de SmartLab e identificar aquellas que requieren escalamiento a TI, Operaciones, Finanzas u otras áreas.\n Realizar seguimiento a leads, cotizaciones, oportunidades no concretadas y carritos abandonados.\n Promover la migración de clientes acostumbrados a canales tradicionales hacia la cotización y compra digital.\n Registrar la información técnica, comercial y de seguimiento de cada interacción en CRM y las herramientas definidas.\n Recoger y analizar consultas recurrentes, barreras técnicas y comentarios de clientes.\n Capacitarse progresivamente en nuevas matrices, tipos de ensayo y unidades de negocio incorporadas al canal digital.\n Egresado técnico o universitario en química o de carreras relacionadas.\n Mínimo 1 año de experiencia en posiciones de recepción de muestras, elaboración de cotizaciones, coordinación de servicios o atención técnico - comercial en laboratorios ambientales.\n Conocimiento en normativas ambientales (ECA, LMP, VMA y normativa de calidad de agua para consumo humano, otros)\n Experiencia en compras por E-commerce a nivel usuario.\n Manejo en herramientas digitales como: CRM, Office 365 y similares.\n Ingreso a planilla desde el primer día.\n EPS cubierto al 80%\n Seguro de Vida Ley.\n Convenios Corporativos.\n Capacitaciones constantes."
   },
   {
-   "id_unica": "bid:2955",
-   "fuente": "BID (IDB)",
-   "vacante": "Blended Finance & Structuring Solutions Consultant",
-   "empresa": "BID (IDB)",
-   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
+   "id_unica": "onu:289316",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "SENIOR RESEARCH ASSISTANT, SOCIAL AFFAIRS, G7",
+   "empresa": "Economic Commission for Latin America and the Caribbean",
+   "tipo_organizacion": "ONU",
    "vertical_sugerida": [
-    "Finanzas"
+    "Desarrollo Social"
    ],
-   "link": "https://jobs.iadb.org/job/Kingston-Blended-Finance-&-Structuring-Solutions-Consultant/2955-en_US/",
+   "link": "https://careers.un.org/jobSearchDescription/289316?language=en",
    "paises": [
-    "Jamaica"
+    "Chile"
    ],
-   "region_sugerida": "Caribe",
-   "ubicacion_original": "Port of Spain, Christ Church, Kingston · Kingston Blended Finance & Structuring Solutions Consultant",
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "SANTIAGO",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-05",
-   "publicacion_aproximada": true,
+   "publicacion": "2026-12-09",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-23",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "General Service and Related Categories · G-7",
+   "descripcion": "Org. Setting and Reporting This position is located in the Economic and Social Planning Division (ILPES) at ECLAC in Santiago, Chile. The Senior Research Assistant reports to the Chief of the Knowledge Management and Public Innovation Unit. The Economic Commission for Latin America and the Caribbean is one of the five regional Commissions of the United Nations. It was founded in 1948 with the purpose of contributing to the region's economic and social development. Its mission includes the design, monitoring and evaluation of public policies and the provision of advisory services, expertise and training to Governments, as well as support for regional and international cooperation and coordination activities. Please visit our website at www.eclac.org for further information. \n Responsibilities Within delegated authority, the Senior Research Assistant will be responsible for the following duties: • Independently identifies and monitors substantive aspects of the work of the Unit in various regions/countries. • Selects and evaluates a variety of documents, summarizes pertinent material, collects and analyses data and prepares background materials for assessment papers, studies, briefs and reports related to planning, governance, public innovation and institutional development. • Systematically follows through and retrieves, highlights and compiles information from a wide variety of information sources; prepares input for the electronic database and the internet and co-operates with research institutes and organizations in the collection of data related to planning, governance, public innovation and institutional development. • Prepares charts, graphs and other outputs for reporting and presentation of various data. • Assists in formulating project proposals and co-ordinates day-to-day monitoring and implementation of these projects. • Produces analytical, quantitative and qualitative elements required for the elaboration of documents and reports contained in the regular work programme and extraordinary work assigned to the Unit. • Builds special data sets for specific research needs or for reports. • Designs and updates databases and complete programme regarding procedures, sources and final presentations. • Carries out preparatory work for and assists in organizing Committee/Task Force meetings and workshops. Drafts agenda and procedural notes for meetings of various committees. • Supports the coordination and delivery of capacity-building activities, …"
+  },
+  {
+   "id_unica": "onu:289763",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "ASSOCIATE DATA SPECIALIST, NOB",
+   "empresa": "United Nations Verification Mission in Colombia",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/289763?language=en",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "BOGOTA",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-08",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-17",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "National Professional Officers · NO-B",
+   "descripcion": "Org. Setting and Reporting This position is located in the Supply Chain Performance Management Cell under Supply Chain Management Section of the United Nations Verification Mission in Colombia (UNVMC). The Associate Data Specialist executes the data analyses required for various decision-making processes. Using a range of data tools and products, the Associate Data Specialist processes and analyses data to support the generation of strategic insights. The incumbent will be based in Bogota and will report to the Chief of Supply Chain Performance Management Cell. Work Interactions: The Associate Data Specialist contributes to interacting with counterparts, officers and technical staff in relevant organizational units in data engineering, data science and other data specialists, data owners and subject matter experts for the development and implementation of the databases, data collection systems and data analytics that optimize statistical efficiency and quality. It also contributes to the interaction with external counterparts in the UN funds, programs and other UN specialized agencies, consultants, and NGOs to collaborate and exchange information and best practices. \n Responsibilities Within delegated authority, the Associate Data Specialist will be responsible for the following duties: • Implement databases, data collection systems, data analytics and other strategies that optimize statistical efficiency and quality. • Contribute to the identification, analysis and interpretation of trends or patterns, using statistical methods to identify relevant features and variables in structured sources of information and data. • Implement process improvement mechanisms for data analytics tasks; acquire and clean data from primary or secondary sources and maintain databases/data systems. • Contribute to the development of reports, dashboards or other tools to effectively summarize findings and convey information to management. • Track and report on progress regarding department specific data initiatives. • Contribute to the creation of basic data visualization outputs to aid decision-making and communications of analysis outputs. • Contribute to project tasks, assist with data collection and initial analysis, and report unresolved issues to senior staff. • Contribute to the production of data products like reports or newsletters related to data analysis activities. • Contribute to data collection and gathering business requirements across departments to identify …"
+  },
+  {
+   "id_unica": "pnud:38520",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Project Coordinator [Open to internal and external applicants]",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38520",
+   "paises": [
+    "Suriname"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Paramaribo, Suriname (SR) · National PSA- Regular · Full time · Paramaribo, Suriname",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-09",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-24",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Tiered Approach \n In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby:\n Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed during 2026.\n Tier 1 : Other UNDP/UNCDF/UNV staff holding permanent (PA) and fixed-term (FTA) appointments\n Tier 2 : UNDP/UNCDF/UNV staff holding temporary appointments (TA), personnel on regular PSA contracts, and Expert and Specialist UN Volunteers\n Tier 3 or no tier indicated : All other contract types from UNDP/UNCDF/UNV and other agencies, and other external candidates\n Please make note of the Tier(s) indicated in the vacancy title, if any, and ensure that you satisfy the eligibility to apply.\n Background: \n The project “Suriname’s First and Second Biennial Transparency Reports under the Paris Agreement and the Fourth National Communication to the UNFCCC (BTR1 + NC4/BTR2)”, PIMS 10128, is implemented by the Ministry of Oil, Gas and Environment (OGM) under the National Implementation Modality (NIM), with UNDP as the GEF implementing agency. The project has a GEF grant of USD 1,233,000 and a planned duration of 52 months, from 22 December 2026 to 22 April 2031.\n The project objective is to assist the Government of Suriname in preparing and submitting its First Biennial Transparency Report (BTR1) and the combined Fourth National Communication and Second Biennial Transparency Report (NC4/BTR2), in fulfilment of reporting obligations under the UNFCCC and the Paris Agreement and in line with the Modalities, Procedures and Guidelines for the transparency framework under Article 13 of the Paris Agreement.\n The project will strengthen national capacity for transparent and consistent greenhouse gas inventories, climate data and reporting systems, tracking of mitigation and adaptation action, stakeholder engagement, capacity development, and gender-responsive and socially inclusive climate reporting. It will build on existing national processes and promote institutional coordination, evidence-based management, knowledge exchange and sustained national capacity for the Enhanced Transparency Framework (ETF).\n The project is structured around the development of the BTR1, the combined NC4/BTR2, and monitoring and evaluation. BTR1 is planned for completion and submission to the UNFCCC by"
+  },
+  {
+   "id_unica": "pnud:38508",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Asociado(a) de Asuntos Jurídicos y Coordinación Institucional",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38508",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "Mexico (MX) · National PSA- Regular · Full time · Mexico",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-08",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-15",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Descripción de Proyecto: \n Vigente desde el año 2013, la historia del Programa de Cooperación AMEXCID-PNUD (PROCAP) está ligada al establecimiento del Sistema Mexicano de Cooperación Internacional para el Desarrollo, contribuyendo a la implementación del Objetivo de Desarrollo Sostenible 17 “Revitalizar la alianza mundial para el Desarrollo Sostenible”, con el propósito de apoyar los esfuerzos de la AMEXCID para transitar hacia un modelo eficaz, que refleje las particularidades de un Cooperante Dual, oferente y receptor de cooperación en sus diversas modalidades, y País de Renta Media Alta, de acuerdo con sus propias prioridades y visión, en el marco de la Agenda 2030 para el Desarrollo Sostenible.\n En su Tercera Etapa (2019-2025), el Programa de Cooperación promueve que la Cooperación Internacional para el Desarrollo (CID) sea un instrumento para alcanzar las prioridades de desarrollo incluidas en el Plan Nacional de Desarrollo 2019-2024, alineado particularmente al compromiso de “Conducir la política exterior en apego a los principios constitucionales y articulada con las prioridades de la política interna”, siendo la CID uno de los siete principios de la política exterior de México.\n Específicamente, se apoyarán los esfuerzos que realiza la AMEXCID para consolidarse institucionalmente, encaminados a desarrollar sus capacidades nacionales, fortalecer su política de CID, en sus modalidades de recepción y oferta, así como establecer alianzas estratégicas con otros actores relevantes (como el sector privado, la academia y las organizaciones de la sociedad civil, otras agencias de cooperación multilaterales y bilaterales presentes en México que realizan esfuerzos de naturaleza complementaria), por medio de esquemas innovadores de cooperación al desarrollo. Además, se apoyará la contribución de la Agencia a la implementación del Plan de Desarrollo Integral.\n Lo anterior está orientado a potenciar los 6 ejes de acción de la AMEXCID (diplomacia deportiva; diplomacia en ciudadanía, diplomacia científica y tecnológica; diplomacia económica empresarial; diplomacia educativa; y diplomacia humanitaria), su nueva estructura (coordinación de la política de cooperación internacional; análisis y evaluación de proyectos; implementación de proyectos), así como las prioridades de México como país receptor y país oferente de CID.\n El objetivo general del Programa de Cooperación AMEXCID-PNUD (PROCAP) es la consolidación institucional de la AMEXCID para fortalecer la Cooperac"
+  },
+  {
+   "id_unica": "pnud:38507",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Asociado/a del Programa de Pequeñas Donaciones",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38507",
+   "paises": [
+    "Bolivia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "La Paz, Bolivia (Plurinational State of) (BO) · National PSA- Regular · Full time · La Paz, Bolivia (Plurinational State of)",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-08",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-23",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Background \n El PNUD es la organización fronteriza del conocimiento para el desarrollo sostenible en el Sistema de Desarrollo de las Naciones Unidas y sirve como integrador para la acción colectiva para lograr los Objetivos de Desarrollo Sostenible (ODS). El trabajo de políticas del PNUD llevado a cabo a nivel de la Sede, Regional y de las Oficinas de País ofrece un espectro que va desde un profundo conocimiento local hasta perspectivas globales de vanguardia y abogacía. En este contexto, el PNUD invierte en su Red Global de Políticas (GPN), una red de experiencia técnica global y de campo en una amplia gama de dominios de conocimiento y en apoyo a las soluciones emblemáticas y las capacidades organizativas previstas en el Plan Estratégico del PNUD.\n Dentro de la GPN, la Oficina de Políticas y Apoyo a Programas (BPPS) tiene la responsabilidad de desarrollar todas las políticas y orientaciones relevantes para apoyar los resultados del Plan Estratégico del PNUD. El personal de la BPPS proporciona asesoramiento técnico a las Oficinas de País; aboga por los mensajes corporativos del PNUD; representa al PNUD en foros de múltiples partes interesadas, incluidos los diálogos público-privados, gubernamentales y de la sociedad civil; y participa en la coordinación interinstitucional de la ONU en áreas temáticas específicas.\n Los Centros de la BPPS sobre Naturaleza, Clima, Energía y Residuos, con el apoyo del Centro de Apoyo, Supervisión y Cumplimiento del Programa de Fondos Verticales, trabajan con gobiernos, la sociedad civil y socios del sector privado para integrar las preocupaciones relacionadas con la naturaleza, el clima, la energía y los residuos en la planificación nacional y sectorial y en las políticas de crecimiento inclusivo, apoyar las obligaciones de los países en virtud de los Acuerdos Ambientales Multilaterales y supervisar la implementación de la cartera más grande de la ONU de programación en el país sobre naturaleza, cambio climático, energía y residuos. Esta cartera multimillonaria abarca:\n Biodiversidad y Servicios Ecosistémicos, incluidos los bosques;\n Gestión Sostenible de la Tierra y Desertificación, incluidos los sistemas alimentarios y de productos básicos;\n Gobernanza del Agua y los Océanos, incluidos los PEID (pequeños estados insulares en desarrollo);\n Mitigación y Adaptación al Cambio Climático;\n Energía Sostenible;\n Industrias Extractivas;\n Gestión de Productos Químicos y Residuos;\n Gobernanza Ambiental y enfoques de Economía Verde/Cir"
+  },
+  {
+   "id_unica": "oim:24375",
+   "fuente": "OIM (IOM)",
+   "vacante": "CFA-2026-041GT | Expedited - Administrative Assistant | Asistente Administrativo/a",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24375",
+   "paises": [
+    "Guatemala"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "Guatemala (GT) · General Service · Guatemala",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-09",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-14",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Introducción | Introduction \n Establecida en 1951, la Organización Internacional para las Migraciones (OIM) es una organización vinculada a las Naciones Unidas y la principal agencia de la ONU en el ámbito de la migración. Trabajando estrechamente con socios gubernamentales, intergubernamentales y no gubernamentales, la OIM promueve una migración humana y ordenada en beneficio de todas las personas. Salva vidas y protege a las personas en movimiento, impulsa soluciones frente al desplazamiento y facilita vías para la migración regular, al tiempo que brinda servicios y asesoramiento a gobiernos y migrantes. \n La OIM está comprometida con fomentar un entorno laboral respetuoso, inclusivo y solidario, en el que todos los empleados puedan desarrollarse profesionalmente y sentirse valorados. Mediante la creación de este entorno, la OIM busca aprovechar mejor todo el potencial de la migración y fortalecer su apoyo a las personas en movimiento. \n La OIM invita a postularse a candidatos de diversos orígenes y proporciona ajustes razonables durante todo el proceso de contratación cuando sea necesario. Para obtener más información sobre la cultura laboral de la OIM, consulte: Cultura laboral de la OIM | Organización Internacional para las Migraciones. \n Para esta vacante se considerarán candidatos internos solamente. \n Cualquier oferta que se haga al candidato en relación con esta convocatoria estará sujeta a la confirmación de fondos. \n Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of all. It saves lives and protects people on the move, drives solutions to displacement, and facilitates pathways for regular migration, while providing services and advice to governments and migrants. \n IOM is committed to fostering a respectful, inclusive and supportive workplace where all employees can thrive professionally and feel valued. By creating such an environment, IOM aims to better harness the full potential of migration and strengthen its support to people on the move. \n IOM invites candidates from diverse backgrounds to apply and provides reasonable accommodation throughout the recruitment process when required. Learn more about IOM’s workplace culture at IOM workplace culture | International Organization for Migration \n Only Internal candidates will be "
+  },
+  {
+   "id_unica": "oim:24448",
+   "fuente": "OIM (IOM)",
+   "vacante": "Senior Project Development and Reporting Associate",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24448",
+   "paises": [
+    "Venezuela"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Caracas, Bolivarian Republic of Venezuela (VE) · General Service · Caracas, Bolivarian Republic of Venezuela",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-09",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-23",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "descripcion": "Position Title: ​​Senior Project Development and Reporting Associate \n Duty Station City: Caracas \n Duty Station Country: Bolivarian Republic of Venezuela \n Grade: G-7 \n Contract Type: Special Short-Term \n Recruiting Type: General Service \n Vacancy Type: Special Vacancy Notice / Call for Applications \nInitial duration: 6 months (with possibility of extension)\n Introduction \n Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of all. It saves lives and protects people on the move, drives solutions to displacement, and facilitates pathways for regular migration, while providing services and advice to governments and migrants. \n IOM is committed to fostering a respectful, inclusive and supportive workplace where all employees can thrive professionally and feel valued. By creating such an environment, IOM aims to better harness the full potential of migration and strengthen its support to people on the move. \n IOM invites candidates from diverse backgrounds to apply and provides reasonable accommodation throughout the recruitment process when required. Learn more about IOM’s workplace culture at IOM workplace culture | International Organization for Migration \n Applications are welcome from internal and external candidates. For all IOM vacancies, applications from qualified and eligible first-tier candidates are considered before those of qualified and eligible second-tier candidates in the selection process. For the purpose of this vacancy, the following are considered \n First-tier candidates: Internal candidates. \n Second tier candidates include: All external candidates. \n Organizational Context and Scope \n The International Organization for Migration (IOM), the United Nations Migration Agency, is the leading intergovernmental organization in the field of migration and works closely with governmental, intergovernmental, and non governmental partners. IOM promotes the orderly and humane management of migration, advances international cooperation on migration issues, supports practical solutions to emerging challenges, and provides humanitarian assistance to migrants in need, including internally displaced persons.\n Independently lead and coordinate the implementation of the project. Monitor implementation of the activities to ensure work is proce"
+  },
+  {
+   "id_unica": "oim:24162",
+   "fuente": "OIM (IOM)",
+   "vacante": "VN-EC032-2026-PAFOD Project Assistant (Field Operations)",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24162",
+   "paises": [
+    "Ecuador"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Ecuador (EC) · General Service · Ecuador",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-08",
+   "publicacion_aproximada": false,
    "deadline": "2026-12-22",
    "posible_no_empleo": null,
    "sin_link_propio": false,
@@ -95,46 +331,72 @@
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "descripcion": "Job Description \n Apply now\n Start applying with LinkedIn\n Apply Now\n Start \n Please wait... \n Blended Finance & Structuring Solutions Consultant\n City: \n Port of Spain, Christ Church, Kingston\n Company: \n IDB Invest\n Posting End Date: \n 12/22/2026 11:59 PM EST\n We improve lives \n IDB Invest is the private sector arm of the IDB Group and an international financial institution committed to addressing the development needs of Latin America and the Caribbean. Our mission is to support sustainable enterprises and projects that deliver financial results while maximizing social and environmental impact in the region. \n IDB Invest operates in 26 countries, structured across four geographic regions and three industry verticals: Infrastructure and Energy, Financial Intermediaries, and Corporates. \n In support of a new transformative business model “Originate to Share” our shareholders recently approved a $3.5 billion capitalization. This will allow IDB Invest to significantly scale up its investments, to approximately $19 billion, and unlocking greater private sector participation to drive development and climate impact across the region. \n About this position \n We are looking for a Blended Finance & Structuring Solutions Consultant in Caribbean member countries to strengthen coordination across treasury, blended finance, industries, and Industries functions, and to support structuring and mobilization of funding for IDB Invest transactions. This consultancy addresses existing capacity gaps as CCB (Caribbean Country Department )continues to build out its regional platform to align IDB resources, initiatives, and market practices. The consultant will play a central role in driving execution of key strategic initiatives, including local funding solutions, affordable housing, climate resilience, financial inclusion, and environmental sustainability. \n You will work in the Blended Finance Division part of the Financial Solutions, Mobilization, and Asset Sharing (FSM) Department. The Blended Finance Division strategically deploys concessional funding alongside private and commercial capital to unlock high-impact investments that face financing barriers. \n What you’ll do \n Under the supervision of the Managing Director, C MD BLF (Managing Director for Blended) and MD CCB (Managing Director for Caribbean countries) , the consultant will deliver the following outputs:\n Develop a comprehensive product mapping that aligns the CCB client base with CCB’s development agenda and"
+   "descripcion": "Applications are welcome from internal and external candidates. For all IOM vacancies, applications from qualified and eligible first-tier candidates are considered before those of qualified and eligible second-tier candidates in the selection process. For the purpose of this vacancy, internal candidates are considered first-tier candidates. \n Context IOM Ecuador is a key partner in supporting the Government of Ecuador and other stakeholders in addressing migration challenges and harnessing the opportunities of human mobility for sustainable development. As part of the International Organization for Migration (IOM), the UN Migration Agency, IOM Ecuador works to advance safe, orderly and regular migration through comprehensive approaches that include protection and assistance, socioeconomic inclusion, regular pathways, institutional strengthening, and data and evidence. Aligned with its 2022–2026 strategy, IOM Ecuador emphasizes sustainable, community-based interventions and strong coordination with national and local authorities, communities and other stakeholders to strengthen migration governance, promote inclusive development, and uphold the rights and dignity of migrants\nUnder the overall supervision of the Field Coordinator, and direct supervision of the Local Field Coordinator, the Field Operation Assistant is responsible for undertaking the following duties and responsibilities:\n 1. Provide general/clerical assistance in the implementation of project activities. \n2. Retrieve, compile, summarize, and present information/data on specific project topics.\n3. Assist in monitoring budget and updating budget related information. \n4. Support administrative coordination for project implementation, involving liaison with diverse organizational units or external parties to initiate requests, obtain necessary clearances, process, and follow-up on administrative actions. \n5. Draft status reports, correspondence, briefing notes, graphics, statistical tables, presentations,\nand other forms of documentation.\n6. Support the organization of meetings, workshops and training sessions. \n7. Respond to general information requests and inquiries; set up and maintain files/records.\n8. Drive the official IOM vehicles as needed, and as requested by the supervisor and/or the office manager. \n9. Perform other related duties as assigned.\n Education School diploma with three years of relevant experience; or,\n Bachelor's degree in political or social sciences, International Relati"
   }
  ],
- "paginas_con_cambios": [
+ "paginas_con_cambios": [],
+ "fao_ultimos_2_dias": [
   {
-   "fuente": "Ya'axché Conservation Trust",
-   "prefijo": "yaaxche",
-   "pagina": "https://www.yaaxche.org/careers/",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Naturaleza"
-   ],
-   "pais_sugerido": "Belice",
-   "lineas_nuevas": [
-    "Ya’axché is seeking for a qualified Individual/Firm to conduct a Stakeholder Engagement Plan Consultancy.",
-    "Terms of Reference -> https://www.yaaxche.org/wp-content/uploads/2026/12/TOR-Stakeholder-Engagement-Plan-Consultancy-Final-1.pdf"
-   ]
+   "titulo": "Human Resources Support/Specialist (Talent Management)",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2601712",
+   "publicado": "2026-12-09",
+   "latam": false
   },
   {
-   "fuente": "UPEACE – Universidad para la Paz",
-   "prefijo": "upeace",
-   "pagina": "https://upeace.org/jobs/",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "pais_sugerido": "Costa Rica",
-   "lineas_nuevas": [
-    "The General Accountant oversees UPEACE’s accounting operations and financial reporting. The role also leads cash flow forecasting and supervises a team of accounting assistants.",
-    "Apply Now",
-    "Asistente Administrativo-Contable",
-    "El puesto apoya la gestión administrativa y contable de un proyecto de movilidad humana de la UPAZ. Incluye el seguimiento del presupuesto y el apoyo en compras, pagos y liquidaciones.",
-    "General Accountant -> https://upeace.org/wp-content/uploads/2026/12/Position-8700-General-Accountant.pdf",
-    "Apply Now -> https://upeace.org/wp-content/uploads/2026/12/Position-8700-General-Accountant.pdf",
-    "Asistente Administrativo-Contable -> https://upeace.org/wp-content/uploads/2026/12/Puesto-8900-Asistente-Administrativo-Contable.pdf",
-    "Apply Now -> https://upeace.org/wp-content/uploads/2026/12/Puesto-8900-Asistente-Administrativo-Contable.pdf"
-   ]
+   "titulo": "AI-Enabled Portfolio and Project Coordinator",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602496",
+   "publicado": "2026-12-09",
+   "latam": false
+  },
+  {
+   "titulo": "Data Management and Information Systems Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602495",
+   "publicado": "2026-12-09",
+   "latam": false
+  },
+  {
+   "titulo": "IPC Senior AI Advisor",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602493",
+   "publicado": "2026-12-09",
+   "latam": false
+  },
+  {
+   "titulo": "Administrative and Finance Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602492",
+   "publicado": "2026-12-08",
+   "latam": false
+  },
+  {
+   "titulo": "STI Data Analytics, Big Data and AI Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602489",
+   "publicado": "2026-12-08",
+   "latam": false
+  },
+  {
+   "titulo": "Partnerships and Program Development Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602486",
+   "publicado": "2026-12-08",
+   "latam": false
+  },
+  {
+   "titulo": "Technical Specialist (Coordination, Partnerships and Reporting)",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602485",
+   "publicado": "2026-12-08",
+   "latam": false
+  },
+  {
+   "titulo": "Temporary Office Support (Multiple profiles)",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2601937",
+   "publicado": "2026-12-08",
+   "latam": false
+  },
+  {
+   "titulo": "Emergency & Resilience Programme Coordinator",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602482",
+   "publicado": "2026-12-07",
+   "latam": false
   }
  ],
- "fao_ultimos_2_dias": [],
  "fuentes": [
   {
    "fuente": "Enveritas",
@@ -150,9 +412,9 @@
   {
    "fuente": "FSC International",
    "prefijo": "fsc",
-   "total": 4,
+   "total": 3,
    "error": null,
-   "fuera": 4,
+   "fuera": 3,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -282,12 +544,12 @@
   {
    "fuente": "The Nature Conservancy",
    "prefijo": "tnc",
-   "total": 70,
+   "total": 74,
    "error": null,
-   "fuera": 64,
+   "fuera": 67,
    "antiguas": 2,
    "duplicadas": 4,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -308,8 +570,8 @@
    "error": null,
    "fuera": 18,
    "antiguas": 0,
-   "duplicadas": 1,
-   "candidatas": 1,
+   "duplicadas": 2,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -403,9 +665,9 @@
   {
    "fuente": "IISD",
    "prefijo": "iisd",
-   "total": 2,
+   "total": 3,
    "error": null,
-   "fuera": 2,
+   "fuera": 3,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -458,11 +720,11 @@
   {
    "fuente": "CARDI",
    "prefijo": "cardi",
-   "total": 0,
-   "error": "respuesta no es JSON (https://www.cardi.org/wp-json/wp/v2/posts?categories=3&per_page=20)",
+   "total": 20,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
+   "antiguas": 19,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -480,9 +742,9 @@
   {
    "fuente": "WWF (SmartRecruiters)",
    "prefijo": "wwf-smart",
-   "total": 50,
+   "total": 47,
    "error": null,
-   "fuera": 29,
+   "fuera": 26,
    "antiguas": 17,
    "duplicadas": 4,
    "candidatas": 0,
@@ -491,9 +753,9 @@
   {
    "fuente": "Ember",
    "prefijo": "ember",
-   "total": 2,
+   "total": 3,
    "error": null,
-   "fuera": 2,
+   "fuera": 3,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -502,11 +764,11 @@
   {
    "fuente": "Humanity & Inclusion",
    "prefijo": "hi",
-   "total": 71,
+   "total": 70,
    "error": null,
    "fuera": 36,
    "antiguas": 21,
-   "duplicadas": 14,
+   "duplicadas": 13,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -528,16 +790,16 @@
    "error": null,
    "fuera": 3,
    "antiguas": 5,
-   "duplicadas": 0,
-   "candidatas": 1,
+   "duplicadas": 1,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Heifer International",
    "prefijo": "heifer",
-   "total": 16,
+   "total": 17,
    "error": null,
-   "fuera": 15,
+   "fuera": 16,
    "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
@@ -557,9 +819,9 @@
   {
    "fuente": "Fundación Avina",
    "prefijo": "avina",
-   "total": 1,
+   "total": 2,
    "error": null,
-   "fuera": 0,
+   "fuera": 1,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -568,20 +830,20 @@
   {
    "fuente": "Open Society Foundations",
    "prefijo": "osf",
-   "total": 0,
-   "error": "HTTP 429 (https://osfglobal.wd5.myworkdayjobs.com/wday/cxs/osfglobal/OSF/jobs)",
-   "fuera": 0,
+   "total": 3,
+   "error": null,
+   "fuera": 2,
    "antiguas": 0,
-   "duplicadas": 0,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Ford Foundation",
    "prefijo": "ford",
-   "total": 0,
-   "error": "HTTP 429 (https://fordfoundation.wd1.myworkdayjobs.com/wday/cxs/fordfoundation/FordFoundationCareerP)",
-   "fuera": 0,
+   "total": 5,
+   "error": null,
+   "fuera": 5,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -788,10 +1050,10 @@
   {
    "fuente": "Fundación ProAves",
    "prefijo": "proaves",
-   "total": 11,
-   "error": null,
+   "total": 0,
+   "error": "TimeoutError: The read operation timed out (https://www.proaves.org/wp-json/wp/v2/posts?categories=1483&per_page=20)",
    "fuera": 0,
-   "antiguas": 11,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -832,12 +1094,12 @@
   {
    "fuente": "matteria",
    "prefijo": "matteria",
-   "total": 15,
+   "total": 17,
    "error": null,
    "fuera": 0,
    "antiguas": 8,
    "duplicadas": 7,
-   "candidatas": 0,
+   "candidatas": 2,
    "cerradas": 0
   },
   {
@@ -902,8 +1164,8 @@
    "error": null,
    "fuera": 14,
    "antiguas": 0,
-   "duplicadas": 12,
-   "candidatas": 1,
+   "duplicadas": 13,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -920,9 +1182,9 @@
   {
    "fuente": "Alliance Bioversity-CIAT",
    "prefijo": "ciat",
-   "total": 54,
+   "total": 53,
    "error": null,
-   "fuera": 31,
+   "fuera": 30,
    "antiguas": 17,
    "duplicadas": 6,
    "candidatas": 0,
@@ -953,11 +1215,11 @@
   {
    "fuente": "Cosecha Partners",
    "prefijo": "cosecha",
-   "total": 0,
+   "total": 7,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 0,
+   "duplicadas": 7,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -997,10 +1259,10 @@
   {
    "fuente": "CCCCC – Centro de Cambio Climático de la Comunidad del Caribe",
    "prefijo": "ccccc",
-   "total": 0,
-   "error": "error del lector: ParseError: not well-formed (invalid token): line 1, column 171",
+   "total": 1,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
+   "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1096,10 +1358,10 @@
   {
    "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
    "prefijo": "cimmyt",
-   "total": 82,
+   "total": 83,
    "error": null,
-   "fuera": 65,
-   "antiguas": 11,
+   "fuera": 67,
+   "antiguas": 10,
    "duplicadas": 6,
    "candidatas": 0,
    "cerradas": 0
@@ -1118,10 +1380,10 @@
   {
    "fuente": "Ipas",
    "prefijo": "ipas",
-   "total": 7,
-   "error": null,
-   "fuera": 6,
-   "antiguas": 1,
+   "total": 0,
+   "error": "HTTP 429 (https://ipas.wd5.myworkdayjobs.com/wday/cxs/ipas/Ipas/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1162,11 +1424,99 @@
   {
    "fuente": "SGS",
    "prefijo": "sgs",
-   "total": 60,
+   "total": 61,
    "error": null,
    "fuera": 25,
    "antiguas": 17,
    "duplicadas": 18,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "ONU (careers.un.org)",
+   "prefijo": "onu",
+   "total": 450,
+   "error": null,
+   "fuera": 420,
+   "antiguas": 6,
+   "duplicadas": 22,
+   "candidatas": 2,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNICEF",
+   "prefijo": "unicef",
+   "total": 5,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 1,
+   "duplicadas": 4,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UN Women",
+   "prefijo": "unwomen",
+   "total": 43,
+   "error": null,
+   "fuera": 34,
+   "antiguas": 0,
+   "duplicadas": 9,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PNUD (UNDP)",
+   "prefijo": "pnud",
+   "total": 115,
+   "error": null,
+   "fuera": 93,
+   "antiguas": 1,
+   "duplicadas": 18,
+   "candidatas": 3,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNESCO",
+   "prefijo": "unesco",
+   "total": 55,
+   "error": null,
+   "fuera": 50,
+   "antiguas": 0,
+   "duplicadas": 5,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIM (IOM)",
+   "prefijo": "oim",
+   "total": 188,
+   "error": null,
+   "fuera": 181,
+   "antiguas": 0,
+   "duplicadas": 4,
+   "candidatas": 3,
+   "cerradas": 0
+  },
+  {
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "prefijo": "wmo",
+   "total": 9,
+   "error": null,
+   "fuera": 4,
+   "antiguas": 1,
+   "duplicadas": 4,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "FAO",
+   "prefijo": "fao",
+   "total": 11,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   }
@@ -1177,8 +1527,8 @@
    "error": "HTTP 403 (https://caribbeanbiodiversityfund.org/join-our-team/)"
   },
   {
-   "fuente": "VOICE Network",
-   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
+   "fuente": "CANARI (Caribbean Natural Resources Institute)",
+   "error": "HTTP 403 (https://canari.org/job-openings/)"
   }
  ]
 }

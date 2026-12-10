@@ -1,0 +1,15 @@
+name: Boletín - enviar muestra
+# Solo a mano. Envía las muestras únicamente a la dirección del secreto CORREO_PRUEBA.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node boletin/enviar-muestra.mjs
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          CORREO_PRUEBA: ${{ secrets.CORREO_PRUEBA }}

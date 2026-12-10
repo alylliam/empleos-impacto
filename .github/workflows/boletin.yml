@@ -1,7 +1,7 @@
 name: Boletín
 # Lo arranca actualizar.yml al terminar de publicar (tipo=auto).
 # Sale después de la primera publicación de la mañana, de lunes a viernes. Si a las 14:00 de Chile no salió, abre un aviso.
-# BOLETIN_ABIERTO: "no" = solo a CORREO_PRUEBA. Cambiar a "si" el día de la apertura.
+# BOLETIN_ABIERTO: "no" = solo a CORREO_PRUEBA y CORREO_PRUEBA_2. Cambiar a "si" el día de la apertura.
 on:
   schedule:
     - cron: '0 17 * * 1-5'   # 14:00 Chile en verano (13:00 en invierno)
@@ -11,6 +11,10 @@ on:
         description: 'semanal o diaria = prueba, un correo solo a CORREO_PRUEBA. auto = envío normal del día'
         type: choice
         options: [semanal, diaria, auto]
+      para:
+        description: 'A qué correo de prueba (solo para semanal o diaria)'
+        type: choice
+        options: [principal, segundo]
 permissions:
   contents: write
   issues: write
@@ -39,6 +43,8 @@ jobs:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
           CORREO_PRUEBA: ${{ secrets.CORREO_PRUEBA }}
+          CORREO_PRUEBA_2: ${{ secrets.CORREO_PRUEBA_2 }}
+          PARA: ${{ inputs.para }}
           GITHUB_TOKEN: ${{ github.token }}
       - if: failure() && (github.event_name != 'workflow_dispatch' || inputs.tipo == 'auto')
         run: |

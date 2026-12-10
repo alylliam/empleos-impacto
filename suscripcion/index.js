@@ -52,7 +52,7 @@ export default {
           if (b?.web) return json({ ok: true }); // campo trampa: solo lo llenan los robots
           const correo = correoValido(b?.correo);
           if (!correo) return json({ error: 'correo' }, 400);
-          if (!abierta && correo !== correoValido(env.CORREO_PRUEBA)) return json({ error: 'cerrada' }, 403);
+          if (!abierta && ![env.CORREO_PRUEBA, env.CORREO_PRUEBA_2].map(correoValido).includes(correo)) return json({ error: 'cerrada' }, 403);
           if (env.LIMITE && !(await env.LIMITE.limit({ key: 'c:' + correo })).success) return json({ error: 'espera' }, 429);
           const p = limpiar(b);
           const t = await crear(env.TOKEN_KEY, { tipo: 'confirmar', correo, p, vence: Date.now() + 7 * DIA });

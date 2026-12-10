@@ -4,7 +4,7 @@ main = "index.js"
 compatibility_date = "2026-11-01"
 workers_dev = true
 
-# ABIERTA = "no": solo acepta la dirección del secreto CORREO_PRUEBA. Cambiar a "si" el día de la apertura.
+# ABIERTA = "no": solo acepta las direcciones de los secretos CORREO_PRUEBA y CORREO_PRUEBA_2. Cambiar a "si" el día de la apertura.
 [vars]
 ABIERTA = "no"
 

@@ -28,7 +28,9 @@ jobs:
             BREVO_API_KEY
             TOKEN_KEY
             CORREO_PRUEBA
+            CORREO_PRUEBA_2
         env:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
           CORREO_PRUEBA: ${{ secrets.CORREO_PRUEBA }}
+          CORREO_PRUEBA_2: ${{ secrets.CORREO_PRUEBA_2 }}

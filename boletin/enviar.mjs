@@ -1,7 +1,7 @@
 // Envía el boletín después de la primera publicación de la mañana (lunes a viernes).
 //   MODO=auto    → lo normal. Solo sale si el sitio ya se publicó hoy después de las 9:00 de Chile.
-//   MODO=prueba  → manda UN correo a CORREO_PRUEBA (TIPO=semanal o diaria). No marca nada como enviado.
-//   ABIERTO=si   → escribe a todas las personas suscritas; con cualquier otro valor, solo a CORREO_PRUEBA.
+//   MODO=prueba  → manda UN correo a CORREO_PRUEBA, o a CORREO_PRUEBA_2 con PARA=segundo (TIPO=semanal o diaria). No marca nada como enviado.
+//   ABIERTO=si   → escribe a todas las personas suscritas; con cualquier otro valor, solo a CORREO_PRUEBA y CORREO_PRUEBA_2.
 //   AVISAR=si    → si hoy no salió, termina con error para que se abra un aviso.
 import { brevo, idsListas } from '../suscripcion/brevo.js';
 import { limpiar } from '../suscripcion/opciones.js';
@@ -11,6 +11,8 @@ import { armar, leerActualizado } from './correo.mjs';
 
 const { BREVO_API_KEY: CLAVE, TOKEN_KEY, GITHUB_TOKEN, GITHUB_REPOSITORY: REPO, MODO = 'prueba', TIPO = 'semanal', ABIERTO = 'no', AVISAR = 'no' } = process.env;
 const PRUEBA = (process.env.CORREO_PRUEBA || '').trim().toLowerCase();
+const PRUEBA_2 = (process.env.CORREO_PRUEBA_2 || '').trim().toLowerCase();
+const PRUEBAS = [PRUEBA, PRUEBA_2].filter(Boolean);
 const SERVICIO = 'https://empleos-suscripcion.alylliam.workers.dev', RAMA = 'boletin-estado', ARCHIVO = 'estado-boletin.json';
 const LIMITE = 280; // Brevo gratis: 300 correos al día; se dejan 20 para confirmaciones
 for (const [k, v] of Object.entries({ CLAVE, TOKEN_KEY, PRUEBA })) if (!v) { console.error('Falta', k); process.exit(1); }
@@ -58,10 +60,12 @@ const separa = s => (s ? String(s).split('|') : []);
 const perfil = a => limpiar({ regiones: separa(a.REGIONES), paises: separa(a.PAISES), modalidades: separa(a.MODALIDADES), temas: separa(a.TEMAS), frecuencia: a.FRECUENCIA });
 
 if (MODO === 'prueba') {
-  const c = await brevo(CLAVE, 'GET', '/contacts/' + encodeURIComponent(PRUEBA));
+  const para = process.env.PARA === 'segundo' ? PRUEBA_2 : PRUEBA;
+  if (!para) salir('Falta CORREO_PRUEBA_2.', true);
+  const c = await brevo(CLAVE, 'GET', '/contacts/' + encodeURIComponent(para));
   const p = { ...perfil(c.attributes || {}), frecuencia: TIPO === 'diaria' ? 'diaria' : 'semanal' };
   const estado = await leerEstado();
-  salir(await mandar(PRUEBA, p, estado, '[Prueba] ') ? 'Correo de prueba enviado.' : 'No hay vacantes que calcen hoy: no se envió.');
+  salir(await mandar(para, p, estado, '[Prueba] ') ? 'Correo de prueba enviado.' : 'No hay vacantes que calcen hoy: no se envió.');
 }
 
 if (semana === 0 || semana === 6) salir('Fin de semana: no hay envío.');
@@ -84,7 +88,7 @@ let enviados = 0, sinVacantes = 0, fallas = 0, pendientes = 0;
 const ya = new Set();
 for (const c of personas) {
   const correo = String(c.email).toLowerCase(), a = c.attributes || {};
-  if (ya.has(correo) || c.emailBlacklisted || !a.CONFIRMADO || a.ULTIMO_ENVIO === hoy || (ABIERTO !== 'si' && correo !== PRUEBA)) continue;
+  if (ya.has(correo) || c.emailBlacklisted || !a.CONFIRMADO || a.ULTIMO_ENVIO === hoy || (ABIERTO !== 'si' && !PRUEBAS.includes(correo))) continue;
   ya.add(correo);
   const p = perfil(a);
   if (p.frecuencia === 'semanal' && !esLunes) continue;

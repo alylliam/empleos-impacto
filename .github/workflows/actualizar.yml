@@ -67,7 +67,7 @@ jobs:
           node-version: 24
       - name: Pruebas
         if: steps.gate.outputs.run == 'true'
-        run: node --test scripts/freno.test.mjs
+        run: node --test scripts/*.test.mjs
       - name: Calcular estados y generar web
         id: web
         if: steps.gate.outputs.run == 'true'

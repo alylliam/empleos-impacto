@@ -345,9 +345,10 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
       </figure>
       <div>
         <span class="eti">Acerca de</span>
-        <h2>Curamos vacantes de impacto en Latinoamérica y el Caribe.</h2>
+        <h2>Buscamos y reunimos vacantes de impacto en Latinoamérica y el Caribe.</h2>
         <p>Empleos con Impacto LATAM reúne una selección de oportunidades laborales en sostenibilidad, ESG, desarrollo social, acción humanitaria, agro y conservación en la región.</p>
         <p>No es una lista exhaustiva. Agregamos organizaciones con frecuencia, pero no publicamos todas las vacantes del mercado. Postulas directamente en el sitio de la organización listada.</p>
+        <p id="cobertura" hidden></p>
         <p class="horario">El listado se actualiza de lunes a viernes, a las 11:00 y a las 17:00 (hora Chile).</p>
       </div>
     </div>
@@ -455,6 +456,10 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
       cierre: quedan === null ? 'Sin información' : quedan <= 7 ? 'Esta semana' : quedan <= 31 ? 'Este mes' : 'Más adelante' };
   });
 
+  // Otros nombres de cada organización (catálogo de Notion): así "UNEP" encuentra al PNUMA.
+  const CAT = data.organizaciones || {};
+  jobs.forEach(j => { j.busca = sinTilde([j.o, ...(CAT.otros?.[j.o] || [])].join(' ')); });
+
   const GRUPOS = [
     { k: 'pub', param: 'publicada', label: 'Publicada', order: ['Nueva', 'Esta semana', 'Más antigua'] },
     { k: 'cierre', param: 'cierre', label: 'Fecha de cierre', order: ['Esta semana', 'Este mes', 'Más adelante', 'Sin información'] },
@@ -463,6 +468,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     { k: 'm', param: 'modalidad', label: 'Modalidad', order: ['Presencial', 'Híbrido', 'Remoto', 'Remoto – LATAM', 'Remoto – Américas', 'Remoto – global', 'No indicada'] },
     { k: 'v', param: 'vertical', label: 'Tema' },
     { k: 'to', param: 'tipo', label: 'Tipo de organización', order: ['ONU', 'Multilateral / Banco de Desarrollo', 'ONG / sin fines de lucro', 'Fundación / fondo filantrópico', 'Empresa de impacto (B / social / cooperativa)', 'Empresa', 'Investigación / universidad', 'Sin dato'] },
+    { k: 'o', param: 'organizacion', label: 'Organización' },
     { k: 'i', param: 'idioma', label: 'Idioma' },
   ];
   const sel = Object.fromEntries(GRUPOS.map(g => [g.k, new Set()]));
@@ -474,7 +480,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   const texto = () => sinTilde($('q').value.trim());
   function cumple(j, salvo) {
     const t = texto();
-    if (t && !sinTilde(j.t).includes(t) && !sinTilde(j.o).includes(t)) return false;
+    if (t && !sinTilde(j.t).includes(t) && !j.busca.includes(t)) return false;
     return GRUPOS.every(g => g.k === salvo || !sel[g.k].size ||
       (g.k === 'r' ? [...sel.r].some(x => enRegion(j.r, x)) : vals(j, g.k).some(x => sel[g.k].has(x))));
   }
@@ -482,18 +488,17 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   const porRecientes = (a, b) => b.fd.localeCompare(a.fd);
   const porCierre = (a, b) => (a.dl || '9999').localeCompare(b.dl || '9999');
 
-  // Resumen arriba
-  const R = {
-    total: jobs.length,
-    paises: new Set(jobs.flatMap(j => j.p).filter(x => !['Otro', 'Remoto sin país específico'].includes(x))).size,
-    orgs: new Set(jobs.map(j => j.o)).size,
-    nuevas: jobs.filter(j => j.nueva).length,
-    pronto: jobs.filter(j => j.quedan !== null && j.quedan <= 7).length,
-  };
+  // Resumen arriba: tres cifras. Las organizaciones salen del catálogo, no de las vacantes abiertas.
+  const semana = jobs.filter(j => dif(HOY, j.fd) <= 6).length;
   $('franja').parentElement.hidden = falla;
   document.querySelector('.temas').hidden = falla;
   document.querySelector('.toolbar').hidden = falla;
-  $('franja').innerHTML = `<span><b>${R.total}</b>vacantes abiertas</span><span><b>${R.paises}</b>países</span><span><b>${R.orgs}</b>organizaciones</span><span><b>${R.nuevas}</b>nuevas</span><span><b>${R.pronto}</b>cierran esta semana</span>${data.actualizado ? `<span class="act">Actualizado: ${esc(data.actualizado)}</span>` : ''}`;
+  $('franja').innerHTML = `<span><b>${jobs.length}</b>vacantes abiertas</span><span><b>${semana}</b>sumadas en los últimos 7 días</span>${CAT.total ? `<span><b>${CAT.total}</b>organizaciones revisadas</span>` : ''}${data.actualizado ? `<span class="act">Actualizado: ${esc(data.actualizado)}</span>` : ''}`;
+  if (CAT.total) {
+    const t = CAT.tipos;
+    $('cobertura').innerHTML = `<b>Revisamos ${CAT.total} organizaciones:</b><br>${t.ong} ONG, ${t.inv} centros de investigación y universidades, ${t.emp} empresas, ${t.onu} agencias de la ONU y organismos multilaterales, y ${t.fun} fundaciones.<br>¿Falta alguna? <a href="mailto:contacto@empleosconimpacto.com">Escríbenos</a>.`;
+    $('cobertura').hidden = false;
+  }
 
   // Buscador: país o región
   // Lugar: igual que el sitio actual ("Toda América Latina", regiones y países con su total).

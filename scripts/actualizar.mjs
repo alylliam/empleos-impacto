@@ -5,9 +5,11 @@
 // Siempre genera dist/ (la web) con las vacantes publicables.
 
 import { copyFile, cp, mkdir, readFile, writeFile } from 'node:fs/promises';
+import { armarCatalogo, elegirCatalogo, nombrePublico } from './catalogo.mjs';
 import { linkValido, revisar, vigentes } from './freno.mjs';
 
 const DB_ID = 'f3819c15afe2437e9245d2cd28e8b622';
+const FICHA_ID = 'e8f09b5197e04ebfb5e2b3e21c0eac96'; // Sitios Web - Auditoría de APIs (catálogo de organizaciones)
 const TOKEN = process.env.NOTION_TOKEN;
 const MODO = (process.env.MODO || 'simulacion').toLowerCase();
 const ZONA = 'America/Santiago'; // hora de Chile: una vacante sigue abierta hasta el fin del día de cierre en Chile
@@ -62,14 +64,39 @@ async function publicadasVigentes() {
   } catch (e) { console.warn(`Aviso: no pude leer lo publicado (${e.message}); el freno no compara con la versión anterior.`); return null; }
 }
 
+async function leerBase(id) {
+  const filas = [];
+  let cursor;
+  do {
+    const r = await notion(`databases/${id}/query`, { page_size: 100, ...(cursor && { start_cursor: cursor }) });
+    filas.push(...r.results);
+    cursor = r.has_more ? r.next_cursor : undefined;
+  } while (cursor);
+  return filas;
+}
+
+// Catálogo de organizaciones. Si algo falla, se usa el último publicado: nunca detiene la publicación.
+async function leerCatalogo() {
+  let nuevo = null, anterior = null;
+  try {
+    nuevo = armarCatalogo((await leerBase(FICHA_ID)).map(({ properties: P }) => ({
+      fuente: txt(P['Fuente']), publico: txt(P['Nombre público']), otros: txt(P['Otros nombres']),
+      estado: sel(P['Estado']), tipo: sel(P['Tipo de organización']),
+    })));
+    nuevo.avisos.forEach(a => console.warn(`Aviso del catálogo: ${a}`));
+    delete nuevo.avisos;
+  } catch (e) { console.warn(`Aviso: no pude leer el catálogo de Notion (${e.message}).`); }
+  try {
+    const r = await fetch(`${SITIO_URL}/catalogo.json`, { signal: AbortSignal.timeout(20000) });
+    if (r.ok) anterior = await r.json();
+  } catch (e) { console.warn(`Aviso: no pude leer el catálogo publicado (${e.message}).`); }
+  const cat = elegirCatalogo(nuevo, anterior);
+  console.log(cat ? `Catálogo: ${cat.total} organizaciones revisadas${cat === nuevo ? '' : ' (se usó el último publicado)'}.` : 'Catálogo: no disponible; el sitio se publica sin esa cifra.');
+  return cat;
+}
+
 // 1. Leer todas las vacantes
-const filas = [];
-let cursor;
-do {
-  const r = await notion(`databases/${DB_ID}/query`, { page_size: 100, ...(cursor && { start_cursor: cursor }) });
-  filas.push(...r.results);
-  cursor = r.has_more ? r.next_cursor : undefined;
-} while (cursor);
+const filas = await leerBase(DB_ID);
 console.log(`Leídas ${filas.length} vacantes. Hoy (Chile): ${hoy}. Modo: ${MODO}.`);
 
 // 2. Calcular estados
@@ -127,7 +154,15 @@ if (MODO === 'aplicar') {
 // 4. Generar la web
 const ahora = new Intl.DateTimeFormat('es-CL', { timeZone: 'America/Santiago', dateStyle: 'medium', timeStyle: 'short' }).format(new Date());
 await mkdir('dist', { recursive: true });
-await writeFile('dist/vacantes.json', JSON.stringify({ actualizado: `${ahora} (hora de Chile)`, vacantes: unicas }));
+const catalogo = await leerCatalogo();
+unicas.forEach(j => { j.o = nombrePublico(catalogo, j.o); });
+const enLista = new Set(unicas.map(j => j.o));
+const organizaciones = catalogo && {
+  total: catalogo.total, tipos: catalogo.tipos,
+  otros: Object.fromEntries(Object.entries(catalogo.otros).filter(([o, l]) => l.length && enLista.has(o))), // para el buscador
+};
+if (catalogo) await writeFile('dist/catalogo.json', JSON.stringify(catalogo));
+await writeFile('dist/vacantes.json', JSON.stringify({ actualizado: `${ahora} (hora de Chile)`, ...(organizaciones && { organizaciones }), vacantes: unicas }));
 const pagina = await readFile('site/index.html', 'utf8');
 // Íconos e imagen para compartir (carpeta marca/)
 const SITIO = 'https://empleosconimpacto.com';

@@ -1,18 +1,16 @@
 name: Boletín
+# Lo arranca actualizar.yml al terminar de publicar (tipo=auto).
 # Sale después de la primera publicación de la mañana, de lunes a viernes. Si a las 14:00 de Chile no salió, abre un aviso.
 # BOLETIN_ABIERTO: "no" = solo a CORREO_PRUEBA. Cambiar a "si" el día de la apertura.
 on:
-  workflow_run:
-    workflows: ['Actualizar estados y publicar web']
-    types: [completed]
   schedule:
     - cron: '0 17 * * 1-5'   # 14:00 Chile en verano (13:00 en invierno)
   workflow_dispatch:
     inputs:
       tipo:
-        description: 'Prueba: un correo solo a CORREO_PRUEBA'
+        description: 'semanal o diaria = prueba, un correo solo a CORREO_PRUEBA. auto = envío normal del día'
         type: choice
-        options: [semanal, diaria]
+        options: [semanal, diaria, auto]
 permissions:
   contents: write
   issues: write
@@ -22,7 +20,6 @@ env:
   BOLETIN_ABIERTO: 'no'
 jobs:
   enviar:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -35,7 +32,7 @@ jobs:
       - id: envio
         run: node boletin/enviar.mjs
         env:
-          MODO: ${{ github.event_name == 'workflow_dispatch' && 'prueba' || 'auto' }}
+          MODO: ${{ github.event_name == 'workflow_dispatch' && inputs.tipo != 'auto' && 'prueba' || 'auto' }}
           TIPO: ${{ inputs.tipo }}
           ABIERTO: ${{ env.BOLETIN_ABIERTO }}
           AVISAR: ${{ github.event_name == 'schedule' && 'si' || 'no' }}
@@ -43,7 +40,7 @@ jobs:
           TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
           CORREO_PRUEBA: ${{ secrets.CORREO_PRUEBA }}
           GITHUB_TOKEN: ${{ github.token }}
-      - if: failure() && github.event_name != 'workflow_dispatch'
+      - if: failure() && (github.event_name != 'workflow_dispatch' || inputs.tipo == 'auto')
         run: |
           t="Boletín: no salió hoy"
           [ -n "$(gh issue list --state open --search "\"$t\" in:title" --json number -q '.[].number')" ] || gh issue create --title "$t" --assignee alylliam --body "Revisa el registro: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

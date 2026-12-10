@@ -28,6 +28,7 @@ permissions:
   pages: write
   id-token: write
   issues: write
+  actions: write   # para arrancar el boletín al terminar
 
 concurrency:
   group: actualizar
@@ -133,3 +134,12 @@ jobs:
           for n in $(gh issue list -R "$GITHUB_REPOSITORY" --state open --limit 200 --json number,title --jq '.[] | select(.title == "Sitio: no se pudo publicar") | .number'); do
             gh issue close "$n" -R "$GITHUB_REPOSITORY" --comment "El sitio ya se publicó bien."
           done
+
+      # El boletín decide solo si toca enviar (lunes a viernes, en la mañana y una vez al día).
+      # Se arranca desde aquí porque GitHub no lo arranca solo cuando la publicación la lanzó la rutina de Claude.
+      - name: Arrancar el boletín
+        if: success() && steps.gate.outputs.run == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run boletin.yml --ref main -R "$GITHUB_REPOSITORY" -f tipo=auto

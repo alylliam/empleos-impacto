@@ -444,7 +444,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   // Por si queda alguna vacante con las etiquetas de antes del 2/12 (ONU aparte de Multilateral; "Remoto - solo un país" pasó a "Remoto").
   const MULTI = /\b(BID|IDB|CAF|IICA|GGGI|Banco Mundial|World Bank)\b|Seabed|Fondos Marinos/i;
   const tipoOrg = v => !v.to ? 'Sin dato' : /^Multilateral \/ ONU/i.test(v.to) ? (MULTI.test(v.o) ? 'Multilateral / Banco de Desarrollo' : 'ONU') : v.to;
-  const modal = m => /solo un pa/i.test(m || '') ? 'Remoto' : (m || 'Sin dato');
+  const modal = m => /solo un pa/i.test(m || '') ? 'Remoto' : (m || 'No indicada');
   // Abiertas: con fecha de cierre, hasta ese día; sin fecha de cierre, 15 días desde que la detectamos.
   const jobs = (data.vacantes || []).filter(v => v.dl ? v.dl >= HOY : v.fd && dif(HOY, v.fd) <= 15).map(v => {
     const fd = v.fd || v.dl;
@@ -460,7 +460,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     { k: 'cierre', param: 'cierre', label: 'Fecha de cierre', order: ['Esta semana', 'Este mes', 'Más adelante', 'Sin información'] },
     { k: 'r', param: 'region', label: 'Región', order: ['Sudamérica', 'Centroamérica', 'México', 'Caribe', 'LATAM', 'Américas', 'Global'] },
     { k: 'p', param: 'pais', label: 'País' },
-    { k: 'm', param: 'modalidad', label: 'Modalidad', order: ['Presencial', 'Híbrido', 'Remoto', 'Remoto – LATAM', 'Remoto – Américas', 'Remoto – global'] },
+    { k: 'm', param: 'modalidad', label: 'Modalidad', order: ['Presencial', 'Híbrido', 'Remoto', 'Remoto – LATAM', 'Remoto – Américas', 'Remoto – global', 'No indicada'] },
     { k: 'v', param: 'vertical', label: 'Tema' },
     { k: 'to', param: 'tipo', label: 'Tipo de organización', order: ['ONU', 'Multilateral / Banco de Desarrollo', 'ONG / sin fines de lucro', 'Fundación / fondo filantrópico', 'Empresa de impacto (B / social / cooperativa)', 'Empresa', 'Investigación / universidad', 'Sin dato'] },
     { k: 'i', param: 'idioma', label: 'Idioma' },
@@ -516,7 +516,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
       : pronto ? `<b>${j.quedan === 0 ? 'Hoy' : j.quedan + (j.quedan === 1 ? ' día' : ' días')}</b>para postular`
       : `<b>${corta(j.dl)}</b>fecha de cierre`;
     return `<a class="vac" href="${esc(j.u)}" target="_blank" rel="noopener">
-      <span class="pills">${j.nueva ? '<span class="pill nueva">Nueva</span>' : ''}${temas.map(t => `<span class="pill" style="background:${t.color}">${esc(t.id)}</span>`).join('')}<span class="pill lin">${esc(lugar)}</span><span class="pill lin">${esc(guion(j.m))}</span></span>
+      <span class="pills">${j.nueva ? '<span class="pill nueva">Nueva</span>' : ''}${temas.map(t => `<span class="pill" style="background:${t.color}">${esc(t.id)}</span>`).join('')}<span class="pill lin">${esc(lugar)}</span><span class="pill lin">${j.m === 'No indicada' ? 'Modalidad no indicada' : esc(guion(j.m))}</span></span>
       <h3>${esc(j.t)}</h3>
       <span class="org">${esc(j.o)} · publicada el ${corta(j.fd)}</span>
       <span class="cierre ${pronto ? 'pronto' : ''}">${cierre}</span>

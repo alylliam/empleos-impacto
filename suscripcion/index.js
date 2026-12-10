@@ -14,7 +14,7 @@ const SITIO = 'https://empleosconimpacto.com';
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const correoConfirmar = (enlace, p) => `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Confirma tu suscripción</title></head>
 <body style="margin:0;background:#F3ECDD"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 16px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;text-align:left;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55;color:#1B2A41">
-<tr><td align="center" style="font-family:Georgia,serif;font-size:32px;font-weight:600;padding-bottom:14px;border-bottom:3px solid #1B2A41">Empleos <em style="font-weight:400">con</em> Impacto</td></tr>
+<tr><td align="center" style="font-family:Georgia,serif;font-size:32px;font-weight:600;padding-bottom:14px;border-bottom:3px solid #1B2A41">Empleos <em style="font-weight:400">con</em> Impacto<div style="font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:3px;color:#0E6655;padding-top:4px">LATAM</div></td></tr>
 <tr><td style="padding:26px 0 8px;font-family:Georgia,serif;font-size:28px;line-height:1.2;font-weight:600">Confirma tu suscripción</td></tr>
 <tr><td style="padding-bottom:20px">Pediste recibir vacantes así:<br><b>${esc(resumen(p))}</b></td></tr>
 <tr><td style="padding-bottom:24px"><a href="${enlace}" style="display:inline-block;background:#1B2A41;color:#FFFDF8;font-weight:600;text-decoration:none;padding:13px 20px;border-radius:3px">Confirmar mi suscripción</a></td></tr>
@@ -55,7 +55,7 @@ export default {
           if (env.LIMITE && !(await env.LIMITE.limit({ key: 'c:' + correo })).success) return json({ error: 'espera' }, 429);
           const p = limpiar(b);
           const t = await crear(env.TOKEN_KEY, { tipo: 'confirmar', correo, p, vence: Date.now() + 7 * DIA });
-          await enviar(env.BREVO_API_KEY, correo, 'Confirma tu suscripción a Empleos con Impacto', correoConfirmar(`${url.origin}/p#c=${t}`, p));
+          await enviar(env.BREVO_API_KEY, correo, 'Confirma tu suscripción a Empleos con Impacto LATAM', correoConfirmar(`${url.origin}/p#c=${t}`, p));
           return json({ ok: true });
         }
         case '/confirmar': {

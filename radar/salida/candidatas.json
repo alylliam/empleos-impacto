@@ -1,11 +1,11 @@
 {
  "resumen": {
-  "fecha": "2026-12-10 10:08",
-  "bloque_onu": "omitido (mañana)",
-  "fuentes_revisadas": 94,
+  "fecha": "2026-12-10 16:08",
+  "bloque_onu": "procesado",
+  "fuentes_revisadas": 102,
   "fuentes_caidas": 7,
-  "conocidas_en_notion": 1784,
-  "candidatas": 5,
+  "conocidas_en_notion": 1790,
+  "candidatas": 14,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
@@ -13,50 +13,32 @@
  },
  "candidatas": [
   {
-   "id_unica": "gggi:4010194201",
-   "fuente": "GGGI – Global Green Growth Institute",
-   "vacante": "Finance, Administration and Procurement Senior Assistant",
-   "empresa": "GGGI",
-   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
-   "vertical_sugerida": [
-    "Clima"
-   ],
-   "link": "https://job-boards.anz.greenhouse.io/globalgreengrowthinstitute/jobs/4010194201",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Caribbean",
-   "motivo_ubicacion": "region",
-   "publicacion": "2026-12-09",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-31",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [],
-   "descripcion": "<div class=\"content-intro\"><h1>INTRODUCTION TO GGGI</h1>\n<p>The Global Green Growth Institute (GGGI) is a treaty-based international, inter-governmental organization dedicated to supporting and promoting strong, inclusive and sustainable economic growth in developing countries and emerging economies. To learn more please visit <a href=\"https://gggi.org/about/\" target=\"_blank\">about GGGI</a> web page. </p>\n<p> </p>\n<p><em><strong>Application Deadline: </strong>Shown in the bottom of the page. All applications must be submitted by 10:00 PM (KST) on the closing date.</em></p>\n<p> </p></div><p><strong>Position Grade: </strong><span style=\"color: rgb(22, 145, 121);\">G5</span></p>\n<p><strong>Position Scale:</strong> <span style=\"color: rgb(22, 145, 121);\">Country Scale / National Scale</span></p>\n<p><span style=\"color: rgb(22, 145, 121);\"><strong><span style=\"color: rgb(0, 0, 0);\">End date of appointment:</span></strong> 09/03/2029</span></p>\n<p> </p>\n<p><strong>Position Summary</strong></p>\n<p>The Finance, Administration and Procurement Senior Assistant will support GGGI Eastern Caribbean Program on finance, administration and procurement activities to respond to requirements, rules, and systems established by GGGI. S/he will be responsible for supporting technical teams to conduct procurement, administrative and human resources tasks in compliance of policies, rules, guidelines, decisions, and processes.</p>\n<p>The position contributes to the delivery of efficient operations enabling services pertaining to financial management for the GGGI-Eastern Caribbean Program (particularly Catalyzing Climate-Resilient, Inclusive Housing Systems in the Caribbean project, funded by the Government of Ireland) and supporting the rest of the EC team to ensure effective delivery and success in-country operations.</p>\n<p>The Finance, Administration and Procurement Senior Assistant will report to GGGI Eastern Caribbean Program Manager.</p>\n<p> </p>\n<p><strong>Purpose</strong></p>\n<p>• Execute finance, procurement, recruitment, and administrative operations and transactions that require full understanding of GGGI's rules, procedures, systems and tools, complying with established GGGI policies, standards, donor requirements, thus contributing to an effective management of the Eastern Caribbean Program.</p>\n<p>• Support budget planning, activation, execution, monitoring, and reporting for assigned projects and core budgets</p>\n<p>• Review of Timesheets and spending against budgets;"
-  },
-  {
-   "id_unica": "ci:2831",
-   "fuente": "Conservation International",
-   "vacante": "Freshwater Scientist, Hydrological Modeling and Climate Resilience",
-   "empresa": "Conservation International",
+   "id_unica": "tnc:jr104551",
+   "fuente": "The Nature Conservancy",
+   "vacante": "LAR Public Fundraising Strategy and Business Development Specialist",
+   "empresa": "The Nature Conservancy",
    "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
     "Naturaleza"
    ],
-   "link": "https://phh.tbe.taleo.net/phh04/ats/careers/requisition.jsp?org=CONSERVATION&cws=39&rid=2831",
+   "link": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remote-Argentina/LAR-Public-Fundraising-Strategy-and-Business-Development-Specialist_JR104551",
    "paises": [
-    "Colombia"
+    "Argentina",
+    "Chile",
+    "Ecuador",
+    "México",
+    "Colombia",
+    "Guatemala",
+    "Belice",
+    "Perú",
+    "Brasil"
    ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Bogota, Colombia, CO",
+   "region_sugerida": "LATAM",
+   "ubicacion_original": "Remote, Argentina / Remote, Chile / Remote, Brazil / Remote, Ecuador / Remote, Mexico / Remote, Colombia / Remote, Guatemala / Remote, Belize / Argentina",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-10",
    "publicacion_aproximada": false,
-   "deadline": "2027-02-28",
+   "deadline": "2026-12-24",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
@@ -64,25 +46,54 @@
    "nota_radar": null,
    "extra": null,
    "pistas_modalidad": [
-    "proximately 25% may be required. Duties are generally performed in an office or remote-work environment. QUALIFICATIONS Required Master's degree in hydrology, water resources engineering"
+    "Remote, Argentina / Remote, Chile / Remote, Brazil / Remote, Ecuador / Remote, Mexico / Remote, Colombia /",
+    "Chile / Remote, Brazil / Remote, Ecuador / Remote, Mexico / Remote, Colombia / Remote, Guatemala / Remote, Belize / Argentina"
    ],
-   "descripcion": "Freshwater Scientist, Hydrological Modeling and Climate Resilience Conservation International protects nature for the benefit of humanity. Through science, policy, fieldwork, and finance, we spotlight and secure the most important places in nature for the climate, biodiversity, and for people. With offices in 30 countries and projects in more than 100 countries, Conservation International partners with governments, companies, civil society, Indigenous peoples, and local communities to help people and nature thrive together. POSITION SUMMARY - This position is based in Bogota, Colombia The Freshwater Science Team within Conservation International's Moore Center for Science and Solutions is seeking a Freshwater Scientist specializing in hydrological modeling, floods, droughts, and climate resilience to be based in Colombia. The Scientist will provide quantitative hydrological expertise to strengthen the climate resilience of people, freshwater ecosystems, and landscapes across Conservation International's global portfolio. A central focus will be applying hydrological and hydroclimatic models to assess current and future flood and drought risks, understand how climate variability and climate change affect water availability and watershed processes, and evaluate how conservation, restoration, and nature-based solutions may contribute to resilience. The successful candidate will combine strong modeling, programming, and geospatial skills with the ability to translate complex analyses into actionable information for conservation programs, climate adaptation strategies, project design, and investment decisions. The position will collaborate closely with country programs, global teams, scientists, and external partners across multiple geographies. A specific focus of the position (80%) will be supporting the Green Climate Fund (GCF) project \"Building Water Resilience in Bogotá and the Region,\" where the Scientist will lead the development, calibration, and application of the hydrological modeling and field-monitoring work needed to quantify flood, drought, and water-regulation benefits associated with ecosystem-based restoration across the Bogotá region. RESPONSIBILITIES Lead the development, calibration, and validation of locally calibrated hydrological models for the GCF project's priority landscapes in the páramos, high-Andean forests, and upper basins that supply water to Bogotá and surrounding municipalities. Use the models to assess flood, drought, and wate"
+   "descripcion": "Location: Argentina, Chile, Peru, Brasil, Colombia, Mexico, Belice, Ecuador, Guatemala\n YOUR POSITION WITH TNC \n The LAR Public Fundraising Strategy and Business Development Specialist supports The Nature Conservancy's efforts to secure and grow public sector funding across Latin America. Working closely with country programs, technical experts, fundraising colleagues, and external partners, the Specialist helps identify and develop strategic funding opportunities, strengthen relationships with priority public donors, and advance collaborative initiatives aligned with TNC's conservation priorities. Through donor research, opportunity development, project design, and proposal development, the position contributes to building a strong pipeline of public funding opportunities that deliver meaningful conservation outcomes for people and nature across the region.\n ESSENTIAL FUNCTIONS \n The LAR Public Fundraising Strategy and Business Development Specialist works closely with conservation staff, relationship managers, technical specialists, and the Latin America Public Sector Fundraising Team to advance TNC's public fundraising priorities across the region. They turn conservation priorities into competitive, well-aligned project concepts and proposals that support ambitious fundraising targets. They provide specialized guidance in forming, maintaining, and developing strategic partnerships with public donors, accredited entities, multilateral development banks, and local partners, and translate donor intelligence into practical engagement plans. They help raise funds for regional priorities by coordinating country and technical teams, leading collaborative project design and proposal development, particularly for European donors and multilateral funds such as the Global Environment Facility (GEF) and the Green Climate Fund (GCF).\n RESPONSIBILITIES & SCOPE \n · Develops, refines, and implements LAR public funding strategies aligned with regional conservation priorities, while maintaining a forward-looking view of opportunities across European donors, the GEF, the GCF, multilateral development banks, and other priority opportunities.\n · Translates strategic priorities into actionable donor engagement, opportunity development, and resource mobilization plans, informed by proactive research on donor strategies, replenishment cycles, and country programming processes.\n · Guides relationships with priority public donors, implementing agencies, accredited entities, mult"
   },
   {
-   "id_unica": "hi:c4cfc8863d",
+   "id_unica": "wwf-smart:r4378",
+   "fuente": "WWF (SmartRecruiters)",
+   "vacante": "Oficial de Gestión del Cambio de Comportamiento del proyecto GEF Plásticos",
+   "empresa": "WWF",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Naturaleza"
+   ],
+   "link": "https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000166499709",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Lima, Callao Region, PE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-10",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "pistas_modalidad": [],
+   "descripcion": "Función Principal \n Gestionar la implementación de las intervenciones territoriales del Proyecto GEF Plásticos para reducir el uso de plásticos de un solo uso en el sector de alimentos y bebidas. Esta persona deberá liderar: (i) la identificación de las capacidades y barreras de la cadena de valor para impulsar las soluciones circulares; (ii) la incorporación de herramientas de cambio de comportamiento y green nudges en los productos del proyecto de acuerdo con la estrategia planificada; y (iii) el fortalecimiento de capacidades y la sistematización y difusión de experiencias para facilitar su réplica y escalamiento en el país. Asimismo, gestionar el desarrollo de acciones que presten la debida atención a la desigualdad de género y aborden el problema de la contaminación por plásticos que afecta a la sociedad en su conjunto.\n Implementar un enfoque territorial de economía circular e inclusión social en la ejecución del proyecto de cooperación, trabajando en estrecha colaboración con el equipo del proyecto, los socios públicos y privados y los actores locales. Coordinar la incorporación de estrategias de cambio social y de comportamiento con el apoyo de especialistas.\n Supervisar la generación de los productos y resultados especificados en el CEO Endorsement Request (CEO ER) (especialmente los resultados 1.1, 2.2, 3.2, 4.1 y 4.2), cumpliendo con los estándares de calidad requeridos y dentro de los plazos y costos establecidos.\n Responsabilidades \n Diagnóstico y generación de evidencia \n Supervisar la implementación de las actividades planificadas en el CEO ER para alcanzar el outcome 1.1 del proyecto y sus productos correspondientes.\n Implementar un diagnóstico de línea base sólido, con enfoque de género, sobre los comportamientos relacionados con el uso de plásticos de un solo uso en los tres distritos objetivo (output 1.1.1).\n Soluciones circulares y mecanismos de fiscalización \n Administrar el diseño e implementación de los ensayos de soluciones circulares (output 1.1.2) y de mejores mecanismos de fiscalización (output 1.1.3) basados en los facilitadores y barreras conductuales identificados en el diagnóstico de línea base.\n Incidencia en política pública y cambio de comportamiento \n Liderar la integración de estrategias de cambio social y de comportamiento en los programas EDUCCA de los municipios objetivo (output 1.1.4) y en las estrategias nacionales pertinentes (outcome 3.2).\n Liderar la integración de estrategias de cambio social y de comportamiento"
+  },
+  {
+   "id_unica": "hi:60c870d408",
    "fuente": "Humanity & Inclusion",
-   "vacante": "Oficial de Monitoreo de Protección Amazonas",
+   "vacante": "Oficial Técnico de Educación Inclusiva)",
    "empresa": "Humanity & Inclusion",
    "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
     "Desarrollo Social"
    ],
-   "link": "https://apply.workable.com/j/C4CFC8863D",
+   "link": "https://apply.workable.com/j/60C870D408",
    "paises": [
     "Venezuela"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Amazonas Venezuela, Bolivarian Republic of",
+   "ubicacion_original": "caracas Venezuela, Bolivarian Republic of",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-10",
    "publicacion_aproximada": false,
@@ -97,52 +108,276 @@
    "descripcion": ""
   },
   {
-   "id_unica": "idesam:338346",
-   "fuente": "Idesam",
-   "vacante": "TDR Nº 38/2026 CLT - Auxiliar de Logística e Comercial",
-   "empresa": "Idesam",
-   "tipo_organizacion": "ONG / sin fines de lucro",
+   "id_unica": "humboldt:26-212",
+   "fuente": "Instituto Humboldt",
+   "vacante": "TDR 26 - 212: Fortalecimiento de Capacidades",
+   "empresa": "Instituto Humboldt",
+   "tipo_organizacion": "Investigación / universidad",
    "vertical_sugerida": [
     "Naturaleza"
    ],
-   "link": "https://idesam.factorialhr.com.br/job_posting/tdr-n-38-2026-clt-auxiliar-de-logistica-e-comercial-338346",
+   "link": "https://www.humboldt.org.co/trabaja-con-nosotros-instituto-humboldt#tdr-26-212",
    "paises": [
-    "Brasil"
+    "Colombia"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Manaus, Brasil",
+   "ubicacion_original": "Colombia",
    "motivo_ubicacion": "latam",
-   "publicacion": null,
+   "publicacion": "2026-12-10",
    "publicacion_aproximada": false,
    "deadline": "2026-12-18",
    "posible_no_empleo": null,
-   "sin_link_propio": false,
+   "sin_link_propio": true,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "pistas_modalidad": [
-    "ergências entre o estoque físico e os registros; Apoiar o atendimento comercial presencial, apresentando e separando produtos quando necessário; Elaborar e emitir relatórios mensais de estoq"
-   ],
-   "descripcion": "Ofertas de trabalho > TDR Nº 38/2026 CLT - Auxiliar de Logística e Comercial TDR Nº 38/2026 CLT - Auxiliar de Logística e Comercial Clt Tempo integral Manaus, Amazonas, Brasil Produção Sustentável A Inatú Amazônia é uma empresa de comercialização de produtos da sociobiodiversidade amazônica, que atua por meio de canais comerciais físicos e digitais. Suas atividades demandam uma rotina integrada de logística e comercial, garantindo o armazenamento adequado, o controle de estoque e a disponibilidade de produtos para vendas, entregas, feiras, eventos e demais ações comerciais. A contratação busca fortalecer a eficiência operacional da empresa, com um perfil dedicado à organização e ao controle do estoque físico, ao acompanhamento de lotes e validades, à separação e expedição de pedidos, à realização de entregas, retiradas e postagens, bem como à elaboração de relatórios operacionais. 2. Objeto da contratação Contratação, pelo IDESAM, de Auxiliar de Logística e Comercial, em regime CLT, para atuar nas atividades operacionais de logística e comercial da Inatú Amazônia, no âmbito do Acordo de Cooperação Técnica e Financeira firmado entre o IDESAM e a Inatú Amazônia Ltda. 2.1. O vínculo empregatício será estabelecido exclusivamente com o IDESAM, empregador para todos os fins legais, a quem caberão o poder diretivo, a gestão funcional, o controle de jornada, o pagamento da remuneração e dos benefícios e o cumprimento das obrigações trabalhistas e previdenciárias. 2.2. A remuneração, os benefícios, a jornada e o local de trabalho serão informados aos(às) candidatos(as) selecionados(as) para a etapa de entrevista. 3. Objetivos específicos Manter o estoque físico organizado, identificado e com os controles atualizados, utilizando os sistemas e plataformas de gestão; Assegurar a separação, conferência e embalagem corretas dos pedidos; Garantir que entregas, retiradas e postagens sejam realizadas no prazo, com os respectivos comprovantes organizados; Registrar todas as movimentações de entrada e saída de produtos, insumos e embalagens; Produzir relatórios mensais confiáveis de estoque, inventário e movimentação de produtos; Apoiar o atendimento comercial relacionado à logística dos produtos. 4. O que buscamos Ensino médio completo, preferencialmente cursando ensino técnico ou superior em Logística, ou áreas correlatas; Conhecimentos de Excel do nível intermediário/avançado e familiaridade com as demais ferramentas do pacote Office; Disposição e capacidade para executar"
+   "pistas_modalidad": [],
+   "descripcion": "> TDR 26 - 212: Fortalecimiento de Capacidades Fecha de apertura: 10/12/2026 12:50 PM Fecha de finalización: 18/12/2026 5:30 PM 1. Términos de Referencia 26-212, debidamente firmados. 2. Formulario No. 1: Carta de presentación de la propuesta. 3. Formulario No. 2: Formato de Lista Restrictiva Lavado de Activos. 4. Anexo No. 1: Propuesta económica (en formato Excel y en formato PDF) . 5. Anexo No. 2: Valores Referencia Transporte. 6. Anexo No. 3: Propuesta optativa de implementación. Más información: https://bit.ly/4tRTCNS Aplicar Aplicar Ver detalle <div data-w-id=\"ef772ea9-fcc8-f898-016c-c7afd591c037\""
   },
   {
-   "id_unica": "idesam:338345",
-   "fuente": "Idesam",
-   "vacante": "TDR Nº 37/2026 CLT - Analista Comercial",
-   "empresa": "Idesam",
-   "tipo_organizacion": "ONG / sin fines de lucro",
+   "id_unica": "onu:290235",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "MEDICAL OFFICER, P4",
+   "empresa": "UN Support Office in Haiti",
+   "tipo_organizacion": "ONU",
    "vertical_sugerida": [
-    "Naturaleza"
+    "Desarrollo Social"
    ],
-   "link": "https://idesam.factorialhr.com.br/job_posting/tdr-n-37-2026-clt-analista-comercial-338345",
+   "link": "https://careers.un.org/jobSearchDescription/290235?language=en",
+   "paises": [
+    "Haití"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "PORT-AU-PRINCE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-10",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-19",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Professional and Higher Categories · P-4",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting This position is located within the United Nations Support Office in Haiti (UNSOH). Pursuant to Security Council resolution 2793 (2025), UNSOH has been mandated to provide support; primarily to the Gang Suppression Force (GSF), the United Nations Integrated Office in Haiti (BINUH), the Haitian National Police (HNP), and the Haitian Armed Forces in the context of any joint operations with the GSF. Additionally, UNSOH is tasked with delivering technical assistance to the Organization of American States (OAS). The incumbent reports to the UNSOH Chief Medical Officer. The position is based in Port-au-Prince and is located with the Medical Service Section. \n Responsibilities Within delegated authority, the Medical Officer will be responsible for the Coordination of Medical Evacuation and following duties: • Act as the UNHQ focal point for all medevac requests, and liaison for technical questions with UNSOH. • Provide continuous medico-administrative support for medevac operations from Level 2 Hospital in Port au Prince to Level 3 and Level 4 designated evacuation centers in the Dominican Republic. • Facilitate communication between the requestor, local authorities, GSF stakeholders, and Level 3 and Level 4 hospitals, at all times as needed. • Act as the in-country (Dominican Republic) communications focal point and liaison between the patient, treating physician, requesting organization, and receiving country on behalf of the UN. • Develop and update Standard Operating Procedures (SOPs) for medical evacuation plans in coordination with the UNSOH PECC and Medical Desk Officer. • Conduct technical assessments of health facilities/health providers as requested by DHMOSH. • Any other function or duty as requested by the Chief Medical Officer. Clinical Duties: • Supports clinical duties including emergency responses • Supports staff referrals to outside specialists as necessary and follows-up with outside specialists. Participates in addressing work environment and occupational health issues. • Ensures quality in clinical services including the implementation of quality control mechanisms and procedures, the use of published UN clinical guidelines, and adherence to patient safety and adverse event reporting requirements. Medical Administrative Duties: • Advises administration on medical standards for recruitment, sick leave, and medical. evacuations/repatriations as per United Nations policies and guidelines. • Participates in drafting and"
+  },
+  {
+   "id_unica": "onu:290163",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "LOGISTICS ASSISTANT, G5",
+   "empresa": "UN Support Office in Haiti",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290163?language=en",
+   "paises": [
+    "Haití"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "PORT-AU-PRINCE, PORT-AU-PRINCE - LOCAL",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-10",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-16",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "General Service and Related Categories · G-5",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting The temporary position is located within the United Nations Support Office in Haiti (UNSOH). Pursuant to Security Council resolution 2793 (2025), UNSOH has been mandated to provide support; primarily to the Gang Suppression Force (GSF), the United Nations Integrated Office in Haiti (BINUH), the Haitian National Police (HNP), and the Haitian Armed Forces in the context of any joint operations with the GSF. Additionally, UNSOH is tasked with delivering technical assistance to the Organization of American States (OAS). The Logistics Assistant reports to the Logistics Officer. The incumbent is responsible for the completion of a variety of specialized activities enabling and maintaining a smooth flow of equipment, supplies and personnel to, from, and within the field mission area. This position is located in the Port-au-Prince, Haiti, in the Mission Support Center, Office of the Chief Service Delivery of the United Nations Support Office of Haiti (UNSOH). \n Responsibilities Within delegated authority, the Logistics Assistant will be responsible for the following duties: • Assist in monitoring requests for supplies, equipment and other logistical requirements. • Maintain accurate records of requests, deliveries, issues and all other arrangements and ensure timely follow-up on all outstanding requirements. • Coordinate with supply, warehouse, property management and other relevant units concerning the status of requested items. • Assist in tracking the delivery, transfer, receipt and distribution of supplies and equipment. • Conducts regular verification and reconciliation of logistics tracking databases, updating records and identifying discrepancies for corrective action. • Writing routine memos, emails, and meeting minutes from brief instructions, and translating documents between working and local languages. • Managing calendars for senior staff, booking conference rooms, and coordinating air and ground transportation for all travels. • Monitoring leave/attendance records across the Mission Support Centre. • Acts as focal point for the production of logistical assessments and reports. • Maintains supporting files and database with respect to Letters of Assistance (LOA) or Service Level Agreements (SLA) MOVEMENT AND TRANSPORTATION SUPPORT • Assist in coordinating official visits for UNSOH and GSF, including logistical arrangements, scheduling, transportation and coordination with relevant mission support functions and stakeholders. "
+  },
+  {
+   "id_unica": "onu:289967",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "ECONOMIC AFFAIRS OFFICER, P3",
+   "empresa": "Economic Commission for Latin America and the Caribbean",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/289967?language=en",
+   "paises": [
+    "Chile"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "SANTIAGO",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-10",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-23",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Professional and Higher Categories · P-3",
+   "pistas_modalidad": [
+    "rking hours, compressed work week, scheduled breaks for learning activities and telecommuting (maximum 80.5 Km from the duty station). Please wait until the final stage of the offer to ask more"
+   ],
+   "descripcion": "Org. Setting and Reporting This position is located in the Energy Unit of the Natural Resources Division at ECLAC. The Economic Affairs Officer reports to the Chief of the Division. The Unit conducts analysis and provides technical assistance to governments of Latin America and the Caribbean on energy public policies, energy planning, energy integration, institutional and regulatory frameworks, and sustainable and inclusive energy transitions. The incumbent will contribute to energy public policy, energy planning, energy integration, governance, institutional strengthening and regulatory frameworks in Latin America and the Caribbean, including through technical assistance to governments and analytical publications. The incumbent will also support energy policies research, regional dialogue, exchange of experiences, and stakeholder coordination. \n Responsibilities Within delegated authority, the duties of the Economic Affairs Officer are likely to fall mainly into one of the three functional areas below: Economic policy analysis, Political Economy and Strategic Advisory: • Conduct qualitative and quantitative research on political-economic trends through mixed methods analysis to support strategic and evidence-based planning. • Conduct policy research on inclusive and sustainable development aligned with UN development frameworks and supporting intergovernmental processes, with findings for actionable and context-sensitive recommendations tailored to evolving national and regional priorities. • Support the design of regional policies and strategies that advance structural transformation, competitiveness, and inclusive and sustainable growth by coordinating inputs, applying analytical tools, and engaging with relevant stakeholders. • Examine how power is distributed among states, institutions, corporations, and social groups through stakeholder and institutional analysis to strengthen inclusive and balanced governance outcomes. • Track the effectiveness of economic policies and political reforms using performance indicators, impact assessments, and comparative analysis to determine policy outcomes and recommend adjustments that improve sustainability and development impact. Technical assistance and capacity building: • Participate in the design and implementation of technical cooperation activities in partnership with country stakeholders, ensuring alignment with local needs and development priorities. • Participate in policy advisory missions in coordinatio"
+  },
+  {
+   "id_unica": "unicef:00139875",
+   "fuente": "UNICEF",
+   "vacante": "Policy Specialist (P-4), TA (364 days), #00139875, Reg Serv - Prog Planning Sec, Panama City – Panama, LACR",
+   "empresa": "UNICEF",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://jobs.unicef.org/jobs/policy-specialist-p-4-ta-364-days-00139875-reg-serv-prog-planning-sec-panama-city-panama-lacr-panama-panama",
+   "paises": [
+    "Panamá"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "policy specialist p 4 ta 364 days 00139875 reg serv prog planning sec panama city panama lacr panama panama · Panama, Panamá, PA",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-10",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "pistas_modalidad": [],
+   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to opportunity \n The Latin America and the Caribbean Regional Office (LACRO), headquartered in Panama City, Panama, provides strategic leadership, technical guidance, and oversight to 24 Country Offices across the region, supporting their efforts to advance child rights and equity through evidence-based policies, integrated programming, and regional cooperation. The region faces a dynamic and complex policy landscape, shaped by structural inequalities, climate change, technological transformation, demographic shifts, political instability, and ongoing migration and displacement. In this context, UNICEF LACRO is strengthening its policy and foresight function to better anticipate future trends, identify emerging risks and opportunities, and position UNICEF as a thought leader and influential partner in shaping child-centered policies across the region.\n How can you make a difference? \n The Policy Specialist provides strategic policy advice, political analysis, and foresight to the Regional Director, Deputy Regional Director, RMT, and Regional Office leadership, enabling informed decision-making and strengthening UNICEF's influence across Latin America and the Caribbean. Through horizon scanning, political economy analysis, and assessment of emerging trends, the role identifies opportunities, risks, and leverage points that shape regional priorities, partnerships, advocacy, and programming. Working closely with Country Offices, Headquarters, UN partners, regional institutions, and think tanks, the incumbent translates complex political, social, and economic developments into clear, actionable insights and recommendations. The position also leads to the dev"
+  },
+  {
+   "id_unica": "pnud:38483",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Analista de Projetos em Infraestrutura e Finanças Sustentáveis (Office Based) [Open to Tiers 0, 1 and 2]",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38483",
    "paises": [
     "Brasil"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Manaus, Brasil",
+   "ubicacion_original": "Brasilia, Brazil (BR) · National PSA- Regular · Full time · Brasilia, Brazil",
    "motivo_ubicacion": "latam",
-   "publicacion": null,
+   "publicacion": "2026-12-10",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-24",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "pistas_modalidad": [],
+   "descripcion": "Descrição do Tier\n Tier 0: Funcionários IP do UNDP/UNCDF/UNV que possuem nomeações permanentes (PA) e por prazo determinado (FTA), cujos contratos serão rescindidos ou não renovados durante 2026\n Tier 1: Outros funcionários do UNDP/UNCDF/UNV que possuem nomeações permanentes (PA) e por prazo determinado (FTA) (definidos como candidatos “internos”)\n Tier 2: Funcionários do UNDP/UNCDF/UNV que possuem nomeações temporárias (TA), pessoal com contratos PSA regulares e Voluntários da ONU Expert e Specialist\n Tier 3: Todos os demais tipos de contrato do UNDP/UNCDF/UNV e de outras agências, e outros candidatos externos”\n Background \n O Escritório do PNUD no Brasil é um parceiro estratégico de desenvolvimento do Governo Brasileiro e apoia instituições públicas e privadas, nacionais e subnacionais, bem como a sociedade civil, na promoção de uma sociedade mais sustentável e inclusiva, por meio do fortalecimento das instituições democráticas, da melhoria da efetividade da governança, da redução da pobreza e das desigualdades e do enfrentamento dos desafios relacionados às mudanças climáticas e à biodiversidade.\n Nesse contexto, para atender às necessidades e demandas específicas do país, o Escritório do PNUD no Brasil estruturou um portfólio de programas que inclui três eixos de trabalho mutuamente reforçadores, organizados em torno de três equipes:\n Desenvolvimento Socioeconômico Inclusivo: redução da pobreza, políticas sociais, meios de subsistência, parcerias público-privadas, mercados inclusivos e crescimento econômico.\n Desenvolvimento Ambientalmente Sustentável: soluções baseadas na natureza para o desenvolvimento, mudanças climáticas, eficiência energética, produção sustentável, redução do risco de desastres químicos, entre outros.\n Governança e Justiça para o Desenvolvimento: prevenção da violência, justiça, transparência, combate à corrupção, direitos humanos e fortalecimento de capacidades locais.\n Neste contexto, a unidade de Desenvolvimento Socioeconômico Inclusivo do PNUD Brasil atua desenvolvendo e implementando parcerias nas áreas econômica e social, com parceiros públicos e privados, buscando fortalecer capacidades institucionais, aprimorar o desenho, implementação e avaliação de políticas públicas, fortalecer a regulação, apoiar a inovação e assegurar que o desenvolvimento seja pensado de maneira holística, sem deixar ninguém para trás. O portfólio da Unidade é composto, assim, de projetos nas temáticas de economia, infraestrutura, investimento, educa"
+  },
+  {
+   "id_unica": "pnud:38530",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Asistente de Adquisiciones y Gestión Contractual",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38530",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "Mexico (MX) · National PSA- Regular · Full time · Mexico",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-10",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-16",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "pistas_modalidad": [],
+   "descripcion": "Descripción de Proyecto: \n Vigente desde el año 2013, la historia del Programa de Cooperación AMEXCID-PNUD (PROCAP) está ligada al establecimiento del Sistema Mexicano de Cooperación Internacional para el Desarrollo, contribuyendo a la implementación del Objetivo de Desarrollo Sostenible 17 “Revitalizar la alianza mundial para el Desarrollo Sostenible”, con el propósito de apoyar los esfuerzos de la AMEXCID para transitar hacia un modelo eficaz, que refleje las particularidades de un Cooperante Dual, oferente y receptor de cooperación en sus diversas modalidades, y País de Renta Media Alta, de acuerdo con sus propias prioridades y visión, en el marco de la Agenda 2030 para el Desarrollo Sostenible.\n En su Tercera Etapa (2019-2025), el Programa de Cooperación promueve que la Cooperación Internacional para el Desarrollo (CID) sea un instrumento para alcanzar las prioridades de desarrollo incluidas en el Plan Nacional de Desarrollo 2019-2024, alineado particularmente al compromiso de “Conducir la política exterior en apego a los principios constitucionales y articulada con las prioridades de la política interna”, siendo la CID uno de los siete principios de la política exterior de México.\n Específicamente, se apoyarán los esfuerzos que realiza la AMEXCID para consolidarse institucionalmente, encaminados a desarrollar sus capacidades nacionales, fortalecer su política de CID, en sus modalidades de recepción y oferta, así como establecer alianzas estratégicas con otros actores relevantes (como el sector privado, la academia y las organizaciones de la sociedad civil, otras agencias de cooperación multilaterales y bilaterales presentes en México que realizan esfuerzos de naturaleza complementaria), por medio de esquemas innovadores de cooperación al desarrollo. Además, se apoyará la contribución de la Agencia a la implementación del Plan de Desarrollo Integral.\n Lo anterior está orientado a potenciar los 6 ejes de acción de la AMEXCID (diplomacia deportiva; diplomacia en ciudadanía, diplomacia científica y tecnológica; diplomacia económica empresarial; diplomacia educativa; y diplomacia humanitaria), su nueva estructura (coordinación de la política de cooperación internacional; análisis y evaluación de proyectos; implementación de proyectos), así como las prioridades de México como país receptor y país oferente de CID.\n El objetivo general del Programa de Cooperación AMEXCID-PNUD (PROCAP) es la consolidación institucional de la AMEXCID para fortalecer la Cooperac"
+  },
+  {
+   "id_unica": "pnud:38531",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Asociado(a) de Gestión Administrativa, Recursos Humanos y Presupuestales",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38531",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "Mexico (MX) · National PSA- Regular · Full time · Mexico",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-10",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-16",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "pistas_modalidad": [],
+   "descripcion": "Descripción de Proyecto: \n Vigente desde el año 2013, la historia del Programa de Cooperación AMEXCID-PNUD (PROCAP) está ligada al establecimiento del Sistema Mexicano de Cooperación Internacional para el Desarrollo, contribuyendo a la implementación del Objetivo de Desarrollo Sostenible 17 “Revitalizar la alianza mundial para el Desarrollo Sostenible”, con el propósito de apoyar los esfuerzos de la AMEXCID para transitar hacia un modelo eficaz, que refleje las particularidades de un Cooperante Dual, oferente y receptor de cooperación en sus diversas modalidades, y País de Renta Media Alta, de acuerdo con sus propias prioridades y visión, en el marco de la Agenda 2030 para el Desarrollo Sostenible.\n En su Tercera Etapa (2019-2025), el Programa de Cooperación promueve que la Cooperación Internacional para el Desarrollo (CID) sea un instrumento para alcanzar las prioridades de desarrollo incluidas en el Plan Nacional de Desarrollo 2019-2024, alineado particularmente al compromiso de “Conducir la política exterior en apego a los principios constitucionales y articulada con las prioridades de la política interna”, siendo la CID uno de los siete principios de la política exterior de México.\n Específicamente, se apoyarán los esfuerzos que realiza la AMEXCID para consolidarse institucionalmente, encaminados a desarrollar sus capacidades nacionales, fortalecer su política de CID, en sus modalidades de recepción y oferta, así como establecer alianzas estratégicas con otros actores relevantes (como el sector privado, la academia y las organizaciones de la sociedad civil, otras agencias de cooperación multilaterales y bilaterales presentes en México que realizan esfuerzos de naturaleza complementaria), por medio de esquemas innovadores de cooperación al desarrollo. Además, se apoyará la contribución de la Agencia a la implementación del Plan de Desarrollo Integral.\n Lo anterior está orientado a potenciar los 6 ejes de acción de la AMEXCID (diplomacia deportiva; diplomacia en ciudadanía, diplomacia científica y tecnológica; diplomacia económica empresarial; diplomacia educativa; y diplomacia humanitaria), su nueva estructura (coordinación de la política de cooperación internacional; análisis y evaluación de proyectos; implementación de proyectos), así como las prioridades de México como país receptor y país oferente de CID.\n El objetivo general del Programa de Cooperación AMEXCID-PNUD (PROCAP) es la consolidación institucional de la AMEXCID para fortalecer la Cooperac"
+  },
+  {
+   "id_unica": "pnud:38525",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Asociado/a de Comunicaciones (En Oficina) (Abierto a Tier 1 y 2)",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38525",
+   "paises": [
+    "Chile"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Santiago, Chile (CL) · National PSA- Regular · Full time · Santiago, Chile",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-10",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-17",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "pistas_modalidad": [],
+   "descripcion": "Aproximación por Niveles (Tiered Approach) \n De acuerdo con el compromiso de salvaguardar capacidad y apoyar al personal actual de la Organización, la mayoría de vacantes de PNUD/UNCDF/UNV se han anunciado utilizando un proceso de aplicación por niveles (tiers) en donde: \n Nivel 0: Personal internacional del PNUD/UNCDF/VNU con nombramientos permanentes (PA) y de plazo fijo (FTA), cuyos puestos sáran abolidos, o cuyos contratos serán rescindidos o no renovados durante el año 2026 \n Nivel 1: Otro personal del PNUD/UNCDF/VNU con nombramientos permanentes (PA) y de plazo fijo (FTA) \n Nivel 2: personal del PNUD/UNCDF/VNU con nombramientos temporales (TA), personal con contratos PSA regulares y Voluntarios Expertos y Especialistas de las Naciones Unidas \n Nivel 3 o sin nivel indicado: todos los demás tipos de contratos del PNUD/UNCDF/VNU y de otros organismos, y demás candidatos externos \n Por favor tenga en cuenta del nivel(es) indicado(s) en el título de la vacante, si lo hay, y asegúrese de que cumple con la elegibilidad para aplicar. \n Oficina/Unidad/Descripción del Proyecto \n El rol de la Unidad de Comunicaciones de la Oficina País es adaptar la estrategia global de comunicaciones del PNUD al contexto nacional y a las prioridades programáticas y de desarrollo de la Oficina. Mediante la producción de materiales de comunicación de alta calidad y el uso innovador de canales de comunicación estratégicamente segmentados, tanto internos como externos, el equipo de comunicaciones trabaja de manera articulada con las distintas áreas para posicionar al PNUD como un socio líder en desarrollo, fortalecer la visibilidad de los resultados y logros de los programas y proyectos, movilizar apoyo para la implementación de los Objetivos de Desarrollo Sostenible (ODS) en el país y promover el enfoque de “una ONU” a través de una acción coordinada y coherente del Sistema de las Naciones Unidas.\n Por su parte, en línea con la Política de Comunicaciones de PNUD Chile, la Unidad de Comunicaciones trabaja de manera estrecha y colaborativa con las distintas áreas de Programas, Operaciones y proyectos, así como con la Representación, garantizando una comunicación integrada y coherente con el mandato institucional. Entre sus objetivos se encuentran: visibilizar los resultados de los programas e iniciativas de desarrollo; movilizar apoyo ciudadano, institucional y mediático en torno a los Objetivos de Desarrollo Sostenible (ODS); y resguardar la imagen corporativa de la Oficina País e"
+  },
+  {
+   "id_unica": "pnud:38524",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Asociado/a Técnico/a en Gestión de Sustancias Químicas [Abierto a candidatos internos y externos].",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38524",
+   "paises": [
+    "Panamá"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "Panama City, Panama (PA) · National PSA- Regular · Full time · Panama City, Panama",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-10",
    "publicacion_aproximada": false,
    "deadline": "2026-12-18",
    "posible_no_empleo": null,
@@ -151,17 +386,104 @@
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "pistas_modalidad": [
-    "nais comerciais, com um profissional dedicado à prospecção de clientes online e presencial, ao atendimento consultivo, à negociação, à conversão de oportunidades em vendas e à gestão do rela",
-    "com sistemas, indicadores e ferramentas digitais; Disponibilidade para trabalho presencial em Manaus e visitas comerciais agendadas. Requisitos obrigatórios Ensino superior em andamento ou c",
-    "e Excel ou Google Planilhas e uso prático de CRM; Disponibilidade para trabalho presencial em Manaus e visitas comerciais agendadas. Diferenciais desejáveis Experiência com ERP; Experiência",
-    "ness, redes sociais, loja virtual, marketplaces, e-mail, telefone e atendimento presencial no showroom quando necessário; Realizar todo o ciclo comercial: prospecção e captação de leads, pri"
+   "pistas_modalidad": [],
+   "descripcion": "Tiered Approach \n In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby:\n Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed during 2026.\n Tier 1 : Other UNDP/UNCDF/UNV staff holding permanent (PA) and fixed-term (FTA) appointments\n Tier 2 : UNDP/UNCDF/UNV staff holding temporary appointments (TA), personnel on regular PSA contracts, and Expert and Specialist UN Volunteers\n Tier 3 or no tier indicated : All other contract types from UNDP/UNCDF/UNV and other agencies, and other external candidates\n Please make note of the Tier(s) indicated in the vacancy title, if any, and ensure that you satisfy the eligibility to apply.\n Background \n Descripción de la oficina / unidad / proyecto \n El PNUD es la principal organización de las Naciones Unidas en la lucha para poner fin a la injusticia de la pobreza, la desigualdad y el cambio climático. Trabajando con nuestra amplia red de expertos y socios en 170 países, ayudamos a las naciones a construir soluciones integradas y duraderas para las personas y el planeta.\n Desde hace 50 años, el Programa de las Naciones Unidas (PNUD) ha sido un aliado estratégico de Panamá, centrándose en soluciones integradas y alineadas con las prioridades nacionales, apoyando la gestión, implementación y ejecución de programas y proyectos en beneficio de las personas.\n El PNUD en Panamá está organizado en tres grupos programáticos que coordinan más de 40 proyectos en todo el territorio nacional:\n Igualdad e inclusión social, económica y ambiental\n Gobernabilidad, paz y derechos humanos\n Cambio climático, gestión integral ambiental y reducción de riesgos y desastres\n En el PNUD, la gestión basada en resultados, la igualdad de género, los derechos humanos, el enfoque multidimensional, el desarrollo territorial, la innovación, digitalización y el uso de nuevas tecnologías son transversales en todas nuestras áreas de trabajo y proyectos.\n Existen riesgos potenciales de sustancias como los contaminantes orgánicos persistentes y el mercurio que representan para la salud humana y el ambiente, en Panamá el Ministerio de Salud (MINSA) a través de la Dirección general de Salud Pública es el organismo rector en asuntos de salud ambiental, control de vectores, higiene y salud ocupacional y con"
+  },
+  {
+   "id_unica": "oim:24503",
+   "fuente": "OIM (IOM)",
+   "vacante": "Consultoría A: Especialista Clínico en Salud Mental y Apoyo Psicosocial.",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
    ],
-   "descripcion": "Ofertas de trabalho > TDR Nº 37/2026 CLT - Analista Comercial TDR Nº 37/2026 CLT - Analista Comercial Clt Tempo integral Manaus, Amazonas, Brasil Produção Sustentável A contratação visa fortalecer a operação e o desenvolvimento dos canais comerciais, com um profissional dedicado à prospecção de clientes online e presencial, ao atendimento consultivo, à negociação, à conversão de oportunidades em vendas e à gestão do relacionamento com clientes, desde o primeiro contato até o pós-venda. A função integra atividades operacionais e analíticas, com utilização de ferramentas de CRM, planilhas de controle, documentação e contratos, indicadores de desempenho e acompanhamento do funil comercial, visando à ampliação da carteira de clientes, à fidelização, à eficiência dos processos comerciais e ao crescimento sustentável das vendas, em alinhamento com as diretrizes estratégicas estabelecidas pela gestão da empresa. 2. Objeto da contratação Contratação, pelo IDESAM, de Analista Comercial, em regime CLT, para atuar na operação e no desenvolvimento dos canais comerciais digitais e presenciais da Inatú Amazônia, no âmbito do Acordo de Cooperação Técnica e Financeira firmado entre o IDESAM e a Inatú Amazônia Ltda. 2.1. O vínculo empregatício será estabelecido exclusivamente com o IDESAM, empregador para todos os fins legais, a quem caberão o poder diretivo, a gestão funcional, o controle de jornada, o pagamento da remuneração e dos benefícios e o cumprimento das obrigações trabalhistas e previdenciárias. 2.2. A remuneração, os benefícios, a jornada e o local de trabalho serão informados aos(às) candidatos(as) selecionados(as) para a etapa de entrevista. 3. Objetivos específicos Operar e desenvolver os canais comerciais digitais e presenciais da Inatú Amazônia, garantindo atendimento ágil e informações atualizadas; Ampliar a prospecção, a conversão e a recorrência de clientes nos canais B2B e B2C; Manter o CRM e as bases comerciais confiáveis, com oportunidades acompanhadas até seu desfecho; Assegurar que os pedidos sejam encaminhados ao fluxo interno sem perda de informação, do fechamento à entrega; Produzir relatórios, análises de desempenho e acompanhamento do funil de vendas que subsidiem a gestão; Propor melhorias comerciais fundamentadas em dados, contribuindo para o crescimento sustentável das vendas; Realizar visitas comerciais e participar de feiras, eventos, rodadas de negócios e ações promocionais, divulgando os produtos comercializados pela Inatú Amazônia. 4. "
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24503",
+   "paises": [
+    "Costa Rica"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "San Jose, Costa Rica (CR) · Consultant · San Jose, Costa Rica",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-09",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-17",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "pistas_modalidad": [
+    "s en estos términos de referencia y estar disponible para reuniones virtuales y presenciales con la OIM y sus contrapartes institucionales. Estas reuniones pueden ser o no en horario regular d",
+    "a de acuerdo con los plazos establecidos. Disponibilidad para trabajar de forma remota y presencial, y asistiendo a reuniones y actividades de acuerdo con las etapas y necesidades del pr"
+   ],
+   "descripcion": "Introduction \n Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of all. It saves lives and protects people on the move, drives solutions to displacement, and facilitates pathways for regular migration, while providing services and advice to governments and migrants. \n IOM is committed to fostering a respectful, inclusive and supportive workplace where all employees can thrive professionally and feel valued. By creating such an environment, IOM aims to better harness the full potential of migration and strengthen its support to people on the move.\n IOM invites candidates from diverse backgrounds to apply and provides reasonable accommodation throughout the recruitment process when required. Learn more about IOM’s workplace culture at IOM workplace culture | International Organization for Migration \n Contexto y alcance del proyecto: La Organización Internacional para las Migraciones (OIM), creada en 1951, es la agencia de las Naciones Unidas para la Migración y trabaja en estrecha colaboración con asociados gubernamentales, intergubernamentales y no gubernamentales. La OIM está consagrada a promover la migración humana y ordenada para beneficio de todos. En ese quehacer, ofrece servicios y asesoramiento a gobiernos, migrantes y las comunidades que les acogen. \n El proyecto “Estatus Migratorio Regular e Integración Socioeconómica para Personas Migrantes Acogidas por el Gobierno de Costa Rica”, implementado por la OIM Costa Rica, tiene como objetivo contribuir a la integración exitosa de las personas migrantes que deciden permanecer en el país como destino final. Para ello, la OIM apoyará a las personas migrantes en el acceso a una identidad legal y a un estatus migratorio regular de largo plazo, mediante las categorías definidas por el Gobierno de Costa Rica, así como en el acceso a servicios básicos y oportunidades de medios de vida que favorezcan su proceso de integración. \n Entre las actividades contempladas, el proyecto facilitará el acceso a servicios básicos como alojamiento, alimentación y atención esencial en salud, salud mental y apoyo psicosocial, así como la referencia a servicios de protección. Asimismo, el proyecto brindará oportunidades educativas para el aprendizaje del idioma español, el fortalecimiento de los perfiles de emplea"
   }
  ],
  "paginas_con_cambios": [],
- "fao_ultimos_2_dias": [],
+ "fao_ultimos_2_dias": [
+  {
+   "titulo": "Office Assistant",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602502",
+   "publicado": "2026-12-10",
+   "latam": false
+  },
+  {
+   "titulo": "Livestock Development Officer",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602498",
+   "publicado": "2026-12-10",
+   "latam": false
+  },
+  {
+   "titulo": "Bioeconomy Measurement Expert",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602501",
+   "publicado": "2026-12-10",
+   "latam": false
+  },
+  {
+   "titulo": "Pest Outbreak Alert and Response Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602500",
+   "publicado": "2026-12-10",
+   "latam": false
+  },
+  {
+   "titulo": "National Aquaculture and Recirculating Aquaculture Systems (RAS) Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2601193",
+   "publicado": "2026-12-10",
+   "latam": false
+  },
+  {
+   "titulo": "Multimedia Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602499",
+   "publicado": "2026-12-10",
+   "latam": false
+  },
+  {
+   "titulo": "Human Resources Support/Specialist (Talent Management)",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2601712",
+   "publicado": "2026-12-09",
+   "latam": false
+  },
+  {
+   "titulo": "AI-Enabled Portfolio and Project Coordinator",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602496",
+   "publicado": "2026-12-09",
+   "latam": false
+  },
+  {
+   "titulo": "Data Management and Information Systems Specialist",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602495",
+   "publicado": "2026-12-09",
+   "latam": false
+  },
+  {
+   "titulo": "IPC Senior AI Advisor",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602493",
+   "publicado": "2026-12-09",
+   "latam": false
+  }
+ ],
  "fuentes": [
   {
    "fuente": "Enveritas",
@@ -254,11 +576,11 @@
   {
    "fuente": "Oxfam LAC",
    "prefijo": "oxfam-lac",
-   "total": 1,
+   "total": 0,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 1,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -276,9 +598,9 @@
   {
    "fuente": "Assent",
    "prefijo": "assent",
-   "total": 12,
+   "total": 13,
    "error": null,
-   "fuera": 12,
+   "fuera": 13,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -309,21 +631,21 @@
   {
    "fuente": "The Nature Conservancy",
    "prefijo": "tnc",
-   "total": 73,
+   "total": 71,
    "error": null,
-   "fuera": 67,
+   "fuera": 64,
    "antiguas": 2,
    "duplicadas": 4,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
    "fuente": "Pew Charitable Trusts",
    "prefijo": "pew",
-   "total": 0,
-   "error": "HTTP 429 (https://pewtrusts.wd5.myworkdayjobs.com/wday/cxs/pewtrusts/TrustsExternal/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 20,
+   "error": null,
+   "fuera": 16,
+   "antiguas": 4,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -335,8 +657,8 @@
    "error": null,
    "fuera": 17,
    "antiguas": 0,
-   "duplicadas": 2,
-   "candidatas": 1,
+   "duplicadas": 3,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -346,8 +668,8 @@
    "error": null,
    "fuera": 10,
    "antiguas": 0,
-   "duplicadas": 1,
-   "candidatas": 1,
+   "duplicadas": 2,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -496,9 +818,9 @@
   {
    "fuente": "CARE USA",
    "prefijo": "care",
-   "total": 16,
+   "total": 17,
    "error": null,
-   "fuera": 13,
+   "fuera": 14,
    "antiguas": 0,
    "duplicadas": 3,
    "candidatas": 0,
@@ -509,10 +831,10 @@
    "prefijo": "wwf-smart",
    "total": 50,
    "error": null,
-   "fuera": 29,
+   "fuera": 28,
    "antiguas": 18,
    "duplicadas": 3,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -529,11 +851,11 @@
   {
    "fuente": "Humanity & Inclusion",
    "prefijo": "hi",
-   "total": 73,
+   "total": 71,
    "error": null,
-   "fuera": 38,
+   "fuera": 35,
    "antiguas": 23,
-   "duplicadas": 11,
+   "duplicadas": 12,
    "candidatas": 1,
    "cerradas": 0
   },
@@ -606,9 +928,9 @@
   {
    "fuente": "Ford Foundation",
    "prefijo": "ford",
-   "total": 5,
-   "error": null,
-   "fuera": 5,
+   "total": 0,
+   "error": "HTTP 429 (https://fordfoundation.wd1.myworkdayjobs.com/wday/cxs/fordfoundation/FordFoundationCareerP)",
+   "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -617,9 +939,9 @@
   {
    "fuente": "Luminate",
    "prefijo": "luminate",
-   "total": 6,
+   "total": 5,
    "error": null,
-   "fuera": 6,
+   "fuera": 5,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -738,11 +1060,11 @@
   {
    "fuente": "FAS – Fundação Amazônia Sustentável",
    "prefijo": "fas",
-   "total": 8,
+   "total": 7,
    "error": null,
    "fuera": 0,
    "antiguas": 3,
-   "duplicadas": 5,
+   "duplicadas": 4,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -753,20 +1075,20 @@
    "error": null,
    "fuera": 4,
    "antiguas": 0,
-   "duplicadas": 1,
-   "candidatas": 2,
+   "duplicadas": 3,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "ISA – Instituto Socioambiental",
    "prefijo": "isa",
-   "total": 0,
+   "total": 2,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
-   "cerradas": 0
+   "cerradas": 2
   },
   {
    "fuente": "ICV – Instituto Centro de Vida",
@@ -826,12 +1148,12 @@
   {
    "fuente": "Instituto Humboldt",
    "prefijo": "humboldt",
-   "total": 2,
+   "total": 3,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 2,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -903,10 +1225,10 @@
   {
    "fuente": "Pegas con Sentido",
    "prefijo": "pegas",
-   "total": 20,
+   "total": 19,
    "error": null,
    "fuera": 0,
-   "antiguas": 16,
+   "antiguas": 15,
    "duplicadas": 4,
    "candidatas": 0,
    "cerradas": 0
@@ -936,9 +1258,9 @@
   {
    "fuente": "CIP – Centro Internacional de la Papa (CGIAR)",
    "prefijo": "cip",
-   "total": 43,
+   "total": 40,
    "error": null,
-   "fuera": 18,
+   "fuera": 15,
    "antiguas": 22,
    "duplicadas": 3,
    "candidatas": 0,
@@ -947,9 +1269,9 @@
   {
    "fuente": "Alliance Bioversity-CIAT",
    "prefijo": "ciat",
-   "total": 52,
+   "total": 53,
    "error": null,
-   "fuera": 30,
+   "fuera": 31,
    "antiguas": 18,
    "duplicadas": 4,
    "candidatas": 0,
@@ -1101,9 +1423,9 @@
   {
    "fuente": "J-PAL LAC",
    "prefijo": "jpal",
-   "total": 52,
+   "total": 49,
    "error": null,
-   "fuera": 51,
+   "fuera": 48,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -1189,11 +1511,99 @@
   {
    "fuente": "SGS",
    "prefijo": "sgs",
-   "total": 62,
+   "total": 59,
    "error": null,
    "fuera": 26,
-   "antiguas": 17,
-   "duplicadas": 19,
+   "antiguas": 16,
+   "duplicadas": 17,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "ONU (careers.un.org)",
+   "prefijo": "onu",
+   "total": 444,
+   "error": null,
+   "fuera": 416,
+   "antiguas": 3,
+   "duplicadas": 22,
+   "candidatas": 3,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNICEF",
+   "prefijo": "unicef",
+   "total": 6,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 1,
+   "duplicadas": 4,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UN Women",
+   "prefijo": "unwomen",
+   "total": 39,
+   "error": null,
+   "fuera": 31,
+   "antiguas": 0,
+   "duplicadas": 8,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PNUD (UNDP)",
+   "prefijo": "pnud",
+   "total": 111,
+   "error": null,
+   "fuera": 87,
+   "antiguas": 1,
+   "duplicadas": 18,
+   "candidatas": 5,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNESCO",
+   "prefijo": "unesco",
+   "total": 55,
+   "error": null,
+   "fuera": 50,
+   "antiguas": 0,
+   "duplicadas": 5,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIM (IOM)",
+   "prefijo": "oim",
+   "total": 179,
+   "error": null,
+   "fuera": 172,
+   "antiguas": 0,
+   "duplicadas": 6,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "prefijo": "wmo",
+   "total": 9,
+   "error": null,
+   "fuera": 4,
+   "antiguas": 1,
+   "duplicadas": 4,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "FAO",
+   "prefijo": "fao",
+   "total": 11,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   }

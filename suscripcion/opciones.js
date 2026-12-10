@@ -1,0 +1,30 @@
+// Opciones del cuadro de suscripción. Todo lo que no esté aquí se descarta.
+export const REGIONES = {
+  'Centroamérica': ['Belice', 'Costa Rica', 'El Salvador', 'Guatemala', 'Honduras', 'Nicaragua', 'Panamá'],
+  'Sudamérica': ['Argentina', 'Bolivia', 'Brasil', 'Chile', 'Colombia', 'Ecuador', 'Guyana', 'Paraguay', 'Perú', 'Suriname', 'Uruguay', 'Venezuela'],
+  'Caribe': ['Barbados', 'Cuba', 'Dominica', 'Granada', 'Haití', 'Jamaica', 'Puerto Rico', 'República Dominicana', 'Trinidad y Tobago'],
+};
+export const PAISES = [...Object.values(REGIONES).flat(), 'México'];
+export const MODALIDADES = ['Presencial', 'Híbrido', 'Remoto'];
+export const TEMAS = ['Desarrollo Social', 'Naturaleza', 'Agro', 'Clima', 'Finanzas'];
+export const FRECUENCIAS = ['diaria', 'semanal'];
+export const MOTIVOS = ['trabajo', 'muchos', 'no-calzan', 'otro'];
+
+const solo = (l, ok) => [...new Set(Array.isArray(l) ? l : [])].filter(x => ok.includes(x));
+export function limpiar(p) {
+  return {
+    regiones: solo(p?.regiones, Object.keys(REGIONES)),
+    paises: solo(p?.paises, PAISES),
+    modalidades: solo(p?.modalidades, MODALIDADES),
+    temas: solo(p?.temas, TEMAS),
+    frecuencia: FRECUENCIAS.includes(p?.frecuencia) ? p.frecuencia : 'semanal',
+  };
+}
+export function correoValido(c) {
+  const s = typeof c === 'string' ? c.trim().toLowerCase() : '';
+  return s.length <= 254 && /^[^\s@<>"',;:\\()[\]]+@[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(s) ? s : null;
+}
+export function resumen(p) {
+  return [[...p.regiones, ...p.paises].join(', ') || 'Toda LATAM', p.modalidades.join(', ') || 'Todas las modalidades', p.temas.join(', ') || 'Todos los temas',
+    p.frecuencia === 'diaria' ? 'Diario' : 'Cada lunes'].join(' · ');
+}

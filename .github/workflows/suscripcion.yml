@@ -1,0 +1,34 @@
+name: Publicar suscripción
+on:
+  push:
+    branches: [main]
+    paths: ['suscripcion/**', '.github/workflows/suscripcion.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test suscripcion/*.test.mjs
+      - run: node suscripcion/preparar-brevo.mjs
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+      - uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: e97560b832e3c28fc32926b4469e1a13
+          workingDirectory: suscripcion
+          wranglerVersion: '4'
+          secrets: |
+            BREVO_API_KEY
+            TOKEN_KEY
+            CORREO_PRUEBA
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
+          CORREO_PRUEBA: ${{ secrets.CORREO_PRUEBA }}

@@ -1,0 +1,61 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { limpiar, correoValido, resumen } from './opciones.js';
+import { crear, abrir } from './token.js';
+import worker from './index.js';
+
+const K = 'x'.repeat(40), S = 'https://empleosconimpacto.com';
+const env = { ABIERTA: 'no', TOKEN_KEY: K, BREVO_API_KEY: 'k', CORREO_PRUEBA: 'prueba@example.com' };
+const post = (ruta, b, origin = S) => worker.fetch(new Request('https://w.test' + ruta, { method: 'POST', headers: { 'content-type': 'application/json', ...(origin && { origin }) }, body: JSON.stringify(b) }), env);
+let pedidos = [];
+globalThis.fetch = async (u, o) => {
+  pedidos.push({ u: String(u), m: o.method, b: o.body && JSON.parse(o.body) });
+  if (u.includes('/contacts/lists')) return Response.json({ lists: [{ id: 1, name: 'Boletín diario' }, { id: 2, name: 'Boletín cada lunes' }] });
+  return new Response(null, { status: 204 });
+};
+test.beforeEach(() => { pedidos = []; });
+
+test('descarta lo que no está en el cuadro', () => {
+  const p = limpiar({ regiones: ['Caribe', '<b>'], paises: 'Chile', temas: ['Clima', 'Clima'], frecuencia: 'x' });
+  assert.deepEqual(p, { regiones: ['Caribe'], paises: [], modalidades: [], temas: ['Clima'], frecuencia: 'semanal' });
+  assert.equal(resumen(p), 'Caribe · Todas las modalidades · Clima · Cada lunes');
+});
+test('correos', () => {
+  assert.equal(correoValido(' Ana@Correo.com '), 'ana@correo.com');
+  for (const c of ['', 'a@b', 'a b@c.cl', null, 'a@c.cl,d@e.cl', 'x'.repeat(260) + '@a.cl']) assert.equal(correoValido(c), null);
+});
+test('enlaces: auténticos, del tipo correcto y sin vencer', async () => {
+  const t = await crear(K, { tipo: 'confirmar', correo: 'a@b.cl', vence: 1000 });
+  assert.equal((await abrir(K, t, 'confirmar', 999)).correo, 'a@b.cl');
+  assert.equal(await abrir(K, t, 'confirmar', 1001), null);
+  assert.equal(await abrir(K, t, 'gestion', 999), null);
+  assert.equal(await abrir('y'.repeat(40), t, 'confirmar', 999), null);
+  assert.equal(await abrir(K, 'AAAA' + t.slice(4), 'confirmar', 999), null);
+  assert.equal(await abrir(K, '!!', 'confirmar'), null);
+});
+test('en modo de prueba solo acepta el correo de prueba', async () => {
+  assert.equal((await post('/suscribir', { correo: 'otra@example.com' })).status, 403);
+  assert.equal(pedidos.length, 0);
+  assert.equal((await post('/suscribir', { correo: 'Prueba@example.com' })).status, 200);
+  assert.equal(pedidos.length, 1); // solo el correo de confirmación: aún no guarda
+  assert.match(pedidos[0].u, /smtp\/email/);
+});
+test('otro sitio no puede usarla', async () => assert.equal((await post('/suscribir', { correo: 'prueba@example.com' }, 'https://malo.test')).status, 403));
+test('robots: el campo trampa no manda nada', async () => { await post('/suscribir', { correo: 'prueba@example.com', web: 'x' }); assert.equal(pedidos.length, 0); });
+test('confirmar guarda en la lista elegida', async () => {
+  const t = await crear(K, { tipo: 'confirmar', correo: 'prueba@example.com', p: { frecuencia: 'diaria', temas: ['Clima'] }, vence: Date.now() + 9999 });
+  assert.equal((await post('/confirmar', { t })).status, 200);
+  const g = pedidos.find(x => x.m === 'POST');
+  assert.deepEqual([g.b.listIds, g.b.attributes.TEMAS, g.b.emailBlacklisted], [[1], 'Clima', false]);
+  assert.deepEqual(pedidos.find(x => x.m === 'PUT').b.unlinkListIds, [2]);
+});
+test('la baja bloquea y borra lo elegido', async () => {
+  const t = await crear(K, { tipo: 'gestion', correo: 'prueba@example.com' });
+  assert.equal((await post('/baja', { t, motivo: 'trabajo' })).status, 200);
+  const b = pedidos.find(x => x.b?.emailBlacklisted);
+  assert.deepEqual([b.b.attributes.TEMAS, b.b.attributes.MOTIVO_BAJA], ['', 'trabajo']);
+  pedidos = [];
+  const r = await worker.fetch(new Request('https://w.test/baja-1clic?t=' + t, { method: 'POST' }), env);
+  assert.equal(r.status, 200); assert.ok(pedidos.some(x => x.b?.emailBlacklisted));
+});
+test('un enlace falso no hace nada', async () => { assert.equal((await post('/baja', { t: 'falso' })).status, 400); assert.equal(pedidos.length, 0); });

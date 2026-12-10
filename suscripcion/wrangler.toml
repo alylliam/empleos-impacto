@@ -1,0 +1,15 @@
+# Suscripción al boletín: recibe el cuadro del sitio, confirma el correo y guarda en Brevo.
+name = "empleos-suscripcion"
+main = "index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+# ABIERTA = "no": solo acepta la dirección del secreto CORREO_PRUEBA. Cambiar a "si" el día de la apertura.
+[vars]
+ABIERTA = "no"
+
+# Máximo 5 pedidos por minuto desde una misma dirección IP.
+[[ratelimits]]
+name = "LIMITE"
+namespace_id = "2101"
+simple = { limit = 5, period = 60 }

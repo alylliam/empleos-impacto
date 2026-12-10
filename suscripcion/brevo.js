@@ -1,0 +1,51 @@
+// Lo único que habla con Brevo.
+export const LISTAS = { diaria: 'Boletín diario', semanal: 'Boletín cada lunes' };
+const REMITENTE = { name: 'Empleos con Impacto LATAM', email: 'boletin@empleosconimpacto.com' };
+export async function brevo(clave, metodo, ruta, cuerpo) {
+  const r = await fetch('https://api.brevo.com/v3' + ruta, {
+    method: metodo,
+    headers: { 'api-key': clave, 'content-type': 'application/json', accept: 'application/json' },
+    body: cuerpo && JSON.stringify(cuerpo),
+  });
+  const t = await r.text();
+  if (!r.ok) throw Object.assign(new Error(`Brevo ${metodo} ${ruta.split('/').slice(0, 3).join('/')}: ${r.status}`), { estado: r.status, cuerpo: t });
+  return t ? JSON.parse(t) : null;
+}
+let listas;
+export async function idsListas(clave) {
+  if (listas) return listas;
+  const { lists = [] } = await brevo(clave, 'GET', '/contacts/lists?limit=50');
+  const id = n => lists.find(l => l.name === n)?.id;
+  const x = { diaria: id(LISTAS.diaria), semanal: id(LISTAS.semanal) };
+  if (!x.diaria || !x.semanal) throw new Error('Faltan las listas en Brevo');
+  return (listas = x);
+}
+const junta = l => l.join('|');
+const separa = s => (s ? String(s).split('|') : []);
+export async function guardar(clave, correo, p) {
+  const ids = await idsListas(clave), otra = p.frecuencia === 'diaria' ? 'semanal' : 'diaria';
+  const attributes = { REGIONES: junta(p.regiones), PAISES: junta(p.paises), MODALIDADES: junta(p.modalidades), TEMAS: junta(p.temas),
+    FRECUENCIA: p.frecuencia, CONFIRMADO: new Date().toISOString().slice(0, 10), MOTIVO_BAJA: '' };
+  await brevo(clave, 'POST', '/contacts', { email: correo, attributes, listIds: [ids[p.frecuencia]], updateEnabled: true, emailBlacklisted: false });
+  await brevo(clave, 'PUT', '/contacts/' + encodeURIComponent(correo), { unlinkListIds: [ids[otra]] }).catch(e => { if (e.estado !== 400) throw e; });
+}
+export async function leer(clave, correo) {
+  try {
+    const c = await brevo(clave, 'GET', '/contacts/' + encodeURIComponent(correo));
+    if (c.emailBlacklisted) return null;
+    const a = c.attributes || {};
+    return { regiones: separa(a.REGIONES), paises: separa(a.PAISES), modalidades: separa(a.MODALIDADES), temas: separa(a.TEMAS), frecuencia: a.FRECUENCIA };
+  } catch (e) { if (e.estado === 404) return null; throw e; }
+}
+// Baja: deja el correo bloqueado (para no volver a escribirle) y borra lo que había elegido.
+export async function baja(clave, correo, motivo) {
+  const ids = await idsListas(clave);
+  const attributes = { REGIONES: '', PAISES: '', MODALIDADES: '', TEMAS: '', FRECUENCIA: '' };
+  if (motivo) attributes.MOTIVO_BAJA = motivo;
+  const ruta = '/contacts/' + encodeURIComponent(correo);
+  try {
+    await brevo(clave, 'PUT', ruta, { emailBlacklisted: true, attributes });
+    for (const id of [ids.diaria, ids.semanal]) await brevo(clave, 'PUT', ruta, { unlinkListIds: [id] }).catch(e => { if (e.estado !== 400) throw e; });
+  } catch (e) { if (e.estado !== 404) throw e; }
+}
+export const enviar = (clave, para, subject, htmlContent) => brevo(clave, 'POST', '/smtp/email', { sender: REMITENTE, to: [{ email: para }], subject, htmlContent, tags: ['confirmacion'] });

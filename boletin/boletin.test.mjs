@@ -1,0 +1,38 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { calza, elegir, abiertaEl, mezclar } from './calce.mjs';
+import { armar, leerActualizado } from './correo.mjs';
+const P = (x = {}) => ({ regiones: [], paises: [], modalidades: [], temas: [], frecuencia: 'semanal', ...x });
+const V = (x = {}) => ({ t: 'Cargo', o: 'Org', u: 'https://x.org/1', fd: '2026-12-10', dl: '2026-12-30', p: ['Chile'], r: 'Sudamérica', m: 'Presencial', v: ['Clima'], ...x });
+const N = { cambiar: 'https://c', baja: 'https://b' };
+test('calce por lugar, modalidad y tema', () => {
+  assert.ok(calza(V(), P()));
+  assert.ok(calza(V(), P({ paises: ['Chile'] })));
+  assert.ok(!calza(V(), P({ paises: ['Perú'] })));
+  assert.ok(calza(V({ p: ['Panamá', 'Perú'], r: 'LATAM' }), P({ regiones: ['Centroamérica'] })));
+  assert.ok(calza(V({ p: [], r: 'Global', m: 'Remoto – global' }), P({ paises: ['Perú'] })));
+  assert.ok(!calza(V({ m: 'Remoto' }), P({ paises: ['Perú'] })));
+  assert.ok(!calza(V(), P({ modalidades: ['Remoto'] })));
+  assert.ok(!calza(V(), P({ temas: ['Agro'] })));
+});
+test('abiertas', () => { assert.ok(abiertaEl(V({ dl: '2026-12-14' }), '2026-12-14')); assert.ok(!abiertaEl(V({ dl: '2026-12-13' }), '2026-12-14')); assert.ok(!abiertaEl(V({ dl: null, fd: '2026-11-01' }), '2026-12-14')); });
+test('el diario no repite lo de ayer y el lunes trae lo posterior al lunes pasado', () => {
+  const l = [V({ u: 'a' }), V({ u: 'b' }), V({ u: 'c' }), V({ u: 'd', dl: '2026-12-16' })];
+  const e = { ultimoLunes: '2026-12-07', vistas: { a: '2026-12-07', b: '2026-12-11', d: '2026-12-01' } };
+  assert.deepEqual(elegir(l, P({ frecuencia: 'diaria' }), e, '2026-12-14').nuevas.map(v => v.u), ['c']);
+  const s = elegir(l, P(), e, '2026-12-14');
+  assert.deepEqual(s.nuevas.map(v => v.u).sort(), ['b', 'c']); assert.deepEqual(s.pronto.map(v => v.u), ['d']);
+});
+test('sin vacantes no hay correo', () => assert.equal(armar(P(), { pronto: [], nuevas: [] }, '2026-12-14', N), null));
+test('el correo', () => {
+  const c = armar(P({ regiones: ['Centroamérica'] }), { pronto: [V({ t: '<b>X</b> – Y' })], nuevas: Array.from({ length: 20 }, () => V()) }, '2026-12-14', N);
+  assert.equal(c.asunto, '21 vacantes en Centroamérica y remotas');
+  assert.ok(c.html.includes('Lunes 14 de diciembre de 2026') && c.html.includes('&lt;b&gt;X&lt;/b&gt; - Y') && c.html.includes('Y 5 más en el sitio'));
+  assert.ok(!/[–—]/.test(c.html));
+});
+test('mezclar', () => assert.deepEqual(mezclar([{ o: 1 }, { o: 1 }, { o: 2 }]).map(x => x.o), [1, 2, 1]));
+test('hora de publicación', () => {
+  assert.deepEqual(leerActualizado('10-12-2026, 1:30 a. m. (hora de Chile)'), { dia: '2026-12-10', hora: 1 });
+  assert.deepEqual(leerActualizado('9-12-2026, 12:05 p. m.'), { dia: '2026-12-09', hora: 12 });
+  assert.equal(leerActualizado(''), null);
+});

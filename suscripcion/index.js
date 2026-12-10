@@ -29,6 +29,7 @@ export default {
     const json = (d, status = 200) => new Response(JSON.stringify(d), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...cors } });
 
     if (req.method === 'GET' && url.pathname === '/p') return pagina();
+    if (req.method === 'GET' && url.pathname === '/baja-1clic') return new Response(null, { status: 302, headers: { location: '/p#b=' + encodeURIComponent(url.searchParams.get('t') || ''), 'referrer-policy': 'no-referrer' } });
     if (req.method === 'OPTIONS') return new Response(null, { status: cors['access-control-allow-origin'] ? 204 : 403, headers: cors });
     if (req.method !== 'POST') return new Response('No encontrado', { status: 404 });
 

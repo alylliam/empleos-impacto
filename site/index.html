@@ -397,11 +397,17 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
 (async () => {
   // Vacantes: vacantes.json lo genera scripts/actualizar.mjs (window.VACANTES sirve para probar sin servidor).
   let data = window.VACANTES;
-  if (!data) {
-    try { data = await (await fetch('vacantes.json', { cache: 'no-cache' })).json(); }
-    catch (e) { data = { vacantes: [] }; }
+  let falla = false; // no se pudo cargar la lista: se avisa, en vez de mostrar "0 vacantes"
+  for (let intento = 0; !data && intento < 2; intento++) {
+    try {
+      if (intento) await new Promise(r => setTimeout(r, 1500));
+      const res = await fetch('vacantes.json', { cache: 'no-cache' });
+      if (!res.ok) throw new Error(res.status);
+      data = await res.json();
+    } catch (e) { data = null; }
   }
   if (Array.isArray(data)) data = { vacantes: data };
+  if (!Array.isArray(data?.vacantes)) { falla = true; data = { vacantes: [] }; }
   // Hoy en hora de Chile: una vacante sigue abierta hasta el fin del día de cierre en Chile.
   const HOY = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Santiago' }).format(new Date());
   const MESES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
@@ -484,6 +490,9 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     nuevas: jobs.filter(j => j.nueva).length,
     pronto: jobs.filter(j => j.quedan !== null && j.quedan <= 7).length,
   };
+  $('franja').parentElement.hidden = falla;
+  document.querySelector('.temas').hidden = falla;
+  document.querySelector('.toolbar').hidden = falla;
   $('franja').innerHTML = `<span><b>${R.total}</b>vacantes abiertas</span><span><b>${R.paises}</b>países</span><span><b>${R.orgs}</b>organizaciones</span><span><b>${R.nuevas}</b>nuevas</span><span><b>${R.pronto}</b>cierran esta semana</span>${data.actualizado ? `<span class="act">Actualizado: ${esc(data.actualizado)}</span>` : ''}`;
 
   // Buscador: país o región
@@ -632,7 +641,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   function pintar() {
     const buscando = nFiltros() || texto();
     const vista = buscando || modo === 'lista' || $('orden').value !== 'recientes' ? 'lista' : 'secciones';
-    $('contenido').innerHTML = vista === 'lista' ? lista() : secciones();
+    $('contenido').innerHTML = falla ? '<p class="vacio" role="alert">No pudimos cargar las vacantes. Espera un momento y vuelve a intentarlo.<br><br><button class="bnavy" type="button" data-recargar>Volver a intentar</button></p>' : vista === 'lista' ? lista() : secciones();
     chips(); grilla(); lugarOpciones(); selUno('selTema', 'v', 'Todos los temas'); selUno('selMod', 'm', 'Toda modalidad');
     escribirURL();
   }
@@ -662,6 +671,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   });
   $('contenido').addEventListener('click', async e => {
     const b = e.target.closest('button'); if (!b) return;
+    if ('recargar' in b.dataset) { location.reload(); return; }
     if ('copiar' in b.dataset) {
       const url = location.origin + urlActual();
       try { await navigator.clipboard.writeText(url); b.textContent = 'Enlace copiado ✓'; }

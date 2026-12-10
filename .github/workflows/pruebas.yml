@@ -1,0 +1,21 @@
+name: Pruebas
+
+# Revisa el código cada vez que se sube un cambio. No usa Notion ni publica nada.
+on:
+  push:
+    paths: ['scripts/**', 'site/**', '.github/workflows/**']
+
+permissions:
+  contents: read
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: for f in scripts/*.mjs; do node --check "$f"; done
+      - run: node --test scripts/*.test.mjs

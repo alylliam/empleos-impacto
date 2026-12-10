@@ -5,6 +5,7 @@
 // Siempre genera dist/ (la web) con las vacantes publicables.
 
 import { copyFile, cp, mkdir, readFile, writeFile } from 'node:fs/promises';
+import { linkValido, revisar, vigentes } from './freno.mjs';
 
 const DB_ID = 'f3819c15afe2437e9245d2cd28e8b622';
 const TOKEN = process.env.NOTION_TOKEN;
@@ -51,6 +52,16 @@ function estadoCalculado(fd, dl) {
   return fd && dias(hoy, fd) < DIAS_NUEVA ? 'Nueva' : 'Abierta';
 }
 
+// Freno de seguridad: detiene todo antes de escribir en Notion o publicar, y deja el motivo para el aviso.
+const SITIO_URL = 'https://empleosconimpacto.com';
+async function publicadasVigentes() {
+  try {
+    const r = await fetch(`${SITIO_URL}/vacantes.json`, { signal: AbortSignal.timeout(20000) });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return vigentes((await r.json()).vacantes, hoy, DIAS_SIN_DEADLINE).length;
+  } catch (e) { console.warn(`Aviso: no pude leer lo publicado (${e.message}); el freno no compara con la versión anterior.`); return null; }
+}
+
 // 1. Leer todas las vacantes
 const filas = [];
 let cursor;
@@ -83,6 +94,19 @@ for (const pg of filas) {
   }
 }
 
+// 2b. Dejar fuera las que no tienen título, organización o un link que funcione
+const sinLink = publicables.filter(j => !j.t || !j.o || !linkValido(j.u));
+sinLink.forEach(j => console.warn(`Aviso: no se publica "${j.t || '(sin título)'}" de ${j.o || '(sin organización)'}: le falta título, organización o link.`));
+const vistos = new Set();
+const unicas = publicables.filter(j => !sinLink.includes(j)).filter(j => { if (vistos.has(j.u)) return false; vistos.add(j.u); return true; });
+
+// 2c. Freno de seguridad
+const freno = revisar({ leidas: filas.length, publicar: unicas.length, antes: await publicadasVigentes() });
+if (freno) {
+  if (process.env.FORZAR === 'true') console.warn(`Freno de seguridad omitido a pedido: ${freno}`);
+  else { await writeFile('freno.txt', freno); console.error(`FRENO: ${freno}`); process.exit(1); }
+}
+
 // 3. Informe y escritura
 const resumen = {};
 cambios.forEach(c => { const k = `${c.de} → ${c.a}`; resumen[k] = (resumen[k] || 0) + 1; });
@@ -101,8 +125,6 @@ if (MODO === 'aplicar') {
 }
 
 // 4. Generar la web
-const vistos = new Set();
-const unicas = publicables.filter(j => { const k = j.u || j.t + j.o; if (vistos.has(k)) return false; vistos.add(k); return true; });
 const ahora = new Intl.DateTimeFormat('es-CL', { timeZone: 'America/Santiago', dateStyle: 'medium', timeStyle: 'short' }).format(new Date());
 await mkdir('dist', { recursive: true });
 await writeFile('dist/vacantes.json', JSON.stringify({ actualizado: `${ahora} (hora de Chile)`, vacantes: unicas }));

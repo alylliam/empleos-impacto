@@ -18,11 +18,16 @@ on:
       modo:
         description: 'Vacío = usa la variable MODO del repositorio. simulacion (solo informa) o aplicar (escribe en Notion)'
         default: ''
+      forzar:
+        description: 'Publicar aunque el freno de seguridad lo impida (solo si la baja de vacantes es real)'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
   pages: write
   id-token: write
+  issues: write
 
 concurrency:
   group: actualizar
@@ -31,9 +36,10 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: https://empleosconimpacto.com/
     steps:
       - name: ¿Toca correr?
         id: gate
@@ -59,17 +65,71 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         with:
           node-version: 24
+      - name: Pruebas
+        if: steps.gate.outputs.run == 'true'
+        run: node --test scripts/freno.test.mjs
       - name: Calcular estados y generar web
+        id: web
         if: steps.gate.outputs.run == 'true'
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           # Programado: usa la variable del repositorio MODO (simulacion hasta que la cambies a aplicar).
           MODO: ${{ github.event.inputs.modo || vars.MODO || 'simulacion' }}
+          FORZAR: ${{ github.event.inputs.forzar }}
         run: node scripts/actualizar.mjs
       - uses: actions/upload-pages-artifact@v4
         if: steps.gate.outputs.run == 'true'
         with:
           path: dist
-      - id: deploy
+
+      # Publicar. GitHub a veces tarda unos segundos en "ver" el archivo recién subido y la publicación
+      # fallaba ("No artifacts named github-pages"). Por eso se espera un poco y se intenta hasta 3 veces.
+      - name: Esperar a que GitHub registre el archivo
         if: steps.gate.outputs.run == 'true'
+        run: sleep 15
+      - name: Publicar (intento 1)
+        id: pub1
+        if: steps.gate.outputs.run == 'true'
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+      - name: Esperar antes del intento 2
+        if: steps.pub1.outcome == 'failure'
+        run: sleep 45
+      - name: Publicar (intento 2)
+        id: pub2
+        if: steps.pub1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Esperar antes del intento 3
+        if: steps.pub2.outcome == 'failure'
+        run: sleep 120
+      - name: Publicar (intento 3)
+        id: pub3
+        if: steps.pub2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+
+      # Si no se pudo publicar, abre un aviso en GitHub (le llega a Lily por correo); se cierra solo cuando vuelve a publicar.
+      - name: Avisar si no se pudo publicar
+        if: failure() && steps.gate.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WEB: ${{ steps.web.outcome }}
+          CORRIDA: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          titulo="Sitio: no se pudo publicar"
+          ya=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --limit 200 --json title --jq ".[] | select(.title == \"$titulo\") | .title")
+          if [ -n "$ya" ]; then echo "El aviso ya existe."; exit 0; fi
+          if [ -s freno.txt ]; then motivo=$(cat freno.txt)
+          elif [ "$WEB" = "success" ]; then motivo="El sitio se armó bien, pero GitHub no lo publicó en 3 intentos."
+          else motivo="Falló un paso antes de publicar (leer Notion, armar el sitio o las pruebas)."; fi
+          printf '%s\n\nEl sitio sigue mostrando la última versión buena.\n\nDetalle: %s\n\nEste aviso se cierra solo cuando el sitio vuelva a publicarse.\n' "$motivo" "$CORRIDA" > cuerpo.txt
+          gh issue create -R "$GITHUB_REPOSITORY" --title "$titulo" --body-file cuerpo.txt --assignee alylliam
+      - name: Cerrar el aviso si ya se publicó
+        if: success() && steps.gate.outputs.run == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh issue list -R "$GITHUB_REPOSITORY" --state open --limit 200 --json number,title --jq '.[] | select(.title == "Sitio: no se pudo publicar") | .number'); do
+            gh issue close "$n" -R "$GITHUB_REPOSITORY" --comment "El sitio ya se publicó bien."
+          done

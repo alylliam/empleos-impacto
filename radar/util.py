@@ -30,6 +30,11 @@ PAUSA_WORKDAY = 2
 ESPERAS_429 = (30, 60)
 
 
+# Largo máximo del texto de un aviso al leerlo. El Radar lo revisa completo (modalidad) y después
+# le pasa a Claude solo el comienzo.
+LARGO = 20000
+
+
 def hoy():
     return datetime.now(CHILE).date()
 
@@ -338,3 +343,31 @@ def region_de(paises):
     if len(subs) == 1:
         return subs.pop()
     return "LATAM"
+
+
+_MODALIDAD = re.compile(
+    r"(?i)\b(?:home.?based|work(?:ing)? (?:from home|remotely)|tele(?:work\w*|commut\w*|trabaj\w*)|teletrabalho|on.?site\b|in.?person\b|"
+    r"hybrid\w*|h[íi]brid[oa]s?|remot(?:e|o|a|amente|ely)?\b|presencial\w*|a distancia|lugar de residencia|office.?based|in.?office)")
+_NO_ES_MODALIDAD = re.compile(
+    r"(?i)(?:remote(?:ly)?[- ](?:sens\w*|areas?|communit\w*|locations?|villages?|regions?|rural|sites?|field|control\w*|monitoring)|"
+    r"(?:percepci[oó]n|teledetecci[oó]n|zonas?|[áa]reas?|comunidades|lugares|regiones|sensores|sensoriamento|sensor) (?:m[áa]s )?remot\w+|"
+    r"hybrid (?:seeds?|varieties|maize|corn|rice|vehicles?|energy|warfare)|(?:ma[íi]z|semillas?|variedades) h[íi]brid\w+)")
+
+
+def pistas_modalidad(*textos):
+    """Frases del aviso completo que hablan de la modalidad (hasta 5, sin repetir). No decide: solo muestra."""
+    out = []
+    for t in textos:
+        t = re.sub(r"\s+", " ", t or "")
+        fuera = [m.span() for m in _NO_ES_MODALIDAD.finditer(t)]
+        fin = -1
+        for m in _MODALIDAD.finditer(t):
+            if m.start() < fin or any(a <= m.start() < b or a < m.end() <= b for a, b in fuera):
+                continue
+            fin = m.end() + 100
+            frase = t[max(0, m.start() - 80):fin].strip()
+            if frase not in out:
+                out.append(frase)
+            if len(out) >= 5:
+                return out
+    return out

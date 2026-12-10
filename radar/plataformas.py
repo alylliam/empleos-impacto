@@ -9,7 +9,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 
-from util import (FalloFuente, bajar, bajar_json, fecha_iso, fecha_texto, texto, workday_fecha,
+from util import (LARGO, FalloFuente, bajar, bajar_json, fecha_iso, fecha_texto, texto, workday_fecha,
                   ISO_A_PAIS, paises_en)
 
 
@@ -27,7 +27,7 @@ def greenhouse(board):
             "ubicacion": (j.get("location") or {}).get("name", ""),
             "publicado": fecha_iso(j.get("first_published") or j.get("updated_at")),
             "cierre": cierre or fecha_iso(j.get("application_deadline")),
-            "descripcion": texto(j.get("content"), 2500),
+            "descripcion": texto(j.get("content"), LARGO),
         })
     return out
 
@@ -45,7 +45,7 @@ def ashby(tablero):
             "ubicacion": " / ".join(filter(None, lugares)) + (" (remote)" if remoto else ""),
             "remoto": remoto,
             "publicado": fecha_iso(j.get("publishedAt")),
-            "descripcion": texto(j.get("descriptionHtml"), 2500),
+            "descripcion": texto(j.get("descriptionHtml"), LARGO),
         })
     return out
 
@@ -62,7 +62,7 @@ def lever(empresa):
             "ubicacion": ubic + (" (remote)" if j.get("workplaceType") == "remote" else ""),
             "remoto": j.get("workplaceType") == "remote",
             "publicado": fecha_iso(j.get("createdAt")),
-            "cierre": None, "descripcion": texto(desc, 2500),
+            "cierre": None, "descripcion": texto(desc, LARGO),
         })
     return out
 
@@ -119,7 +119,7 @@ def _sr_detalle(empresa, id_):
         d = bajar_json("https://api.smartrecruiters.com/v1/companies/%s/postings/%s" % (empresa, id_))
         sec = ((d.get("jobAd") or {}).get("sections") or {})
         partes = [((sec.get(k) or {}).get("text") or "") for k in ("jobDescription", "qualifications", "additionalInformation")]
-        a["descripcion"] = texto(" ".join(partes), 2500)
+        a["descripcion"] = texto(" ".join(partes), LARGO)
     return f
 
 
@@ -150,7 +150,7 @@ def teamtailor(url_json):
             "ubicacion": ", ".join(filter(None, partes)) + (" (remote)" if remoto else ""),
             "remoto": remoto,
             "publicado": fecha_iso(j.get("date_published")), "cierre": None,
-            "descripcion": texto(j.get("content_html") or jp.get("description"), 2500),
+            "descripcion": texto(j.get("content_html") or jp.get("description"), LARGO),
         })
     return out
 
@@ -166,7 +166,7 @@ def personio(sub):
         out.append({
             "id": id_, "titulo": p.findtext("name"), "url": "https://%s.jobs.personio.com/job/%s" % (sub, id_),
             "ubicacion": ", ".join(filter(None, oficinas)),
-            "publicado": fecha_iso(p.findtext("createdAt")), "cierre": None, "descripcion": texto(desc, 2500),
+            "publicado": fecha_iso(p.findtext("createdAt")), "cierre": None, "descripcion": texto(desc, LARGO),
         })
     return out
 
@@ -194,7 +194,7 @@ def _bamboo_detalle(sub, id_):
         d = bajar_json("https://%s.bamboohr.com/careers/%s/detail" % (sub, id_))
         j = (d.get("result") or {}).get("jobOpening") or {}
         a["publicado"] = fecha_iso(j.get("datePosted"))
-        a["descripcion"] = texto(j.get("description"), 2500)
+        a["descripcion"] = texto(j.get("description"), LARGO)
         loc = j.get("location") or {}
         extra = ", ".join(filter(None, [loc.get("city"), loc.get("state"), loc.get("addressCountry")]))
         if extra:
@@ -256,7 +256,7 @@ def _wd_detalle(base, ext):
         pais = (j.get("country") or {}).get("descriptor")
         a["ubicacion"] = " / ".join(filter(None, locs + [pais]))
         a["lugar"] = a["ubicacion"]
-        a["descripcion"] = texto(j.get("jobDescription"), 2500)
+        a["descripcion"] = texto(j.get("jobDescription"), LARGO)
         if j.get("remoteType"):
             a["ubicacion"] += " (%s)" % j["remoteType"]
     return f
@@ -278,7 +278,7 @@ def taleo_rss(url):
             "id": m.group(1) if m else link, "titulo": campos.get("title"), "url": link,
             "ubicacion": ", ".join(filter(None, [campos.get("location"), campos.get("locationCity"), campos.get("locationState"), campos.get("locationCountry")])),
             "publicado": fecha_iso(campos.get("pubDate")),
-            "cierre": _cierre_en_texto(texto(desc)), "descripcion": texto(desc, 2500),
+            "cierre": _cierre_en_texto(texto(desc)), "descripcion": texto(desc, LARGO),
         })
     return out
 
@@ -319,7 +319,7 @@ def _oracle_detalle(base, sitio, id_):
         it = (d.get("items") or [{}])[0]
         a["cierre"] = fecha_iso(it.get("ExternalPostedEndDate")) or a.get("cierre")
         partes = [it.get(k) or "" for k in ("ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr")]
-        a["descripcion"] = texto(" ".join(partes), 3000)
+        a["descripcion"] = texto(" ".join(partes), LARGO)
         a["lugar"] = it.get("PrimaryLocation") or a["ubicacion"]
         extra = [it.get("RequisitionType"), it.get("JobSchedule"), it.get("PrimaryLocation")]
         a["ubicacion"] = " · ".join(filter(None, [a["ubicacion"]] + extra))
@@ -330,11 +330,11 @@ def wordpress(url, campo_titulo="title"):
     d = bajar_json(url)
     out = []
     for j in d:
-        contenido = texto((j.get("content") or {}).get("rendered"), 3000)
+        contenido = texto((j.get("content") or {}).get("rendered"), LARGO)
         out.append({
             "id": str(j["id"]), "titulo": texto((j.get(campo_titulo) or {}).get("rendered")), "url": j.get("link"),
             "ubicacion": contenido[:600], "publicado": fecha_iso(j.get("date")),
-            "cierre": _cierre_en_texto(contenido), "descripcion": contenido[:2500],
+            "cierre": _cierre_en_texto(contenido[:3000]), "descripcion": contenido[:LARGO],
         })
     return out
 

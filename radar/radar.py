@@ -25,7 +25,7 @@ from datetime import datetime
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 
-from util import (CHILE, FalloFuente, dias_desde, es_remoto, estado_http, hoy, menciona_region, norm,
+from util import (CHILE, FalloFuente, dias_desde, es_remoto, estado_http, hoy, menciona_region, norm, pistas_modalidad,
                   paises_en, region_de)
 from fuentes import ALIAS_PREFIJO, FUENTES
 import notion
@@ -352,6 +352,7 @@ def main():
             "alerta": a.get("alerta") or a.get("error_detalle"),
             "nota_radar": a.get("nota_radar"),
             "extra": a.get("extra"),
+            "pistas_modalidad": pistas_modalidad(a.get("ubicacion"), a.get("descripcion")),
             "descripcion": (a.get("descripcion") or "")[:2500],
         })
 

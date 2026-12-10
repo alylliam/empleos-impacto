@@ -4,7 +4,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 
-from util import (FalloFuente, bajar, bajar_json, fecha_iso, fecha_texto, texto, paises_en, hoy)
+from util import (LARGO, FalloFuente, bajar, bajar_json, fecha_iso, fecha_texto, texto, paises_en, hoy)
 from plataformas import cierre_en_texto
 
 try:
@@ -55,7 +55,7 @@ def onu():
                 "url": "https://careers.un.org/jobSearchDescription/%s?language=en" % j["jobId"],
                 "ubicacion": ciudades, "empresa": dept or None,
                 "publicado": fecha_iso(j.get("startDate"), NY), "cierre": fecha_iso(j.get("endDate"), NY),
-                "descripcion": texto(j.get("jobDescription"), 2500),
+                "descripcion": texto(j.get("jobDescription"), LARGO),
                 "extra": "%s · %s" % ((j.get("jc") or {}).get("name", ""), j.get("jobLevel", "")),
             })
         pagina += 1
@@ -103,9 +103,9 @@ def _detalle_jsonld(url, usar_cierre=True, sufijo=""):
             if any(partes):
                 a["ubicacion"] = (a.get("ubicacion", "") + " · " + ", ".join(filter(None, partes))).strip(" ·")
                 a["lugar"] = a["ubicacion"]
-            a["descripcion"] = texto(jp.get("description"), 2500) or a.get("descripcion", "")
+            a["descripcion"] = texto(jp.get("description"), LARGO) or a.get("descripcion", "")
         else:
-            a["descripcion"] = a.get("descripcion") or texto(t, 2500)
+            a["descripcion"] = a.get("descripcion") or texto(t, LARGO)
         if not a.get("cierre"):
             a["cierre"] = cierre_en_texto(texto(t))
     return f
@@ -152,8 +152,9 @@ def _detalle_sf(url, formato_cierre):
         m = re.search(r"(Duty Station|City|Location|Lugar de destino)\s*:\s*([^\n]{2,60})", txt)
         if m:
             a["ubicacion"] = m.group(2) + " · " + a["ubicacion"]
-        i = max(txt.find("Job Description"), txt.find("OVERVIEW"), 0)
-        a["descripcion"] = txt[i:i + 2500]
+        # El aviso parte después de los textos de cookies y del menú (primera marca que aparezca).
+        i = next((x for x in (txt.find(k) for k in ("We improve lives", "About this position", "OVERVIEW", "Job Description")) if x > 0), 0)
+        a["descripcion"] = txt[i:i + LARGO]
     return f
 
 
@@ -219,11 +220,11 @@ def iica():
     d = bajar_json("https://iica.int/wp-json/wp/v2/job_opportunity?per_page=50")
     out = []
     for j in d:
-        cont = texto((j.get("content") or {}).get("rendered"), 3000)
+        cont = texto((j.get("content") or {}).get("rendered"), LARGO)
         url = j.get("link")
         aviso = {"id": str(j["id"]), "titulo": texto((j.get("title") or {}).get("rendered")), "url": url,
                  "ubicacion": cont[:500], "publicado": fecha_iso(j.get("date")),
-                 "cierre": cierre_en_texto(cont), "descripcion": cont[:2500]}
+                 "cierre": cierre_en_texto(cont[:3000]), "descripcion": cont[:LARGO]}
         if len(cont) < 200:
             aviso["detalle"] = _iica_pdf(j["id"])
         out.append(aviso)
@@ -253,12 +254,12 @@ def zoho(url_lista):
     for j in datos:
         if j.get("Publish") is False or j.get("Is_Locked"):
             continue
-        desc = texto(j.get("Job_Description"), 3000)
+        desc = texto(j.get("Job_Description"), LARGO)
         out.append({
             "id": str(j["id"]), "titulo": j.get("Posting_Title"), "url": "%s/%s" % (url_lista, j["id"]),
             "ubicacion": ", ".join(filter(None, [j.get("City"), j.get("State"), j.get("Country")])) + (" (remote)" if j.get("Remote_Job") else ""),
-            "publicado": fecha_iso(j.get("Date_Opened")), "cierre": cierre_en_texto(desc) or fecha_iso(j.get("Target_Date")),
-            "descripcion": desc[:2500], "extra": j.get("Job_Type") or "",
+            "publicado": fecha_iso(j.get("Date_Opened")), "cierre": cierre_en_texto(desc[:3000]) or fecha_iso(j.get("Target_Date")),
+            "descripcion": desc[:LARGO], "extra": j.get("Job_Type") or "",
         })
     return out
 
@@ -295,7 +296,7 @@ def _detalle_texto(url, formato="DMY"):
         if i > 0:
             t = t[i:]
         a["cierre"] = a.get("cierre") or cierre_en_texto(t, formato)
-        a["descripcion"] = t[:3000]
+        a["descripcion"] = t[:LARGO]
     return f
 
 
@@ -342,7 +343,7 @@ def sig():
     out, vistos = [], set()
     for p in partes:
         titulo = texto(p.split("</h2>", 1)[0])
-        cuerpo = texto(p.split("</h2>", 1)[-1], 2500)
+        cuerpo = texto(p.split("</h2>", 1)[-1], LARGO)
         if not titulo or titulo in vistos or titulo.endswith(":") or re.match(
                 r"(?i)(applications?|responsibilit|key responsibilit|about the role|qualifications|requirements|who we are|benefits|how to apply)", titulo):
             continue
@@ -488,10 +489,10 @@ def rss(url):
     out = []
     for it in raiz.iter("item"):
         link = (it.findtext("link") or "").strip()
-        desc = texto(it.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or it.findtext("description") or "", 3000)
+        desc = texto(it.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or it.findtext("description") or "", LARGO)
         out.append({"id": link.rstrip("/").rsplit("/", 1)[-1], "titulo": texto(it.findtext("title")), "url": link,
                     "ubicacion": desc[:500], "publicado": fecha_iso(it.findtext("pubDate")),
-                    "cierre": cierre_en_texto(desc), "descripcion": desc[:2500]})
+                    "cierre": cierre_en_texto(desc[:3000]), "descripcion": desc[:LARGO]})
     return out
 
 
@@ -527,7 +528,7 @@ def _gupy_detalle(a):
     j = ((json.loads(m.group(1)).get("props") or {}).get("pageProps") or {}).get("job") or {}
     a["publicado"] = a.get("publicado") or fecha_iso(j.get("publishedAt"))
     a["cierre"] = a.get("cierre") or fecha_iso(j.get("registerEndDate"))
-    cuerpo = texto(" ".join(filter(None, [j.get("description"), j.get("responsibilities"), j.get("prerequisites")])), 2500)
+    cuerpo = texto(" ".join(filter(None, [j.get("description"), j.get("responsibilities"), j.get("prerequisites")])), LARGO)
     if cuerpo:
         a["descripcion"] = cuerpo
 
@@ -544,7 +545,7 @@ def fondo_accion():
                     "ubicacion": "Colombia", "publicado": fecha_iso(j.get("date")),
                     "cierre": fecha_texto(m.group(1)) if m else None,
                     "nota_radar": 'La página dice "Convocatoria cerrada": confirmar.' if "convocatoria cerrada" in plano.lower() else None,
-                    "descripcion": texto((j.get("content") or {}).get("rendered"), 2500)})
+                    "descripcion": texto((j.get("content") or {}).get("rendered"), LARGO)})
     return out
 
 
@@ -558,7 +559,7 @@ def ids_brasil():
             continue
         out.append({"id": str(j["id"]), "titulo": titulo, "url": j.get("link"),
                     "ubicacion": "Brasil", "publicado": fecha_iso(j.get("date")),
-                    "descripcion": texto((j.get("content") or {}).get("rendered"), 2500)})
+                    "descripcion": texto((j.get("content") or {}).get("rendered"), LARGO)})
     return out
 
 
@@ -579,7 +580,7 @@ def wp_convocatorias(url, ubicacion):
         cuerpo = texto((j.get("content") or {}).get("rendered"))
         out.append({"id": str(j["id"]), "titulo": titulo, "url": j.get("link"), "ubicacion": ubicacion,
                     "publicado": fecha_iso(j.get("date")), "cierre": _plazo(titulo) or _plazo(cuerpo),
-                    "descripcion": cuerpo[:2500]})
+                    "descripcion": cuerpo[:LARGO]})
     return out
 
 
@@ -626,7 +627,7 @@ def cuso():
         # Casi todos los "Advisor" son voluntariados solo para personas de Canadá: esos no van
         if re.search(r"(?i)volunteer placement|as a volunteer|canadian citizens|permanent residents? of canada", cuerpo):
             continue
-        a["descripcion"] = cuerpo[:2500]
+        a["descripcion"] = cuerpo[:LARGO]
         out.append(a)
     return out
 
@@ -658,7 +659,7 @@ def fcds():
         trozo = pagina[i:i + 6000]
         m = re.search(r"Fecha de Cierre:\s*(.{0,45})", trozo)
         a["cierre"] = fecha_texto(m.group(1)) if m else None
-        a["descripcion"] = trozo[:2500]
+        a["descripcion"] = trozo[:LARGO]
     return out
 
 
@@ -715,7 +716,7 @@ def _factorial_detalle(a):
         a["publicado"], a["cierre"] = ini, fin
     a["cierre"] = a.get("cierre") or _plazo(t)
     i = t.find("Ofertas de trabalho >")
-    a["descripcion"] = t[i if i > 0 else 0:][:2500]
+    a["descripcion"] = t[i if i > 0 else 0:][:LARGO]
 
 
 def isa():
@@ -755,7 +756,7 @@ def humboldt():
         clave_id = n.group(0).replace(" ", "") if n else re.sub(r"\W+", "-", titulo.lower())[:60]
         out.append({"id": clave_id, "titulo": titulo, "url": "%s#tdr-%s" % (pagina, clave_id), "sin_link_propio": True,
                     "ubicacion": "Colombia", "publicado": fecha_texto(ini.group(1)) if ini else None,
-                    "cierre": fecha_texto(fin.group(1)) if fin else None, "descripcion": plano[:2500]})
+                    "cierre": fecha_texto(fin.group(1)) if fin else None, "descripcion": plano[:LARGO]})
     return out
 
 

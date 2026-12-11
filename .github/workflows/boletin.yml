@@ -3,6 +3,8 @@ name: Boletín
 # Sale después de la primera publicación de la mañana, de lunes a viernes. Si a las 14:00 de Chile no salió, abre un aviso.
 # BOLETIN_ABIERTO: "no" = solo a CORREO_PRUEBA y CORREO_PRUEBA_2. Cambiar a "si" el día de la apertura.
 on:
+  issues:
+    types: [closed]   # el OK de Lily: cerrar el aviso "Boletín del ...: ¿lo envío?"
   schedule:
     - cron: '0 17 * * 1-5'   # 14:00 Chile en verano (13:00 en invierno)
   workflow_dispatch:
@@ -22,8 +24,16 @@ concurrency:
   group: boletin
 env:
   BOLETIN_ABIERTO: 'no'
+  # Hasta este día (incluido), Lily revisa una muestra antes de cada envío. El día de la apertura: poner una semana después.
+  REVISAR_HASTA: '2026-12-11'
 jobs:
   enviar:
+    # Un aviso cerrado solo cuenta si lo abrió el robot, lo cerró la dueña y no dice "not planned".
+    if: >-
+      github.event_name != 'issues' || (github.event.sender.login == github.repository_owner
+      && github.event.issue.user.login == 'github-actions[bot]'
+      && startsWith(github.event.issue.title, 'Boletín del ')
+      && github.event.issue.state_reason == 'completed')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -36,7 +46,7 @@ jobs:
       - id: envio
         run: node boletin/enviar.mjs
         env:
-          MODO: ${{ github.event_name == 'workflow_dispatch' && inputs.tipo != 'auto' && 'prueba' || 'auto' }}
+          MODO: ${{ github.event_name == 'issues' && 'aprobado' || github.event_name == 'workflow_dispatch' && inputs.tipo != 'auto' && 'prueba' || 'auto' }}
           TIPO: ${{ inputs.tipo }}
           ABIERTO: ${{ env.BOLETIN_ABIERTO }}
           AVISAR: ${{ github.event_name == 'schedule' && 'si' || 'no' }}
@@ -44,6 +54,7 @@ jobs:
           TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
           CORREO_PRUEBA: ${{ secrets.CORREO_PRUEBA }}
           CORREO_PRUEBA_2: ${{ secrets.CORREO_PRUEBA_2 }}
+          TITULO: ${{ github.event.issue.title }}
           PARA: ${{ inputs.para }}
           GITHUB_TOKEN: ${{ github.token }}
       - if: failure() && (github.event_name != 'workflow_dispatch' || inputs.tipo == 'auto')

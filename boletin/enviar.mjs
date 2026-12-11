@@ -1,6 +1,8 @@
 // Envía el boletín después de la primera publicación de la mañana (lunes a viernes).
 //   MODO=auto    → lo normal. Solo sale si el sitio ya se publicó hoy después de las 9:00 de Chile.
 //   MODO=prueba  → manda UN correo a CORREO_PRUEBA, o a CORREO_PRUEBA_2 con PARA=segundo (TIPO=semanal o diaria). No marca nada como enviado.
+//   MODO=aprobado → Lily dio su OK a la muestra de hoy (cerró el aviso TITULO).
+//   REVISAR_HASTA=AAAA-MM-DD → hasta ese día, primero va una muestra a CORREO_PRUEBA y se espera el OK.
 //   ABIERTO=si   → escribe a todas las personas suscritas; con cualquier otro valor, solo a CORREO_PRUEBA y CORREO_PRUEBA_2.
 //   AVISAR=si    → si hoy no salió, termina con error para que se abra un aviso.
 import { brevo, idsListas } from '../suscripcion/brevo.js';
@@ -8,8 +10,9 @@ import { limpiar } from '../suscripcion/opciones.js';
 import { crear } from '../suscripcion/token.js';
 import { elegir } from './calce.mjs';
 import { armar, leerActualizado } from './correo.mjs';
+import { conFranja, queHacer, soloRevisadas, textoAviso, tituloAviso } from './revision.mjs';
 
-const { BREVO_API_KEY: CLAVE, TOKEN_KEY, GITHUB_TOKEN, GITHUB_REPOSITORY: REPO, MODO = 'prueba', TIPO = 'semanal', ABIERTO = 'no', AVISAR = 'no' } = process.env;
+const { BREVO_API_KEY: CLAVE, TOKEN_KEY, GITHUB_TOKEN, GITHUB_REPOSITORY: REPO, MODO = 'prueba', TIPO = 'semanal', ABIERTO = 'no', AVISAR = 'no', REVISAR_HASTA = '', TITULO = '' } = process.env;
 const PRUEBA = (process.env.CORREO_PRUEBA || '').trim().toLowerCase();
 const PRUEBA_2 = (process.env.CORREO_PRUEBA_2 || '').trim().toLowerCase();
 const PRUEBAS = [PRUEBA, PRUEBA_2].filter(Boolean);
@@ -44,6 +47,7 @@ async function guardarEstado({ sha, ...estado }) {
   }
   const r = await gh('PUT', `/contents/${ARCHIVO}`, { message: 'Boletín ' + hoy, branch: RAMA, sha, content: Buffer.from(JSON.stringify(estado, null, 1)).toString('base64') });
   if (!r.ok) throw new Error('No pude guardar el estado: ' + r.status);
+  return (await r.json()).content.sha;
 }
 async function mandar(correo, p, estado, prefijo = '') {
   const t = await crear(TOKEN_KEY, { tipo: 'gestion', correo });
@@ -54,6 +58,26 @@ async function mandar(correo, p, estado, prefijo = '') {
     to: [{ email: correo }], subject: prefijo + c.asunto, htmlContent: c.html, tags: ['boletin-' + p.frecuencia],
     headers: { 'List-Unsubscribe': `<${SERVICIO}/baja-1clic?t=${t}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' },
   });
+  return true;
+}
+// Manda a Lily el boletín del día con todas las vacantes y abre el aviso para su OK. Devuelve false si no hay nada que mandar.
+async function mandarMuestra() {
+  const sitio = 'https://empleosconimpacto.com/', piezas = [];
+  for (const frecuencia of esLunes ? ['semanal', 'diaria'] : ['diaria']) {
+    const p = limpiar({ frecuencia }), c = armar(p, elegir(datos.vacantes, p, estado, hoy), hoy, { cambiar: sitio, baja: sitio }, true);
+    if (c) piezas.push({ ...c, frecuencia });
+  }
+  if (!piezas.length) return false;
+  const pide = async (metodo, ruta, cuerpo) => { const r = await gh(metodo, ruta, cuerpo); if (!r.ok) throw new Error(`GitHub ${metodo} avisos: ${r.status}`); return r.json(); };
+  const titulo = tituloAviso(hoy), abiertos = (await pide('GET', '/issues?state=open&per_page=100')).filter(i => i.user.login === 'github-actions[bot]');
+  for (const i of abiertos) if (i.title.startsWith('Boletín del ') && i.title !== titulo) await pide('PATCH', '/issues/' + i.number, { state: 'closed', state_reason: 'not_planned' });
+  const aviso = abiertos.find(i => i.title === titulo) || await pide('POST', '/issues', { title: titulo, body: textoAviso, assignees: [REPO.split('/')[0]] });
+  estado.muestra = { dia: hoy, urls: datos.vacantes.map(v => v.u).filter(u => !estado.vistas[u]), aviso: aviso.number };
+  for (const c of piezas) await brevo(CLAVE, 'POST', '/smtp/email', {
+    sender: { name: 'Empleos con Impacto LATAM', email: 'boletin@empleosconimpacto.com' }, to: [{ email: PRUEBA }],
+    subject: `[Para revisar] ${c.frecuencia === 'semanal' ? 'Semanal' : 'Diario'}: ${c.asunto}`, htmlContent: conFranja(c.html, aviso.html_url), tags: ['boletin-muestra'],
+  });
+  estado.sha = await guardarEstado(estado);
   return true;
 }
 const separa = s => (s ? String(s).split('|') : []);
@@ -72,8 +96,17 @@ if (semana === 0 || semana === 6) salir('Fin de semana: no hay envío.');
 const pub = leerActualizado(datos.actualizado);
 const estado = await leerEstado();
 if (estado.ultimoEnvio === hoy) salir('El boletín de hoy ya salió.');
-if (hora < 9 || hora >= 16) salir('Fuera del horario de envío.');
+const aprobado = MODO === 'aprobado';
+if (aprobado && TITULO !== tituloAviso(hoy)) salir('Ese aviso es de otro día: no se envía.');
+if (hora < 9 || hora >= (aprobado ? 21 : 16)) salir('Fuera del horario de envío.');
 if (!pub || pub.dia !== hoy || pub.hora < 9) salir('El sitio todavía no se publica hoy en la mañana.', AVISAR === 'si');
+
+const paso = queHacer({ hasta: REVISAR_HASTA, estado, hoy, aprobado });
+if (paso === 'nada') salir('Hoy no hay una muestra que aprobar.');
+if (paso === 'esperar') salir('La muestra de hoy ya se envió: falta el OK de Lily.');
+if (paso === 'muestra' && await mandarMuestra()) salir('Muestra enviada a Lily: falta su OK.');
+if (aprobado) { estado.muestra.aprobada = true; estado.sha = await guardarEstado(estado); }
+datos.vacantes = soloRevisadas(datos.vacantes, estado, hoy);
 
 for (const v of datos.vacantes) estado.vistas[v.u] ??= hoy;
 const ids = await idsListas(CLAVE);

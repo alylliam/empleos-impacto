@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { calza, elegir, abiertaEl, mezclar } from './calce.mjs';
 import { armar, leerActualizado } from './correo.mjs';
+import { conFranja, queHacer, soloRevisadas } from './revision.mjs';
 const P = (x = {}) => ({ regiones: [], paises: [], modalidades: [], temas: [], frecuencia: 'semanal', ...x });
 const V = (x = {}) => ({ t: 'Cargo', o: 'Org', u: 'https://x.org/1', fd: '2026-12-10', dl: '2026-12-30', p: ['Chile'], r: 'Sudamérica', m: 'Presencial', v: ['Clima'], ...x });
 const N = { cambiar: 'https://c', baja: 'https://b' };
@@ -35,4 +36,27 @@ test('hora de publicación', () => {
   assert.deepEqual(leerActualizado('10-12-2026, 1:30 a. m. (hora de Chile)'), { dia: '2026-12-10', hora: 1 });
   assert.deepEqual(leerActualizado('9-12-2026, 12:05 p. m.'), { dia: '2026-12-09', hora: 12 });
   assert.equal(leerActualizado(''), null);
+});
+test('revisión: muestra, espera, OK y después automático', () => {
+  const hoy = '2026-12-14', hasta = '2026-12-18', q = (muestra, x = {}) => queHacer({ hasta, estado: { muestra }, hoy, aprobado: false, ...x });
+  const m = { dia: hoy, urls: [] };
+  assert.equal(q(undefined), 'muestra');
+  assert.equal(q({ dia: '2026-12-11', urls: [], aprobada: true }), 'muestra');
+  assert.equal(q(m), 'esperar');
+  assert.equal(q(m, { aprobado: true }), 'enviar');
+  assert.equal(q({ ...m, aprobada: true }), 'enviar');
+  assert.equal(q({ dia: '2026-12-11', urls: [] }, { aprobado: true }), 'nada');
+  assert.equal(q(undefined, { hasta }), 'muestra');
+  assert.equal(queHacer({ hasta, estado: {}, hoy: '2026-12-19', aprobado: false }), 'enviar');
+  assert.equal(queHacer({ hasta: '', estado: {}, hoy, aprobado: false }), 'enviar');
+});
+test('lo publicado después de la muestra espera al próximo envío', () => {
+  const l = [V({ u: 'vieja' }), V({ u: 'revisada' }), V({ u: 'despues' })], e = { vistas: { vieja: '2026-12-01' }, muestra: { dia: '2026-12-14', urls: ['revisada'] } };
+  assert.deepEqual(soloRevisadas(l, e, '2026-12-14').map(v => v.u), ['vieja', 'revisada']);
+  assert.equal(soloRevisadas(l, e, '2026-12-15').length, 3);
+});
+test('la muestra trae todas las vacantes y la franja', () => {
+  const c = armar(P(), { pronto: [], nuevas: Array.from({ length: 20 }, () => V()) }, '2026-12-14', N, true);
+  assert.ok(!c.html.includes('más en el sitio'));
+  assert.ok(conFranja(c.html, 'https://aviso').includes('href="https://aviso"'));
 });

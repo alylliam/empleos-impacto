@@ -31,7 +31,8 @@ function seccion(titulo, color, l, tope, hoy, sitio) {
   const c = t => `<td style="padding:0 0 5px;font-family:${SANS};font-size:13px;color:${SUAVE}">${t}</td>`;
   return `<tr><td style="padding:0 0 30px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">${cab}<tr>${c('Cierre')}${c('Vacante')}</tr>${l.slice(0, tope).map(v => fila(v, hoy)).join('')}${mas}</table></td></tr>`;
 }
-export function armar(p, { pronto, nuevas }, hoy, enlaces) {
+// completo = sin tope de vacantes (para la muestra que revisa Lily).
+export function armar(p, { pronto, nuevas }, hoy, enlaces, completo = false) {
   const total = pronto.length + nuevas.length, lunes = p.frecuencia !== 'diaria';
   if (!total) return null;
   const lugares = [...p.regiones.map(x => x === 'Caribe' ? 'el Caribe' : x), ...p.paises], t = p.temas;
@@ -61,7 +62,7 @@ export function armar(p, { pronto, nuevas }, hoy, enlaces) {
 <tr><td style="padding:26px 0 16px;font-family:${SERIF};font-size:32px;line-height:1.14;font-weight:600;color:${NAVY}">${e(titulo)}</td></tr>
 <tr><td style="padding:0 0 18px;font-family:${SANS};font-size:15px;line-height:1.55;color:${SUAVE}">Pediste: <b style="color:${NAVY}">${e(perfil)}</b><br><a href="${enlaces.cambiar}" style="color:${VERDE};font-weight:600">Cambiar lo que recibo</a></td></tr>
 <tr><td style="padding:0 0 30px">${boton}</td></tr>
-${seccion('Cierran pronto', ROJO, pronto, TOPE_PRONTO, hoy, sitio)}${seccion(lunes ? 'Nuevas desde el lunes pasado' : '', VERDE, nuevas, TOPE_NUEVAS, hoy, sitio)}<tr><td style="padding:6px 0 10px">${boton}</td></tr>
+${seccion('Cierran pronto', ROJO, pronto, completo ? Infinity : TOPE_PRONTO, hoy, sitio)}${seccion(lunes ? 'Nuevas desde el lunes pasado' : '', VERDE, nuevas, completo ? Infinity : TOPE_NUEVAS, hoy, sitio)}<tr><td style="padding:6px 0 10px">${boton}</td></tr>
 <tr><td style="padding:22px 0 0"><div style="border-top:3px solid ${NAVY};padding-top:16px;font-family:${SANS};font-size:14px;line-height:1.6;color:${SUAVE}">Recibes este correo ${lunes ? 'cada lunes' : 'a diario'} porque te suscribiste en ${L('https://empleosconimpacto.com', 'empleosconimpacto.com')}.<br><br>¿Encontraste trabajo? ${L(enlaces.baja, 'Cuéntanos y date de baja')}<br>${L(enlaces.baja, 'Darme de baja')} &nbsp;·&nbsp; ${L('https://empleosconimpacto.com/privacidad.html', 'Política de privacidad')}</div></td></tr>
 </table></td></tr></table></body></html>`;
   return { asunto: titulo, html };

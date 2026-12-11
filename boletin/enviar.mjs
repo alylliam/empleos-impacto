@@ -13,7 +13,7 @@ const { BREVO_API_KEY: CLAVE, TOKEN_KEY, GITHUB_TOKEN, GITHUB_REPOSITORY: REPO, 
 const PRUEBA = (process.env.CORREO_PRUEBA || '').trim().toLowerCase();
 const PRUEBA_2 = (process.env.CORREO_PRUEBA_2 || '').trim().toLowerCase();
 const PRUEBAS = [PRUEBA, PRUEBA_2].filter(Boolean);
-const SERVICIO = 'https://empleos-suscripcion.alylliam.workers.dev', RAMA = 'boletin-estado', ARCHIVO = 'estado-boletin.json';
+const SERVICIO = 'https://suscripcion.empleosconimpacto.com', RAMA = 'boletin-estado', ARCHIVO = 'estado-boletin.json';
 const LIMITE = 280; // Brevo gratis: 300 correos al día; se dejan 20 para confirmaciones
 for (const [k, v] of Object.entries({ CLAVE, TOKEN_KEY, PRUEBA })) if (!v) { console.error('Falta', k); process.exit(1); }
 

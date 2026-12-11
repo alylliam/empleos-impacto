@@ -12,7 +12,7 @@ const post = (ruta, b, origin = S, e = env) => worker.fetch(new Request('https:/
 let pedidos = [];
 globalThis.fetch = async (u, o) => {
   pedidos.push({ u: String(u), m: o.method, b: o.body && JSON.parse(o.body) });
-  if (u.includes('/siteverify')) return Response.json({ success: JSON.parse(o.body).response === 'bueno' });
+  if (u.includes('/siteverify')) return Response.json(JSON.parse(o.body).secret === 'mala' ? { success: false, 'error-codes': ['invalid-input-secret'] } : { success: JSON.parse(o.body).response === 'bueno' });
   if (u.includes('/falla/')) return Response.json({ code: 'invalid_parameter', message: 'ana@correo.com' }, { status: 400 });
   if (u.includes('/contacts/lists')) return Response.json({ lists: [{ id: 1, name: 'Boletín diario' }, { id: 2, name: 'Boletín cada lunes' }] });
   return new Response(null, { status: 204 });
@@ -72,6 +72,7 @@ test('abierta: sin pasar Turnstile no se manda nada', async () => {
   assert.ok(pedidos.some(x => /smtp/.test(x.u)));
 });
 test('abierta sin la clave de Turnstile: no acepta a nadie', async () => assert.equal((await post('/suscribir', { correo: 'ana@example.com', pase: 'bueno' }, S, { ...env, ABIERTA: 'si' })).status, 502));
+test('si la clave de Turnstile está mala, es un error del servicio', async () => assert.equal((await post('/suscribir', { correo: 'ana@example.com', pase: 'bueno' }, S, { ...env, ABIERTA: 'si', TURNSTILE_KEY: 'mala' })).status, 502));
 test('tope diario de confirmaciones', async () => {
   const m = new Map(), c = new Contador({ storage: { get: async k => m.get(k), put: async (k, v) => { m.set(k, v); }, deleteAll: async () => m.clear() } });
   const pide = async (dia, quien) => (await (await c.fetch(new Request('https://x/', { method: 'POST', body: JSON.stringify({ dia, quien }) }))).json()).ok;

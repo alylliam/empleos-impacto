@@ -11,7 +11,9 @@ export async function esPersona(secreto, pase, ip) {
     headers: { 'content-type': 'application/json' },
     body: JSON.stringify({ secret: secreto, response: pase, remoteip: ip }),
   });
-  return (await r.json()).success === true;
+  const x = await r.json();
+  if (x['error-codes']?.some(e => e.endsWith('-input-secret'))) throw new Error('TURNSTILE_KEY no sirve'); // que no parezca culpa de la persona
+  return x.success === true;
 }
 
 // Tope diario: ¿queda cupo para mandarle una confirmación más a este correo?

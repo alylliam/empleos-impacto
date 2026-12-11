@@ -26,7 +26,7 @@ export default {
   async fetch(req, env) {
     const url = new URL(req.url), abierta = env.ABIERTA === 'si';
     const origen = req.headers.get('origin') || '';
-    const permitidos = [SITIO, url.origin, ...(abierta ? [] : ['http://localhost:8794'])];
+    const permitidos = [SITIO, url.origin, ...(abierta ? [] : ['http://localhost:8797'])];
     const cors = permitidos.includes(origen) ? { 'access-control-allow-origin': origen, 'access-control-allow-headers': 'content-type', 'access-control-allow-methods': 'POST', vary: 'origin' } : {};
     const json = (d, status = 200) => new Response(JSON.stringify(d), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...cors } });
 

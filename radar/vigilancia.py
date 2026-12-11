@@ -52,12 +52,14 @@ PAGINAS = [
     ("Animal Equality (Igualdad Animal)", "animalequality", "https://animalequality.org/jobs/", ONG, ["Agro"], None),
     ("Sinergia Animal", "sinergia", "https://sinergiaanimal.org/careers", ONG, ["Agro"], None),
     ("World Animal Protection (Proteção Animal Mundial)", "wap", "https://careers.worldanimalprotection.org/WorldAnimalProtection/", ONG, ["Agro"], None),
+    # Consultorías que se publican como "Solicitud de propuestas" en PDF (11/12/2026, pedido de Lily)
+    ("Conservación Internacional Costa Rica", "ci-cr", "https://costa-rica.conservation.org/oportunidades", ONG, ["Naturaleza", "Clima"], "Costa Rica"),
 ]
 
 _EMPLEO = re.compile(
     r"vacan|empleo|trabaj|consultor|consultan|cargo|puesto|position|\bjobs?\b|hiring|career|oportunidad|opportunit|"
     r"convocatoria|deadline|fecha limite|cierre|apply|postul|recruit|officer|manager|coordinat|specialist|especialista|"
-    r"assistant|asistente|ranger|guardaparque|intern|pasant|\btdr\b|terms of reference|terminos de referencia|analyst|analista|director")
+    r"solicitud de propuestas|assistant|asistente|ranger|guardaparque|intern|pasant|\btdr\b|terms of reference|terminos de referencia|analyst|analista|director")
 
 
 def _huellas(html):

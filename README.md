@@ -36,6 +36,5 @@ Web de empleosconimpacto.com. Las vacantes viven en Notion (base **Vacantes**); 
 
 La rama `apertura` trae el cuadro, la política de privacidad y los interruptores encendidos. Para abrir:
 
-1. Poner en `site/index.html` la clave pública de Turnstile.
-2. Poner la fecha de vigencia en `site/privacidad.html` y `REVISAR_HASTA` (una semana después) en `boletin.yml`.
-3. Unir `apertura` a `main` y correr `actualizar.yml`.
+1. Poner la fecha de vigencia en `site/privacidad.html` y `REVISAR_HASTA` (una semana después) en `boletin.yml`.
+2. Unir `apertura` a `main` y correr `actualizar.yml`.

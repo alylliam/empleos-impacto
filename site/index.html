@@ -802,7 +802,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     robot: 'No pudimos comprobar que no eres un robot. Prueba de nuevo o escríbenos a contacto@empleosconimpacto.com.',
     tope: 'Hoy no podemos enviar más confirmaciones. Si ya pediste una, revisa tu spam. Si no, prueba mañana.' };
   // Turnstile, el control contra robots de Cloudflare. Se carga recién al usar el cuadro y solo se muestra si necesita algo de la persona.
-  const TURNSTILE = '1x00000000000000000000AA'; // clave pública de prueba: poner la real antes de abrir
+  const TURNSTILE = '0x4AAAAAAGq63brEtKz2VGYh'; // clave pública
   const susError = k => { $('susError').textContent = SUS_ERR[k] || 'No pudimos suscribirte. Prueba de nuevo en unos minutos.'; };
   let pasePedido = false;
   function pedirPase() {

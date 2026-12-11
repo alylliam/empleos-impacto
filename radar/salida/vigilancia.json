@@ -360,6 +360,7 @@
 "2b2bd8657d67",
 "2b7f93e45629",
 "3d94b5466763",
+"41fca2d822b7",
 "43d9ec1bf754",
 "488e67aebed0",
 "5987e83fad3f",
@@ -368,6 +369,7 @@
 "78f6462da122",
 "850f0b8c0f12",
 "881b1fc025b5",
+"889a13a0c52c",
 "982acb12d1c0",
 "987b7dc1c175",
 "9b8cf53f4211",
@@ -381,6 +383,7 @@
 "d21b5f7a0606",
 "dc044d1261c1",
 "e032712abb36",
+"e5176ccc357d",
 "eeeb0778146e"
 ],
 "https://fund.ar/busquedas/": [
@@ -471,5 +474,17 @@
 "98530ea7dc18",
 "bc8491227b75",
 "ff0ecf039bf0"
+],
+"https://costa-rica.conservation.org/oportunidades": [
+"0b93635e1fe7",
+"22a00ffcb85a",
+"2abaef041604",
+"3717b9efd1e0",
+"65f395220986",
+"92dd84a22e74",
+"9b301baf4ca4",
+"d671a3b6d2aa",
+"d7d3618ceb7a",
+"e3a0c1253d16"
 ]
 }

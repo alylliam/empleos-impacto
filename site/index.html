@@ -157,27 +157,40 @@ form.busca button:hover{background:var(--verde-2)}
 .acerca li{counter-increment:n;display:grid;grid-template-columns:44px 1fr;padding:14px 0;border-top:1px solid var(--linea);color:#2E3A50}
 .acerca li::before{content:counter(n) ".";font-family:var(--serif);font-style:italic;color:var(--verde);font-size:20px}
 .acerca li b{display:block;font-family:var(--serif);font-weight:600;color:var(--navy)}
-.provisorio{display:inline-block;font-size:12px;font-weight:700;background:#F5C451;color:var(--navy);padding:3px 8px;border-radius:2px;margin-left:8px}
 
 /* Suscripción */
 .sus{background:var(--navy);color:#F3ECDD;margin-top:80px}
 .sus .wrap{padding-top:64px;padding-bottom:26px}
-.sus .cols{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.sus .cols{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
 .sus .eti{color:#B9E68A}
 .sus h2{font-family:var(--serif);font-size:42px;font-weight:600;line-height:1.05;margin:10px 0 14px}
 .sus h2 em{font-weight:400;color:#B9E68A}
 .sus p{margin:0;font-size:17px;max-width:44ch;color:#E4DCCB}
 .sus form{background:#F3ECDD;color:var(--navy);padding:26px;border-radius:4px}
-.sus form h3{font-family:var(--serif);margin:0 0 14px;font-size:19px;font-weight:600}
+.sus fieldset{border:0;padding:0;margin:0 0 20px}
+.sus legend,.sus .correo{display:block;font-family:var(--serif);font-size:18px;font-weight:600;padding:0;margin:0 0 9px}
+.sus legend i{font-family:var(--grot);font-style:normal;font-weight:400;font-size:14px;color:var(--suave);margin-left:6px}
 .sus .campo{display:flex;gap:8px}
-.sus input[type=email]{flex:1;border:1px solid var(--navy);border-radius:3px;padding:12px 14px;background:#FFFDF8;outline:0}
+.sus input[type=email]{flex:1;border:1px solid var(--navy);border-radius:3px;padding:12px 14px;background:var(--blanco)}
 .sus button{border:0;background:var(--verde);color:#fff;font-weight:600;padding:0 20px;border-radius:3px;cursor:pointer}
-.sus .temas-sus{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.sus .temas-sus{display:flex;flex-wrap:wrap;gap:6px}
 .sus .temas-sus label{cursor:pointer;position:relative}
 .sus .temas-sus input{position:absolute;opacity:0}
-.sus .temas-sus span{display:inline-block;padding:5px 12px;border-radius:999px;border:1px solid var(--navy);font-size:14px}
+.sus .temas-sus span{display:inline-block;padding:7px 14px;border-radius:999px;border:1px solid var(--navy);font-size:15px}
 .sus .temas-sus input:checked + span{background:var(--c);border-color:var(--c);font-weight:600}
 .sus .temas-sus input:focus-visible + span{outline:2px solid var(--verde);outline-offset:2px}
+.sus .masPais{width:100%;margin-top:10px;border:1px solid var(--navy);border-radius:3px;padding:10px 12px;background:var(--blanco)}
+.sus .paises{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sus .paises button{background:var(--navy);font-weight:500;font-size:15px;padding:7px 14px;border-radius:999px}
+.sus .resumen{max-width:none;color:var(--navy);font-size:15px;line-height:1.45;border-left:3px solid var(--verde);padding:2px 0 2px 12px;margin:0 0 18px}
+.sus .trampa{position:absolute;left:-9999px}
+.sus .pase{margin-top:10px}
+.sus .error{color:var(--alerta);font-size:15px;margin:8px 0 0;max-width:none}
+.sus .paises:empty,.sus .pase:empty,.sus .error:empty{display:none}
+.sus button:disabled{opacity:.6}
+.sus .listo h3{font-family:var(--serif);font-size:24px;font-weight:600;margin:0 0 10px}
+.sus .listo p{color:var(--navy);max-width:none;margin-bottom:12px;overflow-wrap:anywhere}
+.sus .listo button{padding:11px 18px}
 .sus small{color:var(--suave);font-size:13px;display:block;margin-top:10px}
 
 footer{background:#14203A;color:#C9CFDA;font-size:13px}
@@ -262,6 +275,8 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   .pager{flex-direction:column;align-items:center}
   .pnums{order:1}
   .ptam{order:2;text-align:center}
+  .sus form{padding:22px 18px}
+  .sus h2{font-size:34px}
   .sus .campo{flex-direction:column}
   .sus button{padding:12px}
 }
@@ -358,20 +373,47 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   <section class="sus" id="suscripcion"><div class="wrap">
     <div class="cols">
       <div>
-        <span class="eti">Suscripción</span><span class="provisorio">Próximamente</span>
+        <span class="eti">Suscripción</span>
         <h2>Recibe las vacantes nuevas <em>en tu correo</em>.</h2>
-        <p>Tú eliges tus temas y la frecuencia.</p>
+        <p>Tú eliges dónde, qué temas y cada cuánto.</p>
       </div>
       <form id="fSus">
-        <h3>¿Qué temas te interesan?</h3>
-        <div class="temas-sus" id="temasSus"></div>
-        <h3>¿Cada cuánto?</h3>
-        <div class="temas-sus" role="radiogroup" aria-label="Frecuencia">
-          <label style="--c:#B9E68A"><input type="radio" name="frec" value="diaria"><span>Diaria</span></label>
-          <label style="--c:#B9E68A"><input type="radio" name="frec" value="semanal" checked><span>Semanal</span></label>
+        <div id="susCampos">
+          <fieldset><legend>¿Dónde? <i>Puedes marcar varias</i></legend>
+            <div class="temas-sus" id="susDonde"></div>
+            <select class="masPais" id="susPais" aria-label="Agregar un país"></select>
+            <div class="paises" id="susPaises"></div>
+          </fieldset>
+          <fieldset><legend>¿Qué modalidad? <i>Si no marcas, recibes todas</i></legend>
+            <div class="temas-sus">
+              <label style="--c:#B9E68A"><input type="checkbox" name="mod" value="Presencial"><span>Presencial</span></label>
+              <label style="--c:#B9E68A"><input type="checkbox" name="mod" value="Híbrido"><span>Híbrido</span></label>
+              <label style="--c:#B9E68A"><input type="checkbox" name="mod" value="Remoto"><span>Remoto</span></label>
+            </div>
+          </fieldset>
+          <fieldset><legend>¿Qué temas? <i>Si no marcas, recibes todos</i></legend>
+            <div class="temas-sus" id="temasSus"></div>
+          </fieldset>
+          <fieldset><legend>¿Cada cuánto?</legend>
+            <div class="temas-sus">
+              <label style="--c:#B9E68A"><input type="radio" name="frec" value="diaria"><span>Diario</span></label>
+              <label style="--c:#B9E68A"><input type="radio" name="frec" value="semanal" checked><span>Cada lunes</span></label>
+            </div>
+          </fieldset>
+          <p class="resumen" id="susResumen" aria-live="polite"></p>
+          <label class="correo" for="susCorreo">Tu correo</label>
+          <div class="campo"><input type="email" id="susCorreo" required autocomplete="email" placeholder="tu@correo.com"><button type="submit">Suscribirme</button></div>
+          <input class="trampa" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="pase" id="susPase"></div>
+          <p class="error" id="susError" role="alert"></p>
+          <small>Al suscribirte, aceptas recibir vacantes por correo y nuestra <a href="privacidad.html" target="_blank" rel="noopener">Política de privacidad</a>. Puedes darte de baja cuando quieras.</small>
         </div>
-        <div class="campo"><input type="email" placeholder="tu@correo.com" aria-label="Correo electrónico"><button type="submit">Suscribirme</button></div>
-        <small id="susMsg">Puedes darte de baja cuando quieras.</small>
+        <div class="listo" id="susListo" hidden tabindex="-1">
+          <h3>Revisa tu correo</h3>
+          <p>Te enviamos un enlace a <b id="susA"></b>. Ábrelo para confirmar tu suscripción.</p>
+          <small>Si no lo ves, revisa la carpeta de spam.</small><br>
+          <button type="button" id="susVolver">Volver</button>
+        </div>
       </form>
     </div>
     <div class="arriba"><a href="#arriba">↑ Volver arriba</a></div>
@@ -380,7 +422,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
 
 <footer><div class="wrap">
   <b>Empleos con Impacto LATAM</b>
-  <span>empleosconimpacto.com · <a href="https://www.linkedin.com/company/empleos-con-impacto-latam" target="_blank" rel="noopener">LinkedIn</a></span>
+  <span>empleosconimpacto.com · <a href="https://www.linkedin.com/company/empleos-con-impacto-latam" target="_blank" rel="noopener">LinkedIn</a> · <a href="privacidad.html">Política de privacidad</a></span>
   <span class="creditos">Fotos: Neil Palmer / CIAT (portada), Diego Delso (Desarrollo Social) y Bruno Rijsman (Acerca de), Wikimedia Commons, CC BY-SA. Andres Hernandez (Agro), Paulius Dragunas (Clima), Roberto Zuniga (Naturaleza) y Adrian Dascal (Finanzas), Unsplash.</span>
 </div></footer>
 
@@ -712,8 +754,88 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   $('grupos').addEventListener('click', e => { const b = e.target.closest('[data-mas]'); if (b) { const k = b.dataset.mas; abiertos.has(k) ? abiertos.delete(k) : abiertos.add(k); filtros(); } });
   $('limpiar').addEventListener('click', () => { GRUPOS.forEach(g => sel[g.k].clear()); pagina = 1; pintar(); filtros(); });
 
-  $('temasSus').innerHTML = TEMAS.map((t, i) => `<label style="--c:${t.color}"><input type="checkbox"${i === 0 ? ' checked' : ''}><span>${esc(t.id)}</span></label>`).join('');
-  $('fSus').addEventListener('submit', e => { e.preventDefault(); $('susMsg').textContent = 'Muy pronto: todavía estamos preparando el envío por correo.'; });
+  // Suscripción
+  const SUS_REG = {
+    'Centroamérica': ['Belice','Costa Rica','El Salvador','Guatemala','Honduras','Nicaragua','Panamá'],
+    'Sudamérica': ['Argentina','Bolivia','Brasil','Chile','Colombia','Ecuador','Guyana','Paraguay','Perú','Suriname','Uruguay','Venezuela'],
+    'Caribe': ['Barbados','Cuba','Dominica','Granada','Haití','Jamaica','Puerto Rico','República Dominicana','Trinidad y Tobago'] };
+  const SUS_PAIS = [...Object.values(SUS_REG).flat(), 'México'].sort((a, b) => a.localeCompare(b, 'es'));
+  const susR = new Set(), susP = new Set();
+  const y = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' y ' + l[l.length - 1];
+  $('temasSus').innerHTML = TEMAS.map(t => `<label style="--c:${t.color}"><input type="checkbox" name="tema" value="${esc(t.id)}"><span>${esc(t.id)}</span></label>`).join('');
+  $('susDonde').innerHTML = ['Toda LATAM', ...Object.keys(SUS_REG)].map(r => `<label style="--c:#B9E68A"><input type="checkbox" name="donde" value="${r}"><span>${r}</span></label>`).join('');
+  function susCalza(j) {
+    const mods = susMods(), abierta = /^Remoto .*(LATAM|Américas|global)/.test(j.m);
+    if (mods.length && !mods.some(m => j.m.startsWith(m))) return false;
+    const temas = susTemas();
+    if (temas.length && !j.v.some(x => temas.includes(x))) return false;
+    if (!susR.size && !susP.size) return true;
+    if (abierta || susR.has(j.r)) return true;
+    const ps = [...susP, ...[...susR].flatMap(r => SUS_REG[r])];
+    return j.p.some(p => ps.includes(p)) || (susP.has('México') && j.r === 'México');
+  }
+  const susMods = () => [...$('fSus').querySelectorAll('[name=mod]:checked')].map(x => x.value);
+  const susTemas = () => [...$('fSus').querySelectorAll('[name=tema]:checked')].map(x => x.value);
+  function susPintar() {
+    const f = $('fSus'), todo = !susR.size && !susP.size, temas = susTemas(), mods = susMods(), rem = mods.length === 1 && mods[0] === 'Remoto';
+    f.querySelectorAll('[name=donde]').forEach(c => { c.checked = c.value === 'Toda LATAM' ? todo : susR.has(c.value); });
+    $('susPais').innerHTML = '<option value="">+ Agregar un país</option>' + SUS_PAIS.filter(p => !susP.has(p)).map(p => `<option>${p}</option>`).join('');
+    $('susPaises').innerHTML = [...susP].map(p => `<button type="button" data-p="${p}" aria-label="Quitar ${p}">${p} ✕</button>`).join('');
+    const n = jobs.filter(susCalza).length;
+    const que = 'vacantes nuevas' + (mods.length ? ' en modalidad ' + mods.map(m => m.toLowerCase().replace(/o$/, 'a')).join(', ').replace(/, ([^,]*)$/, ' o $1') : '') + (temas.length ? ' de ' + y(temas) : ' de todos los temas');
+    const donde = todo ? 'en toda LATAM' : 'en ' + y([...susR, ...susP].map(x => x === 'Caribe' ? 'el Caribe' : x)) + (!mods.length || mods.includes('Remoto') ? `, más las ${rem ? '' : 'remotas '}abiertas a toda LATAM` : '');
+    $('susResumen').innerHTML = `<b>Recibirás ${f.elements.frec.value === 'diaria' ? 'cada día' : 'cada lunes'}:</b> ${que} ${donde}.<br>${falla ? '' : n ? `Hoy hay <b>${n}</b> ${n === 1 ? 'vacante abierta' : 'vacantes abiertas'} así.` : 'Hoy no hay ninguna así. Te escribiremos cuando aparezca.'}`;
+  }
+  $('fSus').addEventListener('change', e => {
+    const t = e.target;
+    if (t.name === 'donde') {
+      if (t.value === 'Toda LATAM') { susR.clear(); susP.clear(); }
+      else t.checked ? susR.add(t.value) : susR.delete(t.value);
+    }
+    if (t.id === 'susPais' && t.value) susP.add(t.value);
+    if (t.id !== 'susCorreo') susPintar();
+  });
+  $('susPaises').addEventListener('click', e => { const b = e.target.closest('[data-p]'); if (b) { susP.delete(b.dataset.p); susPintar(); $('susPais').focus(); } });
+  const SUS_URL = 'https://suscripcion.empleosconimpacto.com/suscribir';
+  const SUS_ERR = { correo: 'Revisa tu correo: parece que tiene un error.', espera: 'Hubo muchos intentos. Espera un minuto y prueba de nuevo.', cerrada: 'La suscripción todavía no está abierta.',
+    pase: 'Espera unos segundos a que termine la verificación y prueba de nuevo.',
+    robot: 'No pudimos comprobar que no eres un robot. Prueba de nuevo o escríbenos a contacto@empleosconimpacto.com.',
+    tope: 'Hoy no podemos enviar más confirmaciones. Si ya pediste una, revisa tu spam. Si no, prueba mañana.' };
+  // Turnstile, el control contra robots de Cloudflare. Se carga recién al usar el cuadro y solo se muestra si necesita algo de la persona.
+  const TURNSTILE = '1x00000000000000000000AA'; // clave pública de prueba: poner la real antes de abrir
+  const susError = k => { $('susError').textContent = SUS_ERR[k] || 'No pudimos suscribirte. Prueba de nuevo en unos minutos.'; };
+  let pasePedido = false;
+  function pedirPase() {
+    if (pasePedido) return;
+    pasePedido = true;
+    const s = document.createElement('script');
+    s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+    s.onload = () => turnstile.render('#susPase', { sitekey: TURNSTILE, theme: 'light', language: 'es', appearance: 'interaction-only', size: $('susCampos').clientWidth < 300 ? 'compact' : 'flexible' });
+    s.onerror = () => { pasePedido = false; susError('robot'); };
+    document.head.append(s);
+  }
+  $('fSus').addEventListener('focusin', pedirPase);
+  $('fSus').addEventListener('submit', async e => {
+    e.preventDefault();
+    const f = e.target, b = f.querySelector('[type=submit]');
+    pedirPase();
+    const pase = window.turnstile?.getResponse('#susPase');
+    if (!pase) return susError('pase');
+    b.disabled = true; $('susError').textContent = '';
+    let r;
+    try {
+      const x = await fetch(SUS_URL, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
+        correo: $('susCorreo').value, regiones: [...susR], paises: [...susP], modalidades: susMods(), temas: susTemas(), frecuencia: f.elements.frec.value, web: f.elements.web.value, pase }) });
+      r = await x.json();
+    } catch { r = { error: 'red' }; }
+    b.disabled = false;
+    turnstile.reset('#susPase'); // el pase sirve una sola vez
+    if (r.error) return susError(r.error);
+    $('susA').textContent = $('susCorreo').value;
+    $('susCampos').hidden = true; $('susListo').hidden = false; $('susListo').focus();
+  });
+  $('susVolver').addEventListener('click', () => { $('susListo').hidden = true; $('susCampos').hidden = false; $('susCorreo').focus(); });
+  susPintar();
 
   const flot = $('flotante');
   addEventListener('scroll', () => flot.classList.toggle('ver', scrollY > 900), { passive: true });

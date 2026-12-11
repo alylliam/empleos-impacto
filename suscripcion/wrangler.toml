@@ -8,7 +8,7 @@ routes = [{ pattern = "suscripcion.empleosconimpacto.com", custom_domain = true 
 
 # ABIERTA = "no": solo acepta las direcciones de los secretos CORREO_PRUEBA y CORREO_PRUEBA_2. Cambiar a "si" el día de la apertura.
 [vars]
-ABIERTA = "no"
+ABIERTA = "si"
 
 # Máximo 5 pedidos por minuto desde una misma dirección IP.
 [[ratelimits]]

@@ -175,6 +175,8 @@ for (const f of ['favicon.svg', 'apple-touch-icon.png', 'imagen-redes.png']) {
 // Fotos del sitio (carpeta site/fotos/)
 try { await cp('site/fotos', 'dist/fotos', { recursive: true }); }
 catch (e) { console.warn('Aviso: no encontré site/fotos; la web se publica sin fotos.'); }
+// Política de privacidad (página aparte, ya trae su propio <head>)
+await copyFile('site/privacidad.html', 'dist/privacidad.html');
 const cabecera = [
   '<meta charset="utf-8">',
   '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',

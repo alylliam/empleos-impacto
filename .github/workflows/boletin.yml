@@ -23,7 +23,7 @@ permissions:
 concurrency:
   group: boletin
 env:
-  BOLETIN_ABIERTO: 'no'
+  BOLETIN_ABIERTO: 'si'
   # Hasta este día (incluido), Lily revisa una muestra antes de cada envío. El día de la apertura: poner una semana después.
   REVISAR_HASTA: '2026-12-11'
 jobs:

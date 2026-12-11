@@ -20,4 +20,4 @@ export const textoAviso = `Te mandé la muestra del boletín a tu correo.
 - **Si hay algo que corregir:** corrígelo en Notion, publica el sitio y después ciérralo.
 - **Para no enviarlo hoy:** no hagas nada, o ciérralo con la opción **Close as not planned**.
 
-Tienes hasta las 21:00 de Chile. Lo que no salga hoy queda para el próximo boletín.`;
+Tienes hasta las 21:00 de Chile. Si hoy no sale, mañana te llega otra muestra con lo pendiente, también el semanal.`;

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { calza, elegir, abiertaEl, mezclar } from './calce.mjs';
+import { calza, elegir, abiertaEl, leToca, lunesDe, mezclar, tocaSemanal } from './calce.mjs';
 import { armar, leerActualizado } from './correo.mjs';
 import { conFranja, queHacer, soloRevisadas } from './revision.mjs';
 const P = (x = {}) => ({ regiones: [], paises: [], modalidades: [], temas: [], frecuencia: 'semanal', ...x });
@@ -23,6 +23,23 @@ test('el diario no repite lo de ayer y el lunes trae lo posterior al lunes pasad
   assert.deepEqual(elegir(l, P({ frecuencia: 'diaria' }), e, '2026-12-14').nuevas.map(v => v.u), ['c']);
   const s = elegir(l, P(), e, '2026-12-14');
   assert.deepEqual(s.nuevas.map(v => v.u).sort(), ['b', 'c']); assert.deepEqual(s.pronto.map(v => v.u), ['d']);
+});
+test('quien se quedó sin correo recibe lo acumulado, sin repetir', () => {
+  const l = ['a', 'b', 'c', 'vieja'].map(u => V({ u })), e = { ultimoLunes: '2026-12-07', vistas: { a: '2026-12-14', b: '2026-12-15', c: '2026-12-16', vieja: '2026-11-20' } };
+  const ve = (frecuencia, ultimo) => elegir(l, P({ frecuencia }), e, '2026-12-16', ultimo).nuevas.map(v => v.u).sort();
+  assert.deepEqual(ve('diaria', '2026-12-15'), ['c']);
+  assert.deepEqual(ve('diaria', '2026-12-14'), ['b', 'c']);
+  assert.deepEqual(ve('diaria', '2026-10-01'), ['a', 'b', 'c']);
+  assert.deepEqual(ve('diaria'), ['c']);
+  assert.deepEqual(ve('semanal', '2026-12-07'), ['a', 'b', 'c']);
+});
+test('el semanal sale el lunes y, si no se completó, sigue tocando', () => {
+  const antes = { ultimoLunes: '2026-12-07' }, listo = { ultimoLunes: '2026-12-14' };
+  assert.deepEqual(['2026-12-14', '2026-12-18', '2026-12-20'].map(lunesDe), ['2026-12-14', '2026-12-14', '2026-12-14']);
+  assert.deepEqual([tocaSemanal(antes, '2026-12-11'), tocaSemanal(antes, '2026-12-14'), tocaSemanal(antes, '2026-12-15'), tocaSemanal(listo, '2026-12-15')], [false, true, true, false]);
+  assert.ok(leToca('semanal', '2026-12-07', antes, '2026-12-15') && leToca('semanal', undefined, antes, '2026-12-15'));
+  assert.ok(!leToca('semanal', '2026-12-14', antes, '2026-12-15') && !leToca('semanal', '2026-12-07', listo, '2026-12-15'));
+  assert.ok(leToca('diaria', '2026-12-14', listo, '2026-12-15') && !leToca('diaria', '2026-12-15', listo, '2026-12-15'));
 });
 test('sin vacantes no hay correo', () => assert.equal(armar(P(), { pronto: [], nuevas: [] }, '2026-12-14', N), null));
 test('el correo', () => {

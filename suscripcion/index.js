@@ -7,6 +7,8 @@ import { limpiar, correoValido, resumen, MOTIVOS } from './opciones.js';
 import { crear, abrir } from './token.js';
 import { guardar, leer, baja, enviar } from './brevo.js';
 import { pagina } from './pagina.js';
+import { esPersona, hayCupo } from './robots.js';
+export { Contador } from './robots.js';
 
 const DIA = 86400000;
 const SITIO = 'https://empleosconimpacto.com';
@@ -53,7 +55,9 @@ export default {
           const correo = correoValido(b?.correo);
           if (!correo) return json({ error: 'correo' }, 400);
           if (!abierta && ![env.CORREO_PRUEBA, env.CORREO_PRUEBA_2].map(correoValido).includes(correo)) return json({ error: 'cerrada' }, 403);
-          if (env.LIMITE && !(await env.LIMITE.limit({ key: 'c:' + correo })).success) return json({ error: 'espera' }, 429);
+          // En modo de prueba, Turnstile es opcional; abierta, sin su clave no se acepta a nadie.
+          if ((abierta || env.TURNSTILE_KEY) && !(await esPersona(env.TURNSTILE_KEY, b.pase, ip))) return json({ error: 'robot' }, 403);
+          if (env.CONTADOR && !(await hayCupo(env.CONTADOR, env.TOKEN_KEY, correo))) return json({ error: 'tope' }, 429);
           const p = limpiar(b);
           const t = await crear(env.TOKEN_KEY, { tipo: 'confirmar', correo, p, vence: Date.now() + 7 * DIA });
           await enviar(env.BREVO_API_KEY, correo, 'Confirma tu suscripción a Empleos con Impacto LATAM', correoConfirmar(`${url.origin}/p#c=${t}`, p));

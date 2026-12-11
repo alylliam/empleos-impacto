@@ -2,14 +2,18 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { limpiar, correoValido, resumen } from './opciones.js';
 import { crear, abrir } from './token.js';
-import worker from './index.js';
+import worker, { Contador } from './index.js';
+import { brevo } from './brevo.js';
+import { CORREOS_DIA } from './opciones.js';
 
 const K = 'x'.repeat(40), S = 'https://empleosconimpacto.com';
 const env = { ABIERTA: 'no', TOKEN_KEY: K, BREVO_API_KEY: 'k', CORREO_PRUEBA: 'prueba@example.com' };
-const post = (ruta, b, origin = S) => worker.fetch(new Request('https://w.test' + ruta, { method: 'POST', headers: { 'content-type': 'application/json', ...(origin && { origin }) }, body: JSON.stringify(b) }), env);
+const post = (ruta, b, origin = S, e = env) => worker.fetch(new Request('https://w.test' + ruta, { method: 'POST', headers: { 'content-type': 'application/json', ...(origin && { origin }) }, body: JSON.stringify(b) }), e);
 let pedidos = [];
 globalThis.fetch = async (u, o) => {
   pedidos.push({ u: String(u), m: o.method, b: o.body && JSON.parse(o.body) });
+  if (u.includes('/siteverify')) return Response.json({ success: JSON.parse(o.body).response === 'bueno' });
+  if (u.includes('/falla/')) return Response.json({ code: 'invalid_parameter', message: 'ana@correo.com' }, { status: 400 });
   if (u.includes('/contacts/lists')) return Response.json({ lists: [{ id: 1, name: 'Boletín diario' }, { id: 2, name: 'Boletín cada lunes' }] });
   return new Response(null, { status: 204 });
 };
@@ -54,8 +58,33 @@ test('la baja bloquea y borra lo elegido', async () => {
   assert.equal((await post('/baja', { t, motivo: 'trabajo' })).status, 200);
   const b = pedidos.find(x => x.b?.emailBlacklisted);
   assert.deepEqual([b.b.attributes.TEMAS, b.b.attributes.MOTIVO_BAJA], ['', 'trabajo']);
+  assert.deepEqual([b.b.attributes.CONFIRMADO, b.b.attributes.ULTIMO_ENVIO], ['', '']);
   pedidos = [];
   const r = await worker.fetch(new Request('https://w.test/baja-1clic?t=' + t, { method: 'POST' }), env);
   assert.equal(r.status, 200); assert.ok(pedidos.some(x => x.b?.emailBlacklisted));
 });
 test('un enlace falso no hace nada', async () => { assert.equal((await post('/baja', { t: 'falso' })).status, 400); assert.equal(pedidos.length, 0); });
+test('abierta: sin pasar Turnstile no se manda nada', async () => {
+  const e = { ...env, ABIERTA: 'si', TURNSTILE_KEY: 't' }, va = pase => post('/suscribir', { correo: 'ana@example.com', pase }, S, e);
+  for (const pase of [undefined, '', 5, 'malo', 'x'.repeat(3000)]) assert.equal((await va(pase)).status, 403);
+  assert.ok(!pedidos.some(x => /smtp/.test(x.u)));
+  assert.equal((await va('bueno')).status, 200);
+  assert.ok(pedidos.some(x => /smtp/.test(x.u)));
+});
+test('abierta sin la clave de Turnstile: no acepta a nadie', async () => assert.equal((await post('/suscribir', { correo: 'ana@example.com', pase: 'bueno' }, S, { ...env, ABIERTA: 'si' })).status, 502));
+test('tope diario de confirmaciones', async () => {
+  const m = new Map(), c = new Contador({ storage: { get: async k => m.get(k), put: async (k, v) => { m.set(k, v); }, deleteAll: async () => m.clear() } });
+  const pide = async (dia, quien) => (await (await c.fetch(new Request('https://x/', { method: 'POST', body: JSON.stringify({ dia, quien }) }))).json()).ok;
+  assert.deepEqual([await pide('1', 'a'), await pide('1', 'a'), await pide('1', 'a'), await pide('1', 'a')], [true, true, true, false]);
+  for (let i = 3; i < CORREOS_DIA.confirmaciones; i++) assert.ok(await pide('1', 'p' + i));
+  assert.equal(await pide('1', 'z'), false);
+  assert.equal(await pide('2', 'a'), true);
+  const e = { ...env, CONTADOR: { idFromName: x => x, get: () => ({ fetch: async () => Response.json({ ok: false }) }) } };
+  assert.equal((await post('/suscribir', { correo: 'prueba@example.com' }, S, e)).status, 429);
+  assert.equal(pedidos.length, 0);
+});
+test('los errores de Brevo nunca muestran el correo', async () => {
+  const error = await brevo('k', 'PUT', '/falla/ana%40correo.com').catch(x => x);
+  assert.equal(error.message, 'Brevo PUT /falla: 400 invalid_parameter');
+  assert.ok(!JSON.stringify({ ...error }).includes('ana'));
+});

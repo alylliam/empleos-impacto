@@ -8,7 +8,11 @@ export async function brevo(clave, metodo, ruta, cuerpo) {
     body: cuerpo && JSON.stringify(cuerpo),
   });
   const t = await r.text();
-  if (!r.ok) throw Object.assign(new Error(`Brevo ${metodo} ${ruta.split('/').slice(0, 3).join('/')}: ${r.status}`), { estado: r.status, cuerpo: t });
+  if (!r.ok) {
+    let codigo = ''; try { codigo = JSON.parse(t).code; } catch {}
+    // Los registros de GitHub son públicos: el mensaje solo lleva el comienzo de la ruta, nunca el correo.
+    throw Object.assign(new Error(`Brevo ${metodo} /${ruta.split(/[/?]/)[1]}: ${r.status} ${codigo}`), { estado: r.status });
+  }
   return t ? JSON.parse(t) : null;
 }
 let listas;
@@ -37,10 +41,10 @@ export async function leer(clave, correo) {
     return { regiones: separa(a.REGIONES), paises: separa(a.PAISES), modalidades: separa(a.MODALIDADES), temas: separa(a.TEMAS), frecuencia: a.FRECUENCIA };
   } catch (e) { if (e.estado === 404) return null; throw e; }
 }
-// Baja: deja el correo bloqueado (para no volver a escribirle) y borra lo que había elegido.
+// Baja: deja el correo bloqueado (para no volver a escribirle) y el motivo, si lo dio. Borra todo lo demás.
 export async function baja(clave, correo, motivo) {
   const ids = await idsListas(clave);
-  const attributes = { REGIONES: '', PAISES: '', MODALIDADES: '', TEMAS: '', FRECUENCIA: '' };
+  const attributes = { REGIONES: '', PAISES: '', MODALIDADES: '', TEMAS: '', FRECUENCIA: '', CONFIRMADO: '', ULTIMO_ENVIO: '' };
   if (motivo) attributes.MOTIVO_BAJA = motivo;
   const ruta = '/contacts/' + encodeURIComponent(correo);
   try {

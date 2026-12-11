@@ -12,4 +12,4 @@ try {
   for (const name of Object.values(LISTAS))
     if (!lists.some(l => l.name === name)) { await brevo(k, 'POST', '/contacts/lists', { name, folderId: carpeta }); console.log('Lista creada:', name); }
   console.log('Brevo listo.');
-} catch (e) { console.error(e.message, e.cuerpo || ''); process.exit(1); }
+} catch (e) { console.error(e.message); process.exit(1); }

@@ -6,9 +6,9 @@
 //   ABIERTO=si   → escribe a todas las personas suscritas; con cualquier otro valor, solo a CORREO_PRUEBA y CORREO_PRUEBA_2.
 //   AVISAR=si    → si hoy no salió, termina con error para que se abra un aviso.
 import { brevo, idsListas } from '../suscripcion/brevo.js';
-import { limpiar } from '../suscripcion/opciones.js';
+import { CORREOS_DIA, limpiar } from '../suscripcion/opciones.js';
 import { crear } from '../suscripcion/token.js';
-import { elegir } from './calce.mjs';
+import { elegir, lunesDe, restar, leToca, tocaSemanal } from './calce.mjs';
 import { armar, leerActualizado } from './correo.mjs';
 import { conFranja, queHacer, soloRevisadas, textoAviso, tituloAviso } from './revision.mjs';
 
@@ -17,13 +17,12 @@ const PRUEBA = (process.env.CORREO_PRUEBA || '').trim().toLowerCase();
 const PRUEBA_2 = (process.env.CORREO_PRUEBA_2 || '').trim().toLowerCase();
 const PRUEBAS = [PRUEBA, PRUEBA_2].filter(Boolean);
 const SERVICIO = 'https://suscripcion.empleosconimpacto.com', RAMA = 'boletin-estado', ARCHIVO = 'estado-boletin.json';
-const LIMITE = 280; // Brevo gratis: 300 correos al día; se dejan 20 para confirmaciones
 for (const [k, v] of Object.entries({ CLAVE, TOKEN_KEY, PRUEBA })) if (!v) { console.error('Falta', k); process.exit(1); }
 
 const chile = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Santiago', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(new Date());
 const parte = t => chile.find(x => x.type === t).value;
 const hoy = `${parte('year')}-${parte('month')}-${parte('day')}`, hora = +parte('hour');
-const semana = new Date(hoy + 'T12:00:00Z').getUTCDay(), esLunes = semana === 1;
+const semana = new Date(hoy + 'T12:00:00Z').getUTCDay();
 const salir = (txt, error) => { console.log(txt); process.exit(error ? 1 : 0); };
 
 const datos = await (await fetch('https://empleosconimpacto.com/vacantes.json?t=' + Date.now())).json();
@@ -49,9 +48,9 @@ async function guardarEstado({ sha, ...estado }) {
   if (!r.ok) throw new Error('No pude guardar el estado: ' + r.status);
   return (await r.json()).content.sha;
 }
-async function mandar(correo, p, estado, prefijo = '') {
+async function mandar(correo, p, estado, { ultimo, prefijo = '' } = {}) {
   const t = await crear(TOKEN_KEY, { tipo: 'gestion', correo });
-  const c = armar(p, elegir(datos.vacantes, p, estado, hoy), hoy, { cambiar: `${SERVICIO}/p#g=${t}`, baja: `${SERVICIO}/p#b=${t}` });
+  const c = armar(p, elegir(datos.vacantes, p, estado, hoy, ultimo), hoy, { cambiar: `${SERVICIO}/p#g=${t}`, baja: `${SERVICIO}/p#b=${t}` });
   if (!c) return false;
   await brevo(CLAVE, 'POST', '/smtp/email', {
     sender: { name: 'Empleos con Impacto LATAM', email: 'boletin@empleosconimpacto.com' }, replyTo: { email: 'contacto@empleosconimpacto.com' },
@@ -63,7 +62,7 @@ async function mandar(correo, p, estado, prefijo = '') {
 // Manda a Lily el boletín del día con todas las vacantes y abre el aviso para su OK. Devuelve false si no hay nada que mandar.
 async function mandarMuestra() {
   const sitio = 'https://empleosconimpacto.com/', piezas = [];
-  for (const frecuencia of esLunes ? ['semanal', 'diaria'] : ['diaria']) {
+  for (const frecuencia of tocaSemanal(estado, hoy) ? ['semanal', 'diaria'] : ['diaria']) {
     const p = limpiar({ frecuencia }), c = armar(p, elegir(datos.vacantes, p, estado, hoy), hoy, { cambiar: sitio, baja: sitio }, true);
     if (c) piezas.push({ ...c, frecuencia });
   }
@@ -89,7 +88,7 @@ if (MODO === 'prueba') {
   const c = await brevo(CLAVE, 'GET', '/contacts/' + encodeURIComponent(para));
   const p = { ...perfil(c.attributes || {}), frecuencia: TIPO === 'diaria' ? 'diaria' : 'semanal' };
   const estado = await leerEstado();
-  salir(await mandar(para, p, estado, '[Prueba] ') ? 'Correo de prueba enviado.' : 'No hay vacantes que calcen hoy: no se envió.');
+  salir(await mandar(para, p, estado, { prefijo: '[Prueba] ' }) ? 'Correo de prueba enviado.' : 'No hay vacantes que calcen hoy: no se envió.');
 }
 
 if (semana === 0 || semana === 6) salir('Fin de semana: no hay envío.');
@@ -98,7 +97,8 @@ const estado = await leerEstado();
 if (estado.ultimoEnvio === hoy) salir('El boletín de hoy ya salió.');
 const aprobado = MODO === 'aprobado';
 if (aprobado && TITULO !== tituloAviso(hoy)) salir('Ese aviso es de otro día: no se envía.');
-if (hora < 9 || hora >= (aprobado ? 21 : 16)) salir('Fuera del horario de envío.');
+// GitHub puede atrasar horas la corrida de las 14:00: si hoy no hubo ni muestra ni boletín, avisa igual.
+if (hora < 9 || hora >= (aprobado ? 21 : 16)) salir('Fuera del horario de envío.', AVISAR === 'si' && estado.muestra?.dia !== hoy);
 if (!pub || pub.dia !== hoy || pub.hora < 9) salir('El sitio todavía no se publica hoy en la mañana.', AVISAR === 'si');
 
 const paso = queHacer({ hasta: REVISAR_HASTA, estado, hoy, aprobado });
@@ -111,32 +111,36 @@ datos.vacantes = soloRevisadas(datos.vacantes, estado, hoy);
 for (const v of datos.vacantes) estado.vistas[v.u] ??= hoy;
 const ids = await idsListas(CLAVE);
 const personas = [];
-for (const id of esLunes ? [ids.semanal, ids.diaria] : [ids.diaria])
+const semanal = tocaSemanal(estado, hoy);
+for (const id of semanal ? [ids.semanal, ids.diaria] : [ids.diaria])
   for (let offset = 0; ; offset += 500) {
     const { contacts = [] } = await brevo(CLAVE, 'GET', `/contacts/lists/${id}/contacts?limit=500&offset=${offset}`);
     personas.push(...contacts);
     if (contacts.length < 500) break;
   }
+// Primero quienes llevan más tiempo sin correo: así el límite diario no deja siempre fuera a los mismos.
+personas.sort((a, b) => (a.attributes?.ULTIMO_ENVIO || '').localeCompare(b.attributes?.ULTIMO_ENVIO || ''));
 let enviados = 0, sinVacantes = 0, fallas = 0, pendientes = 0;
 const ya = new Set();
 for (const c of personas) {
   const correo = String(c.email).toLowerCase(), a = c.attributes || {};
-  if (ya.has(correo) || c.emailBlacklisted || !a.CONFIRMADO || a.ULTIMO_ENVIO === hoy || (ABIERTO !== 'si' && !PRUEBAS.includes(correo))) continue;
+  if (ya.has(correo) || c.emailBlacklisted || !a.CONFIRMADO || (ABIERTO !== 'si' && !PRUEBAS.includes(correo))) continue;
   ya.add(correo);
   const p = perfil(a);
-  if (p.frecuencia === 'semanal' && !esLunes) continue;
-  if (enviados >= LIMITE) { pendientes++; continue; }
+  if (!leToca(p.frecuencia, a.ULTIMO_ENVIO, estado, hoy)) continue;
+  if (enviados >= CORREOS_DIA.boletin) { pendientes++; continue; }
   try {
-    if (!await mandar(correo, p, estado)) { sinVacantes++; continue; }
+    if (!await mandar(correo, p, estado, { ultimo: a.ULTIMO_ENVIO })) { sinVacantes++; continue; }
     enviados++;
     await brevo(CLAVE, 'PUT', '/contacts/' + encodeURIComponent(correo), { attributes: { ULTIMO_ENVIO: hoy } });
   } catch (e) { fallas++; console.error(e.message); }
 }
 console.log(`Enviados: ${enviados}. Sin vacantes que calcen: ${sinVacantes}. Fallas: ${fallas}. Pendientes por el límite: ${pendientes}.`);
-if (fallas) salir('Hubo fallas: se reintenta en la próxima corrida, sin repetir a quienes ya recibieron.', true);
-if (esLunes) estado.ultimoLunes = hoy;
-estado.ultimoEnvio = hoy;
-const vigentes = new Set(datos.vacantes.map(v => v.u)), viejo = new Date(Date.parse(hoy) - 90 * 86400000).toISOString().slice(0, 10);
+// Con fallas, el día queda abierto y se reintenta. Con fallas o pendientes, también queda abierto el semanal.
+if (!fallas) estado.ultimoEnvio = hoy;
+if (semanal && !fallas && !pendientes) estado.ultimoLunes = lunesDe(hoy);
+const vigentes = new Set(datos.vacantes.map(v => v.u)), viejo = restar(hoy, 90);
 for (const u in estado.vistas) if (!vigentes.has(u) && estado.vistas[u] < viejo) delete estado.vistas[u];
 await guardarEstado(estado);
-if (pendientes) salir('Se llegó al límite diario de Brevo.', true);
+if (fallas) salir('Hubo fallas: se reintenta en la próxima corrida, sin repetir a quienes ya recibieron.', true);
+if (pendientes) salir('Se llegó al límite diario: los pendientes reciben el suyo el próximo día de envío.', true);

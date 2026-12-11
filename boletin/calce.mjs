@@ -18,12 +18,21 @@ export function mezclar(l) {
   while (l.length) { const i = l.findIndex(v => v.o !== out.at(-1)?.o); out.push(l.splice(Math.max(i, 0), 1)[0]); }
   return out;
 }
-// estado.vistas = { url: día en que apareció en un envío }. Nueva para el diario: de hoy. Para el lunes: después del lunes anterior.
-export function elegir(vacantes, p, estado, hoy) {
+// Fechas "AAAA-MM-DD".
+export const restar = (f, d) => new Date(Date.parse(f + 'T12:00:00Z') - d * 86400000).toISOString().slice(0, 10);
+export const lunesDe = f => restar(f, (new Date(f + 'T12:00:00Z').getUTCDay() + 6) % 7);
+// El semanal sale el lunes. Si ese día no salió o quedó alguien pendiente, sigue tocando hasta que se complete.
+export const tocaSemanal = (estado, hoy) => estado.ultimoLunes < lunesDe(hoy);
+// ¿Le toca hoy a esta persona? ultimo = día de su último correo.
+export const leToca = (frecuencia, ultimo, estado, hoy) => frecuencia === 'diaria' ? ultimo !== hoy : tocaSemanal(estado, hoy) && !(ultimo >= lunesDe(hoy));
+// Lo nuevo para una persona es lo que apareció después de su último correo (hasta 14 días atrás). Si nunca recibió uno: lo de hoy o lo de la semana.
+const desdeCuando = (p, estado, hoy, ultimo) => ultimo ? [ultimo, restar(hoy, 14)].sort()[1] : p.frecuencia === 'diaria' ? restar(hoy, 1) : estado.ultimoLunes;
+// estado.vistas = { url: día en que apareció en un envío }.
+export function elegir(vacantes, p, estado, hoy, ultimo) {
   const mias = vacantes.filter(v => abiertaEl(v, hoy) && calza(v, p));
-  const vista = v => estado.vistas[v.u] || hoy;
+  const vista = v => estado.vistas[v.u] || hoy, desde = desdeCuando(p, estado, hoy, ultimo);
   const orden = l => mezclar(l.sort((a, b) => vista(b).localeCompare(vista(a)) || (b.fd || '').localeCompare(a.fd || '')));
-  if (p.frecuencia === 'diaria') return { pronto: [], nuevas: orden(mias.filter(v => vista(v) === hoy)) };
+  if (p.frecuencia === 'diaria') return { pronto: [], nuevas: orden(mias.filter(v => vista(v) > desde)) };
   const pronto = mias.filter(v => v.dl && dias(v.dl, hoy) <= 7).sort((a, b) => a.dl.localeCompare(b.dl));
-  return { pronto, nuevas: orden(mias.filter(v => vista(v) > estado.ultimoLunes && !pronto.includes(v))) };
+  return { pronto, nuevas: orden(mias.filter(v => vista(v) > desde && !pronto.includes(v))) };
 }

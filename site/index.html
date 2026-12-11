@@ -798,39 +798,49 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   $('susPaises').addEventListener('click', e => { const b = e.target.closest('[data-p]'); if (b) { susP.delete(b.dataset.p); susPintar(); $('susPais').focus(); } });
   const SUS_URL = 'https://suscripcion.empleosconimpacto.com/suscribir';
   const SUS_ERR = { correo: 'Revisa tu correo: parece que tiene un error.', espera: 'Hubo muchos intentos. Espera un minuto y prueba de nuevo.', cerrada: 'La suscripción todavía no está abierta.',
-    pase: 'Espera unos segundos a que termine la verificación y prueba de nuevo.',
     robot: 'No pudimos comprobar que no eres un robot. Prueba de nuevo o escríbenos a contacto@empleosconimpacto.com.',
     tope: 'Hoy no podemos enviar más confirmaciones. Si ya pediste una, revisa tu spam. Si no, prueba mañana.' };
   // Turnstile, el control contra robots de Cloudflare. Se carga recién al usar el cuadro y solo se muestra si necesita algo de la persona.
   const TURNSTILE = '0x4AAAAAAGq63brEtKz2VGYh'; // clave pública
-  const susError = k => { $('susError').textContent = SUS_ERR[k] || 'No pudimos suscribirte. Prueba de nuevo en unos minutos.'; };
-  let pasePedido = false;
+  const susError = (k, codigo) => { $('susError').textContent = (SUS_ERR[k] || 'No pudimos suscribirte. Prueba de nuevo en unos minutos.') + (codigo ? ` (código ${codigo})` : ''); };
+  let pasePedido = false, paseError = '';
   function pedirPase() {
     if (pasePedido) return;
     pasePedido = true;
     const s = document.createElement('script');
     s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
-    s.onload = () => turnstile.render('#susPase', { sitekey: TURNSTILE, theme: 'light', language: 'es', appearance: 'interaction-only', size: $('susCampos').clientWidth < 300 ? 'compact' : 'flexible' });
-    s.onerror = () => { pasePedido = false; susError('robot'); };
+    s.onload = () => turnstile.render('#susPase', { sitekey: TURNSTILE, theme: 'light', language: 'es', appearance: 'interaction-only', size: $('susCampos').clientWidth < 300 ? 'compact' : 'flexible',
+      'error-callback': codigo => { paseError = codigo; return true; } });
+    s.onerror = () => { pasePedido = false; paseError = 'carga'; };
     document.head.append(s);
+  }
+  // Espera el pase hasta 15 segundos. Si Turnstile avisa un error, no sigue esperando.
+  async function esperarPase() {
+    if (paseError && window.turnstile) turnstile.reset('#susPase');
+    paseError = '';
+    pedirPase();
+    for (let i = 0; i < 60 && !paseError; i++) {
+      const pase = window.turnstile?.getResponse('#susPase');
+      if (pase) return pase;
+      await new Promise(ok => setTimeout(ok, 250));
+    }
   }
   $('fSus').addEventListener('focusin', pedirPase);
   $('fSus').addEventListener('submit', async e => {
     e.preventDefault();
     const f = e.target, b = f.querySelector('[type=submit]');
-    pedirPase();
-    const pase = window.turnstile?.getResponse('#susPase');
-    if (!pase) return susError('pase');
-    b.disabled = true; $('susError').textContent = '';
+    b.disabled = true; b.textContent = 'Un momento...'; $('susError').textContent = '';
+    const pase = await esperarPase();
     let r;
-    try {
+    if (!pase) r = { error: 'robot' };
+    else try {
       const x = await fetch(SUS_URL, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
         correo: $('susCorreo').value, regiones: [...susR], paises: [...susP], modalidades: susMods(), temas: susTemas(), frecuencia: f.elements.frec.value, web: f.elements.web.value, pase }) });
       r = await x.json();
     } catch { r = { error: 'red' }; }
-    b.disabled = false;
-    turnstile.reset('#susPase'); // el pase sirve una sola vez
-    if (r.error) return susError(r.error);
+    b.disabled = false; b.textContent = 'Suscribirme';
+    if (pase) turnstile.reset('#susPase'); // el pase sirve una sola vez
+    if (r.error) return susError(r.error, paseError);
     $('susA').textContent = $('susCorreo').value;
     $('susCampos').hidden = true; $('susListo').hidden = false; $('susListo').focus();
   });

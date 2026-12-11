@@ -2,7 +2,9 @@
 name = "empleos-suscripcion"
 main = "index.js"
 compatibility_date = "2026-11-01"
+# La dirección workers.dev sigue encendida: la usan los enlaces de los primeros correos.
 workers_dev = true
+routes = [{ pattern = "suscripcion.empleosconimpacto.com", custom_domain = true }]
 
 # ABIERTA = "no": solo acepta las direcciones de los secretos CORREO_PRUEBA y CORREO_PRUEBA_2. Cambiar a "si" el día de la apertura.
 [vars]

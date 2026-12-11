@@ -25,7 +25,7 @@ concurrency:
 env:
   BOLETIN_ABIERTO: 'no'
   # Hasta este día (incluido), Lily revisa una muestra antes de cada envío. El día de la apertura: poner una semana después.
-  REVISAR_HASTA: '2026-12-11'
+  REVISAR_HASTA: '2026-12-18'
 jobs:
   enviar:
     # Un aviso cerrado solo cuenta si lo abrió el robot, lo cerró la dueña y no dice "not planned".

@@ -371,3 +371,69 @@ def pistas_modalidad(*textos):
             if len(out) >= 5:
                 return out
     return out
+
+
+# Modalidad: una sola regla para el Radar, la Bandeja y las vacantes a mano (ver INSTRUCCIONES-CLAUDE.md, "Modalidad").
+_HIBRIDO = re.compile(r"(?i)hybrid|h[íi]brid")
+_PRESENCIAL = re.compile(r"(?i)on.?site|in.?person|presencial|office.?based|in.?office")
+_NIEGA = re.compile(r"(?i)\b(?:not|no|non|sin|não|nem|cannot be|is not|isn't)\W+(?:\w+\W+)?$")
+_AMBAS = re.compile(r"(?i)office or remote|remote or (?:in.)?office|oficina o (?:de forma )?remot|remot\w* o (?:en )?(?:la )?oficina")
+# El aviso dice en una línea dónde se trabaja: manda sobre lo demás.
+_LUGAR_EN_CASA = re.compile(r"(?i)(?:work location|lugar de trabajo|location|ubicaci[oó]n|modalidad)\s*[:\-]?\s*(?:el trabajo se realizar[áa] en el\s+)?"
+                            r"(?:home.?based|remote|remoto|teletrabajo|lugar de residencia)")
+# No hablan de la modalidad del cargo: beneficios de la ONU y reuniones.
+_NO_ES_DEL_CARGO = re.compile(r"(?i)flexible work|compressed work|staggered working|horario flexible|"
+                              r"(?:reuni[oó]n\w*|meetings?|talleres|workshops?|eventos)\W+(?:\w+\W+){0,3}$")
+_MIXTO = re.compile(r"(?i)remot\w* y presencial|presencial\w* y remot|presencial\w* (?:y/?o|e/?ou) (?:virtual|remot)|(?:virtual|remot)\w* (?:y/?o|e/?ou) presencial")
+_CONSULTORIA = re.compile(r"(?i)\bconsult|\bTdR\b|t[ée]rminos de referencia|terms of reference|individual contractor|\bIC\b|"
+                          r"\bSSA\b|pessoa f[íi]sica|\bservicios? de\b|request for proposals|\bRFP\b|licitaci")
+
+
+def _tipos_en(texto):
+    """Qué modalidades nombra el texto: 'Remoto', 'Híbrido' o 'Presencial'. "No remoto" cuenta como presencial."""
+    t = re.sub(r"\s+", " ", texto or "")
+    fuera = [m.span() for m in _NO_ES_MODALIDAD.finditer(t)]
+    tipos = {"Remoto", "Presencial"} if _AMBAS.search(t) else set()
+    for m in _MODALIDAD.finditer(t):
+        if any(a <= m.start() < b for a, b in fuera) or _NO_ES_DEL_CARGO.search(t[max(0, m.start() - 200):m.start()]):
+            continue
+        palabra = m.group(0)
+        if _HIBRIDO.match(palabra):
+            tipos.add("Híbrido")
+        elif _PRESENCIAL.match(palabra):
+            tipos.add("Presencial")
+        elif _NIEGA.search(t[max(0, m.start() - 25):m.start()]):
+            tipos.add("Presencial")  # "not remote", "no es remoto", "sin teletrabajo"
+        else:
+            tipos.add("Remoto")
+    return tipos
+
+
+def modalidad_sugerida(titulo, ubicacion, descripcion, remoto=False, paises=None):
+    """(modalidad o None, razón). En orden: lo que marca el portal, lo que dice el aviso, y el lugar de trabajo.
+    "Remoto" sin más: si no tiene país, Claude decide si es Remoto – LATAM, Américas o global con la tabla de elegibilidad."""
+    ubic = ubicacion or ""
+    if remoto or re.search(r"\((?:remote|fully remote)\)", ubic, re.I):
+        return "Remoto", "el portal la marca como remota"
+    if re.search(r"\(hybrid\)", ubic, re.I):
+        return "Híbrido", "el portal la marca como híbrida"
+    if re.search(r"\(on.?site\)", ubic, re.I):
+        return "Presencial", "el portal la marca como presencial"
+    texto = " ".join(filter(None, [titulo, ubic, descripcion]))
+    if _LUGAR_EN_CASA.search(texto):
+        return "Remoto", "el aviso dice que se trabaja desde casa"
+    if _MIXTO.search(texto):
+        return "Híbrido", "el aviso dice remoto y presencial"
+    tipos = _tipos_en(texto)
+    if "Híbrido" in tipos:
+        return "Híbrido", "el aviso dice híbrido"
+    if len(tipos) == 1:
+        t = tipos.pop()
+        return t, "el aviso dice " + t.lower()
+    if tipos:
+        return None, "el aviso habla de remoto y de presencial: leerlo"
+    if _CONSULTORIA.search(titulo or ""):
+        return None, "consultoría y el aviso no dice dónde se trabaja: decidir por los entregables"
+    if paises:
+        return "Presencial", "tiene lugar de trabajo y el aviso no habla de remoto"
+    return None, "el aviso no dice la modalidad ni el lugar"

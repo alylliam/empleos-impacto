@@ -25,7 +25,7 @@ from datetime import datetime
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 
-from util import (CHILE, FalloFuente, dias_desde, es_remoto, estado_http, hoy, menciona_region, norm, pistas_modalidad,
+from util import (CHILE, FalloFuente, dias_desde, es_remoto, estado_http, hoy, menciona_region, modalidad_sugerida, norm, pistas_modalidad,
                   paises_en, region_de)
 from fuentes import ALIAS_PREFIJO, FUENTES
 import notion
@@ -331,6 +331,7 @@ def main():
             t = (a.get("titulo") or "").lower()
             empresa = "BID Invest" if "idb invest" in t or "bid invest" in t else "BID Lab" if "idb lab" in t or "bid lab" in t else "BID (IDB)"
         e["candidatas"] += 1
+        modalidad, razon = modalidad_sugerida(a.get("titulo"), a.get("ubicacion"), a.get("descripcion"), a.get("remoto"), a.get("paises"))
         candidatas.append({
             "id_unica": clave(f["prefijo"], a.get("clave_id") or a["id"]),
             "fuente": f["nombre"],
@@ -352,6 +353,8 @@ def main():
             "alerta": a.get("alerta") or a.get("error_detalle"),
             "nota_radar": a.get("nota_radar"),
             "extra": a.get("extra"),
+            "modalidad_sugerida": modalidad,
+            "modalidad_razon": razon,
             "pistas_modalidad": pistas_modalidad(a.get("ubicacion"), a.get("descripcion")),
             "descripcion": (a.get("descripcion") or "")[:2500],
         })

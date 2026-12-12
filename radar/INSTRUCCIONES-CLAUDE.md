@@ -74,7 +74,25 @@ En estos casos País queda vacío (no uses "Remoto sin país específico"). Si l
 
 **Antes de cargar, verifica la ubicación real en la `descripcion`**: busca "Location", "Based in", "Duty station", "Lugar", "must be authorized to work in" o similares. Si la descripción dice otro lugar que `paises` (por ejemplo, Estados Unidos), manda la descripción: si queda fuera de LATAM, va a Descartadas con Motivo "Fuera de LATAM".
 
-Pistas que trae cada candidata: `motivo_ubicacion` (latam / region / remoto), `posible_no_empleo` (palabra sospechosa en el título), `alerta`, `publicacion_aproximada`, `pistas_modalidad` (frases del aviso **completo** que hablan de remoto, híbrido o presencial; `descripcion` trae solo el comienzo), `descripcion`. Lee la descripción para decidir; no inventes nada que no esté ahí.
+Pistas que trae cada candidata: `motivo_ubicacion` (latam / region / remoto), `posible_no_empleo` (palabra sospechosa en el título), `alerta`, `publicacion_aproximada`, `modalidad_sugerida` y `modalidad_razon` (ver "Modalidad"), `pistas_modalidad` (frases del aviso **completo** que hablan de remoto, híbrido o presencial; `descripcion` trae solo el comienzo), `descripcion`. Lee la descripción para decidir; no inventes nada que no esté ahí.
+
+### Modalidad
+
+Es la única regla de modalidad. La usan también la Bandeja y `/agregar-vacantes`. Cada candidata trae `modalidad_sugerida` y `modalidad_razon`, que el Radar calcula leyendo el aviso **completo**, en este orden:
+
+1. **Lo que marca el portal** (remoto, híbrido o presencial).
+2. **Lo que dice el aviso.** "Home based", "teletrabajo" o "lugar de residencia del consultor" es remoto, aunque nombre una ciudad o sede. "Office-based", "on-site" o "presencial" es presencial. "Not remote" o "sin teletrabajo" también es presencial. "Remote sensing" o "zonas remotas" no cuentan.
+3. **El lugar de trabajo.** Si el aviso nombra una ciudad, oficina o duty station y no habla de remoto, es **Presencial**. Es lo normal en la ONU, los bancos y las ONG: no lo dicen porque se da por entendido.
+
+Qué haces tú:
+- Si `modalidad_sugerida` trae un valor, úsalo. Cámbialo solo si al leer la `descripcion` ves que el aviso dice otra cosa.
+- Si es "Remoto" y no tiene país, decide si es Remoto – LATAM, Remoto – Américas o Remoto – global con la tabla de "Vacantes sin país". Si tiene país, queda "Remoto".
+- Si viene vacía, lee el aviso y decide tú con los mismos tres pasos:
+  - **Consultorías:** si los entregables piden ir a un lugar (terreno, visitas, atención a personas, talleres presenciales, oficina), es Presencial. Si solo son documentos o productos y no piden estar en un lugar, es Remoto.
+  - **Si el aviso habla de remoto y de presencial a la vez:** si dice días en oficina, es Híbrido; si no, manda la frase más concreta sobre este cargo.
+  - **Si con todo eso no se puede saber:** déjala vacía y escribe en Notas "Modalidad no indicada en el aviso". **No es una duda:** se carga como Nueva y se publica.
+
+Valores: Presencial / Híbrido / Remoto / Remoto – LATAM / Remoto – Américas / Remoto – global ("Remoto" = remoto desde un solo país; antes se llamaba "Remoto – solo un país". "Remoto – Américas" = todo el continente, o LATAM + EE. UU./Canadá; su Región es Américas). No existe "Remoto Sudamérica": lo regional va en Región.
 
 ### Páginas vigiladas (`paginas_con_cambios`)
 
@@ -97,7 +115,7 @@ Base Vacantes: `collection://89de640a-9552-465f-82f9-59ee24e9539e`. Crea todas l
 | País | `paises` (corrígelos si la descripción dice otra cosa). Remoto sin país: vacío (ver "Vacantes sin país"). Si falta una opción de País, agrégala con notion-update-data-source. |
 | Región | `region_sugerida`; LATAM + EE. UU./Canadá → Américas; mundial → Global. |
 | Tipo de organización | `tipo_organizacion` (en Pegas, el de quien contrata; si no se sabe, vacío). Todo organismo del sistema ONU (PNUD, UNICEF, OIM, OPS, CEPAL, FAO, ITC, Pacto Global de la ONU, etc.) va como "ONU", nunca como "Multilateral / Banco de Desarrollo"; esa queda para BID, CAF, Banco Mundial, IICA, GGGI y similares. |
-| Modalidad | Mira primero `pistas_modalidad`. "Home based", "teletrabajo" o "lugar de residencia del consultor" es remoto, aunque el aviso nombre una ciudad o sede. Si las pistas se contradicen, manda lo que diga el texto del aviso. Si nada lo dice, déjala vacía y no la adivines. Valores: Presencial / Híbrido / Remoto / Remoto – LATAM / Remoto – Américas / Remoto – global ("Remoto" = remoto desde un solo país; antes se llamaba "Remoto – solo un país". "Remoto – Américas" = todo el continente, o LATAM + EE. UU./Canadá; su Región es Américas) |
+| Modalidad | Según la sección "Modalidad" (paso 2): `modalidad_sugerida`, corregida solo si el aviso dice otra cosa. Si queda vacía: Notas "Modalidad no indicada en el aviso" y Estado Nueva. |
 | Idioma | Solo los exigidos. Si no dice, el idioma en que está escrito. |
 | Vertical | `vertical_sugerida` (1 a 3; corrige si el aviso es claramente de otra) |
 | Enfoque de impacto | Solo si el aviso lo menciona como parte del trabajo. Si no, vacío. |

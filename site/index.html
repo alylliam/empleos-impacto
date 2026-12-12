@@ -385,11 +385,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
             <div class="paises" id="susPaises"></div>
           </fieldset>
           <fieldset><legend>¿Qué modalidad? <i>Si no marcas, recibes todas</i></legend>
-            <div class="temas-sus">
-              <label style="--c:#B9E68A"><input type="checkbox" name="mod" value="Presencial"><span>Presencial</span></label>
-              <label style="--c:#B9E68A"><input type="checkbox" name="mod" value="Híbrido"><span>Híbrido</span></label>
-              <label style="--c:#B9E68A"><input type="checkbox" name="mod" value="Remoto"><span>Remoto</span></label>
-            </div>
+            <div class="temas-sus" id="susModos"></div>
           </fieldset>
           <fieldset><legend>¿Qué temas? <i>Si no marcas, recibes todos</i></legend>
             <div class="temas-sus" id="temasSus"></div>
@@ -449,6 +445,13 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
       data = await res.json();
     } catch (e) { data = null; }
   }
+  // Reglas compartidas con el boletín: las mismas regiones, países y opciones, y la misma forma de decidir qué vacante calza.
+  // Son una sola copia: actualizar.mjs publica suscripcion/opciones.js y boletin/calce.mjs junto al sitio.
+  let reglas = null;
+  try {
+    const [opciones, calce] = await Promise.all([import('./suscripcion/opciones.js'), import('./boletin/calce.js')]);
+    reglas = { ...opciones, ...calce };
+  } catch (e) { data = null; }
   if (Array.isArray(data)) data = { vacantes: data };
   if (!Array.isArray(data?.vacantes)) { falla = true; data = { vacantes: [] }; }
   // Hoy en hora de Chile: una vacante sigue abierta hasta el fin del día de cierre en Chile.
@@ -488,8 +491,8 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   const MULTI = /\b(BID|IDB|CAF|IICA|GGGI|Banco Mundial|World Bank)\b|Seabed|Fondos Marinos/i;
   const tipoOrg = v => !v.to ? 'Sin dato' : /^Multilateral \/ ONU/i.test(v.to) ? (MULTI.test(v.o) ? 'Multilateral / Banco de Desarrollo' : 'ONU') : v.to;
   const modal = m => /solo un pa/i.test(m || '') ? 'Remoto' : (m || 'No indicada');
-  // Abiertas: con fecha de cierre, hasta ese día; sin fecha de cierre, 15 días desde que la detectamos.
-  const jobs = (data.vacantes || []).filter(v => v.dl ? v.dl >= HOY : v.fd && dif(HOY, v.fd) <= 15).map(v => {
+  // Abiertas: con fecha de cierre, hasta ese día; sin fecha de cierre, 15 días desde que la detectamos (abiertaEl, la misma regla del boletín).
+  const jobs = (data.vacantes || []).filter(v => reglas.abiertaEl(v, HOY)).map(v => {
     const fd = v.fd || v.dl;
     const antig = dif(HOY, fd), quedan = v.dl ? dif(v.dl, HOY) : null;
     return { ...v, fd, p: v.p || [], v: v.v || [], i: v.i || [], to: tipoOrg(v), m: modal(v.m),
@@ -755,25 +758,16 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   $('limpiar').addEventListener('click', () => { GRUPOS.forEach(g => sel[g.k].clear()); pagina = 1; pintar(); filtros(); });
 
   // Suscripción
-  const SUS_REG = {
-    'Centroamérica': ['Belice','Costa Rica','El Salvador','Guatemala','Honduras','Nicaragua','Panamá'],
-    'Sudamérica': ['Argentina','Bolivia','Brasil','Chile','Colombia','Ecuador','Guyana','Paraguay','Perú','Suriname','Uruguay','Venezuela'],
-    'Caribe': ['Barbados','Cuba','Dominica','Granada','Haití','Jamaica','Puerto Rico','República Dominicana','Trinidad y Tobago'] };
-  const SUS_PAIS = [...Object.values(SUS_REG).flat(), 'México'].sort((a, b) => a.localeCompare(b, 'es'));
+  const SUS_REG = reglas?.REGIONES || {};
+  const SUS_PAIS = [...(reglas?.PAISES || [])].sort((a, b) => a.localeCompare(b, 'es'));
   const susR = new Set(), susP = new Set();
   const y = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' y ' + l[l.length - 1];
-  $('temasSus').innerHTML = TEMAS.map(t => `<label style="--c:${t.color}"><input type="checkbox" name="tema" value="${esc(t.id)}"><span>${esc(t.id)}</span></label>`).join('');
+  const color = id => TEMAS.find(t => t.id === id)?.color || '#B9E68A';
+  $('temasSus').innerHTML = (reglas?.TEMAS || []).map(t => `<label style="--c:${color(t)}"><input type="checkbox" name="tema" value="${esc(t)}"><span>${esc(t)}</span></label>`).join('');
+  $('susModos').innerHTML = (reglas?.MODALIDADES || []).map(m => `<label style="--c:#B9E68A"><input type="checkbox" name="mod" value="${esc(m)}"><span>${esc(m)}</span></label>`).join('');
   $('susDonde').innerHTML = ['Toda LATAM', ...Object.keys(SUS_REG)].map(r => `<label style="--c:#B9E68A"><input type="checkbox" name="donde" value="${r}"><span>${r}</span></label>`).join('');
-  function susCalza(j) {
-    const mods = susMods(), abierta = /^Remoto .*(LATAM|Américas|global)/.test(j.m);
-    if (mods.length && !mods.some(m => j.m.startsWith(m))) return false;
-    const temas = susTemas();
-    if (temas.length && !j.v.some(x => temas.includes(x))) return false;
-    if (!susR.size && !susP.size) return true;
-    if (abierta || susR.has(j.r)) return true;
-    const ps = [...susP, ...[...susR].flatMap(r => SUS_REG[r])];
-    return j.p.some(p => ps.includes(p)) || (susP.has('México') && j.r === 'México');
-  }
+  // ¿Esta vacante le llegaría por correo? Misma función que usa el boletín (calza).
+  const susCalza = j => reglas.calza(j, { regiones: [...susR], paises: [...susP], modalidades: susMods(), temas: susTemas() });
   const susMods = () => [...$('fSus').querySelectorAll('[name=mod]:checked')].map(x => x.value);
   const susTemas = () => [...$('fSus').querySelectorAll('[name=tema]:checked')].map(x => x.value);
   function susPintar() {

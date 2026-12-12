@@ -175,6 +175,10 @@ for (const f of ['favicon.svg', 'apple-touch-icon.png', 'imagen-redes.png']) {
 // Fotos del sitio (carpeta site/fotos/)
 try { await cp('site/fotos', 'dist/fotos', { recursive: true }); }
 catch (e) { console.warn('Aviso: no encontré site/fotos; la web se publica sin fotos.'); }
+// Reglas del cuadro de suscripción: el sitio usa los mismos archivos que el boletín, no una copia.
+await mkdir('dist/suscripcion', { recursive: true }); await mkdir('dist/boletin', { recursive: true });
+await copyFile('suscripcion/opciones.js', 'dist/suscripcion/opciones.js');
+await copyFile('boletin/calce.mjs', 'dist/boletin/calce.js');
 // Política de privacidad (página aparte, ya trae su propio <head>)
 await copyFile('site/privacidad.html', 'dist/privacidad.html');
 const cabecera = [

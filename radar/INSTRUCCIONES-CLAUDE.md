@@ -82,6 +82,7 @@ Son páginas de texto libre (Belize Audubon, BFREE, Root Capital, etc.). Cada un
 - Si una línea nueva es una vacante concreta con link propio: abre **solo ese link** con `curl -s -L -m 30 -A "Mozilla/5.0"` para leer lugar, fechas y requisitos, y decide con las mismas reglas A/B/C. ID única = `prefijo` + ":" + el número o slug final del link. Tipo y Vertical: `tipo_organizacion` y `vertical_sugerida`; País: `pais_sugerido` si el aviso no dice otro.
 - Si es una vacante sin link propio (solo un PDF compartido, un correo o una imagen): va como Por revisar (caso C), con el link de la página como Fuente.
 - Conservación Internacional Costa Rica (`ci-cr`): publica consultorías como "Solicitud de propuestas" en PDF, que suelen aceptar personas además de firmas. No las descartes por ser propuestas: cada PDF nuevo va como Por revisar (caso C), con el PDF como Fuente, ID única = `ci-cr:` + el nombre del archivo sin `.pdf`. Los "Anexos" y "Aclaraciones" no son vacantes.
+- Wetlands International LAC (`wetlands-lac`): se vigila su búsqueda "convocatoria" del blog. Cada aviso nuevo es una consultoría individual con sus Términos de Referencia en un PDF de Drive enlazado en la página: léelo para lugar, modalidad, salario y requisitos. ID única = `wetlands-lac:` + el número de la entrada (`postid-NNNN` en el HTML del aviso), no el slug, porque así se cargaron las primeras a mano.
 - Si las líneas nuevas no son vacantes (noticias, menús, avisos cerrados): no hagas nada.
 
 ## 3. Cargar en Vacantes

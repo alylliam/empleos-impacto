@@ -54,6 +54,8 @@ PAGINAS = [
     ("World Animal Protection (Proteção Animal Mundial)", "wap", "https://careers.worldanimalprotection.org/WorldAnimalProtection/", ONG, ["Agro"], None),
     # Consultorías que se publican como "Solicitud de propuestas" en PDF (11/12/2026, pedido de Lily)
     ("Conservación Internacional Costa Rica", "ci-cr", "https://costa-rica.conservation.org/oportunidades", ONG, ["Naturaleza", "Clima"], "Costa Rica"),
+    # Avisos en el blog, mezclados con noticias: se vigila la búsqueda "convocatoria" (12/12/2026, pedido de Lily)
+    ("Wetlands International LAC", "wetlands-lac", "https://lac.wetlands.org/?s=convocatoria", ONG, ["Clima", "Naturaleza"], "Panamá"),
 ]
 
 _EMPLEO = re.compile(

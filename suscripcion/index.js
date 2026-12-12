@@ -67,7 +67,7 @@ export default {
           const d = await abrir(env.TOKEN_KEY, b?.t, 'confirmar');
           if (!d) return json({ error: 'enlace' }, 400);
           const p = limpiar(d.p);
-          await guardar(env.BREVO_API_KEY, d.correo, p);
+          await guardar(env.BREVO_API_KEY, d.correo, p, { confirma: true });
           return json({ ok: true, resumen: resumen(p) });
         }
         case '/ver': case '/cambiar': case '/baja': {

@@ -81,6 +81,7 @@ Pistas que trae cada candidata: `motivo_ubicacion` (latam / region / remoto), `p
 Son páginas de texto libre (Belize Audubon, BFREE, Root Capital, etc.). Cada una trae solo las `lineas_nuevas` desde la corrida anterior; las que tienen link vienen como "texto -> link".
 - Si una línea nueva es una vacante concreta con link propio: abre **solo ese link** con `curl -s -L -m 30 -A "Mozilla/5.0"` para leer lugar, fechas y requisitos, y decide con las mismas reglas A/B/C. ID única = `prefijo` + ":" + el número o slug final del link. Tipo y Vertical: `tipo_organizacion` y `vertical_sugerida`; País: `pais_sugerido` si el aviso no dice otro.
 - Si es una vacante sin link propio (solo un PDF compartido, un correo o una imagen): va como Por revisar (caso C), con el link de la página como Fuente.
+- Conservación Internacional Costa Rica (`ci-cr`): publica consultorías como "Solicitud de propuestas" en PDF, que suelen aceptar personas además de firmas. No las descartes por ser propuestas: cada PDF nuevo va como Por revisar (caso C), con el PDF como Fuente, ID única = `ci-cr:` + el nombre del archivo sin `.pdf`. Los "Anexos" y "Aclaraciones" no son vacantes.
 - Si las líneas nuevas no son vacantes (noticias, menús, avisos cerrados): no hagas nada.
 
 ## 3. Cargar en Vacantes

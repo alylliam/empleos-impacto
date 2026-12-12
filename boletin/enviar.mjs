@@ -61,9 +61,10 @@ async function mandar(correo, p, estado, { ultimo, prefijo = '' } = {}) {
 }
 // Manda a Lily el boletín del día con todas las vacantes y abre el aviso para su OK. Devuelve false si no hay nada que mandar.
 async function mandarMuestra() {
-  const sitio = 'https://empleosconimpacto.com/', piezas = [];
+  // "Cambiar lo que recibo" abre la página real de Lily; la baja no hace nada, para que no se desuscriba sin querer.
+  const enlaces = { cambiar: `${SERVICIO}/p#g=${await crear(TOKEN_KEY, { tipo: 'gestion', correo: PRUEBA })}`, baja: '#' }, piezas = [];
   for (const frecuencia of tocaSemanal(estado, hoy) ? ['semanal', 'diaria'] : ['diaria']) {
-    const p = limpiar({ frecuencia }), c = armar(p, elegir(datos.vacantes, p, estado, hoy), hoy, { cambiar: sitio, baja: sitio }, true);
+    const p = limpiar({ frecuencia }), c = armar(p, elegir(datos.vacantes, p, estado, hoy), hoy, enlaces, true);
     if (c) piezas.push({ ...c, frecuencia });
   }
   if (!piezas.length) return false;

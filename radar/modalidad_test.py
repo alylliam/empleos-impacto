@@ -36,6 +36,14 @@ class Modalidad(unittest.TestCase):
     def test_lugar_de_trabajo(self):
         self.es("Presencial", "Economic Affairs Officer, P3", "Santiago", "Duty station: Santiago.", False, ["Chile"])
 
+    def test_consultoria_con_lugar(self):
+        self.es("Presencial", "Consultor/a de Gestión de Casos - Sucre", "Venezuela", "Ciudad de Destino: Sucre, Venezuela. Duración: 6 meses.", False, ["Venezuela"])
+        self.es("Remoto", "Consultor", "", "Duty station: Home based.", False, [])
+
+    def test_residencia_no_es_remoto(self):
+        self.es("Presencial", "Coordinador/a territorial", "", "Lugar de residencia: México. Viajes a Tabasco.", False, ["México"])
+        self.es("Presencial", "IT Technician", "", "Work location: Charles Darwin Research Station, Galápagos.", False, [])
+
     def test_sin_dato(self):
         self.es(None, "Consultor/a de Gestión de Casos - Amazonas", "Caracas", "Elaborar informes mensuales.", False, ["Venezuela"])
         self.es(None, "Scientist", "Bogotá", "Duties are performed in an office or remote-work environment.", False, ["Colombia"])

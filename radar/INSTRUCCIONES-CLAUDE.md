@@ -82,7 +82,7 @@ Es la única regla de modalidad. La usan también la Bandeja y `/agregar-vacante
 
 1. **Lo que marca el portal** (remoto, híbrido o presencial).
 2. **Lo que dice el aviso.** "Home based", "teletrabajo" o "lugar de residencia del consultor" es remoto, aunque nombre una ciudad o sede. "Office-based", "on-site" o "presencial" es presencial. "Not remote" o "sin teletrabajo" también es presencial. "Remote sensing" o "zonas remotas" no cuentan.
-3. **El lugar de trabajo.** Si el aviso nombra una ciudad, oficina o duty station y no habla de remoto, es **Presencial**. Es lo normal en la ONU, los bancos y las ONG: no lo dicen porque se da por entendido.
+3. **El lugar de trabajo.** Si el aviso nombra una ciudad, oficina, "Ciudad de Destino" o duty station y no habla de remoto, es **Presencial**. Vale también para las consultorías. Es lo normal en la ONU, los bancos y las ONG: no lo dicen porque se da por entendido.
 
 Qué haces tú:
 - Si `modalidad_sugerida` trae un valor, úsalo. Cámbialo solo si al leer la `descripcion` ves que el aviso dice otra cosa.

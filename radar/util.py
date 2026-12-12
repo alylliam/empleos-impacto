@@ -347,7 +347,7 @@ def region_de(paises):
 
 _MODALIDAD = re.compile(
     r"(?i)\b(?:home.?based|work(?:ing)? (?:from home|remotely)|tele(?:work\w*|commut\w*|trabaj\w*)|teletrabalho|on.?site\b|in.?person\b|"
-    r"hybrid\w*|h[íi]brid[oa]s?|remot(?:e|o|a|amente|ely)?\b|presencial\w*|a distancia|lugar de residencia|office.?based|in.?office)")
+    r"hybrid\w*|h[íi]brid[oa]s?|remot(?:e|o|a|amente|ely)?\b|presencial\w*|a distancia|(?:desde|en) (?:su|el) lugar de residencia|office.?based|in.?office)")
 _NO_ES_MODALIDAD = re.compile(
     r"(?i)(?:remote(?:ly)?[- ](?:sens\w*|areas?|communit\w*|locations?|villages?|regions?|rural|sites?|field|control\w*|monitoring)|"
     r"(?:percepci[oó]n|teledetecci[oó]n|zonas?|[áa]reas?|comunidades|lugares|regiones|sensores|sensoriamento|sensor) (?:m[áa]s )?remot\w+|"
@@ -385,6 +385,9 @@ _LUGAR_EN_CASA = re.compile(r"(?i)(?:work location|lugar de trabajo|location|ubi
 _NO_ES_DEL_CARGO = re.compile(r"(?i)flexible work|compressed work|staggered working|horario flexible|"
                               r"(?:reuni[oó]n\w*|meetings?|talleres|workshops?|eventos)\W+(?:\w+\W+){0,3}$")
 _MIXTO = re.compile(r"(?i)remot\w* y presencial|presencial\w* y remot|presencial\w* (?:y/?o|e/?ou) (?:virtual|remot)|(?:virtual|remot)\w* (?:y/?o|e/?ou) presencial")
+# El aviso nombra el lugar donde se trabaja (vale también para consultorías).
+_LUGAR_FIJO = re.compile(r"(?i)(?:ciudad de destino|lugar de destino|duty station|location of assignment|local de trabalho|"
+                         r"work location|tiene como base|(?:position|role|puesto|cargo) (?:is|will be|estar[áa]|ser[áa]) based in|based in|con sede en|basad[oa] en)\s*[:\-]?\s*(?!home|remot|casa)\w")
 _CONSULTORIA = re.compile(r"(?i)\bconsult|\bTdR\b|t[ée]rminos de referencia|terms of reference|individual contractor|\bIC\b|"
                           r"\bSSA\b|pessoa f[íi]sica|\bservicios? de\b|request for proposals|\bRFP\b|licitaci")
 
@@ -432,6 +435,8 @@ def modalidad_sugerida(titulo, ubicacion, descripcion, remoto=False, paises=None
         return t, "el aviso dice " + t.lower()
     if tipos:
         return None, "el aviso habla de remoto y de presencial: leerlo"
+    if _LUGAR_FIJO.search(texto):
+        return "Presencial", "el aviso dice en qué lugar se trabaja y no habla de remoto"
     if _CONSULTORIA.search(titulo or ""):
         return None, "consultoría y el aviso no dice dónde se trabaja: decidir por los entregables"
     if paises:

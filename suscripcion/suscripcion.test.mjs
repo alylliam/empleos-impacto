@@ -51,7 +51,18 @@ test('confirmar guarda en la lista elegida', async () => {
   assert.equal((await post('/confirmar', { t })).status, 200);
   const g = pedidos.find(x => x.m === 'POST');
   assert.deepEqual([g.b.listIds, g.b.attributes.TEMAS, g.b.emailBlacklisted], [[1], 'Clima', false]);
+  assert.match(g.b.attributes.CONFIRMADO, /^\d{4}-\d{2}-\d{2}$/);
   assert.deepEqual(pedidos.find(x => x.m === 'PUT').b.unlinkListIds, [2]);
+});
+test('cambiar lo que recibe no toca la fecha de confirmación', async () => {
+  const t = await crear(K, { tipo: 'gestion', correo: 'prueba@example.com' });
+  const antes = globalThis.fetch;
+  globalThis.fetch = async (u, o) => /contacts\/prueba/.test(u) && o.method === 'GET' ? Response.json({ attributes: { FRECUENCIA: 'semanal', CONFIRMADO: '2026-12-16' } }) : antes(u, o);
+  try { assert.equal((await post('/cambiar', { t, p: { frecuencia: 'diaria' } })).status, 200); } finally { globalThis.fetch = antes; }
+  const g = pedidos.find(x => x.m === 'POST');
+  assert.equal(g.b.attributes.FRECUENCIA, 'diaria');
+  assert.equal('CONFIRMADO' in g.b.attributes, false);
+  assert.equal('emailBlacklisted' in g.b, false);
 });
 test('la baja bloquea y borra lo elegido', async () => {
   const t = await crear(K, { tipo: 'gestion', correo: 'prueba@example.com' });

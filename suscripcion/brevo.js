@@ -26,11 +26,12 @@ export async function idsListas(clave) {
 }
 const junta = l => l.join('|');
 const separa = s => (s ? String(s).split('|') : []);
-export async function guardar(clave, correo, p) {
+// confirma = true solo al apretar "Confirmar": ahí se anota la fecha del consentimiento. Al cambiar lo que recibe, esa fecha no se toca.
+export async function guardar(clave, correo, p, { confirma = false } = {}) {
   const ids = await idsListas(clave), otra = p.frecuencia === 'diaria' ? 'semanal' : 'diaria';
-  const attributes = { REGIONES: junta(p.regiones), PAISES: junta(p.paises), MODALIDADES: junta(p.modalidades), TEMAS: junta(p.temas),
-    FRECUENCIA: p.frecuencia, CONFIRMADO: new Date().toISOString().slice(0, 10), MOTIVO_BAJA: '' };
-  await brevo(clave, 'POST', '/contacts', { email: correo, attributes, listIds: [ids[p.frecuencia]], updateEnabled: true, emailBlacklisted: false });
+  const attributes = { REGIONES: junta(p.regiones), PAISES: junta(p.paises), MODALIDADES: junta(p.modalidades), TEMAS: junta(p.temas), FRECUENCIA: p.frecuencia };
+  if (confirma) Object.assign(attributes, { CONFIRMADO: new Date().toISOString().slice(0, 10), MOTIVO_BAJA: '' });
+  await brevo(clave, 'POST', '/contacts', { email: correo, attributes, listIds: [ids[p.frecuencia]], updateEnabled: true, ...(confirma && { emailBlacklisted: false }) });
   await brevo(clave, 'PUT', '/contacts/' + encodeURIComponent(correo), { unlinkListIds: [ids[otra]] }).catch(e => { if (e.estado !== 400) throw e; });
 }
 export async function leer(clave, correo) {

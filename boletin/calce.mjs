@@ -1,5 +1,5 @@
 // Qué vacantes le tocan a cada persona. Mismas reglas que el resumen del cuadro de suscripción.
-import { REGIONES } from '../suscripcion/opciones.js';
+import { REGIONES, limpiar } from '../suscripcion/opciones.js';
 const num = f => Date.parse(f + 'T12:00:00Z') / 86400000;
 export const dias = (a, b) => Math.round(num(a) - num(b));
 export const abiertaEl = (v, hoy) => v.dl ? v.dl >= hoy : !!v.fd && dias(hoy, v.fd) <= 15;
@@ -11,6 +11,18 @@ export function calza(v, p) {
   if (/^Remoto .*(LATAM|Américas|global)/.test(m) || p.regiones.includes(v.r)) return true;
   const mios = [...p.paises, ...p.regiones.flatMap(r => REGIONES[r] || [])];
   return paises.some(x => mios.includes(x)) || (p.paises.includes('México') && v.r === 'México');
+}
+// Enlace al sitio que muestra las mismas vacantes que el correo: ?suscripcion=1&sr=…&sp=…&sm=…&st=…
+const CLAVES = { regiones: 'sr', paises: 'sp', modalidades: 'sm', temas: 'st' };
+export function paramsSuscripcion(p) {
+  const q = new URLSearchParams({ suscripcion: '1' });
+  for (const [k, c] of Object.entries(CLAVES)) (p[k] || []).forEach(x => q.append(c, x));
+  return q;
+}
+// Lo contrario: lee esos parámetros (solo valores del cuadro). null si el enlace no es de una suscripción.
+export function leerSuscripcion(q) {
+  if (q.get('suscripcion') !== '1') return null;
+  return limpiar(Object.fromEntries(Object.entries(CLAVES).map(([k, c]) => [k, q.getAll(c)])));
 }
 // Evita dos seguidas de la misma organización, mientras se pueda.
 export function mezclar(l) {

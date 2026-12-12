@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { calza, elegir, abiertaEl, leToca, lunesDe, mezclar, tocaSemanal } from './calce.mjs';
+import { calza, elegir, abiertaEl, leToca, lunesDe, mezclar, tocaSemanal, paramsSuscripcion, leerSuscripcion } from './calce.mjs';
 import { armar, leerActualizado } from './correo.mjs';
 import { conFranja, queHacer, soloRevisadas } from './revision.mjs';
 const P = (x = {}) => ({ regiones: [], paises: [], modalidades: [], temas: [], frecuencia: 'semanal', ...x });
@@ -47,6 +47,15 @@ test('el correo', () => {
   assert.equal(c.asunto, '21 vacantes en Centroamérica y remotas');
   assert.ok(c.html.includes('Lunes 14 de diciembre de 2026') && c.html.includes('&lt;b&gt;X&lt;/b&gt; - Y') && c.html.includes('Y 5 más en el sitio'));
   assert.ok(!/[–—]/.test(c.html));
+});
+test('el enlace al sitio trae las mismas vacantes que el correo', () => {
+  const p = P({ regiones: ['Centroamérica'], paises: ['Chile'], modalidades: ['Remoto'], temas: ['Clima', 'Naturaleza'] });
+  const q = paramsSuscripcion(p);
+  assert.deepEqual(leerSuscripcion(new URLSearchParams(q.toString())), p);
+  assert.equal(leerSuscripcion(new URLSearchParams('region=Caribe')), null);
+  assert.deepEqual(leerSuscripcion(new URLSearchParams('suscripcion=1&sr=<b>&st=Clima')).temas, ['Clima']);
+  const html = armar(p, { pronto: [], nuevas: [V({ m: 'Remoto' })] }, '2026-12-14', N).html;
+  assert.ok(html.includes('https://empleosconimpacto.com/?' + q.toString().replace(/&/g, '&amp;') + '#vacantes'));
 });
 test('mezclar', () => assert.deepEqual(mezclar([{ o: 1 }, { o: 1 }, { o: 2 }]).map(x => x.o), [1, 2, 1]));
 test('hora de publicación', () => {

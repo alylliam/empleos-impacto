@@ -1,5 +1,5 @@
 // Arma el correo de una persona: { asunto, html }, o null si no hay nada que mandarle.
-import { dias } from './calce.mjs';
+import { dias, paramsSuscripcion } from './calce.mjs';
 const COL = { 'Desarrollo Social': '#FFB39B', Naturaleza: '#B9E68A', Agro: '#F5C451', Clima: '#8FD3F4', Finanzas: '#CBBEFF' };
 const SERIF = "'IBM Plex Serif',Georgia,'Times New Roman',serif", SANS = "'Familjen Grotesk','Helvetica Neue',Arial,sans-serif";
 const NAVY = '#1B2A41', VERDE = '#0E6655', SUAVE = '#4A5263', FINA = '#CDBFA3', PAPEL = '#F3ECDD', ROJO = '#9B1C10';
@@ -41,12 +41,8 @@ export function armar(p, { pronto, nuevas }, hoy, enlaces, completo = false) {
   else if (lugares.length > 2 || t.length > 2) titulo += ' para ti';
   else titulo += (t.length ? ' de ' + y(t) : '') + (lugares.length ? ' en ' + y(lugares) : '') + (lugares.length && (!p.modalidades.length || p.modalidades.includes('Remoto')) ? ' y remotas' : '');
   const perfil = [[...p.regiones, ...p.paises].join(', ') || 'Toda LATAM', p.modalidades.join(', ') || 'Todas las modalidades', t.join(', ') || 'Todos los temas'].join(' · ');
-  // El sitio cruzaría región y país: si hay de los dos, va sin filtro de lugar.
-  const q = new URLSearchParams();
-  if (p.regiones.length && !p.paises.length) p.regiones.forEach(x => q.append('region', x));
-  if (p.paises.length && !p.regiones.length) p.paises.forEach(x => q.append('pais', x));
-  t.forEach(x => q.append('vertical', x));
-  const sitio = 'https://empleosconimpacto.com/' + (q.size ? '?' + e(q.toString()) : '') + '#vacantes';
+  // El sitio muestra las mismas vacantes que el correo: usa la misma regla (calza).
+  const sitio = 'https://empleosconimpacto.com/?' + e(paramsSuscripcion(p).toString()) + '#vacantes';
   const boton = `<a href="${sitio}" target="_blank" style="display:inline-block;background:${NAVY};color:#FFFDF8;font-family:${SANS};font-size:16px;font-weight:600;text-decoration:none;padding:13px 20px;border-radius:3px">Ver mis vacantes en el sitio</a>`;
   const L = (u, x) => `<a href="${u}" style="color:${NAVY}">${x}</a>`;
   const [a, m, d] = hoy.split('-').map(Number), primera = pronto[0] || nuevas[0];

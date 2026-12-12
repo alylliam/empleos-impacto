@@ -64,6 +64,33 @@ test('cambiar lo que recibe no toca la fecha de confirmación', async () => {
   assert.equal('CONFIRMADO' in g.b.attributes, false);
   assert.equal('emailBlacklisted' in g.b, false);
 });
+test('al confirmar llega la bienvenida, una sola vez', async () => {
+  const antes = globalThis.fetch;
+  const vacantes = Array.from({ length: 25 }, (_, i) => ({ t: 'Cargo ' + i, o: 'Org', u: 'https://x.org/' + i, fd: '2026-12-01', dl: '2099-01-01', p: ['Chile'], r: 'Sudamérica', m: 'Presencial', v: ['Clima'] }));
+  let confirmado = '';
+  globalThis.fetch = async (u, o) => {
+    if (String(u).endsWith('/vacantes.json')) return Response.json({ vacantes });
+    if (/contacts\/prueba/.test(u) && o.method === 'GET') return Response.json({ attributes: { CONFIRMADO: confirmado } });
+    return antes(u, o);
+  };
+  try {
+    const t = await crear(K, { tipo: 'confirmar', correo: 'prueba@example.com', p: { paises: ['Chile'], frecuencia: 'semanal' }, vence: Date.now() + 9999 });
+    assert.equal((await post('/confirmar', { t })).status, 200);
+    const b = pedidos.find(x => x.b?.tags?.[0] === 'bienvenida');
+    assert.ok(b && b.b.subject.includes('bienvenida') && b.b.htmlContent.includes('Hoy hay 25 vacantes abiertas para ti') && b.b.headers['List-Unsubscribe']);
+    assert.match(pedidos.find(x => x.b?.attributes?.ULTIMO_ENVIO)?.b.attributes.ULTIMO_ENVIO, /^\d{4}-\d{2}-\d{2}$/);
+    // Segundo clic en el mismo enlace: ya estaba confirmada, no hay otra bienvenida ni fecha nueva.
+    pedidos = []; confirmado = '2026-12-14';
+    assert.equal((await post('/confirmar', { t })).status, 200);
+    assert.equal(pedidos.some(x => x.b?.tags?.[0] === 'bienvenida'), false);
+    assert.equal('CONFIRMADO' in pedidos.find(x => x.m === 'POST').b.attributes, false);
+  } finally { globalThis.fetch = antes; }
+});
+test('si la bienvenida falla, la suscripción igual queda confirmada', async () => {
+  const t = await crear(K, { tipo: 'confirmar', correo: 'prueba@example.com', p: {}, vence: Date.now() + 9999 });
+  assert.equal((await post('/confirmar', { t })).status, 200); // vacantes.json no responde en esta prueba
+  assert.ok(pedidos.some(x => x.b?.attributes?.CONFIRMADO));
+});
 test('la baja bloquea y borra lo elegido', async () => {
   const t = await crear(K, { tipo: 'gestion', correo: 'prueba@example.com' });
   assert.equal((await post('/baja', { t, motivo: 'trabajo' })).status, 200);

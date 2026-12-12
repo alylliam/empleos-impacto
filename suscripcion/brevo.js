@@ -37,9 +37,9 @@ export async function guardar(clave, correo, p, { confirma = false } = {}) {
 export async function leer(clave, correo) {
   try {
     const c = await brevo(clave, 'GET', '/contacts/' + encodeURIComponent(correo));
-    if (c.emailBlacklisted) return null;
+    if (!c || c.emailBlacklisted) return null;
     const a = c.attributes || {};
-    return { regiones: separa(a.REGIONES), paises: separa(a.PAISES), modalidades: separa(a.MODALIDADES), temas: separa(a.TEMAS), frecuencia: a.FRECUENCIA };
+    return { regiones: separa(a.REGIONES), paises: separa(a.PAISES), modalidades: separa(a.MODALIDADES), temas: separa(a.TEMAS), frecuencia: a.FRECUENCIA, confirmado: a.CONFIRMADO || '' };
   } catch (e) { if (e.estado === 404) return null; throw e; }
 }
 // Baja: deja el correo bloqueado (para no volver a escribirle) y el motivo, si lo dio. Borra todo lo demás.
@@ -53,4 +53,5 @@ export async function baja(clave, correo, motivo) {
     for (const id of [ids.diaria, ids.semanal]) await brevo(clave, 'PUT', ruta, { unlinkListIds: [id] }).catch(e => { if (e.estado !== 400) throw e; });
   } catch (e) { if (e.estado !== 404) throw e; }
 }
-export const enviar = (clave, para, subject, htmlContent) => brevo(clave, 'POST', '/smtp/email', { sender: REMITENTE, to: [{ email: para }], subject, htmlContent, tags: ['confirmacion'] });
+export const enviar = (clave, para, subject, htmlContent, { tag = 'confirmacion', headers } = {}) =>
+  brevo(clave, 'POST', '/smtp/email', { sender: REMITENTE, to: [{ email: para }], subject, htmlContent, tags: [tag], ...(headers && { headers }) });

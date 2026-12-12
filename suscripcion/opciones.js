@@ -8,8 +8,9 @@ export const PAISES = [...Object.values(REGIONES).flat(), 'México'];
 export const MODALIDADES = ['Presencial', 'Híbrido', 'Remoto'];
 export const TEMAS = ['Desarrollo Social', 'Naturaleza', 'Agro', 'Clima', 'Finanzas'];
 export const FRECUENCIAS = ['diaria', 'semanal'];
-// Brevo gratis manda 300 correos al día: se reparten entre el boletín y las confirmaciones.
-export const CORREOS_DIA = { boletin: 200, confirmaciones: 100 };
+// Brevo gratis manda 300 correos al día. Cada confirmación puede traer después su bienvenida (50 + 50),
+// el boletín usa 190 y quedan 10 para las muestras y los avisos.
+export const CORREOS_DIA = { boletin: 190, confirmaciones: 50 };
 export const MOTIVOS = ['trabajo', 'muchos', 'no-calzan', 'otro'];
 
 const solo = (l, ok) => [...new Set(Array.isArray(l) ? l : [])].filter(x => ok.includes(x));

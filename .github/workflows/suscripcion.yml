@@ -2,7 +2,8 @@ name: Publicar suscripción
 on:
   push:
     branches: [main]
-    paths: ['suscripcion/**', '.github/workflows/suscripcion.yml']
+    # El Worker también usa la plantilla y las reglas del boletín.
+    paths: ['suscripcion/**', 'boletin/calce.mjs', 'boletin/correo.mjs', '.github/workflows/suscripcion.yml']
   workflow_dispatch:
 permissions:
   contents: read

@@ -5,13 +5,28 @@
 //   GET  /p → página de esos enlaces. El código va después de "#": no llega a ningún registro.
 import { limpiar, correoValido, resumen, MOTIVOS } from './opciones.js';
 import { crear, abrir } from './token.js';
-import { guardar, leer, baja, enviar } from './brevo.js';
+import { brevo, guardar, leer, baja, enviar } from './brevo.js';
 import { pagina } from './pagina.js';
 import { esPersona, hayCupo } from './robots.js';
+import { enChile, paraBienvenida, restar } from '../boletin/calce.mjs';
+import { armarBienvenida } from '../boletin/correo.mjs';
 export { Contador } from './robots.js';
 
 const DIA = 86400000;
 const SITIO = 'https://empleosconimpacto.com';
+
+// Correo de bienvenida con las vacantes abiertas que ya calzan. Si falla, la suscripción igual queda confirmada.
+async function bienvenida(env, origen, correo, p) {
+  try {
+    const { vacantes } = await (await fetch(SITIO + '/vacantes.json', { cf: { cacheTtl: 300 } })).json();
+    if (!Array.isArray(vacantes) || vacantes.length < 20) throw new Error('vacantes.json con muy pocas vacantes');
+    const hoy = enChile().dia, t = await crear(env.TOKEN_KEY, { tipo: 'gestion', correo });
+    const c = armarBienvenida(p, paraBienvenida(vacantes, p, hoy), hoy, { cambiar: `${origen}/p#g=${t}`, baja: `${origen}/p#b=${t}` });
+    await enviar(env.BREVO_API_KEY, correo, c.asunto, c.html, { tag: 'bienvenida', headers: { 'List-Unsubscribe': `<${origen}/baja-1clic?t=${t}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' } });
+    // El boletín parte desde ayer: lo que aparezca desde hoy le llega, sin esperar una semana.
+    await brevo(env.BREVO_API_KEY, 'PUT', '/contacts/' + encodeURIComponent(correo), { attributes: { ULTIMO_ENVIO: restar(hoy, 1) } });
+  } catch (e) { console.error('Bienvenida: ' + e.message); }
+}
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const correoConfirmar = (enlace, p) => `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Confirma tu suscripción</title></head>
@@ -67,7 +82,10 @@ export default {
           const d = await abrir(env.TOKEN_KEY, b?.t, 'confirmar');
           if (!d) return json({ error: 'enlace' }, 400);
           const p = limpiar(d.p);
-          await guardar(env.BREVO_API_KEY, d.correo, p, { confirma: true });
+          // Quien ya estaba confirmado solo actualiza lo que recibe: no cambia su fecha ni recibe otra bienvenida.
+          const nueva = !(await leer(env.BREVO_API_KEY, d.correo))?.confirmado;
+          await guardar(env.BREVO_API_KEY, d.correo, p, { confirma: nueva });
+          if (nueva) await bienvenida(env, url.origin, d.correo, p);
           return json({ ok: true, resumen: resumen(p) });
         }
         case '/ver': case '/cambiar': case '/baja': {

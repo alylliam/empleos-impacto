@@ -30,6 +30,12 @@ export function mezclar(l) {
   while (l.length) { const i = l.findIndex(v => v.o !== out.at(-1)?.o); out.push(l.splice(Math.max(i, 0), 1)[0]); }
   return out;
 }
+// Día y hora de Chile ahora: { dia: 'AAAA-MM-DD', hora }.
+export function enChile(f = new Date()) {
+  const x = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Santiago', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(f);
+  const v = t => x.find(y => y.type === t).value;
+  return { dia: `${v('year')}-${v('month')}-${v('day')}`, hora: +v('hour') };
+}
 // Fechas "AAAA-MM-DD".
 export const restar = (f, d) => new Date(Date.parse(f + 'T12:00:00Z') - d * 86400000).toISOString().slice(0, 10);
 export const lunesDe = f => restar(f, (new Date(f + 'T12:00:00Z').getUTCDay() + 6) % 7);
@@ -47,4 +53,11 @@ export function elegir(vacantes, p, estado, hoy, ultimo) {
   if (p.frecuencia === 'diaria') return { pronto: [], nuevas: orden(mias.filter(v => vista(v) > desde)) };
   const pronto = mias.filter(v => v.dl && dias(v.dl, hoy) <= 7).sort((a, b) => a.dl.localeCompare(b.dl));
   return { pronto, nuevas: orden(mias.filter(v => vista(v) > desde && !pronto.includes(v))) };
+}
+// Bienvenida: hasta `tope` vacantes abiertas que calzan. Primero las que cierran en 7 días, después las más recientes.
+export function paraBienvenida(vacantes, p, hoy, tope = 10) {
+  const mias = vacantes.filter(v => abiertaEl(v, hoy) && calza(v, p));
+  const pronto = mias.filter(v => v.dl && dias(v.dl, hoy) <= 7).sort((a, b) => a.dl.localeCompare(b.dl));
+  const resto = mezclar(mias.filter(v => !pronto.includes(v)).sort((a, b) => (b.fd || '').localeCompare(a.fd || '')));
+  return { total: mias.length, pronto: pronto.slice(0, tope), mas: resto.slice(0, Math.max(0, tope - pronto.length)) };
 }

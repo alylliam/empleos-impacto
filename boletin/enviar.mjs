@@ -1,6 +1,6 @@
 // Envía el boletín después de la primera publicación de la mañana (lunes a viernes).
 //   MODO=auto    → lo normal. Solo sale si el sitio ya se publicó hoy después de las 9:00 de Chile.
-//   MODO=prueba  → manda UN correo a CORREO_PRUEBA, o a CORREO_PRUEBA_2 con PARA=segundo (TIPO=semanal o diaria). No marca nada como enviado.
+//   MODO=prueba  → manda UN correo a CORREO_PRUEBA, o a CORREO_PRUEBA_2 con PARA=segundo (TIPO=semanal, diaria o bienvenida). No marca nada como enviado.
 //   MODO=aprobado → Lily dio su OK a la muestra de hoy (cerró el aviso TITULO).
 //   REVISAR_HASTA=AAAA-MM-DD → hasta ese día, primero va una muestra a CORREO_PRUEBA y se espera el OK.
 //   ABIERTO=si   → escribe a todas las personas suscritas; con cualquier otro valor, solo a CORREO_PRUEBA y CORREO_PRUEBA_2.
@@ -8,8 +8,8 @@
 import { brevo, idsListas } from '../suscripcion/brevo.js';
 import { CORREOS_DIA, limpiar } from '../suscripcion/opciones.js';
 import { crear } from '../suscripcion/token.js';
-import { elegir, lunesDe, restar, leToca, tocaSemanal } from './calce.mjs';
-import { armar, leerActualizado } from './correo.mjs';
+import { elegir, enChile, lunesDe, paraBienvenida, restar, leToca, tocaSemanal } from './calce.mjs';
+import { armar, armarBienvenida, leerActualizado } from './correo.mjs';
 import { conFranja, queHacer, soloRevisadas, textoAviso, tituloAviso } from './revision.mjs';
 
 const { BREVO_API_KEY: CLAVE, TOKEN_KEY, GITHUB_TOKEN, GITHUB_REPOSITORY: REPO, MODO = 'prueba', TIPO = 'semanal', ABIERTO = 'no', AVISAR = 'no', REVISAR_HASTA = '', TITULO = '' } = process.env;
@@ -19,9 +19,7 @@ const PRUEBAS = [PRUEBA, PRUEBA_2].filter(Boolean);
 const SERVICIO = 'https://suscripcion.empleosconimpacto.com', RAMA = 'boletin-estado', ARCHIVO = 'estado-boletin.json';
 for (const [k, v] of Object.entries({ CLAVE, TOKEN_KEY, PRUEBA })) if (!v) { console.error('Falta', k); process.exit(1); }
 
-const chile = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Santiago', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(new Date());
-const parte = t => chile.find(x => x.type === t).value;
-const hoy = `${parte('year')}-${parte('month')}-${parte('day')}`, hora = +parte('hour');
+const { dia: hoy, hora } = enChile();
 const semana = new Date(hoy + 'T12:00:00Z').getUTCDay();
 const salir = (txt, error) => { console.log(txt); process.exit(error ? 1 : 0); };
 
@@ -87,6 +85,12 @@ if (MODO === 'prueba') {
   const para = process.env.PARA === 'segundo' ? PRUEBA_2 : PRUEBA;
   if (!para) salir('Falta CORREO_PRUEBA_2.', true);
   const c = await brevo(CLAVE, 'GET', '/contacts/' + encodeURIComponent(para));
+  if (TIPO === 'bienvenida') { // la misma bienvenida que manda el Worker al confirmar, con lo que esa persona eligió
+    const p = perfil(c.attributes || {}), t = await crear(TOKEN_KEY, { tipo: 'gestion', correo: para });
+    const b = armarBienvenida(p, paraBienvenida(datos.vacantes, p, hoy), hoy, { cambiar: `${SERVICIO}/p#g=${t}`, baja: '#' });
+    await brevo(CLAVE, 'POST', '/smtp/email', { sender: { name: 'Empleos con Impacto LATAM', email: 'boletin@empleosconimpacto.com' }, to: [{ email: para }], subject: '[Prueba] ' + b.asunto, htmlContent: b.html, tags: ['bienvenida-prueba'] });
+    salir('Bienvenida de prueba enviada.');
+  }
   const p = { ...perfil(c.attributes || {}), frecuencia: TIPO === 'diaria' ? 'diaria' : 'semanal' };
   const estado = await leerEstado();
   salir(await mandar(para, p, estado, { prefijo: '[Prueba] ' }) ? 'Correo de prueba enviado.' : 'No hay vacantes que calcen hoy: no se envió.');

@@ -1,5 +1,5 @@
 // Arma el correo de una persona: { asunto, html }, o null si no hay nada que mandarle.
-import { dias, paramsSuscripcion } from './calce.mjs';
+import { dias, paramsSuscripcion, restar } from './calce.mjs';
 const COL = { 'Desarrollo Social': '#FFB39B', Naturaleza: '#B9E68A', Agro: '#F5C451', Clima: '#8FD3F4', Finanzas: '#CBBEFF' };
 const SERIF = "'IBM Plex Serif',Georgia,'Times New Roman',serif", SANS = "'Familjen Grotesk','Helvetica Neue',Arial,sans-serif";
 const NAVY = '#1B2A41', VERDE = '#0E6655', SUAVE = '#4A5263', FINA = '#CDBFA3', PAPEL = '#F3ECDD', ROJO = '#9B1C10';
@@ -31,6 +31,25 @@ function seccion(titulo, color, l, tope, hoy, sitio) {
   const c = t => `<td style="padding:0 0 5px;font-family:${SANS};font-size:13px;color:${SUAVE}">${t}</td>`;
   return `<tr><td style="padding:0 0 30px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">${cab}<tr>${c('Cierre')}${c('Vacante')}</tr>${l.slice(0, tope).map(v => fila(v, hoy)).join('')}${mas}</table></td></tr>`;
 }
+const L = (u, x) => `<a href="${u}" style="color:${NAVY}">${x}</a>`;
+const boton = (sitio, texto) => `<a href="${sitio}" target="_blank" style="display:inline-block;background:${NAVY};color:#FFFDF8;font-family:${SANS};font-size:16px;font-weight:600;text-decoration:none;padding:13px 20px;border-radius:3px">${texto}</a>`;
+// El sitio muestra las mismas vacantes que el correo: usa la misma regla (calza).
+const enlaceSitio = p => 'https://empleosconimpacto.com/?' + e(paramsSuscripcion(p).toString()) + '#vacantes';
+const perfil = p => [[...p.regiones, ...p.paises].join(', ') || 'Toda LATAM', p.modalidades.join(', ') || 'Todas las modalidades', p.temas.join(', ') || 'Todos los temas'].join(' · ');
+const fechaLarga = hoy => { const [a, m, d] = hoy.split('-').map(Number); return `${DIA[new Date(hoy + 'T12:00:00Z').getUTCDay()]} ${d} de ${MES[m - 1]} de ${a}`; };
+const cambiar = (p, enlaces, extra = '') => `<tr><td style="padding:0 0 ${extra ? 22 : 18}px;font-family:${SANS};font-size:15px;line-height:1.55;color:${SUAVE}">Pediste: <b style="color:${NAVY}">${e(perfil(p))}${extra}</b><br><a href="${enlaces.cambiar}" style="color:${VERDE};font-weight:600">Cambiar lo que recibo</a></td></tr>`;
+// Lo que comparten todos los correos: cabecera, cuerpo y pie.
+const pagina = ({ titulo, previa, fecha, cuerpo, pie }) => `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>${e(titulo)}</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=Familjen+Grotesk:wght@400;600;700&display=swap"></head>
+<body style="margin:0;padding:0;background:${PAPEL}">${previa ? `<div style="display:none;max-height:0;overflow:hidden">${previa}</div>` : ''}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${PAPEL}"><tr><td align="center" style="padding:20px 16px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;text-align:left">
+<tr><td align="center" style="font-family:${SERIF};font-size:33px;line-height:1.05;font-weight:600;color:${NAVY};letter-spacing:-.5px;padding:6px 0 14px">Empleos <em style="font-weight:400">con</em> Impacto<div style="font-family:${SANS};font-size:12px;letter-spacing:3px;color:${VERDE};padding-top:7px">LATAM</div></td></tr>
+<tr><td style="border-top:3px solid ${NAVY};border-bottom:1px solid ${NAVY};height:4px;line-height:4px;font-size:0">&nbsp;</td></tr>
+${fecha ? `<tr><td align="center" style="border-bottom:1px solid ${NAVY};padding:9px 0;font-family:${SANS};font-size:14px;color:${NAVY}">${fecha}</td></tr>\n` : ''}<tr><td style="padding:26px 0 ${fecha ? 16 : 12}px;font-family:${SERIF};font-size:32px;line-height:1.14;font-weight:600;color:${NAVY}">${e(titulo)}</td></tr>
+${cuerpo}<tr><td style="padding:22px 0 0"><div style="border-top:3px solid ${NAVY};padding-top:16px;font-family:${SANS};font-size:14px;line-height:1.6;color:${SUAVE}">${pie}</div></td></tr>
+</table></td></tr></table></body></html>`;
+
 // completo = sin tope de vacantes (para la muestra que revisa Lily).
 export function armar(p, { pronto, nuevas }, hoy, enlaces, completo = false) {
   const total = pronto.length + nuevas.length, lunes = p.frecuencia !== 'diaria';
@@ -40,28 +59,38 @@ export function armar(p, { pronto, nuevas }, hoy, enlaces, completo = false) {
   if (!lugares.length && !t.length) titulo += ' en toda la región';
   else if (lugares.length > 2 || t.length > 2) titulo += ' para ti';
   else titulo += (t.length ? ' de ' + y(t) : '') + (lugares.length ? ' en ' + y(lugares) : '') + (lugares.length && (!p.modalidades.length || p.modalidades.includes('Remoto')) ? ' y remotas' : '');
-  const perfil = [[...p.regiones, ...p.paises].join(', ') || 'Toda LATAM', p.modalidades.join(', ') || 'Todas las modalidades', t.join(', ') || 'Todos los temas'].join(' · ');
-  // El sitio muestra las mismas vacantes que el correo: usa la misma regla (calza).
-  const sitio = 'https://empleosconimpacto.com/?' + e(paramsSuscripcion(p).toString()) + '#vacantes';
-  const boton = `<a href="${sitio}" target="_blank" style="display:inline-block;background:${NAVY};color:#FFFDF8;font-family:${SANS};font-size:16px;font-weight:600;text-decoration:none;padding:13px 20px;border-radius:3px">Ver mis vacantes en el sitio</a>`;
-  const L = (u, x) => `<a href="${u}" style="color:${NAVY}">${x}</a>`;
-  const [a, m, d] = hoy.split('-').map(Number), primera = pronto[0] || nuevas[0];
-  const fecha = `${DIA[new Date(hoy + 'T12:00:00Z').getUTCDay()]} ${d} de ${MES[m - 1]} de ${a}`;
-  const html = `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>${e(titulo)}</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=Familjen+Grotesk:wght@400;600;700&display=swap"></head>
-<body style="margin:0;padding:0;background:${PAPEL}"><div style="display:none;max-height:0;overflow:hidden">${e(primera.t)}, ${e(primera.o)}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${PAPEL}"><tr><td align="center" style="padding:20px 16px">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;text-align:left">
-<tr><td align="center" style="font-family:${SERIF};font-size:33px;line-height:1.05;font-weight:600;color:${NAVY};letter-spacing:-.5px;padding:6px 0 14px">Empleos <em style="font-weight:400">con</em> Impacto<div style="font-family:${SANS};font-size:12px;letter-spacing:3px;color:${VERDE};padding-top:7px">LATAM</div></td></tr>
-<tr><td style="border-top:3px solid ${NAVY};border-bottom:1px solid ${NAVY};height:4px;line-height:4px;font-size:0">&nbsp;</td></tr>
-<tr><td align="center" style="border-bottom:1px solid ${NAVY};padding:9px 0;font-family:${SANS};font-size:14px;color:${NAVY}">${fecha}</td></tr>
-<tr><td style="padding:26px 0 16px;font-family:${SERIF};font-size:32px;line-height:1.14;font-weight:600;color:${NAVY}">${e(titulo)}</td></tr>
-<tr><td style="padding:0 0 18px;font-family:${SANS};font-size:15px;line-height:1.55;color:${SUAVE}">Pediste: <b style="color:${NAVY}">${e(perfil)}</b><br><a href="${enlaces.cambiar}" style="color:${VERDE};font-weight:600">Cambiar lo que recibo</a></td></tr>
-<tr><td style="padding:0 0 30px">${boton}</td></tr>
-${seccion('Cierran pronto', ROJO, pronto, completo ? Infinity : TOPE_PRONTO, hoy, sitio)}${seccion(lunes ? 'Nuevas desde el lunes pasado' : '', VERDE, nuevas, completo ? Infinity : TOPE_NUEVAS, hoy, sitio)}<tr><td style="padding:6px 0 10px">${boton}</td></tr>
-<tr><td style="padding:22px 0 0"><div style="border-top:3px solid ${NAVY};padding-top:16px;font-family:${SANS};font-size:14px;line-height:1.6;color:${SUAVE}">Recibes este correo ${lunes ? 'cada lunes' : 'a diario'} porque te suscribiste en ${L('https://empleosconimpacto.com', 'empleosconimpacto.com')}.<br><br>¿Encontraste trabajo? ${L(enlaces.baja, 'Cuéntanos y date de baja')}<br>${L(enlaces.baja, 'Darme de baja')} &nbsp;·&nbsp; ${L('https://empleosconimpacto.com/privacidad.html', 'Política de privacidad')}</div></td></tr>
-</table></td></tr></table></body></html>`;
+  const sitio = enlaceSitio(p), b = boton(sitio, 'Ver mis vacantes en el sitio'), primera = pronto[0] || nuevas[0];
+  const html = pagina({ titulo, previa: `${e(primera.t)}, ${e(primera.o)}`, fecha: fechaLarga(hoy),
+    cuerpo: `${cambiar(p, enlaces)}
+<tr><td style="padding:0 0 30px">${b}</td></tr>
+${seccion('Cierran pronto', ROJO, pronto, completo ? Infinity : TOPE_PRONTO, hoy, sitio)}${seccion(lunes ? 'Nuevas desde el lunes pasado' : '', VERDE, nuevas, completo ? Infinity : TOPE_NUEVAS, hoy, sitio)}<tr><td style="padding:6px 0 10px">${b}</td></tr>\n`,
+    pie: `Recibes este correo ${lunes ? 'cada lunes' : 'a diario'} porque te suscribiste en ${L('https://empleosconimpacto.com', 'empleosconimpacto.com')}.<br><br>¿Encontraste trabajo? ${L(enlaces.baja, 'Cuéntanos y date de baja')}<br>${L(enlaces.baja, 'Darme de baja')} &nbsp;·&nbsp; ${L('https://empleosconimpacto.com/privacidad.html', 'Política de privacidad')}` });
   return { asunto: titulo, html };
+}
+
+// Cuándo llega el primer boletín, contado desde hoy.
+function primerBoletin(p, hoy) {
+  const s = new Date(hoy + 'T12:00:00Z').getUTCDay();
+  if (p.frecuencia === 'diaria') return `Tu primer boletín llega ${s >= 1 && s <= 4 || s === 0 ? 'mañana' : 'el lunes'}. Desde ahí, de lunes a viernes.`;
+  const [, m, d] = restar(hoy, -((8 - s) % 7 || 7)).split('-').map(Number);
+  return `Tu primer boletín llega el lunes ${d} de ${MES[m - 1]}. Desde ahí, cada lunes.`;
+}
+// Correo de bienvenida, apenas la persona confirma. b = paraBienvenida(...). Siempre sale, aunque hoy no haya vacantes.
+export function armarBienvenida(p, b, hoy, enlaces) {
+  const sitio = enlaceSitio(p), ver = boton(sitio, `Ver las ${b.total} en el sitio`);
+  const punto = t => `<tr><td style="padding:0 0 12px;font-family:${SANS};font-size:15px;line-height:1.5;color:${SUAVE}">${t}</td></tr>`;
+  const vacantes = b.total
+    ? `<tr><td style="padding:0 0 14px;font-family:${SERIF};font-size:24px;line-height:1.2;font-weight:600;color:${NAVY}">Hoy hay ${n(b.total, 'vacante abierta', 'vacantes abiertas')} para ti</td></tr>
+<tr><td style="padding:0 0 28px">${ver}</td></tr>
+${seccion('Cierran pronto', ROJO, b.pronto, Infinity, hoy, sitio)}${seccion('Más vacantes para ti', VERDE, b.mas, Infinity, hoy, sitio)}<tr><td style="padding:0 0 34px">${ver}</td></tr>\n`
+    : `<tr><td style="padding:0 0 30px;font-family:${SANS};font-size:16px;line-height:1.55;color:${NAVY}">Hoy no hay vacantes abiertas así. Te escribiremos apenas aparezca una. Si quieres recibir más, <a href="${enlaces.cambiar}" style="color:${VERDE};font-weight:600">amplía lo que elegiste</a>.</td></tr>\n`;
+  const html = pagina({ titulo: 'Te damos la bienvenida', previa: 'Confirmamos tu suscripción a Empleos con Impacto LATAM.',
+    cuerpo: `<tr><td style="padding:0 0 18px;font-family:${SANS};font-size:16px;line-height:1.55;color:${NAVY}">Confirmamos tu suscripción.${b.total ? ' A continuación, te presentamos las vacantes de tu preferencia abiertas actualmente.' : ''}</td></tr>
+${cambiar(p, enlaces, p.frecuencia === 'diaria' ? ' · Diario' : ' · Cada lunes')}
+${vacantes}<tr><td style="border-top:5px solid ${NAVY};padding:9px 0 14px;font-family:${SERIF};font-size:22px;line-height:1.2;font-weight:600;color:${NAVY}">Qué esperar</td></tr>
+${punto(`<b style="color:${NAVY}">${primerBoletin(p, hoy)}</b>`)}${punto('Solo recibirás vacantes nuevas y «Cierran pronto», para que no se te pasen. Si no hay nada nuevo que calce, no te escribimos ' + (p.frecuencia === 'diaria' ? 'ese día.' : 'esa semana.'))}${punto(`Agrega <b style="color:${NAVY}">boletin@empleosconimpacto.com</b> a tus contactos, para no caer en spam.`)}`,
+    pie: `Recibes este correo porque confirmaste tu suscripción en ${L('https://empleosconimpacto.com', 'empleosconimpacto.com')}.<br><br>${L(enlaces.baja, 'Darme de baja')} &nbsp;·&nbsp; ${L('https://empleosconimpacto.com/privacidad.html', 'Política de privacidad')}` });
+  return { asunto: 'Te damos la bienvenida a Empleos con Impacto LATAM', html };
 }
 // "10-12-2026, 1:30 a. m. (hora de Chile)" → { dia: '2026-12-10', hora: 1 }
 export function leerActualizado(s) {

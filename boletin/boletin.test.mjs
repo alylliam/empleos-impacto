@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { calza, elegir, abiertaEl, leToca, lunesDe, mezclar, tocaSemanal, paramsSuscripcion, leerSuscripcion } from './calce.mjs';
-import { armar, leerActualizado } from './correo.mjs';
+import { calza, elegir, abiertaEl, leToca, lunesDe, mezclar, tocaSemanal, paramsSuscripcion, leerSuscripcion, paraBienvenida, enChile } from './calce.mjs';
+import { armar, armarBienvenida, leerActualizado } from './correo.mjs';
 import { conFranja, queHacer, soloRevisadas } from './revision.mjs';
 const P = (x = {}) => ({ regiones: [], paises: [], modalidades: [], temas: [], frecuencia: 'semanal', ...x });
 const V = (x = {}) => ({ t: 'Cargo', o: 'Org', u: 'https://x.org/1', fd: '2026-12-10', dl: '2026-12-30', p: ['Chile'], r: 'Sudamérica', m: 'Presencial', v: ['Clima'], ...x });
@@ -57,6 +57,26 @@ test('el enlace al sitio trae las mismas vacantes que el correo', () => {
   const html = armar(p, { pronto: [], nuevas: [V({ m: 'Remoto' })] }, '2026-12-14', N).html;
   assert.ok(html.includes('https://empleosconimpacto.com/?' + q.toString().replace(/&/g, '&amp;') + '#vacantes'));
 });
+test('bienvenida: hasta 10, primero las que cierran pronto, y el mismo total que el sitio', () => {
+  const pronto = Array.from({ length: 3 }, (_, i) => V({ u: 'p' + i, dl: '2026-12-1' + (6 + i), o: 'O' + i }));
+  const otras = Array.from({ length: 12 }, (_, i) => V({ u: 'o' + i, dl: '2027-01-20', o: 'Q' + i }));
+  const b = paraBienvenida([...otras, ...pronto, V({ u: 'cerrada', dl: '2026-12-01' }), V({ u: 'peru', p: ['Perú'] })], P({ paises: ['Chile'] }), '2026-12-14');
+  assert.equal(b.total, 15);
+  assert.deepEqual(b.pronto.map(v => v.u), ['p0', 'p1', 'p2']);
+  assert.equal(b.mas.length, 7);
+  const c = armarBienvenida(P({ paises: ['Chile'] }), b, '2026-12-14', N);
+  assert.equal(c.asunto, 'Te damos la bienvenida a Empleos con Impacto LATAM');
+  assert.ok(c.html.includes('Hoy hay 15 vacantes abiertas para ti') && c.html.includes('Ver las 15 en el sitio') && c.html.includes('Más vacantes para ti'));
+  assert.ok(c.html.includes('Tu primer boletín llega el lunes 21 de diciembre') && c.html.includes('?suscripcion=1&amp;sp=Chile'));
+  assert.ok(!/[–—]/.test(c.html));
+});
+test('bienvenida sin vacantes y cuándo llega el primer diario', () => {
+  const vacia = armarBienvenida(P({ frecuencia: 'diaria' }), { total: 0, pronto: [], mas: [] }, '2026-12-18', N).html;
+  assert.ok(vacia.includes('Hoy no hay vacantes abiertas así') && !vacia.includes('Ver las 0'));
+  assert.ok(vacia.includes('Tu primer boletín llega el lunes. Desde ahí, de lunes a viernes.')); // viernes 18
+  assert.ok(armarBienvenida(P({ frecuencia: 'diaria' }), { total: 0, pronto: [], mas: [] }, '2026-12-15', N).html.includes('llega mañana'));
+});
+test('hora de Chile', () => assert.deepEqual(enChile(new Date('2026-12-14T13:30:00Z')), { dia: '2026-12-14', hora: 10 }));
 test('mezclar', () => assert.deepEqual(mezclar([{ o: 1 }, { o: 1 }, { o: 2 }]).map(x => x.o), [1, 2, 1]));
 test('hora de publicación', () => {
   assert.deepEqual(leerActualizado('10-12-2026, 1:30 a. m. (hora de Chile)'), { dia: '2026-12-10', hora: 1 });

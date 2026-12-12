@@ -10,9 +10,9 @@ on:
   workflow_dispatch:
     inputs:
       tipo:
-        description: 'semanal o diaria = prueba, un correo solo a CORREO_PRUEBA. auto = envío normal del día'
+        description: 'semanal, diaria o bienvenida = prueba, un correo solo a CORREO_PRUEBA. auto = envío normal del día'
         type: choice
-        options: [semanal, diaria, auto]
+        options: [semanal, diaria, bienvenida, auto]
       para:
         description: 'A qué correo de prueba (solo para semanal o diaria)'
         type: choice

@@ -1,4 +1,5 @@
 // Freno de seguridad de la publicación: reglas simples y sin conexión, para poder probarlas (freno.test.mjs).
+import { abiertaEl } from '../boletin/calce.mjs';
 
 // Si quedan menos de la mitad de las vacantes que hoy muestra el sitio, algo anda mal.
 // Con pocas publicadas (menos de 20) no se compara: una baja normal parecería una falla.
@@ -10,9 +11,9 @@ export function linkValido(u) {
 }
 
 // De las ya publicadas, las que todavía deberían verse hoy (así los cierres normales no cuentan como caída).
-export function vigentes(vacantes, hoy, diasSinCierre) {
+export function vigentes(vacantes, hoy) {
   if (!Array.isArray(vacantes)) throw new Error('vacantes.json sin lista de vacantes');
-  return vacantes.filter(v => v.dl ? v.dl >= hoy : v.fd && (Date.parse(hoy) - Date.parse(v.fd)) / 864e5 <= diasSinCierre);
+  return vacantes.filter(v => abiertaEl(v, hoy));
 }
 
 // Devuelve el motivo para no publicar, o null si todo está bien. antes = null: no se pudo leer lo publicado.

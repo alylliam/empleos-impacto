@@ -487,18 +487,15 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   const sinTilde = s => (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   const guion = s => (s || '').replace(/\s*[–—]\s*/g, ' - ');
 
-  // Por si queda alguna vacante con las etiquetas de antes del 2/12 (ONU aparte de Multilateral; "Remoto - solo un país" pasó a "Remoto").
-  const MULTI = /\b(BID|IDB|CAF|IICA|GGGI|Banco Mundial|World Bank)\b|Seabed|Fondos Marinos/i;
-  const tipoOrg = v => !v.to ? 'Sin dato' : /^Multilateral \/ ONU/i.test(v.to) ? (MULTI.test(v.o) ? 'Multilateral / Banco de Desarrollo' : 'ONU') : v.to;
-  const modal = m => /solo un pa/i.test(m || '') ? 'Remoto' : (m || 'No indicada');
-  // Abiertas: con fecha de cierre, hasta ese día; sin fecha de cierre, 15 días desde que la detectamos (abiertaEl, la misma regla del boletín).
+  // Abierta, Nueva y "cierra pronto": los plazos de boletin/calce.mjs, los mismos de Notion y de los correos.
+  // Los tramos de los filtros (publicada esta semana, cierra este mes) son solo del sitio.
   const jobs = (data.vacantes || []).filter(v => reglas.abiertaEl(v, HOY)).map(v => {
-    const fd = v.fd || v.dl;
+    const fd = v.fd || v.dl, nueva = reglas.esNueva(fd, HOY), pronto = reglas.cierraPronto(v.dl, HOY);
     const antig = dif(HOY, fd), quedan = v.dl ? dif(v.dl, HOY) : null;
-    return { ...v, fd, p: v.p || [], v: v.v || [], i: v.i || [], to: tipoOrg(v), m: modal(v.m),
-      quedan, nueva: antig <= 1,
-      pub: antig <= 1 ? 'Nueva' : antig <= 7 ? 'Esta semana' : 'Más antigua',
-      cierre: quedan === null ? 'Sin información' : quedan <= 7 ? 'Esta semana' : quedan <= 31 ? 'Este mes' : 'Más adelante' };
+    return { ...v, fd, p: v.p || [], v: v.v || [], i: v.i || [], to: v.to || 'Sin dato', m: v.m || 'No indicada',
+      quedan, nueva, pronto,
+      pub: nueva ? 'Nueva' : antig <= 7 ? 'Esta semana' : 'Más antigua',
+      cierre: quedan === null ? 'Sin información' : pronto ? 'Esta semana' : quedan <= 31 ? 'Este mes' : 'Más adelante' };
   });
 
   // Otros nombres de cada organización (catálogo de Notion): así "UNEP" encuentra al PNUMA.
@@ -563,7 +560,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
 
   function fila(j) {
     const temas = TEMAS.filter(t => j.v.includes(t.id));
-    const pronto = j.quedan !== null && j.quedan <= 7;
+    const pronto = j.pronto;
     const lugar = j.p.length ? (j.p.length > 2 ? j.p.slice(0, 2).join(', ') + ' y ' + (j.p.length - 2) + ' más' : j.p.join(', ')) : j.r;
     const cierre = j.quedan === null ? '<b>Abierta</b>sin fecha de cierre'
       : pronto ? `<b>${j.quedan === 0 ? 'Hoy' : j.quedan + (j.quedan === 1 ? ' día' : ' días')}</b>para postular`

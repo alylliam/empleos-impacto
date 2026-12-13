@@ -7,20 +7,18 @@
 import { copyFile, cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { armarCatalogo, elegirCatalogo, nombrePublico } from './catalogo.mjs';
 import { linkValido, revisar, vigentes } from './freno.mjs';
+import { estadoEl } from '../boletin/calce.mjs'; // plazos de las vacantes: los mismos del sitio y del boletín
 
 const DB_ID = 'f3819c15afe2437e9245d2cd28e8b622';
 const FICHA_ID = 'e8f09b5197e04ebfb5e2b3e21c0eac96'; // Sitios Web - Auditoría de APIs (catálogo de organizaciones)
 const TOKEN = process.env.NOTION_TOKEN;
 const MODO = (process.env.MODO || 'simulacion').toLowerCase();
 const ZONA = 'America/Santiago'; // hora de Chile: una vacante sigue abierta hasta el fin del día de cierre en Chile
-const DIAS_SIN_DEADLINE = 15;   // vacantes sin deadline se publican 15 días desde la Fecha detectada
-const DIAS_NUEVA = 2;           // "Nueva" durante 48 h (Fecha detectada es una fecha sin hora)
 const MANUALES = new Set(['Por revisar', 'Descartar']); // el script nunca toca estos
 
 if (!TOKEN) { console.error('Falta NOTION_TOKEN.'); process.exit(1); }
 
 const hoy = new Intl.DateTimeFormat('en-CA', { timeZone: ZONA }).format(new Date()); // AAAA-MM-DD en Chile
-const dias = (a, b) => Math.round((Date.parse(a) - Date.parse(b)) / 864e5); // a − b
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 async function notion(path, body, method = 'POST') {
@@ -42,25 +40,13 @@ const sel = p => p?.select?.name || null;
 const multi = p => (p?.multi_select || []).map(o => o.name);
 const fecha = p => p?.date?.start?.slice(0, 10) || null;
 
-function estadoCalculado(fd, dl) {
-  if (dl) {
-    const d = dias(dl, hoy);
-    if (d < 0) return 'Cerrada';
-    if (d <= 2) return 'Cierra en 2 días';
-    if (d <= 7) return 'Cierra en 7 días';
-  } else if (!fd || dias(hoy, fd) > DIAS_SIN_DEADLINE) {
-    return 'Cerrada';
-  }
-  return fd && dias(hoy, fd) < DIAS_NUEVA ? 'Nueva' : 'Abierta';
-}
-
 // Freno de seguridad: detiene todo antes de escribir en Notion o publicar, y deja el motivo para el aviso.
 const SITIO_URL = 'https://empleosconimpacto.com';
 async function publicadasVigentes() {
   try {
     const r = await fetch(`${SITIO_URL}/vacantes.json`, { signal: AbortSignal.timeout(20000) });
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
-    return vigentes((await r.json()).vacantes, hoy, DIAS_SIN_DEADLINE).length;
+    return vigentes((await r.json()).vacantes, hoy).length;
   } catch (e) { console.warn(`Aviso: no pude leer lo publicado (${e.message}); el freno no compara con la versión anterior.`); return null; }
 }
 
@@ -108,7 +94,7 @@ for (const pg of filas) {
   if (MANUALES.has(actual)) continue;
   const fd = fecha(P['Fecha detectada']);
   const dl = fecha(P['Deadline']);
-  let nuevo = estadoCalculado(fd, dl);
+  let nuevo = estadoEl(fd, dl, hoy);
   if (actual === 'Cerrada') nuevo = 'Cerrada'; // una vacante cerrada no se reabre sola
   if (nuevo !== actual) cambios.push({ id: pg.id, vacante: txt(P['Vacante']), de: actual || '(vacío)', a: nuevo });
   if (nuevo !== 'Cerrada') {

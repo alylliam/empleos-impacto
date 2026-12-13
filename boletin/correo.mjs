@@ -1,5 +1,5 @@
 // Arma el correo de una persona: { asunto, html }, o null si no hay nada que mandarle.
-import { dias, paramsSuscripcion, restar } from './calce.mjs';
+import { cierraPronto, dias, paramsSuscripcion, restar } from './calce.mjs';
 const COL = { 'Desarrollo Social': '#FFB39B', Naturaleza: '#B9E68A', Agro: '#F5C451', Clima: '#8FD3F4', Finanzas: '#CBBEFF' };
 const SERIF = "'IBM Plex Serif',Georgia,'Times New Roman',serif", SANS = "'Familjen Grotesk','Helvetica Neue',Arial,sans-serif";
 const NAVY = '#1B2A41', VERDE = '#0E6655', SUAVE = '#4A5263', FINA = '#CDBFA3', PAPEL = '#F3ECDD', ROJO = '#9B1C10';
@@ -19,7 +19,7 @@ function fila(v, hoy) {
   let f = '<div style="font-size:13px;line-height:1.35;padding-top:2px">Sin fecha<br>de cierre</div>';
   if (v.dl) {
     const [, me, d] = v.dl.split('-').map(Number), q = dias(v.dl, hoy);
-    f = `<div style="font-family:${SERIF};font-size:17px;line-height:1.28;font-weight:600;color:${q <= 7 ? ROJO : NAVY}">${d} ${MES[me - 1].slice(0, 3)}</div>` + (q < 2 ? `<div style="font-size:13px;color:${ROJO}">${q < 1 ? 'hoy' : 'mañana'}</div>` : '');
+    f = `<div style="font-family:${SERIF};font-size:17px;line-height:1.28;font-weight:600;color:${cierraPronto(v.dl, hoy) ? ROJO : NAVY}">${d} ${MES[me - 1].slice(0, 3)}</div>` + (q < 2 ? `<div style="font-size:13px;color:${ROJO}">${q < 1 ? 'hoy' : 'mañana'}</div>` : '');
   }
   return `<tr><td width="76" valign="top" style="width:76px;padding:13px 0 14px;border-top:1px solid ${FINA};font-family:${SANS};color:${SUAVE}">${f}</td><td valign="top" style="padding:13px 0 14px;border-top:1px solid ${FINA};font-family:${SANS};font-size:15px;line-height:1.4;color:${SUAVE}"><a href="${e(/^https?:/.test(v.u) ? v.u : '#')}" target="_blank" style="font-family:${SERIF};font-size:17px;line-height:1.28;font-weight:600;color:${NAVY};text-decoration:underline;text-decoration-color:${FINA};text-underline-offset:3px">${e(v.t)}</a><div style="margin-top:3px;color:${NAVY}">${e(v.o)}${lugar ? ', ' + e(lugar) : ''}.${mod ? ' ' + e(mod) + '.' : ''}</div><div style="margin-top:4px;font-size:13px">${temas}</div></td></tr>\n`;
 }

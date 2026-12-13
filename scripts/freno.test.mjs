@@ -11,9 +11,9 @@ test('con pocas publicadas no compara', () => assert.equal(revisar({ leidas: 170
 test('si no pudo leer lo publicado, no bloquea', () => assert.equal(revisar({ leidas: 1700, publicar: 5, antes: null }), null));
 test('los cierres normales no cuentan como caída', () => {
   const v = [{ dl: '2026-12-09' }, { dl: '2026-12-10' }, { fd: '2026-11-25' }, { fd: '2026-11-24' }, {}];
-  assert.equal(vigentes(v, '2026-12-10', 15).length, 2);
+  assert.equal(vigentes(v, '2026-12-10').length, 2);
 });
-test('una lista rota no pasa como vacía', () => assert.throws(() => vigentes(undefined, '2026-12-10', 15)));
+test('una lista rota no pasa como vacía', () => assert.throws(() => vigentes(undefined, '2026-12-10')));
 test('solo acepta links web', () => {
   assert.ok(linkValido('https://a.org/x'));
   for (const u of ['javascript:alert(1)', '', null, undefined, 'a.org/x']) assert.equal(linkValido(u), false);

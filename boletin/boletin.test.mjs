@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { calza, elegir, abiertaEl, leToca, lunesDe, mezclar, tocaSemanal, paramsSuscripcion, leerSuscripcion, paraBienvenida, enChile } from './calce.mjs';
+import { calza, elegir, abiertaEl, estadoEl, esNueva, cierraPronto, leToca, lunesDe, mezclar, tocaSemanal, paramsSuscripcion, leerSuscripcion, paraBienvenida, enChile } from './calce.mjs';
 import { armar, armarBienvenida, leerActualizado } from './correo.mjs';
 import { conFranja, queHacer, soloRevisadas } from './revision.mjs';
 const P = (x = {}) => ({ regiones: [], paises: [], modalidades: [], temas: [], frecuencia: 'semanal', ...x });
@@ -17,6 +17,18 @@ test('calce por lugar, modalidad y tema', () => {
   assert.ok(!calza(V(), P({ temas: ['Agro'] })));
 });
 test('abiertas', () => { assert.ok(abiertaEl(V({ dl: '2026-12-14' }), '2026-12-14')); assert.ok(!abiertaEl(V({ dl: '2026-12-13' }), '2026-12-14')); assert.ok(!abiertaEl(V({ dl: null, fd: '2026-11-01' }), '2026-12-14')); });
+test('Estado en Notion: los mismos cortes de siempre', () => {
+  const h = '2026-12-14';
+  const casos = [
+    ['2026-12-01', '2026-12-13', 'Cerrada'], ['2026-12-01', '2026-12-14', 'Cierra en 2 días'], ['2026-12-01', '2026-12-16', 'Cierra en 2 días'],
+    ['2026-12-01', '2026-12-17', 'Cierra en 7 días'], ['2026-12-01', '2026-12-21', 'Cierra en 7 días'], ['2026-12-01', '2026-12-22', 'Abierta'],
+    ['2026-12-14', '2026-12-30', 'Nueva'], ['2026-12-13', null, 'Nueva'], ['2026-12-12', null, 'Abierta'], ['2026-11-29', null, 'Abierta'],
+    ['2026-11-28', null, 'Cerrada'], [null, null, 'Cerrada'], [null, '2026-12-30', 'Abierta'], ['2026-12-14', '2026-12-15', 'Cierra en 2 días'],
+  ];
+  for (const [fd, dl, e] of casos) assert.equal(estadoEl(fd, dl, h), e, `${fd} / ${dl}`);
+  assert.ok(esNueva('2026-12-13', h) && !esNueva('2026-12-12', h) && !esNueva(null, h));
+  assert.ok(cierraPronto('2026-12-21', h) && !cierraPronto('2026-12-22', h) && !cierraPronto(null, h));
+});
 test('el diario no repite lo de ayer y el lunes trae lo posterior al lunes pasado', () => {
   const l = [V({ u: 'a' }), V({ u: 'b' }), V({ u: 'c' }), V({ u: 'd', dl: '2026-12-16' })];
   const e = { ultimoLunes: '2026-12-07', vistas: { a: '2026-12-07', b: '2026-12-11', d: '2026-12-01' } };

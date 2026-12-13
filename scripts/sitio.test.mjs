@@ -6,6 +6,7 @@ import { PAISES, TEMAS } from '../suscripcion/opciones.js';
 
 const sitio = await readFile(new URL('../site/index.html', import.meta.url), 'utf8');
 const actualizar = await readFile(new URL('./actualizar.mjs', import.meta.url), 'utf8');
+const leer = r => readFile(new URL(r, import.meta.url), 'utf8');
 
 test('el sitio no repite la lista de países ni la regla de calce', () => {
   // México se salta: también es una región del filtro de vacantes.
@@ -21,4 +22,11 @@ test('el sitio carga las reglas compartidas y actualizar.mjs las publica', () =>
 test('los temas del sitio son los mismos del cuadro, en el mismo orden', () => {
   const delSitio = [...sitio.match(/const TEMAS = \[([\s\S]*?)\];/)[1].matchAll(/id: '([^']+)'/g)].map(m => m[1]);
   assert.deepEqual(delSitio, TEMAS);
+});
+test('los plazos (15 días abierta, Nueva, cierra pronto) viven solo en boletin/calce.mjs', async () => {
+  const archivos = { 'site/index.html': sitio, 'scripts/actualizar.mjs': actualizar, 'scripts/freno.mjs': await leer('./freno.mjs'), 'boletin/correo.mjs': await leer('../boletin/correo.mjs') };
+  const copias = [/DIAS_SIN_DEADLINE|DIAS_NUEVA/, /<=\s*15\b/, /quedan\s*<=\s*7\b/, /antig\s*<=\s*1\b/, /dias\([^)]*\)\s*<=\s*[27]\b/, /\bq\s*<=\s*7\b/, /'Cierra en [27] días'/];
+  for (const [nombre, texto] of Object.entries(archivos)) for (const r of copias) assert.equal(r.test(texto), false, `${nombre} tiene su propia copia de un plazo (${r})`);
+  assert.match(sitio, /reglas\.esNueva\(/); assert.match(sitio, /reglas\.cierraPronto\(/);
+  assert.match(actualizar, /estadoEl\(/);
 });

@@ -2,7 +2,24 @@
 import { REGIONES, limpiar } from '../suscripcion/opciones.js';
 const num = f => Date.parse(f + 'T12:00:00Z') / 86400000;
 export const dias = (a, b) => Math.round(num(a) - num(b));
-export const abiertaEl = (v, hoy) => v.dl ? v.dl >= hoy : !!v.fd && dias(hoy, v.fd) <= 15;
+
+// Plazos de una vacante: la única copia. La usan la publicación (Estado en Notion), su freno, el sitio y los correos.
+export const PLAZOS = {
+  sinCierre: 15,    // sin fecha de cierre, sigue abierta 15 días desde que la detectamos
+  nueva: 2,         // "Nueva" el día que la detectamos y el siguiente (48 h)
+  cierraPronto: 7,  // "Cierra en 7 días", "Cierran esta semana", fecha en rojo
+  cierraYa: 2,      // "Cierra en 2 días"
+};
+export const abiertaEl = (v, hoy) => v.dl ? v.dl >= hoy : !!v.fd && dias(hoy, v.fd) <= PLAZOS.sinCierre;
+export const esNueva = (fd, hoy) => !!fd && dias(hoy, fd) < PLAZOS.nueva;
+export const cierraPronto = (dl, hoy) => !!dl && dias(dl, hoy) <= PLAZOS.cierraPronto;
+// Estado en Notion. fd = Fecha detectada, dl = fecha de cierre (AAAA-MM-DD o null).
+export function estadoEl(fd, dl, hoy) {
+  if (!abiertaEl({ fd, dl }, hoy)) return 'Cerrada';
+  if (dl && dias(dl, hoy) <= PLAZOS.cierraYa) return 'Cierra en 2 días';
+  if (cierraPronto(dl, hoy)) return 'Cierra en 7 días';
+  return esNueva(fd, hoy) ? 'Nueva' : 'Abierta';
+}
 export function calza(v, p) {
   const m = v.m || '', paises = v.p || [];
   if (p.modalidades.length && !p.modalidades.some(x => m.startsWith(x))) return false;
@@ -51,13 +68,13 @@ export function elegir(vacantes, p, estado, hoy, ultimo) {
   const vista = v => estado.vistas[v.u] || hoy, desde = desdeCuando(p, estado, hoy, ultimo);
   const orden = l => mezclar(l.sort((a, b) => vista(b).localeCompare(vista(a)) || (b.fd || '').localeCompare(a.fd || '')));
   if (p.frecuencia === 'diaria') return { pronto: [], nuevas: orden(mias.filter(v => vista(v) > desde)) };
-  const pronto = mias.filter(v => v.dl && dias(v.dl, hoy) <= 7).sort((a, b) => a.dl.localeCompare(b.dl));
+  const pronto = mias.filter(v => cierraPronto(v.dl, hoy)).sort((a, b) => a.dl.localeCompare(b.dl));
   return { pronto, nuevas: orden(mias.filter(v => vista(v) > desde && !pronto.includes(v))) };
 }
 // Bienvenida: hasta `tope` vacantes abiertas que calzan. Primero las que cierran en 7 días, después las más recientes.
 export function paraBienvenida(vacantes, p, hoy, tope = 10) {
   const mias = vacantes.filter(v => abiertaEl(v, hoy) && calza(v, p));
-  const pronto = mias.filter(v => v.dl && dias(v.dl, hoy) <= 7).sort((a, b) => a.dl.localeCompare(b.dl));
+  const pronto = mias.filter(v => cierraPronto(v.dl, hoy)).sort((a, b) => a.dl.localeCompare(b.dl));
   const resto = mezclar(mias.filter(v => !pronto.includes(v)).sort((a, b) => (b.fd || '').localeCompare(a.fd || '')));
   return { total: mias.length, pronto: pronto.slice(0, tope), mas: resto.slice(0, Math.max(0, tope - pronto.length)) };
 }

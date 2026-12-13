@@ -1,38 +1,43 @@
 # Empleos con Impacto LATAM
 
-Web de empleosconimpacto.com. Las vacantes viven en Notion (base **Vacantes**); el Radar de Claude las agrega dos veces al día.
+Código de [empleosconimpacto.com](https://empleosconimpacto.com): vacantes de impacto en América Latina y el Caribe, reunidas por un Radar y publicadas dos veces al día.
+Todos los horarios van en hora de Chile y de lunes a viernes, salvo que se diga otra cosa.
 
 ## Cómo funciona
 
-`scripts/actualizar.mjs` corre en GitHub Actions a las 10:45 y 16:45 (hora de Chile) y a las 00:15 (UTC-6):
+1. **Radar (10:00 y 16:00).** Una tarea de Claude en la nube hace un commit de orden en una rama `claude/...`; `orden.yml` arranca `radar.yml`, que lee las fuentes (`radar/fuentes.py` y las páginas de `radar/vigilancia.py`) y deja la lista corta en `radar/salida/candidatas.json`. Claude la revisa siguiendo `radar/INSTRUCCIONES-CLAUDE.md` y carga las vacantes en Notion (base **Vacantes**).
+2. **Publicación.** Al terminar, Claude pide la web y `actualizar.yml` corre `scripts/actualizar.mjs`: calcula el Estado de cada vacante en Notion, arma `dist/` (la página, `vacantes.json`, el catálogo de organizaciones) y la publica en GitHub Pages. Si la publicación falla, reintenta y abre un aviso.
+   Respaldos a las 11:00 y 17:00, y un cierre nocturno a las 3:00 (todos los días).
+3. **Boletín.** Después de la primera publicación de la mañana, `boletin.yml` envía a cada suscriptor las vacantes nuevas que calzan con lo que eligió (diario o cada lunes), por Brevo. Mientras dure la revisión (`REVISAR_HASTA`), primero llega una muestra y un aviso para aprobar.
+4. **Vigilancia.** `vigia.yml` (11:15 y 17:15) avisa si el Radar falló o si la Bandeja de vacantes quedó sin cargar; `resumen-semanal.yml` (viernes) avisa de fuentes caídas.
 
-1. Lee todas las vacantes de Notion.
-2. Calcula el Estado de cada una (no toca "Por revisar" ni "Descartar"):
-   - Con deadline: pasado el día de cierre → Cerrada; faltan ≤ 2 días → Cierra en 2 días; faltan ≤ 7 → Cierra en 7 días.
-   - Sin deadline: más de 15 días desde la Fecha detectada → Cerrada.
-   - Si no: Nueva durante 48 h desde la Fecha detectada, después Abierta.
-   - Una vacante Cerrada no se reabre sola.
-3. En modo `aplicar`, escribe los cambios en Notion. En modo `simulacion` solo los informa en el registro.
-4. Genera la web (`dist/`) con las vacantes no cerradas y la publica en GitHub Pages.
+Las reglas de Estado: con fecha de cierre, pasado ese día → Cerrada, faltan ≤ 2 días → Cierra en 2 días, ≤ 7 → Cierra en 7 días; sin fecha de cierre, Cerrada a los 15 días de la Fecha detectada; si no, Nueva las primeras 48 h y después Abierta. No se publican "Por revisar" ni "Descartar". Una Cerrada no se reabre sola.
 
-## Archivos
+## Carpetas
 
-- `site/index.html`: la página (lee `vacantes.json`).
-- `scripts/actualizar.mjs`: estados + generación de la web. Sin dependencias, Node 20.
-- `.github/workflows/actualizar.yml`: horarios y publicación.
-- `prototipo/`: versión de prueba con una muestra de datos fija.
+| Carpeta | Qué tiene |
+|---|---|
+| `site/` | La página (`index.html`, una sola página), `privacidad.html` y las fotos con sus créditos. |
+| `scripts/` | `actualizar.mjs` (estados y web), `freno.mjs` (no publica si Notion devuelve muy pocas vacantes), `catalogo.mjs` (nombres de organizaciones desde la ficha de Notion), `metricas.mjs` (visitas y clics a Notion cada lunes) y sus pruebas. |
+| `radar/` | El Radar en Python, sin dependencias. `GUIA.md` lo explica paso a paso. |
+| `boletin/` | Arma y envía los correos. `calce.mjs` decide qué vacante le sirve a cada suscriptor; el sitio usa el mismo archivo. |
+| `suscripcion/` | Worker de Cloudflare en suscripcion.empleosconimpacto.com: recibe el cuadro del sitio, confirma el correo, guarda en Brevo y maneja cambios y bajas. `opciones.js` tiene las opciones del cuadro; el sitio también lo usa. |
+| `clics/` | Worker que cuenta los clics en las vacantes (sin datos personales). |
+| `marca/` | Logo, favicon e imágenes para redes. `actualizar.mjs` copia los que usa la web. |
+| `.github/workflows/` | Todo lo que corre solo. `pruebas.yml` corre las pruebas con cada cambio. |
 
-## Configuración en GitHub (una vez)
+## Secretos en GitHub
 
-1. **Settings → Secrets and variables → Actions → New repository secret**: nombre `NOTION_TOKEN`, valor el token de la integración de Notion.
-2. En la misma pantalla, pestaña **Variables**: `MODO` = `simulacion`. Cámbiala a `aplicar` cuando el informe de simulación se vea bien.
-3. **Settings → Pages → Source: GitHub Actions**. El dominio personalizado se mantiene en esa misma pantalla.
-4. En Notion, la integración debe tener acceso a la base Vacantes (••• → Conexiones).
+`NOTION_TOKEN`, `BREVO_API_KEY`, `TOKEN_KEY` (cifra los enlaces de los correos), `TURNSTILE_KEY` (control anti-robots del cuadro), `CLOUDFLARE_API_TOKEN`, `CORREO_PRUEBA` y `CORREO_PRUEBA_2`. Nunca van en el código: el repositorio es público.
 
-## Suscripción y boletín
+## Cosas que conviene saber
 
-- `suscripcion/`: Worker de Cloudflare (suscripcion.empleosconimpacto.com). Recibe el cuadro del sitio, confirma el correo y guarda en Brevo.
-- `boletin/`: arma y envía los correos después de la primera publicación de la mañana, de lunes a viernes.
+- Un push a `main` no publica la web: hay que correr `actualizar.yml` (`gh workflow run actualizar.yml`).
+- Si falla la publicación en GitHub Pages, lanzar una corrida nueva; "Re-run failed jobs" falla por el artefacto repetido.
+- La rama `boletin-estado` guarda qué se envió a quién: no borrarla.
+- En la Mac no hay Node: las pruebas de JavaScript corren en GitHub.
+
+## Suscripción y boletín: para abrir
 
 La rama `apertura` trae el cuadro, la política de privacidad y los interruptores encendidos. Para abrir:
 

@@ -1,4 +1,11 @@
-"""Fuentes que bloquean a los servidores de GitHub y se leen desde la Mac (probado el 4/12/2026)."""
-FUENTES_MAC = ["wwf-mx", "wwf-py", "wwf-cl"]                  # prefijos de fuentes.py
+"""Fuentes que se leen desde la Mac (tarea local "fuentes-desde-la-mac", lunes y jueves).
+- WWF y CBF bloquean a los servidores de GitHub (403, probado el 4/12/2026).
+- Pew, Open Society, Ford, FHI 360 e Ipas usan Workday, que corta a GitHub con 429 (fallaban 6 a 9 de
+  cada 10 corridas en la semana al 11/12/2026). Desde la Mac se leyeron las 5 sin fallas el 12/12/2026.
+El Radar de GitHub las sigue intentando; el resumen semanal no las cuenta como caídas.
+"""
+FUENTES_MAC = ["wwf-mx", "wwf-py", "wwf-cl",                  # prefijos de fuentes.py
+               "pew", "osf", "ford", "fhi360", "ipas"]
 PAGINAS_MAC = ["Caribbean Biodiversity Fund (CBF)"]           # nombres de vigilancia.py
-NOMBRES_MAC = ["WWF México", "WWF Paraguay", "WWF Chile"] + PAGINAS_MAC
+NOMBRES_MAC = ["WWF México", "WWF Paraguay", "WWF Chile",
+               "Pew Charitable Trusts", "Open Society Foundations", "Ford Foundation", "FHI 360", "Ipas"] + PAGINAS_MAC

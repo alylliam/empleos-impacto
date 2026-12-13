@@ -56,10 +56,17 @@ PAGINAS = [
     ("Conservación Internacional Costa Rica", "ci-cr", "https://costa-rica.conservation.org/oportunidades", ONG, ["Naturaleza", "Clima"], "Costa Rica"),
     # Avisos en el blog, mezclados con noticias: se vigila la búsqueda "convocatoria" (12/12/2026, pedido de Lily)
     ("Wetlands International LAC", "wetlands-lac", "https://lac.wetlands.org/?s=convocatoria", ONG, ["Clima", "Naturaleza"], "Panamá"),
+    # Agencias de cooperación bilateral: personal local en sus oficinas (12/12/2026, pedido de Lily)
+    # GIZ publica empleos en giz.de solo para México, Colombia y Brasil (Brasil postula por Reachr)
+    ("GIZ", "giz", "https://www.giz.de/en/es-mx/mexico/jobs", MUL, ["Desarrollo Social", "Clima"], "México"),
+    ("GIZ", "giz", "https://www.giz.de/en/colombia-espanol/jobs", MUL, ["Desarrollo Social", "Clima"], "Colombia"),
+    ("GIZ", "giz", "https://www.giz.de/en/pt-br/brasil/jobs", MUL, ["Desarrollo Social", "Clima"], "Brasil"),
+    # AECID: plazas de las Oficinas de Cooperación en el exterior (todos los países; filtrar las de la región)
+    ("AECID", "aecid", "https://www.aecid.gob.es/activos", MUL, ["Desarrollo Social"], None),
 ]
 
 _EMPLEO = re.compile(
-    r"vacan|empleo|trabaj|consultor|consultan|cargo|puesto|position|\bjobs?\b|hiring|career|oportunidad|opportunit|"
+    r"vacan|vaga|empleo|trabaj|consultor|consultan|cargo|puesto|position|\bjobs?\b|hiring|career|oportunidad|opportunit|"
     r"convocatoria|deadline|fecha limite|cierre|apply|postul|recruit|officer|manager|coordinat|specialist|especialista|"
     r"solicitud de propuestas|assistant|asistente|ranger|guardaparque|intern|pasant|\btdr\b|terms of reference|terminos de referencia|analyst|analista|director")
 

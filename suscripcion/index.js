@@ -3,7 +3,7 @@
 //   POST /confirmar → guarda a la persona en Brevo
 //   POST /ver, /cambiar, /baja → enlaces del pie de cada correo
 //   GET  /p → página de esos enlaces. El código va después de "#": no llega a ningún registro.
-import { limpiar, correoValido, resumen, MOTIVOS } from './opciones.js';
+import { limpiar, correoValido, origenValido, resumen, MOTIVOS } from './opciones.js';
 import { crear, abrir } from './token.js';
 import { brevo, guardar, leer, baja, enviar } from './brevo.js';
 import { pagina } from './pagina.js';
@@ -74,7 +74,7 @@ export default {
           if ((abierta || env.TURNSTILE_KEY) && !(await esPersona(env.TURNSTILE_KEY, b.pase, ip))) return json({ error: 'robot' }, 403);
           if (env.CONTADOR && !(await hayCupo(env.CONTADOR, env.TOKEN_KEY, correo))) return json({ error: 'tope' }, 429);
           const p = limpiar(b);
-          const t = await crear(env.TOKEN_KEY, { tipo: 'confirmar', correo, p, vence: Date.now() + 7 * DIA });
+          const t = await crear(env.TOKEN_KEY, { tipo: 'confirmar', correo, p, o: origenValido(b.origen), vence: Date.now() + 7 * DIA });
           await enviar(env.BREVO_API_KEY, correo, 'Confirma tu suscripción a Empleos con Impacto LATAM', correoConfirmar(`${url.origin}/p#c=${t}`, p));
           return json({ ok: true });
         }
@@ -82,9 +82,9 @@ export default {
           const d = await abrir(env.TOKEN_KEY, b?.t, 'confirmar');
           if (!d) return json({ error: 'enlace' }, 400);
           const p = limpiar(d.p);
-          // Quien ya estaba confirmado solo actualiza lo que recibe: no cambia su fecha ni recibe otra bienvenida.
+          // Quien ya estaba confirmado solo actualiza lo que recibe: no cambia su fecha, su origen ni recibe otra bienvenida.
           const nueva = !(await leer(env.BREVO_API_KEY, d.correo))?.confirmado;
-          await guardar(env.BREVO_API_KEY, d.correo, p, { confirma: nueva });
+          await guardar(env.BREVO_API_KEY, d.correo, p, { confirma: nueva, origen: origenValido(d.o) });
           if (nueva) await bienvenida(env, url.origin, d.correo, p);
           return json({ ok: true, resumen: resumen(p) });
         }

@@ -26,11 +26,11 @@ export async function idsListas(clave) {
 }
 const junta = l => l.join('|');
 const separa = s => (s ? String(s).split('|') : []);
-// confirma = true solo al apretar "Confirmar": ahí se anota la fecha del consentimiento. Al cambiar lo que recibe, esa fecha no se toca.
-export async function guardar(clave, correo, p, { confirma = false } = {}) {
+// confirma = true solo al apretar "Confirmar": ahí se anotan la fecha del consentimiento y de dónde llegó. Al cambiar lo que recibe, no se tocan.
+export async function guardar(clave, correo, p, { confirma = false, origen = '' } = {}) {
   const ids = await idsListas(clave), otra = p.frecuencia === 'diaria' ? 'semanal' : 'diaria';
   const attributes = { REGIONES: junta(p.regiones), PAISES: junta(p.paises), MODALIDADES: junta(p.modalidades), TEMAS: junta(p.temas), FRECUENCIA: p.frecuencia };
-  if (confirma) Object.assign(attributes, { CONFIRMADO: new Date().toISOString().slice(0, 10), MOTIVO_BAJA: '' });
+  if (confirma) Object.assign(attributes, { CONFIRMADO: new Date().toISOString().slice(0, 10), ORIGEN: origen, MOTIVO_BAJA: '' });
   await brevo(clave, 'POST', '/contacts', { email: correo, attributes, listIds: [ids[p.frecuencia]], updateEnabled: true, ...(confirma && { emailBlacklisted: false }) });
   await brevo(clave, 'PUT', '/contacts/' + encodeURIComponent(correo), { unlinkListIds: [ids[otra]] }).catch(e => { if (e.estado !== 400) throw e; });
 }
@@ -45,7 +45,7 @@ export async function leer(clave, correo) {
 // Baja: deja el correo bloqueado (para no volver a escribirle) y el motivo, si lo dio. Borra todo lo demás.
 export async function baja(clave, correo, motivo) {
   const ids = await idsListas(clave);
-  const attributes = { REGIONES: '', PAISES: '', MODALIDADES: '', TEMAS: '', FRECUENCIA: '', CONFIRMADO: '', ULTIMO_ENVIO: '' };
+  const attributes = { REGIONES: '', PAISES: '', MODALIDADES: '', TEMAS: '', FRECUENCIA: '', CONFIRMADO: '', ULTIMO_ENVIO: '', ORIGEN: '' };
   if (motivo) attributes.MOTIVO_BAJA = motivo;
   const ruta = '/contacts/' + encodeURIComponent(correo);
   try {

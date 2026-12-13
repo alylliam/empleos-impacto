@@ -667,9 +667,13 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     }).join('');
   }
 
+  // De dónde llegó la persona (enlaces de los posts: ?utm_source=linkedin&utm_campaign=26-12-14-cierran).
+  // Vive solo en esta página abierta, no se guarda en el navegador, y viaja con la suscripción.
+  let llegoDesde = '';
   // Filtros en la URL, igual que el sitio anterior: ?pais=Chile&vertical=Clima (un parámetro por cada valor)
   function leerURL() {
     const ps = new URLSearchParams(location.search);
+    if (ps.get('utm_source')) llegoDesde = [ps.get('utm_source'), ps.get('utm_campaign')].filter(Boolean).join('/');
     GRUPOS.forEach(g => ps.getAll(g.param).forEach(x => x && sel[g.k].add(x)));
     sus = reglas ? reglas.leerSuscripcion(ps) : null;
     if (ps.get('q')) $('q').value = ps.get('q');
@@ -677,7 +681,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     if (ps.get('ver') === 'todas') modo = 'lista';
     const por = parseInt(ps.get('por'), 10); if (TAMANOS.includes(por)) porPagina = por;
     const pg = parseInt(ps.get('pagina'), 10); if (pg > 1) pagina = pg;
-    return [...ps.keys()].length > 0;
+    return [...ps.keys()].some(k => !k.startsWith('utm_')); // los utm_ no son filtros: la portada se ve igual
   }
   function urlActual() {
     const ps = sus ? reglas.paramsSuscripcion(sus) : new URLSearchParams();
@@ -833,7 +837,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     if (!pase) r = { error: 'robot' };
     else try {
       const x = await fetch(SUS_URL, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
-        correo: $('susCorreo').value, regiones: [...susR], paises: [...susP], modalidades: susMods(), temas: susTemas(), frecuencia: f.elements.frec.value, web: f.elements.web.value, pase }) });
+        correo: $('susCorreo').value, regiones: [...susR], paises: [...susP], modalidades: susMods(), temas: susTemas(), frecuencia: f.elements.frec.value, web: f.elements.web.value, origen: llegoDesde, pase }) });
       r = await x.json();
     } catch { r = { error: 'red' }; }
     b.disabled = false; b.textContent = 'Suscribirme';

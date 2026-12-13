@@ -23,6 +23,11 @@ export function limpiar(p) {
     frecuencia: FRECUENCIAS.includes(p?.frecuencia) ? p.frecuencia : 'semanal',
   };
 }
+// De dónde llegó la persona: "linkedin" o "linkedin/26-12-14-cierran" (utm_source/utm_campaign). Cualquier otra cosa se descarta.
+export function origenValido(o) {
+  const s = typeof o === 'string' ? o.trim().toLowerCase() : '';
+  return /^[a-z0-9-]{1,20}(\/[a-z0-9-]{1,40})?$/.test(s) ? s : '';
+}
 export function correoValido(c) {
   const s = typeof c === 'string' ? c.trim().toLowerCase() : '';
   return s.length <= 254 && /^[^\s@<>"',;:\\()[\]]+@[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(s) ? s : null;

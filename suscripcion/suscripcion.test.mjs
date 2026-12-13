@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { limpiar, correoValido, resumen } from './opciones.js';
+import { limpiar, correoValido, origenValido, resumen } from './opciones.js';
 import { crear, abrir } from './token.js';
 import worker, { Contador } from './index.js';
 import { brevo } from './brevo.js';
@@ -28,6 +28,11 @@ test('correos', () => {
   assert.equal(correoValido(' Ana@Correo.com '), 'ana@correo.com');
   for (const c of ['', 'a@b', 'a b@c.cl', null, 'a@c.cl,d@e.cl', 'x'.repeat(260) + '@a.cl']) assert.equal(correoValido(c), null);
 });
+test('origen: solo "fuente" o "fuente/campaña" simples', () => {
+  assert.equal(origenValido(' LinkedIn/26-12-14-Cierran '), 'linkedin/26-12-14-cierran');
+  assert.equal(origenValido('linkedin'), 'linkedin');
+  for (const o of ['', null, 5, '<b>', 'a/b/c', 'linkedin/', 'x'.repeat(21), 'linkedin/' + 'x'.repeat(41), 'a b']) assert.equal(origenValido(o), '');
+});
 test('enlaces: auténticos, del tipo correcto y sin vencer', async () => {
   const t = await crear(K, { tipo: 'confirmar', correo: 'a@b.cl', vence: 1000 });
   assert.equal((await abrir(K, t, 'confirmar', 999)).correo, 'a@b.cl');
@@ -52,7 +57,22 @@ test('confirmar guarda en la lista elegida', async () => {
   const g = pedidos.find(x => x.m === 'POST');
   assert.deepEqual([g.b.listIds, g.b.attributes.TEMAS, g.b.emailBlacklisted], [[1], 'Clima', false]);
   assert.match(g.b.attributes.CONFIRMADO, /^\d{4}-\d{2}-\d{2}$/);
+  assert.equal(g.b.attributes.ORIGEN, ''); // llegó directo
   assert.deepEqual(pedidos.find(x => x.m === 'PUT').b.unlinkListIds, [2]);
+});
+test('el origen viaja en el enlace de confirmación y se guarda al confirmar', async () => {
+  assert.equal((await post('/suscribir', { correo: 'prueba@example.com', origen: 'linkedin/26-12-14-cierran' })).status, 200);
+  const t = decodeURIComponent(pedidos[0].b.htmlContent.match(/#c=([^"]+)/)[1]);
+  pedidos = [];
+  assert.equal((await post('/confirmar', { t })).status, 200);
+  assert.equal(pedidos.find(x => x.m === 'POST' && x.u.endsWith('/contacts')).b.attributes.ORIGEN, 'linkedin/26-12-14-cierran');
+  // Un origen raro no rompe la suscripción: se guarda vacío.
+  pedidos = [];
+  await post('/suscribir', { correo: 'prueba@example.com', origen: '<script>' });
+  const t2 = decodeURIComponent(pedidos[0].b.htmlContent.match(/#c=([^"]+)/)[1]);
+  pedidos = [];
+  await post('/confirmar', { t: t2 });
+  assert.equal(pedidos.find(x => x.m === 'POST' && x.u.endsWith('/contacts')).b.attributes.ORIGEN, '');
 });
 test('cambiar lo que recibe no toca la fecha de confirmación', async () => {
   const t = await crear(K, { tipo: 'gestion', correo: 'prueba@example.com' });
@@ -62,6 +82,7 @@ test('cambiar lo que recibe no toca la fecha de confirmación', async () => {
   const g = pedidos.find(x => x.m === 'POST');
   assert.equal(g.b.attributes.FRECUENCIA, 'diaria');
   assert.equal('CONFIRMADO' in g.b.attributes, false);
+  assert.equal('ORIGEN' in g.b.attributes, false);
   assert.equal('emailBlacklisted' in g.b, false);
 });
 test('al confirmar llega la bienvenida, una sola vez', async () => {
@@ -96,7 +117,7 @@ test('la baja bloquea y borra lo elegido', async () => {
   assert.equal((await post('/baja', { t, motivo: 'trabajo' })).status, 200);
   const b = pedidos.find(x => x.b?.emailBlacklisted);
   assert.deepEqual([b.b.attributes.TEMAS, b.b.attributes.MOTIVO_BAJA], ['', 'trabajo']);
-  assert.deepEqual([b.b.attributes.CONFIRMADO, b.b.attributes.ULTIMO_ENVIO], ['', '']);
+  assert.deepEqual([b.b.attributes.CONFIRMADO, b.b.attributes.ULTIMO_ENVIO, b.b.attributes.ORIGEN], ['', '', '']);
   pedidos = [];
   const r = await worker.fetch(new Request('https://w.test/baja-1clic?t=' + t, { method: 'POST' }), env);
   assert.equal(r.status, 200); assert.ok(pedidos.some(x => x.b?.emailBlacklisted));

@@ -4,7 +4,7 @@ const k = process.env.BREVO_API_KEY;
 if (!k) { console.error('Falta BREVO_API_KEY'); process.exit(1); }
 try {
   const hay = new Set((await brevo(k, 'GET', '/contacts/attributes')).attributes.map(a => a.name));
-  for (const a of ['REGIONES', 'PAISES', 'MODALIDADES', 'TEMAS', 'FRECUENCIA', 'CONFIRMADO', 'ULTIMO_ENVIO', 'MOTIVO_BAJA'])
+  for (const a of ['REGIONES', 'PAISES', 'MODALIDADES', 'TEMAS', 'FRECUENCIA', 'CONFIRMADO', 'ULTIMO_ENVIO', 'MOTIVO_BAJA', 'ORIGEN'])
     if (!hay.has(a)) { await brevo(k, 'POST', '/contacts/attributes/normal/' + a, { type: 'text' }); console.log('Campo creado:', a); }
   const { folders = [] } = await brevo(k, 'GET', '/contacts/folders?limit=50&offset=0');
   const carpeta = folders.find(f => f.name === 'Empleos con Impacto')?.id ?? (await brevo(k, 'POST', '/contacts/folders', { name: 'Empleos con Impacto' })).id;

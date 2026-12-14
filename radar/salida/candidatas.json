@@ -1,11 +1,11 @@
 {
  "resumen": {
-  "fecha": "2026-12-14 10:08",
-  "bloque_onu": "omitido (mañana)",
-  "fuentes_revisadas": 94,
-  "fuentes_caidas": 3,
-  "conocidas_en_notion": 1851,
-  "candidatas": 5,
+  "fecha": "2026-12-14 16:08",
+  "bloque_onu": "procesado",
+  "fuentes_revisadas": 102,
+  "fuentes_caidas": 9,
+  "conocidas_en_notion": 1858,
+  "candidatas": 14,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
@@ -13,20 +13,61 @@
  },
  "candidatas": [
   {
-   "id_unica": "hi:60fad9fce0",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "SUPERVISOR TECNICO LOGISTICO BLOQUE 4 Antioquia y Cordoba",
-   "empresa": "Humanity & Inclusion",
+   "id_unica": "tnc:jr104606",
+   "fuente": "The Nature Conservancy",
+   "vacante": "Finance Specialist",
+   "empresa": "The Nature Conservancy",
    "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
-    "Desarrollo Social"
+    "Naturaleza"
    ],
-   "link": "https://apply.workable.com/j/60FAD9FCE0",
+   "link": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remote-Colombia/Finance-Specialist_JR104606",
+   "paises": [
+    "Colombia",
+    "Chile",
+    "Ecuador",
+    "México",
+    "Guatemala",
+    "Belice",
+    "Perú",
+    "Argentina",
+    "Brasil"
+   ],
+   "region_sugerida": "LATAM",
+   "ubicacion_original": "Remote, Colombia / Remote, Chile / Remote, Brazil / Remote, Ecuador / Remote, Mexico / Remote, Guatemala / Remote, Belize / Remote, Peru / Remote, Argentina / Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-14",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-28",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice remoto",
+   "pistas_modalidad": [
+    "Remote, Colombia / Remote, Chile / Remote, Brazil / Remote, Ecuador / Remote, Mexico / Remote, Guatemala /",
+    "Chile / Remote, Brazil / Remote, Ecuador / Remote, Mexico / Remote, Guatemala / Remote, Belize / Remote, Peru / Remote, Argentina / Colombia"
+   ],
+   "descripcion": "Location: Chile, Peru, Argentina, Brasil, Belice, Guatemala, Mexico, Colombia, Ecuador\n Finance Specialist \n Who We Are: \n The Nature Conservancy’s mission is to protect the lands and waters upon which all life depends. As a science-based organization, we create innovative, on-the-ground solutions to our world’s toughest challenges so that we can create a world in which people and nature thrive. We’re rooted in our Mission and guided by our Values, which includes a Commitment to Diversity and Respect for People, Communities, and Cultures. Whether it’s career development, flexible schedules, or a rewarding mission, there’s lots of reasons to love life #insideTNC. Want a better insight to TNC? Check out our TNC Talent playlist on YouTube or on Glassdoor . \n Our goal is to cultivate an inclusive work environment so that all our colleagues around the globe feel a sense of belonging, and that their unique contributions to our mission are valued. We know we’ll only achieve our Mission by hiring and engaging a diverse workforce that reflects the communities in which we work. In addition to the requirements in our postings, we recognize that people come with talent and experiences outside of a job. Diversity of experience and skills combined with passion is a key to innovation and a culture of inclusion! Please apply – we’d love to hear from you. T o quote myriad TNC staff members, “you’ll join for our mission, and you’ll stay for our people.” \n What We Can Achieve Together : \n The Finance Specialist provides specialized services in financial management and reporting; accounting; grants administration, management and reporting; or similar financial activities for Latin America Regional Office. S/he has a high level of expertise in his/her area(s) of specialization. S/he administers and maintains finance/accounting activities in accordance with TNC policies and procedures and best practices in financial management. The Finance/Accounting Specialist II provides assistance to staff in his/her specialty area. S/he responds to moderately complex employee/management questions and problems based on advanced knowledge of the subject area.\n He/She performs high-level financial analysis, compares estimates to actual results, and recommends corrective action as appropriate. Responsible for the management, maintenance and reporting of specific financial data related to the Region Office and for regional projects that involves more than one business unit, which requires coordi"
+  },
+  {
+   "id_unica": "kiva:8477400",
+   "fuente": "Kiva",
+   "vacante": "Kiva U.S. Operations Associate",
+   "empresa": "Kiva",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Finanzas"
+   ],
+   "link": "https://boards.greenhouse.io/kivaorg/jobs/8477400?gh_jid=8477400",
    "paises": [
     "Colombia"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Remedios Colombia",
+   "ubicacion_original": "Bogota",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-11",
    "publicacion_aproximada": false,
@@ -37,86 +78,97 @@
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "pistas_modalidad": [],
-   "descripcion": ""
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice remoto",
+   "pistas_modalidad": [
+    "ing skills, with a curious mindset.</li> <li>Ability to work independently in a remote environment, exercise sound judgment, and collaborate effectively with others.</li> <li>Excellent o",
+    "gives you an annual stipend to spend on Wellness, Professional Development, or Working from Home</li> </ul> <p><span style=\"font-weight: 400;\">Due to the nature and responsibilities of this positi"
+   ],
+   "descripcion": "<p><strong>About us:</strong></p>\n<p class=\"gmail_quote\"><a href=\"http://kiva.org/\" target=\"_blank\" data-saferedirecturl=\"https://www.google.com/url?q=http://kiva.org&source=gmail&ust=1689704734241000&usg=AOvVaw2mDNVP5uDuhsIuI8U0b5Qf\">Kiva</a> is a global nonprofit, founded in 2005, with a mission to expand financial access and help underserved communities thrive. Kiva unlocks capital for borrowers through crowdfunded loans supported by individuals around the world. Lenders on Kiva can start with as little as $25 to support causes that matter most to them, whether that’s gender equity and support for women, refugees, climate change, small businesses, agriculture, and more. Since our founding, over two million people have invested <strong data-stringify-type=\"bold\">over $2 billion</strong> in real dreams and real opportunity, spanning more than <strong data-stringify-type=\"bold\">100 countries</strong> and <strong data-stringify-type=\"bold\">over 5 million</strong> borrowers.</p>\n<p class=\"gmail_quote\">As we work toward our mission, Kiva invests in building and retaining a global team of talent to add to our values-driven and digital-first culture. Our organization is supported by over 700 volunteers and 130+ full time employees dispersed around the world, as well as within team hubs located in San Francisco, Nairobi, Bogota, and Bangkok. Kiva’s team is growing as we pursue exciting new opportunities to scale our impact and create a financially inclusive world.</p>\n<h4><strong>Kiva's values:</strong></h4>\n<p>Impact first - This is why we exist. This is the drumbeat we march to. Every day.</p>\n<p>Extreme ownership - Own it; you, your relationships, your impact. Insist that others support you and hold you accountable.</p>\n<p>Be curious and bold - Never stop learning. Question assumptions. Take Risks and dream big.</p>\n<p>Inclusion. Equity. Diversity. - Without reservation and without caveat. In our hiring, in our workplace and in our impact in the world.</p>\n<p>Honor and integrity - Do the most right thing in the most right way. Cherish diversity and respect each other.</p>\n<p>Love and kindness always - Say what you mean. Mean what you say. And don't say it mean. Clarity. Courage. Kindness.</p>\n<p><strong>Our team:</strong></p>\n<p>The Kiva U.S. team provides 0% interest, no-fee loans of up to $15,000 to entrepreneurs and small businesses in the United States that are typically excluded from formal financing products. With no minimum credit score and an inclusiv"
   },
   {
-   "id_unica": "heifer:o4jdbfwv",
-   "fuente": "Heifer International",
-   "vacante": "Oficial Administrativo Contable",
-   "empresa": "Heifer International",
+   "id_unica": "fcds:26212",
+   "fuente": "FCDS – Fundación para la Conservación y el Desarrollo Sostenible",
+   "vacante": "Apoyo administrativo en Bogotá",
+   "empresa": "FCDS",
    "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
-    "Agro",
-    "Desarrollo Social"
+    "Naturaleza"
    ],
-   "link": "https://jobs.jobvite.com/heifer/job/o4jdBfwV",
+   "link": "https://fcds.org.co/oportunidad/apoyo-administrativo-en-bogota/",
    "paises": [
-    "Honduras"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Honduras",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [
-    "ONTABLE Proyecto Heifer International Honduras • Mangulile, Olancho, Honduras • Presencial Ubicación: Mangulile, departamento de Olancho, con disponibilidad para movilizarse a las zonas de i",
-    "para movilizarse a las zonas de intervención del proyecto . Modalidad: T rabajo presencial, a tiempo completo, combinando actividades administrativas y contables con desplazamientos a campo"
-   ],
-   "descripcion": "OFICIAL ADMINISTRATIVO CONTABLE \n Proyecto Heifer International Honduras • Mangulile, Olancho, Honduras • Presencial \n Ubicación: Mangulile, departamento de Olancho, con disponibilidad para movilizarse a las zonas de intervención del proyecto . \n Modalidad: T rabajo presencial, a tiempo completo, combinando actividades administrativas y contables con desplazamientos a campo según las necesidades del proyecto. \n Residencia: Disponibilidad para residir en Mangulile, Olancho, o trasladarse a esta zona para desempeñar sus funciones . \n Duración del contrato: Por tiempo determinado, conforme al período restante de ejecución del proyecto. \n Incorporación: El proyecto se encuentra en ejecución desde septiembre de 2026, por lo que se requiere disponibilidad para incorporarse oportunamente. \n Compensación: El salario será expresado y pagado en moneda nacional, lempiras hondureños (HNL), y estará sujeto a las deducciones legales aplicables, incluyendo ISR y demás retenciones que correspondan conforme a la legislación vigente. \n ANTES DE POSTULAR S E — LE A ESTO PRIMERO \n Esta posición tiene tres condiciones no negociables. Si no las cumples, te pedimos respetuosamente no continuar con tu aplicación: \n 🎓 FORMACIÓN ACADÉMICA Y EXPERIENCIA: Título universitario en Contaduría Pública, Administración de Empresas, Finanzas, Auditoría o carreras afines, con un mínimo de tres (3) años de experiencia en administración y finanzas en organizaciones de desarrollo u ONG. \n 📍 SEDE Y DISPONIBILIDAD: Disponibilidad para desempeñar sus funciones en Mangulile, Olancho, y realizar desplazamientos a las comunidades de intervención del proyecto. \n 🚙 LICENCIA Y CONDUCCIÓN: Contar con licencia de conducir vigente y experiencia en el manejo de vehículos 4x4 de transmisión mecánica y automática en caminos rurales. Requisito no negociable. \n 🌍 SOBRE HEIFER INTERNATIONAL \n Organización global sin fines de lucro presente en 19 países, con más de 80 años impulsando el fin del hambre y la pobreza rural de forma sostenible. Más de 52 millones de familias han transformado sus vidas con nuestro modelo. \n Desde 1944, acompañamos a comunidades rurales en distintos países mediante soluciones sostenibles que fortalecen sus medios de vida, promueven la resiliencia y contribuyen al cierre de la brecha de ingresos \n En Honduras operamos en múltiples zonas del país con una meta clara: cerrar la brecha de ingresos para 3 0 millones de personas más antes de 2030. \n 🎯 PROPÓSITO DEL ROL \n El/la Coordinadora en"
-  },
-  {
-   "id_unica": "bid:3856",
-   "fuente": "BID (IDB)",
-   "vacante": "IDB Invest - Investment Officer - Infra & Energy Sector - Paraguay",
-   "empresa": "BID Invest",
-   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
-   "vertical_sugerida": [
-    "Finanzas"
-   ],
-   "link": "https://jobs.iadb.org/job/Asuncion-IDB-Invest-Investment-Officer-Infra-&-Energy-Sector-Paraguay/3856-en_US/",
-   "paises": [
-    "Paraguay"
+    "Colombia"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Asuncion · Asuncion IDB Invest Investment Officer Infra & Energy Sector Paraguay",
+   "ubicacion_original": "Colombia",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-12",
-   "publicacion_aproximada": true,
-   "deadline": "2026-12-24",
+   "publicacion": "2026-12-14",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-16",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice presencial",
    "pistas_modalidad": [
-    "ovides financial security and support employees in planning for their future. - On-site position with the occasional flexibility of teleworking. - Health and well-being : Access to our He"
+    "trabajo: Normandia primer sector. Contrato a término fijo Modalidad de trabajo: Presencial de lunes de viernes de 7:30 a.m. a 5:00 p.m. Perfil del contratista: Formación técnica o tecnológic"
    ],
-   "descripcion": "We improve lives \n IDB Invest is the private sector arm of the IDB Group committed to supporting the sustainable development of Latin America and the Caribbean through the private sector. Our mission is to finance, structure, and mobilize capital for companies and projects that support economic growth, resilience, and long-term development across the region. \n IDB Invest operates in 26 countries, structured across four geographic regions and three industry verticals: Infrastructure and Energy, Financial Institutions, and Corporates. \n As part of its evolving business model, “Originate to Share,” IDB Invest is expanding its capacity to mobilize private capital and scale development impact across Latin America and the Caribbean, supported by a $3.5 billion capitalization from its shareholders. The model strengthens IDB Invest’s ability to originate high-quality assets, structure innovative financial solutions, and connect global capital with opportunities across the region. \n To deliver on the above-mentioned, “Originate to Share” business model, IDB Invest has reorganized its structure. As part of this transformation, the newly created Regions Department (RGS), in partnership with the public‑sector arm of the IDB Group, manages relationships with national governments through dual reporting and oversight of the IDB Group Country Representatives. Additionally, RGS, under dual reporting with the Industries and Cross‑Cutting Themes Department (ICT), supervises the Delivery Units responsible for executing operational programs, managing client relationships at the country level, and leading upstream pipeline development for IDB Invest. RGS is composed by four Divisions as follows: \n Southern Cone Division: Argentina, Brazil, Chile, Paraguay, and Uruguay \n Andean Region Division: Bolivia, Colombia, Ecuador, Peru, and Venezuela. \n Caribbean Division: The Bahamas, Barbados, Guyana, Jamaica, Suriname, and Trinidad and Tobago. \n Central America Division: Belize, Costa Rica, Dominican Republic, El Salvador, Guatemala, Haiti, Honduras, Mexico, Nicaragua, and Panama. \n The Industries and Cross Cutting Themes Department (ICT) manages business and client engagement from an industry perspective. It is composed of six divisions: three focused on core industries (Infrastructure and Energy, Financial Institutions, and Corporates); two focused on cross-cutting themes (Climate and Environment and Economic Opportunities); and one dedicated to Portfolio Management. \n About this po"
+   "descripcion": "Apoyo administrativo en Bogotá Objeto: Salario mínimo con todas las prestaciones de ley Lugar de trabajo: Normandia primer sector. Contrato a término fijo Modalidad de trabajo: Presencial de lunes de viernes de 7:30 a.m. a 5:00 p.m. Perfil del contratista: Formación técnica o tecnológica en áreas administrativas o afines. Manejo básico de herramientas ofimáticas (Word, Excel, PowerPoint). Experiencia mínima de un año en gestión documental, apoyo administrativo y atención al cliente. Fecha de Apertura: 11 de diciembre de 2026 Fecha de Cierre: 16 de diciembre de 2026 Correo de recepción: convocatorias@fcds.org.co Más información Formulario Hoja de vida Evaluación de medio término del proyecto Reducción de la deforestación y conflictos socioambientales en la Amazonía colombo-peruana Objeto: Realizar y presentar los resultados de una evaluación técnica de medio término del Proyecto Reducción de la deforestación y conflictos socioambientales en la Amazonía Colombiana y Peruana, con los más altos estándares de calidad, lo cual comprende la revisión del avance en el cumplimiento de los objetivos, resultados y productos establecidos en su formulación, de acuerdo con los compromisos a la fecha (diciembre 2026). Perfil del contratista: El diseño, la implementación y la documentación de la evaluación estarán a cargo de un consultor individual, con experiencia bien documentada en evaluación de proyectos de cooperación, además de experiencia y conocimiento de la región amazónica, sus dinámicas económicas, políticas y ambientales (tanto en Colombia como en Perú), conocimiento de las políticas ambientales de Colombia y de las conflictividades socioambientales presentes. Documentos: Política de privacidad y tratamiento de datos Autorización para el tratamiento de datos Política de conflictos de interés familiares Certificación de información de relaciones familiares y comerciales Documento de preguntas y respuestas (20 de noviembre) Documento de adenda modificatoria 1 (20 de noviembre) Fecha de Apertura: 6 de noviembre de 2026 Fecha de Cierre: 23 de noviembre de 2026, antes de las 11:59 a.m. Correo de recepción: convocatorias@fcds.org.co Más información Formulario Hoja de vida Loading... APOYO EN GESTIÓN CONTRACTUAL Y ADMINISTRATIVA AL COMPONENTE JURIDICO DE LA FCDS Objeto: Elaborar y entregar los productos descritos en el numeral V, para apoyar la gestión contractual y administrativa del componente jurídico de la FCDS. Perfil del contratista: Formación académica: estudia"
   },
   {
-   "id_unica": "cosecha:9ec56e8a-8674-41de-8d39-ed5f5fc1a1bc_tdr-auxiliar-contable-diciembre-2026.pdf",
-   "fuente": "Cosecha Partners",
-   "vacante": "Auxiliar Contable Temporal",
-   "empresa": "Cosecha Partners",
-   "tipo_organizacion": "Empresa de impacto (B / social / cooperativa)",
+   "id_unica": "matteria:2dd15ba6-93bd-4817-a079-15215eeee26d",
+   "fuente": "matteria",
+   "vacante": "City Lead, Bogotá, Fuckup Nights",
+   "empresa": null,
+   "tipo_organizacion": null,
+   "vertical_sugerida": [],
+   "link": "https://jobs.matteria.co/jobs/759026-city-lead-bogota-fuckup-nights",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Colombia, CO",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-14",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": true,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": null,
+   "modalidad_razon": "el aviso habla de remoto y de presencial: leerlo",
+   "pistas_modalidad": [
+    "Selection process developed by matteria Location and Work Mode Remote, based in Bogotá, with no fixed schedule. Frequent in-person work across the city: meetings with sp",
+    "and what they learned from it. Autonomy and ownership: works independently and remotely, with accountability for results. Authentic presence: builds reputation through real relationships",
+    "; building community among Bogotá’s leaders. Reasons to join our team Autonomy: remote work, no fixed schedule and freedom to decide how to build the Bogotá operation. Personal brand: vi",
+    "ancy Full-time role under an independent contractor agreement. Based in Bogotá, working from home and in the field, with monthly events in the evenings. Advanced English is required."
+   ],
+   "descripcion": "Selection process developed by matteria \n Location and Work Mode\n Remote, based in Bogotá, with no fixed schedule. Frequent in-person work across the city: meetings with speakers, sponsors and venues, plus one evening event per month.\n Who we are\n Fuckup Nights is a global movement, born in Mexico City in 2012, that helps people break free from the fear of failure and turn it into learning through events, workshops and content. At each event, three or four speakers share a professional failure in front of a room of strangers, with 7 minutes and 10 images each. The company also designs experiences for organizations that want cultures where failure is a source of learning, not a taboo.\n Our impact\n 2012: founded in Mexico City by a group of friends who wanted to talk about failure, not only success.\n 250+ cities and 70+ countries where Fuckup Nights has a presence.\n 1M+ attendees at Fuckup Nights events worldwide.\n 700+ corporate clients in 50+ countries\n Since 2014 in Bogotá: the city has hosted Fuckup Nights for more than a decade and now becomes the company’s second flagship city.\n Purpose of the Position\n The City Lead turns Bogotá into Fuckup Nights’ second flagship city after Mexico City. This person organizes a high-quality monthly event for 250+ attendees and turns it into a business: stories that attract the city’s leaders, sponsors that fund the event and companies that discover Fuckup Nights through it.\n Key Responsibilities\n 1. Speakers and content \n Identify and secure three high-profile speakers for every monthly event, with honest and relevant failure stories.\n Prepare speakers so each story follows the Fuckup Nights format and quality standard.\n Build a pipeline of future speakers among founders, executives and public figures in Bogotá.\n 2. Venues and event delivery \n Secure venue partners and run each event end-to-end, keeping production simple.\n Recruit, organize and lead a team of local volunteers.\n Coordinate logistics, ticketing and the attendee experience with the central team.\n 3. Allies, sponsors and business development \n Map and open conversations with sponsors, allies and corporate partners in Bogotá.\n Generate B2B opportunities and hand them to the sales team, which leads negotiation and closing.\n Host private corporate events and workshops for companies in Bogotá.\n 4. Communication and community \n Plan local communications for each event together with central marketing.\n Host or moderate events and represent the brand in Bogotá’s"
+  },
+  {
+   "id_unica": "sgs:744000166951329",
+   "fuente": "SGS",
+   "vacante": "Jefe de Laboratorio Ambiental – I&E",
+   "empresa": "SGS",
+   "tipo_organizacion": "Empresa",
    "vertical_sugerida": [
+    "Clima",
     "Agro"
    ],
-   "link": "https://wajniidnxdrepihwgxbi.supabase.co/storage/v1/object/public/general/vacancies/9ec56e8a-8674-41de-8d39-ed5f5fc1a1bc_tdr-auxiliar-contable-diciembre-2026.pdf",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "está dirigida a personas que están iniciando su carrera en contabilidad. Sus principales funciones serán revisar, ordenar y archivar comprobantes físicos, apo \n ... \n yar en el control de recibos y realizar verificaciones básicas de los datos contables que figuran en estos documentos. \n Ver más \n <a",
-   "motivo_ubicacion": "region",
-   "publicacion": null,
+   "link": "https://jobs.smartrecruiters.com/sgs/744000166951329",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Bogotá, Bogotá, CO",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-14",
    "publicacion_aproximada": false,
    "deadline": null,
    "posible_no_empleo": null,
@@ -125,27 +177,152 @@
    "alerta": null,
    "nota_radar": null,
    "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
    "pistas_modalidad": [],
-   "descripcion": "\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#95c93f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> Comunicación, Medios y Tecnología \n Cosecha Partners S.A. busca incorporar temporalmente a un(a) Auxiliar Contable. La posición está dirigida a personas que están iniciando su carrera en contabilidad. Sus principales funciones serán revisar, ordenar y archivar comprobantes físicos, apo \n ... \n yar en el control de recibos y realizar verificaciones básicas de los datos contables que figuran en estos documentos. \n Ver más \n <a"
+   "descripcion": "Descripción del empleo \n En SGS buscamos un Jefe de Laboratorio Ambiental que lidere la operación técnica y administrativa del laboratorio, garantizando la calidad de los análisis, el cumplimiento de los tiempos de entrega y la satisfacción de nuestros clientes.\n Esta posición tendrá un papel clave en la optimización de procesos, la gestión de recursos y el fortalecimiento de la eficiencia operativa y rentabilidad del laboratorio.\n Principales responsabilidades \n Gestión integral del laboratorio: liderar las operaciones técnicas y administrativas, incluyendo equipos, mantenimiento, consumibles y servicios subcontratados.\n Planificación operativa: coordinar las actividades del equipo, optimizando recursos, capacidad instalada y turnos según el volumen de muestras.\n Cumplimiento de entregables: garantizar la calidad y entrega oportuna de resultados e informes técnicos, conforme a los compromisos establecidos con los clientes.\n Calidad y acreditaciones: asegurar el cumplimiento de la norma ISO/IEC 17025 y los requisitos del IDEAM, liderando auditorías, acciones correctivas y planes de mejora continua.\n Gestión financiera: administrar presupuestos, forecast, indicadores de desempeño y rentabilidad del laboratorio.\n Relación con clientes: trabajar conjuntamente con las áreas comercial y de calidad para fortalecer la satisfacción, confianza y fidelización de clientes.\n Mejora continua: identificar e implementar oportunidades de optimización de procesos, productividad y desarrollo de nuevos servicios.\n Requisitos \n Formación académica indispensable: profesional en Química, Química Industrial o Química Ambiental.\n Experiencia: mínimo 5 años en análisis de laboratorio, preferiblemente en laboratorios ambientales.\n Liderazgo: mínimo 3 años de experiencia gestionando equipos y operaciones de laboratorio.\n Conocimiento de la norma ISO/IEC 17025, acreditaciones ambientales y requisitos del IDEAM.\n Experiencia en gestión de presupuestos, forecast, indicadores operativos y control de costos.\n Conocimientos en validación de métodos analíticos, metrología y aseguramiento de calidad.\n Se valorará adicionalmente: \n Experiencia con acreditaciones ONAC y permisos ambientales.\n Conocimiento en manejo de sustancias controladas y plataformas de reporte ante autoridades.\n Experiencia en análisis de matrices de agua, aire y técnicas de cromatografía.\n Manejo de inglés.\n Información adicional \n Ofrecemos contrato a término indefinido, beneficios corporativos y la oportunidad de lide"
   },
   {
-   "id_unica": "cimmyt:2a53c89021",
-   "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
-   "vacante": "M26392 Accounting Specialist (Locally Recruited)",
-   "empresa": "CIMMYT (CGIAR)",
-   "tipo_organizacion": "Investigación / universidad",
+   "id_unica": "onu:290247",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "RESEARCH ASSISTANT, G4",
+   "empresa": "Economic Commission for Latin America and the Caribbean",
+   "tipo_organizacion": "ONU",
    "vertical_sugerida": [
-    "Agro"
+    "Desarrollo Social"
    ],
-   "link": "https://apply.workable.com/j/2A53C89021",
+   "link": "https://careers.un.org/jobSearchDescription/290247?language=en",
    "paises": [
-    "México"
+    "Chile"
    ],
-   "region_sugerida": "México",
-   "ubicacion_original": "Texcoco Mexico",
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "SANTIAGO",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-14",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-20",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "General Service and Related Categories · G-4",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [
+    "rking hours, compressed work week, scheduled breaks for learning activities and telecommuting (maximum 80.5 Km from the duty station). Please wait until the final stage of the offer to ask more"
+   ],
+   "descripcion": "Org. Setting and Reporting This position is located in CELADE-Population Division of ECLAC. The Research Assistant reports to the Coordinator of the Population and Development Area of CELADE-Population Division of ECLAC within the framework of the project “The Care Economy for Sustainable Economic Development with Gender Equality in Latin America and the Caribbean”. The Economic Commission for Latin America and the Caribbean is one of the five regional Commissions of the United Nations. It was founded in 1948 with the purpose of contributing to the region's economic and social development. Its mission includes the design, monitoring and evaluation of public policies and the provision of advisory services, expertise and training to Governments, as well as support for regional and international cooperation and coordination activities. Please visit our website at www.eclac.org for further information. \n Responsibilities Within delegated authority, the Research Assistant will be responsible for the following duties: • Researches, compiles and organizes information and technical data on public policies and institutions addressing demographic ageing in social protection, labor markets, health, care, education, ICT, accessible physical and social environments and access to justice, with a comparative view with respect to the responses implemented in the Republic of Korea. • Prepares a variety of reports, presentations, tables, lists, graphs, charts and/or diagrams on ageing and longevity for information and review by senior officers, as well as an updated guide in the framework of the process of the fifth review of the implementation of the Madrid International Plan of Action on Ageing at the country level in Latin America and the Caribbean. • Prepares abstracts/bibliographic descriptions on demographic ageing for inclusion in documents, articles, books and publications • Generates a variety of standard statistical and other reports, work orders, etc., using various databases. • Proofreads documents and edits texts for accuracy, grammar, punctuation and style, and for adherence to established standards for format. • Provides secretarial, administrative and logistics support to the Regional Seminar on public policies that address the challenges and opportunities of ageing and longevity, as well as to regional and national dialogues focused on assessing and developing transformative and inclusive public policies and institutions that address the challenges and oppo"
+  },
+  {
+   "id_unica": "onu:290321",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Macroeconomía y crecimiento económico en América Latina y el Caribe",
+   "empresa": "Economic Commission for Latin America and the Caribbean",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290321?language=en",
+   "paises": [
+    "Chile"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "SANTIAGO",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-14",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-27",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Internships · I-1",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Work Location Santiago \n Expected duration 6 meses \n Duties and Responsibilities The Economic Commission for Latin America and the Caribbean is one of the five regional Commissions of the United Nations. It was founded in 1948 with the purpose of contributing to the region's economic and social development. Its mission includes the design, monitoring and evaluation of public policies and the provision of advisory services, expertise and training to Governments, as well as support for regional and international cooperation and coordination activities. Please visit our website at www.eclac.org for further information. The internship in the Economic Development Division will last up to 6 months The intern tasks will include: 1. Collection and analysis of data on macroeconomic. 2. Support in the preparation of inputs for documents. 3. Support with the organization of events and webinars. \n Qualifications/special skills Applicants must meet one of the following requirements: (a) be enrolled in, or have completed, the final academic year of a first university degree programme (minimum bachelor’s degree or equivalent). (b) be enrolled in, or have completed, a graduate school programme (second university degree or equivalent, or higher); Applicants to the UN Internship Programme are not required to have professional work experience. However, a field of study that is closely related to the type of internship that you are applying for is required. Applicants must be a student in the final year of the first university degree (bachelor or equivalent), or be a student in a Master’s or Ph.D. Programme or equivalent, or have completed a Bachelor’s, \n Languages Spanish is required for the internship. Knowledge of an additional official UN language (Arabic, Chinese, English, French, Russian, and Spanish) is an advantage. \n Additional Information Not available. \n Intern Specific text Interns are not financially remunerated by the United Nations. Costs and arrangements for travel, visas, accommodation and living expenses are the responsibility of interns or their sponsoring institutions. Interns who are not citizens or permanent residents of the country where the internship is undertaken, may be required to obtain the appropriate visa and work/employment authorization. Successful candidates should discuss their specific visa requirements before accepting the internship offer. \n No Fee THE UNITED NATIONS DOES NOT CHARGE A FEE AT ANY STAGE OF THE RECRUITMENT PROCESS (APPLICATI"
+  },
+  {
+   "id_unica": "onu:290327",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "C- Strategies for the Cassava Value Chain in the Nord Department, Haiti",
+   "empresa": "Economic Commission for Latin America and the Caribbean",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290327?language=en",
+   "paises": [
+    "México",
+    "Haití"
+   ],
+   "region_sugerida": "LATAM",
+   "ubicacion_original": "MEXICO CITY",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-11",
    "publicacion_aproximada": false,
+   "deadline": "2026-12-17",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Result of Service At the end of the consultancy, the consultant will deliver a document proposing detailed strategies to address the systemic and link-specific constraints identified in the diagnostic study of the cassava value chain in the Nord department of Haiti. The proposed strategies will contribute to promoting economic and social upgrading and climate change adaptation, including through the adoption of climate-smart technologies, with particular emphasis on the inclusion of women and youth. It contributes to the expected outcomes of the project “Rural agricultural value chains and climate-smart technology policies at the subnational level in Latin America and the Caribbean” and to the implementation of ECLAC’s workplan. \n Work Location Haiti \n Expected duration 08.02.27-07.04.2027 \n Duties and Responsibilities Duties and Responsibilities: Background Within the framework of the project “Rural agricultural value chains and climate-smart technology policies at the subnational level in Latin America and the Caribbean”, implemented by the Economic Commission for Latin America and the Caribbean (ECLAC) during the period 2025–2028, the objective is to strengthen technical and institutional capacities at the national and subnational levels in order to promote more productive, inclusive and climate-resilient agriculture. This project is financed through the 17th tranche of the United Nations Development Account and is being implemented in four pilot countries: Colombia, Cuba, Chile and Haiti. Component 3 of the project, led by the ECLAC Subregional Office in Mexico, aims to promote economic and social upgrading in selected rural value chains through a participatory and territorial approach. Key activities include the preparation of technical diagnostics, dialogue roundtables, action plans, training workshops and online learning materials. These activities focus on identifying productive, technological, economic and institutional bottlenecks, and on proposing strategies to strengthen value chains, with particular emphasis on climate change adaptation and the inclusion of women and youth. In the case of Haiti, the project focuses on the cassava value chain in the Nord department. As part of the second phase of work on this value chain, ECLAC seeks to engage a specialized consultant to prepare a document proposing strategies to address the systemic constraints and those specific to individual links identified in the diagnostic study of the cassava value chain"
+  },
+  {
+   "id_unica": "onu:290060",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "RATIONS ASSISTANT, G6",
+   "empresa": "UN Support Office in Haiti",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290060?language=en",
+   "paises": [
+    "Haití"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "PORT-AU-PRINCE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-11",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-17",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "General Service and Related Categories · G-6",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting The temporary position is located within the United Nations Support Office in Haiti (UNSOH). Pursuant to Security Council resolution 2793 (2025), UNSOH has been mandated to provide support; primarily to the Gang Suppression Force (GSF), the United Nations Integrated Office in Haiti (BINUH), the Haitian National Police (HNP), and the Haitian Armed Forces in the context of any joint operations with the GSF. Additionally, UNSOH is tasked with delivering technical assistance to the Organization of American States (OAS). This position is located in Life Support Services Section (LSS) and report directly to the Chief of Rations Unit within Life Support Services Section (LSS). \n Responsibilities Within delegated authority, the Rations Assistant will be responsible for the following duties: - Coordinate with the relevant parties in rations supply chain such as rations supply, warehouses, vehicles to ensure that food delivery procedures are in line with applicable procedures. - Monitor contractor performance from an operational compliance perspective and may participate in performance meetings, if required. - Assist the Rations Officer in the implementation of internal controls for contingent rations management and rations record management. - Collate data and prepare database on Rations Contractor timely deliveries, conformity with orders (line items, quantities, quality, number of substitutions, acceptance rate) of rations delivered to contingents. - Conduct programmed food rations inspections at various locations both Troop Contributing Countries (TCCs) premises and Rations Contractor Warehouses and subsequently submit the necessary report. - Document cases of non-compliance or poor performance and liaise with the Rations Unit/Contract Management Unit for review as appropriate; maintain, update and suggest improvements to the relevant SOPs as they relate to QA, as necessary. - Conducts hygiene inspections, temperature monitoring, food safety checks, disposal oversight, and contingent inspections. - Assist Rations Officer in ensuring Emergency Rations Packs are of an acceptable quality, under good storage conditions and safe to consume. - Conduct periodic Inspection of Rations Packs in various locations. - Oversee and adopt feasible program to verify all contingents rations stores, kitchens and dining facilities to ensure compliance with Rations policy not limited to requisitioning procedures, good hygienic practices (GHP) and safety st"
+  },
+  {
+   "id_unica": "unicef:00130451",
+   "fuente": "UNICEF",
+   "vacante": "Programme Officer (Nutrition), (NO-1), Temporary (364 days), #00130451, Quito – Ecuador, LACR",
+   "empresa": "UNICEF",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://jobs.unicef.org/jobs/programme-officer-nutrition-no-1-temporary-364-days-00130451-quito-ecuador-lacr-ecuador",
+   "paises": [
+    "Ecuador"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "programme officer nutrition no 1 temporary 364 days 00130451 quito ecuador lacr ecuador · Ecuador, EC",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-14",
+   "publicacion_aproximada": false,
    "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
@@ -153,27 +330,181 @@
    "alerta": null,
    "nota_radar": null,
    "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
    "pistas_modalidad": [],
-   "descripcion": ""
+   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to Health \n UNICEF works where children need it most. Through our 2023-2026 Cooperation Programme with Ecuador, we promote the creation of equitable opportunities for children and adolescents. We are present in the areas where they face the greatest challenges, including poverty, violence, chronic malnutrition, and limited access to water, sanitation, and hygiene services. UNICEF’s Cooperation Programme is implemented through five programmatic areas that address the main needs of children in the country: Health and Nutrition, Education, Child Protection, Water, Sanitation and Hygiene (WASH) and Climate Change, and Social Inclusion. These areas work together to ensure that every child can survive, thrive, learn, and reach their full potential. Learn more here: UNICEF│Ecuador \n How can you make a difference? \n The Nutrition Officer provides professional technical, operational and administrative assistance throughout the programming process for nutrition programmes and projects, with a focus on maternal, infant and young child nutrition and the prevention of malnutrition in all its forms, particularly chronic child malnutrition (stunting). The incumbent contributes to UNICEF’s support to the National Early Childhood Plan (Plan Nacional de Primera Infancia – PNPI), contributing to coordinated, equitable and evidence-informed interventions during the first 1,000 days and early childhood. This includes supporting linkages between nutrition-specific interventions and social and behavior change (SBC), water, sanitation and hygiene (WASH), early childhood development (ECD) and positive parenting approaches, in coordination with the relevant programme teams, gover"
+  },
+  {
+   "id_unica": "unesco:1380087657",
+   "fuente": "UNESCO",
+   "vacante": "ANALISTA PROGRAM SEGUIM TEC_PROY ED UNESCO_QUELLAVECO_REIMAGINA 2024-2027 MOQ",
+   "empresa": "UNESCO",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.unesco.org/job/Lima-ANALISTA-PROGRAM-SEGUIM-TEC_PROY-ED-UNESCO_QUELLAVECO_REIMAGINA-2024-2027-MOQ/1380087657/",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Lima  · Lima ANALISTA PROGRAM SEGUIM TEC_PROY ED UNESCO_QUELLAVECO_REIMAGINA 2024 2027 MOQ",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-14",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-21",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice presencial",
+   "pistas_modalidad": [
+    "Middle Hiring Unit : Education Sector (ED) Duty Station : Lima Work location : On site Duration of contract : 11 months Hiring open to : External candidates Application deadline (Midnigh"
+   ],
+   "descripcion": "ANALISTA PROGRAM SEGUIM TEC_PROY ED UNESCO_QUELLAVECO_REIMAGINA 2024-2027 MOQ Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n ANALISTA PROGRAM SEGUIM TEC_PROY ED UNESCO_QUELLAVECO_REIMAGINA 2024-2027 MOQ\n JOB DETAILS \n Type of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : Education Sector (ED) \n Duty Station : Lima \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−5 Time) : 21/12/2026 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n Applicants must be entitled to work in Perú \n 01 ANTECEDENTES \n La educación es un derecho humano fundamental y un bien público mundial con la capacidad de transformar la vida de las personas, las comunidades y del planeta. El Sector de Educación de la UNESCO ejerce un liderazgo mundial y regional para garantizar que todos los niños, jóvenes y adultos tengan acceso a una educación de calidad a lo largo de toda la vida.\n En el marco de la ejecución del programa de Educación en el Perú, La Oficina de la UNESCO y la Asociación Quellaveco suscribieron en el 2024 un Convenio para implementar el Proyecto UNESCO-Quellaveco-REIMAGINA entre 2024 hasta 2027. Este"
+  },
+  {
+   "id_unica": "unesco:1380085657",
+   "fuente": "UNESCO",
+   "vacante": "COORDINADOR/A DE LA UNIDAD DE INFORMACIÓN PÚBLICA E IMAGEN DE LA OFICINA UNESCO EN PERÚ",
+   "empresa": "UNESCO",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.unesco.org/job/Lima-COORDINADORA-DE-LA-UNIDAD-DE-INFORMACI%C3%93N-P%C3%9ABLICA-E-IMAGEN-DE-LA-OFICINA-UNESCO-EN-PER%C3%9A/1380085657/",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Lima  · Lima COORDINADORA DE LA UNIDAD DE INFORMACIÓN PÚBLICA E IMAGEN DE LA OFICINA UNESCO EN PERÚ",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-14",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-23",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice presencial",
+   "pistas_modalidad": [
+    "Middle Hiring Unit : Education Sector (ED) Duty Station : Lima Work location : On site Duration of contract : 11 months Hiring open to : External candidates Application deadline (Midnigh"
+   ],
+   "descripcion": "COORDINADOR/A DE LA UNIDAD DE INFORMACIÓN PÚBLICA E IMAGEN DE LA OFICINA UNESCO EN PERÚ Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n COORDINADOR/A DE LA UNIDAD DE INFORMACIÓN PÚBLICA E IMAGEN DE LA OFICINA UNESCO EN PERÚ\n JOB DETAILS \n Type of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : Education Sector (ED) \n Duty Station : Lima \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−5 Time) : 23/12/2026 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n Applicants must be entitled to work in Perú \n 01 ANTECEDENTES \n COORDINADOR/A DE LA UNIDAD DE INFORMACIÓN PÚBLICA E IMAGEN DE LA OFICINA UNESCO EN PERÚ \n La UNESCO promueve la cooperación internacional en los ámbitos de la educación, la ciencia, la cultura y la comunicación, con el propósito de contribuir a la construcción de la paz, el diálogo intercultural y el desarrollo sostenible, en concordancia con los Objetivos de Desarrollo Sostenible (ODS). Asimismo, lidera y coordina los esfuerzos para avanzar en la Agenda 2030 de Educación mediante el fortalecimiento de alianzas, el seguimiento de los avances y la generación de conocimien"
+  },
+  {
+   "id_unica": "unesco:1380104657",
+   "fuente": "UNESCO",
+   "vacante": "COMUNICADOR/A PARA EL PROGRAMA HORIZONTES AMAZONÍA",
+   "empresa": "UNESCO",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.unesco.org/job/Lima-COMUNICADORA-PARA-EL-PROGRAMA-HORIZONTES-AMAZON%C3%8DA/1380104657/",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Lima  · Lima COMUNICADORA PARA EL PROGRAMA HORIZONTES AMAZONÍA",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-14",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-04",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice presencial",
+   "pistas_modalidad": [
+    "Middle Hiring Unit : Education Sector (ED) Duty Station : Lima Work location : On site Duration of contract : 11 months Hiring open to : External candidates Application deadline (Midnigh",
+    "s del programa Horizontes Amazonía. 3.4.2. Apoyar en la coordinación de eventos presenciales y virtuales incluyendo seminarios web, webinarios. 3.4.3. Gestionar y ejecutar la transmisión en vi"
+   ],
+   "descripcion": "COMUNICADOR/A PARA EL PROGRAMA HORIZONTES AMAZONÍA Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n COMUNICADOR/A PARA EL PROGRAMA HORIZONTES AMAZONÍA\n JOB DETAILS \n Type of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : Education Sector (ED) \n Duty Station : Lima \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−5 Time) : 04/01/2027 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n Applicants must be entitled to work in Perú \n ANTECEDENTES \n La UNESCO promueve la cooperación internacional en los ámbitos de la educación, la ciencia, la cultura y la comunicación, con el objetivo de contribuir a la construcción de la paz, el diálogo intercultural y el desarrollo sostenible. En el Perú, la Oficina de la UNESCO trabaja en coordinación con el Estado y la sociedad civil para impulsar iniciativas que contribuyan a garantizar el derecho a una educación inclusiva, equitativa y de calidad a lo largo de la vida.\n En este marco, la UNESCO, en alianza con la Fundación Porticus, implementa el Programa Horizontes Amazonía (2025–2027), una iniciativa orientada a fortalecer la educación secundaria en "
+  },
+  {
+   "id_unica": "oim:24521",
+   "fuente": "OIM (IOM)",
+   "vacante": "SVN2026/048_ Project Associate (Accountability to Affected Populations (AAP))_ G5_ Port-au-Prince",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24521",
+   "paises": [
+    "Haití"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "Port-au-Prince, Haiti (HT) · General Service · Port-au-Prince, Haiti",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-11",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-26",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Haïti est confronté à une grave crise humanitaire, où les déplacements internes importants causés par les guerres de gangs et les flux migratoires irréguliers ont laissé de nombreuses personnes dans le besoin. L'Organisation internationale pour les migrations (OIM) met en œuvre des programmes multisectoriels pour assister les populations touchées par la crise dans tout le pays. \n Sous la supervision générale du/de la coordinateur.ice de l'unité d'appui aux programmes et la supervision directe du/de la chargé.e de suivi et évaluation (M&E), le/la candidat.e retenu.e contribuera à l'intégration et la mise en œuvre du cadre de redevabilité de l'OIM envers les populations touchées (Accountability to Affected Populations « AAP ») ainsi que des mécanismes de plaintes et de retours d'information afin de renforcer la redevabilité envers les communautés. Dans ce cadre, il/elle bénéficiera également de la supervision technique du/de la chargé.e national·e de la prévention de l’exploitation et des abus sexuels (PSEAH). \n Attributions et Responsabilités : \n Gérer les plaintes et les retours d’information reçus par l’OIM, notamment par la ligne verte de l’OIM ou le mécanisme inter-agences, en personne, par courriel ou par tout autre canal établi. Enregistrer et catégoriser les cas dans CFM Connect, fournir une réponse aux plaignant.es, orienter les cas vers les services ou organisations compétents lorsque nécessaire, puis assurer le suivi jusqu’à leur clôture, dans le respect des procédures de confidentialité et de protection des données. Les plaintes liées à l’exploitation et aux abus sexuels seront traitées conformément aux procédures de référencement établies et transmises au/à la chargé.e national·e PSEAH. \n Tenir à jour la cartographie des services et les messages clés afin de faciliter la réponse aux plaintes et aux demandes d’information, et de permettre l’orientation des personnes vers les services appropriés. \n Analyser les plaintes et les retours d’information afin de dégager les tendances, les préoccupations récurrentes et les lacunes dans les services, et de contribuer à l’amélioration des programmes. Préparer et partager des synthèses ou rapports périodiques avec les équipes concernées, dans le respect des règles de confidentialité. \n Effectuer des visites sur le terrain et échanger directement avec les communautés afin de recueillir leurs retours, comprendre leurs préoccupations et contribuer à ce que leurs points de vue soient pris en compte dans les int"
   }
  ],
  "paginas_con_cambios": [
   {
-   "fuente": "OTS – Organization for Tropical Studies",
-   "prefijo": "ots",
-   "pagina": "https://tropicalstudies.org/wp_off/careers.php",
-   "tipo_organizacion": "Investigación / universidad",
+   "fuente": "Sinergia Animal",
+   "prefijo": "sinergia",
+   "pagina": "https://sinergiaanimal.org/careers",
+   "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
-    "Naturaleza"
+    "Agro"
    ],
-   "pais_sugerido": "Costa Rica",
+   "pais_sugerido": null,
    "lineas_nuevas": [
-    "Job Opportunities 0",
-    "No job opportunities available at the moment. Please check back later."
+    "Manager of Programs - Thailand",
+    "Click here to apply -> https://docs.google.com/forms/d/e/1FAIpQLSf4bwTCFVKpOjfqVA8fHM2IdXbyqBHCkpUoOAR6V4ncO6rxlg/viewform?usp=publish-editor"
    ]
   }
  ],
- "fao_ultimos_2_dias": [],
+ "fao_ultimos_2_dias": [
+  {
+   "titulo": "Senior Agricultural Officer (Plant Production And Protection)",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602024",
+   "publicado": "2026-12-14",
+   "latam": false
+  },
+  {
+   "titulo": "Technical Advisor",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602518",
+   "publicado": "2026-12-14",
+   "latam": false
+  },
+  {
+   "titulo": "National Project Manager (NPM)",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602517",
+   "publicado": "2026-12-14",
+   "latam": false
+  },
+  {
+   "titulo": "National Project Coordinator",
+   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602403",
+   "publicado": "2026-12-14",
+   "latam": false
+  }
+ ],
  "fuentes": [
   {
    "fuente": "Enveritas",
@@ -244,9 +575,9 @@
   {
    "fuente": "Kiwa",
    "prefijo": "kiwa",
-   "total": 171,
+   "total": 170,
    "error": null,
-   "fuera": 168,
+   "fuera": 167,
    "antiguas": 0,
    "duplicadas": 3,
    "candidatas": 0,
@@ -277,9 +608,9 @@
   {
    "fuente": "EcoVadis",
    "prefijo": "ecovadis",
-   "total": 31,
+   "total": 30,
    "error": null,
-   "fuera": 31,
+   "fuera": 30,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -299,9 +630,9 @@
   {
    "fuente": "Sedex",
    "prefijo": "sedex",
-   "total": 5,
+   "total": 6,
    "error": null,
-   "fuera": 4,
+   "fuera": 5,
    "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
@@ -321,21 +652,21 @@
   {
    "fuente": "The Nature Conservancy",
    "prefijo": "tnc",
-   "total": 70,
+   "total": 67,
    "error": null,
-   "fuera": 65,
+   "fuera": 61,
    "antiguas": 2,
    "duplicadas": 3,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
    "fuente": "Pew Charitable Trusts",
    "prefijo": "pew",
-   "total": 21,
-   "error": null,
-   "fuera": 17,
-   "antiguas": 4,
+   "total": 0,
+   "error": "HTTP 429 (https://pewtrusts.wd5.myworkdayjobs.com/wday/cxs/pewtrusts/TrustsExternal/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -365,9 +696,9 @@
   {
    "fuente": "Ashoka",
    "prefijo": "ashoka",
-   "total": 7,
+   "total": 9,
    "error": null,
-   "fuera": 7,
+   "fuera": 9,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -398,11 +729,11 @@
   {
    "fuente": "WRI – World Resources Institute",
    "prefijo": "wri",
-   "total": 23,
-   "error": null,
-   "fuera": 20,
+   "total": 0,
+   "error": "HTTP 429 (https://wri.wd501.myworkdayjobs.com/wday/cxs/wri/WRI/jobs)",
+   "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 3,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -508,9 +839,9 @@
   {
    "fuente": "CARE USA",
    "prefijo": "care",
-   "total": 16,
+   "total": 19,
    "error": null,
-   "fuera": 13,
+   "fuera": 16,
    "antiguas": 0,
    "duplicadas": 3,
    "candidatas": 0,
@@ -545,8 +876,8 @@
    "error": null,
    "fuera": 35,
    "antiguas": 25,
-   "duplicadas": 11,
-   "candidatas": 1,
+   "duplicadas": 12,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -578,17 +909,17 @@
    "error": null,
    "fuera": 17,
    "antiguas": 1,
-   "duplicadas": 0,
-   "candidatas": 1,
+   "duplicadas": 1,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Fundação Itaú",
    "prefijo": "itau",
-   "total": 8,
+   "total": 9,
    "error": null,
    "fuera": 0,
-   "antiguas": 2,
+   "antiguas": 3,
    "duplicadas": 6,
    "candidatas": 0,
    "cerradas": 0
@@ -607,20 +938,20 @@
   {
    "fuente": "Open Society Foundations",
    "prefijo": "osf",
-   "total": 2,
-   "error": null,
-   "fuera": 1,
+   "total": 0,
+   "error": "HTTP 429 (https://osfglobal.wd5.myworkdayjobs.com/wday/cxs/osfglobal/OSF/jobs)",
+   "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 1,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Ford Foundation",
    "prefijo": "ford",
-   "total": 5,
-   "error": null,
-   "fuera": 5,
+   "total": 0,
+   "error": "HTTP 429 (https://fordfoundation.wd1.myworkdayjobs.com/wday/cxs/fordfoundation/FordFoundationCareerP)",
+   "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -708,18 +1039,18 @@
    "prefijo": "kiva",
    "total": 5,
    "error": null,
-   "fuera": 4,
+   "fuera": 3,
    "antiguas": 1,
    "duplicadas": 0,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
    "fuente": "Human Rights Watch",
    "prefijo": "hrw",
-   "total": 13,
+   "total": 14,
    "error": null,
-   "fuera": 13,
+   "fuera": 14,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -808,9 +1139,9 @@
    "total": 20,
    "error": null,
    "fuera": 0,
-   "antiguas": 20,
+   "antiguas": 19,
    "duplicadas": 0,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -871,12 +1202,12 @@
   {
    "fuente": "matteria",
    "prefijo": "matteria",
-   "total": 15,
+   "total": 17,
    "error": null,
    "fuera": 0,
-   "antiguas": 8,
+   "antiguas": 9,
    "duplicadas": 7,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -915,10 +1246,10 @@
   {
    "fuente": "Pegas con Sentido",
    "prefijo": "pegas",
-   "total": 16,
+   "total": 15,
    "error": null,
    "fuera": 0,
-   "antiguas": 13,
+   "antiguas": 12,
    "duplicadas": 3,
    "candidatas": 0,
    "cerradas": 0
@@ -941,8 +1272,8 @@
    "error": null,
    "fuera": 7,
    "antiguas": 0,
-   "duplicadas": 6,
-   "candidatas": 1,
+   "duplicadas": 7,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -959,10 +1290,10 @@
   {
    "fuente": "Alliance Bioversity-CIAT",
    "prefijo": "ciat",
-   "total": 52,
+   "total": 51,
    "error": null,
    "fuera": 31,
-   "antiguas": 18,
+   "antiguas": 17,
    "duplicadas": 3,
    "candidatas": 0,
    "cerradas": 0
@@ -970,9 +1301,9 @@
   {
    "fuente": "IPA (Innovations for Poverty Action)",
    "prefijo": "ipa",
-   "total": 22,
+   "total": 24,
    "error": null,
-   "fuera": 20,
+   "fuera": 22,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -996,8 +1327,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 7,
-   "candidatas": 1,
+   "duplicadas": 8,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1139,28 +1470,28 @@
    "error": null,
    "fuera": 84,
    "antiguas": 11,
-   "duplicadas": 5,
-   "candidatas": 1,
+   "duplicadas": 6,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "FHI 360",
    "prefijo": "fhi360",
-   "total": 34,
-   "error": null,
-   "fuera": 29,
-   "antiguas": 3,
-   "duplicadas": 2,
+   "total": 0,
+   "error": "HTTP 429 (https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Ipas",
    "prefijo": "ipas",
-   "total": 7,
-   "error": null,
-   "fuera": 6,
-   "antiguas": 1,
+   "total": 0,
+   "error": "HTTP 429 (https://ipas.wd5.myworkdayjobs.com/wday/cxs/ipas/Ipas/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1201,11 +1532,99 @@
   {
    "fuente": "SGS",
    "prefijo": "sgs",
-   "total": 61,
+   "total": 60,
    "error": null,
    "fuera": 27,
-   "antiguas": 16,
+   "antiguas": 15,
+   "duplicadas": 17,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "ONU (careers.un.org)",
+   "prefijo": "onu",
+   "total": 413,
+   "error": null,
+   "fuera": 388,
+   "antiguas": 3,
    "duplicadas": 18,
+   "candidatas": 4,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNICEF",
+   "prefijo": "unicef",
+   "total": 7,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 1,
+   "duplicadas": 5,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UN Women",
+   "prefijo": "unwomen",
+   "total": 36,
+   "error": null,
+   "fuera": 31,
+   "antiguas": 0,
+   "duplicadas": 5,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PNUD (UNDP)",
+   "prefijo": "pnud",
+   "total": 106,
+   "error": null,
+   "fuera": 82,
+   "antiguas": 0,
+   "duplicadas": 24,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNESCO",
+   "prefijo": "unesco",
+   "total": 67,
+   "error": null,
+   "fuera": 49,
+   "antiguas": 0,
+   "duplicadas": 15,
+   "candidatas": 3,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIM (IOM)",
+   "prefijo": "oim",
+   "total": 159,
+   "error": null,
+   "fuera": 148,
+   "antiguas": 0,
+   "duplicadas": 10,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "prefijo": "wmo",
+   "total": 3,
+   "error": null,
+   "fuera": 2,
+   "antiguas": 0,
+   "duplicadas": 1,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "FAO",
+   "prefijo": "fao",
+   "total": 11,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   }

@@ -1,11 +1,11 @@
 {
  "resumen": {
-  "fecha": "2026-12-11 16:08",
-  "bloque_onu": "procesado",
-  "fuentes_revisadas": 102,
-  "fuentes_caidas": 6,
-  "conocidas_en_notion": 1819,
-  "candidatas": 30,
+  "fecha": "2026-12-14 10:08",
+  "bloque_onu": "omitido (mañana)",
+  "fuentes_revisadas": 94,
+  "fuentes_caidas": 3,
+  "conocidas_en_notion": 1851,
+  "candidatas": 5,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
@@ -13,221 +13,20 @@
  },
  "candidatas": [
   {
-   "id_unica": "isa:tdr-consultoria-construcao-do-paiol-comunitario-na-comunidade-furo-do-fava",
-   "fuente": "ISA – Instituto Socioambiental",
-   "vacante": "TDR- CONSULTORIA - Construção do Paiol Comunitário na Comunidade Furo do Fava, Resex do Rio Iriri - Prazo 03/01/2027",
-   "empresa": "Instituto Socioambiental (ISA)",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Naturaleza",
-    "Desarrollo Social"
-   ],
-   "link": "https://www.socioambiental.org/o-isa/vagas-editais/tdr-consultoria-construcao-do-paiol-comunitario-na-comunidade-furo-do-fava",
-   "paises": [
-    "Brasil"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Brasil",
-   "motivo_ubicacion": "latam",
-   "publicacion": null,
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-03",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [],
-   "descripcion": ""
-  },
-  {
-   "id_unica": "cip:268451000033598002",
-   "fuente": "CIP – Centro Internacional de la Papa (CGIAR)",
-   "vacante": "Research Associate – Socio-Ecological Systems Integration (Part-time) : N-26-49",
-   "empresa": "CIP (CGIAR)",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Agro"
-   ],
-   "link": "https://cgiar.zohorecruit.com/jobs/CIP-Jobs/268451000033598002",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima, Lima, Peru",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Full time",
-   "pistas_modalidad": [],
-   "descripcion": "The International Potato Center (CIP), on behalf of the Landscape Alliance (CIFOR & ICRAF in action), requires the services of a part-time Research Associate to implement the socio-ecological systems (SES) integration activities of the FABRIKs project on farmer-managed fallows (purmas) and Amazonian crop–fallow–forest mosaics. About Landscape Alliance: Landscape Alliance is the operating name of the Center for International Forestry Research (CIFOR) and the International Centre for Research on Agroforestry (ICRAF). Landscape Alliance transforms science into action, unlocking the power of trees, forests and agroforestry landscapes to advance planetary health and human well-being. CIFOR and ICRAF are independent International Organizations and CGIAR Research Centers. About the position: The position will work under the supervision of the FABRIKs Principal Investigator and in close collaboration with project partners and work package teams. Following methods and protocols set by the Principal Investigator and partners, the Research Associate will compile research inputs and coordinate SES activities across partner and, where needed, complement fieldwork and data handling, so that their biodiversity, local-knowledge, livelihood, policy and market research feeds a shared SES framework, model and scenarios. This is a part-time position preferably based in Lima, Peru, although a base in one of the project regions, Ucayali, San Martín, or Amazonas, may also be considered. The position requires an average of 19.5 hours of work per week, with travel to project sites as needed. Key responsibilities: Implement assigned tasks for the SES conceptual framework, model, participatory scenarios and landscape risk profiles, and organize results from partner-led research for integration into the framework and model. Compile and organize literature and partner inputs for the state-of-the-art review of fallow-mosaic socio-ecological dynamics. Carry out fieldwork and data collection across project sites following established research protocols, with a focus on livelihood trajectories. Contribute to stakeholder mapping, research priority-setting, the multi-stakeholder working group, and the indicator and framework review. Coordinate SES activities with partners and work packages through regular meetings, and engage with local, regional and national stakeholders including smallholder families, indigenous and local communities applying free, prior and informed consent, research-eth"
-  },
-  {
-   "id_unica": "catie:45158",
-   "fuente": "CATIE – Centro Agronómico Tropical de Investigación y Enseñanza",
-   "vacante": "Producción de material audiovisual y diagramación de recursos pedagógicos del Diplomado BioRural/ Fecha límite 11 de enero de 2027",
-   "empresa": "CATIE",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Agro",
-    "Clima",
-    "Naturaleza"
-   ],
-   "link": "https://www.catie.ac.cr/2026/12/11/produccion-de-material-audiovisual-y-diagramacion-de-recursos-pedagogicos-del-diplomado-biorural-fecha-limite-11-de-enero-de-2027/",
-   "paises": [
-    "Costa Rica"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-11",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [],
-   "descripcion": "Marianella Sanabria \n 11 diciembre, 2026 \n Producción de material audiovisual y diagramación de recursos pedagógicos del Diplomado BioRural/ Fecha límite 11 de enero de 2027 \n Periodo: 12.5 meses\nSede: Costa Rica\nConsultoría Nacional\n Marianella Sanabria \n 24 noviembre, 2026 \n Diseño y desarrollo de un currículo virtual asincrónico para formación de proveedores de datos de actividad del Inventario Nacional de Efecto Invernadero de Guatemala/ Fecha límite 25 de noviembre de 2026 \n Periodo: 4 meses\nSede: Guatemala\n Marianella Sanabria \n 20 noviembre, 2026 \n Diseño y dinamización de una comunidad de práctica para el proyecto MAF Ganadería HN/ Fecha límite 30 de noviembre de 2026 \n Periodo: 2.5 meses\nSede: Costa Rica\nConsultoría Internacional\n Marianella Sanabria \n 18 noviembre, 2026 \n Contratación de Servicios Especializados en Apoyo Logístico y Producción de Congresos/Fecha límite 27 de noviembre de 2026 \n Periodo: 2.5 meses\nSede: Honduras\n Marianella Sanabria \n 17 noviembre, 2026 \n Diseño e implementación de un taller virtual sobre el Marco Agroecológico Ganadero, basado en evidencia de investigación aplicada en Honduras/ Fecha límite 25 de noviembre de 2026 \n Periodo: 2.5 meses\nSede: Honduras\n Marianella Sanabria \n 17 noviembre, 2026 \n Guía técnica: abejas, biodiversidad para una ganadería sostenible en paisajes ganaderos/ Fecha límite 25 de noviembre de 2026 \n Periodo: 2.5 meses\nSede: Honduras\n Marianella Sanabria \n 12 noviembre, 2026 \n Revisión Técnica, ajuste metodológico y armonización de 25 guías (guiones) de sesiones de Escuelas de Campo (ECA) del proyecto MAFE / Fecha límite 18 de noviembre de 2026 \n Periodo: 2 meses\nSede: Honduras\n Marianella Sanabria \n 26 octubre, 2026 \n Establecimiento de la línea base de las emisiones de gases de efecto invernadero y de la remoción de carbono en las fincas MRV del proyecto MAF/ Fecha límite 30 de octubre de 2026 \n Periodo: 3 meses\nSede: Honduras\n Marianella Sanabria \n 9 octubre, 2026 \n Implementación operativa del Protocolo de proyecciones de emisiones y remociones de gases de efecto invernadero/ Fecha límite 28 de octubre de 2026 \n Periodo: 8 meses\nSede: Guatemala\n Marianella Sanabria \n 24 septiembre, 2026 \n Monitor/a de campo local en Guatemala para el proyecto REFORES/ Fecha límite 02 de octubre de 2026 #2 \n Periodo: 25 meses\nSede: Guatemala\n Marianella Sanabria \n 24 septiembre, 2026 \n Monitor/a de campo local en Honduras para el proyecto REFORES/ Fecha límite 02 de octubre de 2026 \n Periodo: 25 meses\nSede: H"
-  },
-  {
-   "id_unica": "fhi360:haiti-project-director--strides_requisition-2026201773",
-   "fuente": "FHI 360",
-   "vacante": "Haiti Project Director, STRIDES",
-   "empresa": "FHI 360",
+   "id_unica": "hi:60fad9fce0",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "SUPERVISOR TECNICO LOGISTICO BLOQUE 4 Antioquia y Cordoba",
+   "empresa": "Humanity & Inclusion",
    "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
     "Desarrollo Social"
    ],
-   "link": "https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Haiti-Any/Haiti-Project-Director--STRIDES_Requisition-2026201773",
-   "paises": [
-    "Haití"
-   ],
-   "region_sugerida": "Caribe",
-   "ubicacion_original": "Haiti (Any)",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-09",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": "HTTP 429 (https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/job/Haiti-An)",
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [],
-   "descripcion": ""
-  },
-  {
-   "id_unica": "fhi360:oficial-de-contabilidad---finanzas_requisition-2026201766",
-   "fuente": "FHI 360",
-   "vacante": "Oficial de Contabilidad & Finanzas",
-   "empresa": "FHI 360",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Santo-Domingo-Dominican-Republic/Oficial-de-Contabilidad---Finanzas_Requisition-2026201766",
-   "paises": [
-    "República Dominicana"
-   ],
-   "region_sugerida": "Caribe",
-   "ubicacion_original": "Santo Domingo, Dominican Republic",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-03",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": "HTTP 429 (https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/job/Santo-Do)",
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [],
-   "descripcion": ""
-  },
-  {
-   "id_unica": "onu:290266",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "CHIEF, OPERATIONS AND RESOURCE MANAGEMENT, P5",
-   "empresa": "United Nations Verification Mission in Colombia",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/290266?language=en",
+   "link": "https://apply.workable.com/j/60FAD9FCE0",
    "paises": [
     "Colombia"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "BOGOTA",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-17",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Professional and Higher Categories · P-5",
-   "pistas_modalidad": [],
-   "descripcion": "Org. Setting and Reporting This position is in the United Nations Verification Mission in Colombia (UNVMC), in Bogota. The Chief of Operations and Resource Management (CORM) will report to the Chief of Mission Support. The focus of this job is to direct and oversee the strategic and cross-cutting mission support functions such as Human Resources, Financial Resourcing and Performance Management, Field Technology, Training, Mission Support Unit and Regional Administrative Officers (RAOs) with a view to ensuring coherence in forecasting, performance monitoring, planning, and coordination related to operational and resourcing activities of a peace operation. The role also covers strategic and joint planning, results-based budgeting and performance reporting, enterprise risk management and organizational resilience, and mission transition and liquidation planning, as required. \n Responsibilities Within delegated authority, the Chief, Operations and Resource Management will be responsible to bring together strategic and cross-cutting mission support functions with a view to ensuring coherence in forecasting, performance monitoring, planning, and coordination related to operational and resourcing activities, change management and organizational resilience. The position performs the following responsibilities: • Provides overall guidance, support and oversight for the effective management of the following functions and components: Human Resources Unit (HRU), Financial Resourcing and Performance Unit (FRPU), Strategic and Joint Planning Unit, Field Technology Unit (FTU), Training Unit (TU), Mission Support Unit (MSU) and all Regional Administrative Officers (RAOs) where applicable; • Assists and supports the Chief of Mission Support in providing strategic direction to the above components for the effective fulfillment of the mission support strategies and plans, including change management, enterprise risk management and organizational resilience; • Ensures the development, preparation, coordination and monitoring of strategies and work plans for the administrative activities under the scope of responsibilities and takes the lead in securing the required human, financial, logistic and technological resources to achieve them; • In cooperation with other offices of the Mission, plans and forecasts staffing, financial, logistic and technology requirements of the Mission; • Liaises directly with UNHQ offices to ensure mission planning and resource allocation is coheren"
-  },
-  {
-   "id_unica": "onu:290244",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "Operations Assistant (Administrative)",
-   "empresa": "United Nations Human Settlements Programme",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/290244?language=en",
-   "paises": [
-    "Brasil"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "RIO DE JANEIRO",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-10",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-20",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
-   "pistas_modalidad": [
-    "ious experience in the United Nations System is desirable. Skills • Proficiency in Office Package (MS Word, Excel, Powerpoint and Outlook) is required. • Mastery of technological tools and"
-   ],
-   "descripcion": "Result of Service The incumbent will work in close collaboration with programme, operations and project teams to contribute to the achievement of project objectives and organizational priorities. \n Work Location Rio de Janeiro (RJ), Brazil \n Expected duration Six (6) months \n Duties and Responsibilities Background The main mandate of the United Nations Human Settlements Programme (UN-Habitat) is to promote sustainable development of human settlements and policies conducive to adequate housing for all. Within this framework, UN-Habitat supports central and state governments, as well as local authorities and other partners for the implementation of the Habitat Agenda, the 2030 Agenda with the Sustainable Development Goals and the New Urban Agenda. UN-Habitat helps the urban poor by transforming cities into safer, more inclusive, compact, integrated, resilient and connected places with better opportunities where everyone can live with dignity. It works with organizations at every level, including all spheres of government, civil society, and the private sector to help build, manage, plan and finance sustainable urban development. The Regional Office for Latin American and the Caribbean – ROLAC – is based in Rio de Janeiro, Brazil. The Agency puts emphasis on developing and managing activities in the host country. Indeed, for the past years, UN-Habitat has expanded its portfolio in Brazil by working with the three tiers of government to support the formulation and implementation of more effective, sustainable, participative, and socially fairer urban economic, social, and environmental policies. To properly implement the projects in Brazil, an Operations Assistant (Administrative) is required. Report to UN-Habitat Manager The Operations Assistant (Administrative) reports to the Head of Brazil Office, who will evaluate him/her. Responsibilities The Operations Assistant (Administrative) will contribute to the implementation of the project, and its activities, with the following responsibilities: • Contribute to the organization, verification, and maintenance of recruitment and personnel documentation, ensuring accuracy and compliance with organizational procedures. • Contribute to recruitment and selection processes, including the preparation of Terms of Reference, follow-up of vacancy publications, organization of applications, scheduling of interviews, and communication with candidates. • Maintain and update databases, spreadsheets, trackers, dashboards, and p"
-  },
-  {
-   "id_unica": "unicef:00118604",
-   "fuente": "UNICEF",
-   "vacante": "Emergency Specialist, (P-3), Fixed Term, #00118604, Panama City – Panama, LACRO",
-   "empresa": "UNICEF",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://jobs.unicef.org/jobs/emergency-specialist-p-3-fixed-term-00118604-panama-city-panama-lacro-panama-panama",
-   "paises": [
-    "Panamá"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "emergency specialist p 3 fixed term 00118604 panama city panama lacro panama panama · Panama, Panamá, PA",
+   "ubicacion_original": "Remedios Colombia",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-11",
    "publicacion_aproximada": false,
@@ -239,555 +38,87 @@
    "nota_radar": null,
    "extra": null,
    "pistas_modalidad": [],
-   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to Help \n Latin America and the Caribbean is one of the world's regions most vulnerable to a diversity of hazards which have in parts been intensified by climate change: hurricanes in Central America and the Caribbean; torrential rains and flash flooding across the continent; prolonged droughts in Central and South America; large scale fires in South America; and volcanic activity and earthquakes along the Pacific coast and in the Caribbean. These disasters result in forced displacements and expose children to increased risk of exploitation and abuse.\n UNICEF Latin America and Caribbean Regional Office (LACRO) works to reinforce country offices (COs), partners and national counterparts' capacities to respond to emergencies, in accordance with the Core Commitments for Children in Humanitarian Action (CCCs) and within the principles of Humanitarian Reform and the inter-agency Transformative Agenda. At regional and country office level, UNICEF works with partners to ensure more focused cost effective and coherent humanitarian work in the region, while building up emergency preparedness through interagency cooperation. LACRO supports COs, partners and national counterparts to build more resilient systems, communities and societies, so they can better resist, absorb and recover from disasters. This includes a multi-sectorial approach to address vulnerabilities and risks to children.\n How can you make a difference? \n Under the general supervision of the Regional Adviser Emergency P5, the Emergency Specialist P3 provides technical assistance and capacity building to country offices (COs) in Latin America and the Caribbean (LAC) to enhance their ability to prepa"
+   "descripcion": ""
   },
   {
-   "id_unica": "unwomen:38537",
-   "fuente": "UN Women",
-   "vacante": "UN Women:  Senior Strategic Advisor, Sustainable Finance & International Financial Institutions, Home-based, IPSAS 13",
-   "empresa": "ONU Mujeres",
-   "tipo_organizacion": "ONU",
+   "id_unica": "heifer:o4jdbfwv",
+   "fuente": "Heifer International",
+   "vacante": "Oficial Administrativo Contable",
+   "empresa": "Heifer International",
+   "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
+    "Agro",
     "Desarrollo Social"
    ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38537",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Home Based (U2) · International PSA- Regular · Full time · Home Based",
-   "motivo_ubicacion": "remoto",
-   "publicacion": "2026-12-10",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-18",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [
-    "Home Based (U2) · International PSA- Regular · Full time · Home Based"
-   ],
-   "descripcion": "Background: \n UN Women, grounded in the vision of equality enshrined in the Charter of the United Nations, works for the elimination of discrimination against women and girls; the empowerment of women; and the achievement of equality between women and men as partners and beneficiaries of development, human rights, humanitarian action and peace and security. \n Through its Sustainable Finance Programme (SFP), UN Women is strengthening the integration of gender equality within financial systems and capital markets by working with governments, regulators, international financial institutions, public development banks, institutional investors, stock exchanges, commercial financial institutions and other market participants. The Programme combines gender expertise with financial market knowledge to strengthen policy frameworks, market standards, investment practices and financial instruments that mobilize capital towards gender equality and women's empowerment.\n Following the Fourth International Conference on Financing for Development (FfD4), the adoption of the Compromiso de Sevilla , and the expansion of the Sustainable Finance Programme into Phase II, UN Women is deepening its engagement with increasingly sophisticated financial market actors and global policy processes.\n Through this Programme, UN Women is working at the global, regional, and country levels to: \n • Set global standards and guidance so that gender equality is built into how financial markets are designed, regulated and measured around the world.\n • Work with governments, regulators, and financial market actors (including investors and stock exchanges) to integrate gender considerations into financial systems, national frameworks and market infrastructure.\n • Support innovation in the financial sector, working with banks, investors, and development institutions to design financial products - such as bonds, funds, and investment strategies - that increase investment aligned with women’s empowerment.\n • Convene key financial actors, from central banks and ministries of finance to investors and investment networks, to raise awareness and mobilize capital in areas that matter most for women, including care infrastructure, climate resilience, and inclusive growth.\n This requires highly specialized expertise spanning sustainable finance, capital markets, development finance, financial regulation, institutional investment and public-private finance.\n Such expertise is required to provide technical l"
-  },
-  {
-   "id_unica": "pnud:38540",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "Asociado/a de Proyecto - Facilitador(a)",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38540",
+   "link": "https://jobs.jobvite.com/heifer/job/o4jdBfwV",
    "paises": [
-    "Ecuador"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Quito, Ecuador (EC) · National PSA- Regular · Full time · Quito, Ecuador",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-26",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [],
-   "descripcion": "Tiered Approach \n In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby:\n Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed during 2026.\n Tier 1 : Other UNDP/UNCDF/UNV staff holding permanent (PA) and fixed-term (FTA) appointments\n Tier 2 : UNDP/UNCDF/UNV staff holding temporary appointments (TA), personnel on regular PSA contracts, and Expert and Specialist UN Volunteers\n Tier 3 or no tier indicated : All other contract types from UNDP/UNCDF/UNV and other agencies, and other external candidates\n Please make note of the Tier(s) indicated in the vacancy title, if any, and ensure that you satisfy the eligibility to apply.\n Descripción de la Oficina/Unidad/Proyecto \n El Programa de las Naciones Unidas para el Desarrollo (PNUD) a través de su proyecto Global “Climate Promise” apoya a la Subsecretaría de Cambio Climático del Ministerio de Ambiente y Energía a dar respuesta a los compromisos nacionales adquiridos ante la Convención Marco de las Naciones Unidas sobre Cambio Climático (CMNUCC) enmarcados en la NDC (Contribución Determinada a Nivel Nacional).\n El NDC-SP se integró a la iniciativa “Climate Promise” o Promesa Climática con el objetivo de reducir las emisiones de gases de efecto invernadero y enfrentar los retos del cambio climático; es así que, en Ecuador se han implementado iniciativas alineadas a la Promesa Climática desde 2021.\n La iniciativa Climate Promise, es una iniciativa mundial del PNUD que busca dar una respuesta al desafío climático, considerando el Acuerdo de París, para reducir las emisiones de los GEI (Gases de Efecto Invernadero) que causan el calentamiento global y fortalecer la adaptación a sus impactos. Climate Promise es la iniciativa más relevante de la cooperación internacional a nivel mundial y opera en más de 120 países a nivel mundial.\n Por otra parte, el NDC Partnership es una coalición de países e instituciones comprometidos a apoyar a los países en la implementación y el aumento de la ambición de sus Contribuciones Determinadas a nivel Nacional (NDC). El Ecuador se unió a la Alianza NDC en 2018 y ha avanzado constantemente en la elaboración de un plan integral para avanzar en sus acciones de mitigación y adaptación.\n En este contexto, teniendo en cuenta la importan"
-  },
-  {
-   "id_unica": "pnud:38556",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "Analista de Comunicación Estratégica para Cooperación Internacional y Relaciones Institucionales",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38556",
-   "paises": [
-    "México"
-   ],
-   "region_sugerida": "México",
-   "ubicacion_original": "Mexico (MX) · National PSA- Regular · Full time · Mexico",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-18",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [],
-   "descripcion": "Descripción de Proyecto: \n Vigente desde el año 2013, la historia del Programa de Cooperación AMEXCID-PNUD (PROCAP) está ligada al establecimiento del Sistema Mexicano de Cooperación Internacional para el Desarrollo, contribuyendo a la implementación del Objetivo de Desarrollo Sostenible 17 “Revitalizar la alianza mundial para el Desarrollo Sostenible”, con el propósito de apoyar los esfuerzos de la AMEXCID para transitar hacia un modelo eficaz, que refleje las particularidades de un Cooperante Dual, oferente y receptor de cooperación en sus diversas modalidades, y País de Renta Media Alta, de acuerdo con sus propias prioridades y visión, en el marco de la Agenda 2030 para el Desarrollo Sostenible.\n En su Tercera Etapa (2019-2025), el Programa de Cooperación promueve que la Cooperación Internacional para el Desarrollo (CID) sea un instrumento para alcanzar las prioridades de desarrollo incluidas en el Plan Nacional de Desarrollo 2019-2024, alineado particularmente al compromiso de “Conducir la política exterior en apego a los principios constitucionales y articulada con las prioridades de la política interna”, siendo la CID uno de los siete principios de la política exterior de México.\n Específicamente, se apoyarán los esfuerzos que realiza la AMEXCID para consolidarse institucionalmente, encaminados a desarrollar sus capacidades nacionales, fortalecer su política de CID, en sus modalidades de recepción y oferta, así como establecer alianzas estratégicas con otros actores relevantes (como el sector privado, la academia y las organizaciones de la sociedad civil, otras agencias de cooperación multilaterales y bilaterales presentes en México que realizan esfuerzos de naturaleza complementaria), por medio de esquemas innovadores de cooperación al desarrollo. Además, se apoyará la contribución de la Agencia a la implementación del Plan de Desarrollo Integral.\n Lo anterior está orientado a potenciar los 6 ejes de acción de la AMEXCID (diplomacia deportiva; diplomacia en ciudadanía, diplomacia científica y tecnológica; diplomacia económica empresarial; diplomacia educativa; y diplomacia humanitaria), su nueva estructura (coordinación de la política de cooperación internacional; análisis y evaluación de proyectos; implementación de proyectos), así como las prioridades de México como país receptor y país oferente de CID.\n El objetivo general del Programa de Cooperación AMEXCID-PNUD (PROCAP) es la consolidación institucional de la AMEXCID para fortalecer la Cooperac"
-  },
-  {
-   "id_unica": "pnud:38557",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "Especialista en Política Exterior y Vinculación",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38557",
-   "paises": [
-    "México"
-   ],
-   "region_sugerida": "México",
-   "ubicacion_original": "Mexico (MX) · National PSA- Short term · Full time · Mexico",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-18",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [],
-   "descripcion": "Descripción de Proyecto: \n Vigente desde el año 2013, la historia del Programa de Cooperación AMEXCID-PNUD (PROCAP) está ligada al establecimiento del Sistema Mexicano de Cooperación Internacional para el Desarrollo, contribuyendo a la implementación del Objetivo de Desarrollo Sostenible 17 “Revitalizar la alianza mundial para el Desarrollo Sostenible”, con el propósito de apoyar los esfuerzos de la AMEXCID para transitar hacia un modelo eficaz, que refleje las particularidades de un Cooperante Dual, oferente y receptor de cooperación en sus diversas modalidades, y País de Renta Media Alta, de acuerdo con sus propias prioridades y visión, en el marco de la Agenda 2030 para el Desarrollo Sostenible.\n En su Tercera Etapa (2019-2025), el Programa de Cooperación promueve que la Cooperación Internacional para el Desarrollo (CID) sea un instrumento para alcanzar las prioridades de desarrollo incluidas en el Plan Nacional de Desarrollo 2019-2024, alineado particularmente al compromiso de “Conducir la política exterior en apego a los principios constitucionales y articulada con las prioridades de la política interna”, siendo la CID uno de los siete principios de la política exterior de México.\n Específicamente, se apoyarán los esfuerzos que realiza la AMEXCID para consolidarse institucionalmente, encaminados a desarrollar sus capacidades nacionales, fortalecer su política de CID, en sus modalidades de recepción y oferta, así como establecer alianzas estratégicas con otros actores relevantes (como el sector privado, la academia y las organizaciones de la sociedad civil, otras agencias de cooperación multilaterales y bilaterales presentes en México que realizan esfuerzos de naturaleza complementaria), por medio de esquemas innovadores de cooperación al desarrollo. Además, se apoyará la contribución de la Agencia a la implementación del Plan de Desarrollo Integral.\n Lo anterior está orientado a potenciar los 6 ejes de acción de la AMEXCID (diplomacia deportiva; diplomacia en ciudadanía, diplomacia científica y tecnológica; diplomacia económica empresarial; diplomacia educativa; y diplomacia humanitaria), su nueva estructura (coordinación de la política de cooperación internacional; análisis y evaluación de proyectos; implementación de proyectos), así como las prioridades de México como país receptor y país oferente de CID.\n El objetivo general del Programa de Cooperación AMEXCID-PNUD (PROCAP) es la consolidación institucional de la AMEXCID para fortalecer la Cooperac"
-  },
-  {
-   "id_unica": "pnud:38539",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "Asociado(a) de Gestión Contractual",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38539",
-   "paises": [
-    "México"
-   ],
-   "region_sugerida": "México",
-   "ubicacion_original": "Mexico (MX) · National PSA- Regular · Full time · Mexico",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-10",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-17",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [],
-   "descripcion": "Descripción de Proyecto: \n Vigente desde el año 2013, la historia del Programa de Cooperación AMEXCID-PNUD (PROCAP) está ligada al establecimiento del Sistema Mexicano de Cooperación Internacional para el Desarrollo, contribuyendo a la implementación del Objetivo de Desarrollo Sostenible 17 “Revitalizar la alianza mundial para el Desarrollo Sostenible”, con el propósito de apoyar los esfuerzos de la AMEXCID para transitar hacia un modelo eficaz, que refleje las particularidades de un Cooperante Dual, oferente y receptor de cooperación en sus diversas modalidades, y País de Renta Media Alta, de acuerdo con sus propias prioridades y visión, en el marco de la Agenda 2030 para el Desarrollo Sostenible.\n En su Tercera Etapa (2019-2025), el Programa de Cooperación promueve que la Cooperación Internacional para el Desarrollo (CID) sea un instrumento para alcanzar las prioridades de desarrollo incluidas en el Plan Nacional de Desarrollo 2019-2024, alineado particularmente al compromiso de “Conducir la política exterior en apego a los principios constitucionales y articulada con las prioridades de la política interna”, siendo la CID uno de los siete principios de la política exterior de México.\n Específicamente, se apoyarán los esfuerzos que realiza la AMEXCID para consolidarse institucionalmente, encaminados a desarrollar sus capacidades nacionales, fortalecer su política de CID, en sus modalidades de recepción y oferta, así como establecer alianzas estratégicas con otros actores relevantes (como el sector privado, la academia y las organizaciones de la sociedad civil, otras agencias de cooperación multilaterales y bilaterales presentes en México que realizan esfuerzos de naturaleza complementaria), por medio de esquemas innovadores de cooperación al desarrollo. Además, se apoyará la contribución de la Agencia a la implementación del Plan de Desarrollo Integral.\n Lo anterior está orientado a potenciar los 6 ejes de acción de la AMEXCID (diplomacia deportiva; diplomacia en ciudadanía, diplomacia científica y tecnológica; diplomacia económica empresarial; diplomacia educativa; y diplomacia humanitaria), su nueva estructura (coordinación de la política de cooperación internacional; análisis y evaluación de proyectos; implementación de proyectos), así como las prioridades de México como país receptor y país oferente de CID.\n Vigente desde el año 2013, la historia del Programa de Cooperación AMEXCID-PNUD (PROCAP) está ligada al establecimiento del Sistema Mexicano de C"
-  },
-  {
-   "id_unica": "pnud:38538",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "Project Manager (Digitalization of Land Services) (Office-Based) (Open to internal and external candidates)",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38538",
-   "paises": [
-    "Trinidad y Tobago"
-   ],
-   "region_sugerida": "Caribe",
-   "ubicacion_original": "Port of Spain, Trinidad and Tobago (TT) · National PSA- Regular · Full time · Port of Spain, Trinidad and Tobago",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-10",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-25",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [
-    "d implementation support for digital product delivery Coordinate and facilitate in-person user acceptance testing cycles with the MLLA, including smoke tests and reviews of partial product"
-   ],
-   "descripcion": "Tiered Approach \n In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby:\n Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed during 2026.\n Tier 1 : Other UNDP/UNCDF/UNV staff holding permanent (PA) and fixed-term (FTA) appointments\n Tier 2 : UNDP/UNCDF/UNV staff holding temporary appointments (TA), personnel on regular PSA contracts, and Expert and Specialist UN Volunteers\n Tier 3 or no tier indicated : All other contract types from UNDP/UNCDF/UNV and other agencies, and other external candidates\n Please make note of the Tier(s) indicated in the vacancy title, if any, and ensure that you satisfy the eligibility to apply.\n Office/Unit/Project Description \n In October 2025, the Government of the Republic of Trinidad and Tobago consolidated land-related and legal functions under the newly established Ministry of Land and Legal Affairs (MLLA). This institutional reform is intended to improve coordination, efficiency, transparency and service delivery across the land administration ecosystem, while strengthening legal certainty and public trust.\n The Government of Trinidad and Tobago and the United Nations Development Programme (UNDP) have collaborated in advancing the country’s digital transformation agenda and strengthening key public institutions. In the context of the establishment of the new Ministry and the Government’s priorities to improve the ease of doing business and the quality, efficiency and accessibility of public services, the digital transformation of land-related services has been identified as a strategic priority.\n The project will support the Government, through the MLLA, in mapping, designing and developing key elements required for the digital transformation of land-related services. It will focus on strengthening institutional capacities, improving service workflows, enhancing data governance and interoperability, and laying the foundations for modern, integrated and transparent land administration services.\n UNDP has accountability for the design, oversight and quality assurance of the project. The project will advance four key outputs:\n Mapping of Services, Data Exchanges and Stakeholders\n Strategic Review of State Land Information\n Unified Digital Portal and Digitalisation of P"
-  },
-  {
-   "id_unica": "unesco:1379969257",
-   "fuente": "UNESCO",
-   "vacante": "ESPECIALISTA EN ANÁLISIS DE DATOS, MONITOREO, EVALUACIÓN Y APRENDIZAJE PROGRAMA HORIZONTES AMAZONÍA",
-   "empresa": "UNESCO",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.unesco.org/job/Lima-ESPECIALISTA-EN-AN%C3%81LISIS-DE-DATOS%2C-MONITOREO%2C-EVALUACI%C3%93N-Y-APRENDIZAJE-PROGRAMA-HORIZONTES-AMAZON%C3%8DA/1379969257/",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima  · Lima ESPECIALISTA EN ANÁLISIS DE DATOS, MONITOREO, EVALUACIÓN Y APRENDIZAJE PROGRAMA HORIZONTES AMAZONÍA",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-04",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [
-    "Middle Hiring Unit : Education Sector (ED) Duty Station : Lima Work location : On site Duration of contract : 11 months Hiring open to : External candidates Application deadline (Midnigh"
-   ],
-   "descripcion": "ESPECIALISTA EN ANÁLISIS DE DATOS, MONITOREO, EVALUACIÓN Y APRENDIZAJE PROGRAMA HORIZONTES AMAZONÍA Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n ESPECIALISTA EN ANÁLISIS DE DATOS, MONITOREO, EVALUACIÓN Y APRENDIZAJE PROGRAMA HORIZONTES AMAZONÍA\n JOB DETAILS \n Type of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : Education Sector (ED) \n Duty Station : Lima \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−5 Time) : 04/01/2027 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n Applicants must be entitled to work in Perú \n ANTECEDENTES \n La educación es un derecho humano fundamental y un bien público mundial con el poder de transformar la vida de las personas, las comunidades y el planeta. El Sector de Educación de la UNESCO ejerce un liderazgo mundial y regional para garantizar que todos los niños, jóvenes y adultos tengan acceso a una educación de calidad a lo largo de toda la vida. \n En el Perú, el Programa Horizontes Amazonía 2025-2027 tiene como propósito ofrecer a las y los adolescentes de las regiones de Amazonas, Loreto, Madre de Dios y Ucayali una propuesta educativa integra"
-  },
-  {
-   "id_unica": "unesco:1379969357",
-   "fuente": "UNESCO",
-   "vacante": "COORDINADOR/A DEL PROYECTO REIMAGINA  EN MOQUEGUA",
-   "empresa": "UNESCO",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.unesco.org/job/Lima-COORDINADORA-DEL-PROYECTO-REIMAGINA-EN-MOQUEGUA/1379969357/",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima  · Lima COORDINADORA DEL PROYECTO REIMAGINA EN MOQUEGUA",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-28",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [
-    "l : SC7 Hiring Unit : Education Sector (ED) Duty Station : Lima Work location : On site Duration of contract : 11 months Hiring open to : External candidates Application deadline (Midnigh"
-   ],
-   "descripcion": "COORDINADOR/A DEL PROYECTO REIMAGINA EN MOQUEGUA Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n COORDINADOR/A DEL PROYECTO REIMAGINA EN MOQUEGUA\n JOB DETAILS \n Type of contract : Service Contract \n Level : SC7 \n Hiring Unit : Education Sector (ED) \n Duty Station : Lima \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−5 Time) : 28/12/2026 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n Applicants must be entitled to reside and work in the country of the duty station. \n ORGANIZATIONAL CONTEXT \n Los logros de aprendizaje de Moquegua se encuentran dentro del quinto superior a nivel nacional; sin embargo, la calificación obtenida se encuentra estancada.\n Como respuesta ante esta situación, la Asociación Quellaveco de Anglo American, diseñó el Programa REIMAGINA (PR) 2023-2030, que tiene como objetivo impulsar la transformación de 29 instituciones educativas (IIEE) de educación primaria y secundaria de la región Moquegua en \"Centros de inspiración y creación\", capaces de desarrollar proyectos educativos que contribuyan al desarrollo de las comunidades a la vez que enriquecen la experiencia académica de los estud"
-  },
-  {
-   "id_unica": "unesco:1379969057",
-   "fuente": "UNESCO",
-   "vacante": "ESPECIALISTA TÉCNICO-PEDAGÓGICO(A) EN EDUCACIÓN INCLUSIVA Y GÉNERO - PROGRAMA APRENDER SIN BARRERAS",
-   "empresa": "UNESCO",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.unesco.org/job/Lima-ESPECIALISTA-T%C3%89CNICO-PEDAG%C3%93GICO%28A%29-EN-EDUCACI%C3%93N-INCLUSIVA-Y-G%C3%89NERO-PROGRAMA-APRENDER-SIN-BARRERAS/1379969057/",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima  · Lima ESPECIALISTA TÉCNICO PEDAGÓGICO(A) EN EDUCACIÓN INCLUSIVA Y GÉNERO PROGRAMA APRENDER SIN BARRERAS",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-04",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [
-    "Middle Hiring Unit : Education Sector (ED) Duty Station : Lima Work location : On site Duration of contract : 8 months Hiring open to : External candidates Application deadline (Midnight",
-    "lidad) o (e) convivencia escolar. • Experiencia demostrable de trabajo de campo presencial en instituciones educativas públicas, que incluya visitas regulares de acompañamiento, asistencia t"
-   ],
-   "descripcion": "ESPECIALISTA TÉCNICO-PEDAGÓGICO(A) EN EDUCACIÓN INCLUSIVA Y GÉNERO - PROGRAMA APRENDER SIN BARRERAS Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n ESPECIALISTA TÉCNICO-PEDAGÓGICO(A) EN EDUCACIÓN INCLUSIVA Y GÉNERO - PROGRAMA APRENDER SIN BARRERAS\n JOB DETAILS \n Type of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : Education Sector (ED) \n Duty Station : Lima \n Work location : On site \n Duration of contract : 8 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−5 Time) : 04/01/2027 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n Applicants must be entitled to work in Perú \n ANTECEDENTES \n La educación es un derecho humano fundamental y un bien público mundial con el poder de transformar la vida de las personas, las comunidades y el planeta para mejorarlo a lo largo de las generaciones. El Sector de Educación de la UNESCO ejerce un liderazgo mundial y regional para garantizar que todos los niños, jóvenes y adultos tengan acceso a una educación de calidad a lo largo de toda la vida. \n En el marco del Programa Multianual de Resiliencia (MYRP II) “Aprender sin Barreras”, financiado por Education Cannot Wait (ECW) e implementado por la Ofic"
-  },
-  {
-   "id_unica": "unesco:1379972557",
-   "fuente": "UNESCO",
-   "vacante": "ESPECIALISTA EN TURISMO SOSTENIBLE DEL PROYECTO \"AYLLU VERDE\"",
-   "empresa": "UNESCO",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.unesco.org/job/Lima-ESPECIALISTA-EN-TURISMO-SOSTENIBLE-DEL-PROYECTO-AYLLU-VERDE/1379972557/",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima  · Lima ESPECIALISTA EN TURISMO SOSTENIBLE DEL PROYECTO AYLLU VERDE",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-04",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [
-    "Africa and External Relations Sector (PAX) Duty Station : Lima Work location : On site Duration of contract : 11 months Hiring open to : External candidates Application deadline (Midnigh",
-    "e implementación del curso. • Organizar y acompañar actividades de capacitación presenciales y virtuales con gremios, empresas e instituciones del sector turismo, promoviendo la aplicación prá"
-   ],
-   "descripcion": "ESPECIALISTA EN TURISMO SOSTENIBLE DEL PROYECTO \"AYLLU VERDE\" Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n ESPECIALISTA EN TURISMO SOSTENIBLE DEL PROYECTO \"AYLLU VERDE\"\n JOB DETAILS \n Type of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : Priority Africa and External Relations Sector (PAX) \n Duty Station : Lima \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−5 Time) : 04/01/2027 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n Applicants must be entitled to work in Perú \n ANTECEDENTES \n La cultura enriquece nuestras vidas de innumerables maneras y contribuye a construir sociedades más inclusivas, innovadoras y resilientes. La protección y promoción del patrimonio cultural y natural, la salvaguardia del patrimonio cultural inmaterial, la lucha contra el tráfico ilícito de bienes culturales y el apoyo a las artes, la creatividad y las economías creativas constituyen ejes fundamentales del mandato del Sector de Cultura de la UNESCO.\nEn el marco de su Programa y Presupuesto, la Oficina de la UNESCO en Perú implementa proyectos e iniciativas destinadas a fortalecer el sector cultura"
-  },
-  {
-   "id_unica": "unesco:1379972357",
-   "fuente": "UNESCO",
-   "vacante": "ANALISTA EN MONITOREO DEL PROYECTO \"AYLLU VERDE\"",
-   "empresa": "UNESCO",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.unesco.org/job/Lima-ANALISTA-EN-MONITOREO-DEL-PROYECTO-AYLLU-VERDE/1379972357/",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima  · Lima ANALISTA EN MONITOREO DEL PROYECTO AYLLU VERDE",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-04",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [
-    "Africa and External Relations Sector (PAX) Duty Station : Lima Work location : On site Duration of contract : 11 months Hiring open to : External candidates Application deadline (Midnigh"
-   ],
-   "descripcion": "ANALISTA EN MONITOREO DEL PROYECTO \"AYLLU VERDE\" Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n ANALISTA EN MONITOREO DEL PROYECTO \"AYLLU VERDE\"\n JOB DETAILS \n Type of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : Priority Africa and External Relations Sector (PAX) \n Duty Station : Lima \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−5 Time) : 04/01/2027 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n Applicants must be entitled to work in Perú \n ANTECEDENTES \n La cultura enriquece nuestras vidas de innumerables maneras y contribuye a construir sociedades más inclusivas, innovadoras y resilientes. La protección y promoción del patrimonio cultural y natural, la salvaguardia del patrimonio cultural inmaterial, la lucha contra el tráfico ilícito de bienes culturales y el apoyo a las artes, la creatividad y las economías creativas constituyen ejes fundamentales del mandato del Sector de Cultura de la UNESCO.\nEn el marco de su Programa y Presupuesto, la Oficina de la UNESCO en Perú implementa proyectos e iniciativas destinadas a fortalecer el sector cultura, promover el ejercicio de"
-  },
-  {
-   "id_unica": "unesco:1379972657",
-   "fuente": "UNESCO",
-   "vacante": "ESPECIALISTA EN TRANSFORMACIÓN DIGITAL Y OPTIMIZACIÓN DE PROCESOS - AYLLU VERDE",
-   "empresa": "UNESCO",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.unesco.org/job/Lima-ESPECIALISTA-EN-TRANSFORMACI%C3%93N-DIGITAL-Y-OPTIMIZACI%C3%93N-DE-PROCESOS-AYLLU-VERDE/1379972657/",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima  · Lima ESPECIALISTA EN TRANSFORMACIÓN DIGITAL Y OPTIMIZACIÓN DE PROCESOS AYLLU VERDE",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-04",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [
-    "Africa and External Relations Sector (PAX) Duty Station : Lima Work location : On site Duration of contract : 11 months Hiring open to : External candidates Application deadline (Midnigh"
-   ],
-   "descripcion": "ESPECIALISTA EN TRANSFORMACIÓN DIGITAL Y OPTIMIZACIÓN DE PROCESOS - AYLLU VERDE Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n ESPECIALISTA EN TRANSFORMACIÓN DIGITAL Y OPTIMIZACIÓN DE PROCESOS - AYLLU VERDE\n JOB DETAILS \n Type of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : Priority Africa and External Relations Sector (PAX) \n Duty Station : Lima \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−5 Time) : 04/01/2027 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n Applicants must be entitled to work in Perú \n ANTECEDENTES \n La cultura enriquece nuestras vidas de innumerables maneras y contribuye a construir sociedades más inclusivas, innovadoras y resilientes. La protección y promoción del patrimonio cultural y natural, la salvaguardia del patrimonio cultural inmaterial, la lucha contra el tráfico ilícito de bienes culturales y el apoyo a las artes, la creatividad y las economías creativas constituyen ejes fundamentales del mandato del Sector de Cultura de la UNESCO.\nEn el marco de su Programa y Presupuesto, la Oficina de la UNESCO en Perú implementa proyectos e iniciativas desti"
-  },
-  {
-   "id_unica": "unesco:1379972457",
-   "fuente": "UNESCO",
-   "vacante": "ESPECIALISTA EN DISEÑO GRÁFICO Y PUBLICACIONES DEL PROYECTO \"AYLLU VERDE\"",
-   "empresa": "UNESCO",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.unesco.org/job/Lima-ESPECIALISTA-EN-DISE%C3%91O-GR%C3%81FICO-Y-PUBLICACIONES-DEL-PROYECTO-AYLLU-VERDE/1379972457/",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima  · Lima ESPECIALISTA EN DISEÑO GRÁFICO Y PUBLICACIONES DEL PROYECTO AYLLU VERDE",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-04",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [
-    "Africa and External Relations Sector (PAX) Duty Station : Lima Work location : On site Duration of contract : 11 months Hiring open to : External candidates Application deadline (Midnigh"
-   ],
-   "descripcion": "ESPECIALISTA EN DISEÑO GRÁFICO Y PUBLICACIONES DEL PROYECTO \"AYLLU VERDE\" Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n ESPECIALISTA EN DISEÑO GRÁFICO Y PUBLICACIONES DEL PROYECTO \"AYLLU VERDE\"\n JOB DETAILS \n Type of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : Priority Africa and External Relations Sector (PAX) \n Duty Station : Lima \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−5 Time) : 04/01/2027 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n Applicants must be entitled to work in Perú \n ANTECEDENTES \n La cultura enriquece nuestras vidas de innumerables maneras y contribuye a construir sociedades más inclusivas, innovadoras y resilientes. La protección y promoción del patrimonio cultural y natural, la salvaguardia del patrimonio cultural inmaterial, la lucha contra el tráfico ilícito de bienes culturales y el apoyo a las artes, la creatividad y las economías creativas constituyen ejes fundamentales del mandato del Sector de Cultura de la UNESCO.\nEn el marco de su Programa y Presupuesto, la Oficina de la UNESCO en Perú implementa proyectos e iniciativas destinadas a fort"
-  },
-  {
-   "id_unica": "unesco:1379972757",
-   "fuente": "UNESCO",
-   "vacante": "ASISTENTE PROGRAMÁTICO DEL PROYECTO \"AYLLU VERDE\"",
-   "empresa": "UNESCO",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.unesco.org/job/Lima-ASISTENTE-PROGRAM%C3%81TICO-DEL-PROYECTO-AYLLU-VERDE/1379972757/",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima  · Lima ASISTENTE PROGRAMÁTICO DEL PROYECTO AYLLU VERDE",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-04",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [
-    "Africa and External Relations Sector (PAX) Duty Station : Lima Work location : On site Duration of contract : 11 months Hiring open to : External candidates Application deadline (Midnigh"
-   ],
-   "descripcion": "ASISTENTE PROGRAMÁTICO DEL PROYECTO \"AYLLU VERDE\" Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n ASISTENTE PROGRAMÁTICO DEL PROYECTO \"AYLLU VERDE\"\n JOB DETAILS \n Type of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : Priority Africa and External Relations Sector (PAX) \n Duty Station : Lima \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−5 Time) : 04/01/2027 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n Applicants must be entitled to work in Perú \n ANTECEDENTES \n La cultura enriquece nuestras vidas de innumerables maneras y contribuye a construir sociedades más inclusivas, innovadoras y resilientes. La protección y promoción del patrimonio cultural y natural, la salvaguardia del patrimonio cultural inmaterial, la lucha contra el tráfico ilícito de bienes culturales y el apoyo a las artes, la creatividad y las economías creativas constituyen ejes fundamentales del mandato del Sector de Cultura de la UNESCO.\nEn el marco de su Programa y Presupuesto, la Oficina de la UNESCO en Perú implementa proyectos e iniciativas destinadas a fortalecer el sector cultura, promover el ejercicio "
-  },
-  {
-   "id_unica": "unesco:1379972857",
-   "fuente": "UNESCO",
-   "vacante": "ESPECIALISTA EN CIENCIAS DEL COMPORTAMIENTO Y SENSIBILIZACIÓN DEL PROYECTO \"AYLLU VERDE\"",
-   "empresa": "UNESCO",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.unesco.org/job/Lima-ESPECIALISTA-EN-CIENCIAS-DEL-COMPORTAMIENTO-Y-SENSIBILIZACI%C3%93N-DEL-PROYECTO-AYLLU-VERDE/1379972857/",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima  · Lima ESPECIALISTA EN CIENCIAS DEL COMPORTAMIENTO Y SENSIBILIZACIÓN DEL PROYECTO AYLLU VERDE",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-04",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [
-    "Africa and External Relations Sector (PAX) Duty Station : Lima Work location : On site Duration of contract : 11 months Hiring open to : External candidates Application deadline (Midnigh"
-   ],
-   "descripcion": "ESPECIALISTA EN CIENCIAS DEL COMPORTAMIENTO Y SENSIBILIZACIÓN DEL PROYECTO \"AYLLU VERDE\" Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n ESPECIALISTA EN CIENCIAS DEL COMPORTAMIENTO Y SENSIBILIZACIÓN DEL PROYECTO \"AYLLU VERDE\"\n JOB DETAILS \n Type of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : Priority Africa and External Relations Sector (PAX) \n Duty Station : Lima \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−5 Time) : 04/01/2027 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n Applicants must be entitled to work in Perú \n ANTECEDENTES \n La cultura enriquece nuestras vidas de innumerables maneras y contribuye a construir sociedades más inclusivas, innovadoras y resilientes. La protección y promoción del patrimonio cultural y natural, la salvaguardia del patrimonio cultural inmaterial, la lucha contra el tráfico ilícito de bienes culturales y el apoyo a las artes, la creatividad y las economías creativas constituyen ejes fundamentales del mandato del Sector de Cultura de la UNESCO.\nEn el marco de su Programa y Presupuesto, la Oficina de la UNESCO en Perú implementa proyectos e"
-  },
-  {
-   "id_unica": "unesco:1379972957",
-   "fuente": "UNESCO",
-   "vacante": "ESPECIALISTA EN COMUNICACIÓN DEL PROYECTO \"AYLLU VERDE\"",
-   "empresa": "UNESCO",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.unesco.org/job/Lima-ESPECIALISTA-EN-COMUNICACI%C3%93N-DEL-PROYECTO-AYLLU-VERDE/1379972957/",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima  · Lima ESPECIALISTA EN COMUNICACIÓN DEL PROYECTO AYLLU VERDE",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-11",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-04",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [
-    "Africa and External Relations Sector (PAX) Duty Station : Lima Work location : On site Duration of contract : 11 months Hiring open to : External candidates Application deadline (Midnigh"
-   ],
-   "descripcion": "ESPECIALISTA EN COMUNICACIÓN DEL PROYECTO \"AYLLU VERDE\" Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n ESPECIALISTA EN COMUNICACIÓN DEL PROYECTO \"AYLLU VERDE\"\n JOB DETAILS \n Type of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : Priority Africa and External Relations Sector (PAX) \n Duty Station : Lima \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−5 Time) : 04/01/2027 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n Applicants must be entitled to work in Perú \n ANTECEDENTES \n La cultura enriquece nuestras vidas de innumerables maneras y contribuye a construir sociedades más inclusivas, innovadoras y resilientes. La protección y promoción del patrimonio cultural y natural, la salvaguardia del patrimonio cultural inmaterial, la lucha contra el tráfico ilícito de bienes culturales y el apoyo a las artes, la creatividad y las economías creativas constituyen ejes fundamentales del mandato del Sector de Cultura de la UNESCO.\nEn el marco de su Programa y Presupuesto, la Oficina de la UNESCO en Perú implementa proyectos e iniciativas destinadas a fortalecer el sector cultura, promover e"
-  },
-  {
-   "id_unica": "oim:24500",
-   "fuente": "OIM (IOM)",
-   "vacante": "CFA-2026-043GT - Movilizador/a Comunitario/a - Community Mobilizer",
-   "empresa": "OIM (IOM)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24500",
-   "paises": [
-    "Guatemala"
+    "Honduras"
    ],
    "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Guatemala City, Guatemala (GT) · General Service · Guatemala City, Guatemala",
+   "ubicacion_original": "Honduras",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-11",
    "publicacion_aproximada": false,
-   "deadline": "2026-12-19",
+   "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "pistas_modalidad": [],
-   "descripcion": "Introducción | Introduction \n Establecida en 1951, la Organización Internacional para las Migraciones (OIM) es una organización vinculada a las Naciones Unidas y la principal agencia de la ONU en el ámbito de la migración. Trabajando estrechamente con socios gubernamentales, intergubernamentales y no gubernamentales, la OIM promueve una migración humana y ordenada en beneficio de todas las personas. Salva vidas y protege a las personas en movimiento, impulsa soluciones frente al desplazamiento y facilita vías para la migración regular, al tiempo que brinda servicios y asesoramiento a gobiernos y migrantes.\n La OIM está comprometida con fomentar un entorno laboral respetuoso, inclusivo y solidario, en el que todos los empleados puedan desarrollarse profesionalmente y sentirse valorados. Mediante la creación de este entorno, la OIM busca aprovechar mejor todo el potencial de la migración y fortalecer su apoyo a las personas en movimiento.\n La OIM invita a postularse a candidatos de diversos orígenes y proporciona ajustes razonables durante todo el proceso de contratación cuando sea necesario. Para obtener más información sobre la cultura laboral de la OIM, consulte: Cultura laboral de la OIM | Organización Internacional para las Migraciones.\n Para esta vacante se considerarán candidatos internos y externos. A efectos de esta vacante, se consideran candidatos internos los miembros del personal que tengan un contrato regular, de plazo fijo o de corta duración, clasificado o no clasificado, incluidos los Jóvenes Profesionales (JPO); el personal que se encuentre en Licencia Especial sin Goce de Sueldo (SLWOP); los Voluntarios de las Naciones Unidas que cuenten con al menos doce (12) meses de servicio continuo en la OIM; y los miembros del personal que se encuentren en comisión de servicio o préstamo y hayan sido liberados por la Organización, salvo que se especifique lo contrario en su contrato.\n Los miembros del personal que tengan un contrato regular, de plazo fijo o de corta duración clasificado no conservarán su tipo de contrato si son nombrados para un puesto no clasificado.\n Cualquier oferta que se haga al candidato en relación con esta convocatoria estará sujeta a la confirmación de fondos. \n Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit"
+   "pistas_modalidad": [
+    "ONTABLE Proyecto Heifer International Honduras • Mangulile, Olancho, Honduras • Presencial Ubicación: Mangulile, departamento de Olancho, con disponibilidad para movilizarse a las zonas de i",
+    "para movilizarse a las zonas de intervención del proyecto . Modalidad: T rabajo presencial, a tiempo completo, combinando actividades administrativas y contables con desplazamientos a campo"
+   ],
+   "descripcion": "OFICIAL ADMINISTRATIVO CONTABLE \n Proyecto Heifer International Honduras • Mangulile, Olancho, Honduras • Presencial \n Ubicación: Mangulile, departamento de Olancho, con disponibilidad para movilizarse a las zonas de intervención del proyecto . \n Modalidad: T rabajo presencial, a tiempo completo, combinando actividades administrativas y contables con desplazamientos a campo según las necesidades del proyecto. \n Residencia: Disponibilidad para residir en Mangulile, Olancho, o trasladarse a esta zona para desempeñar sus funciones . \n Duración del contrato: Por tiempo determinado, conforme al período restante de ejecución del proyecto. \n Incorporación: El proyecto se encuentra en ejecución desde septiembre de 2026, por lo que se requiere disponibilidad para incorporarse oportunamente. \n Compensación: El salario será expresado y pagado en moneda nacional, lempiras hondureños (HNL), y estará sujeto a las deducciones legales aplicables, incluyendo ISR y demás retenciones que correspondan conforme a la legislación vigente. \n ANTES DE POSTULAR S E — LE A ESTO PRIMERO \n Esta posición tiene tres condiciones no negociables. Si no las cumples, te pedimos respetuosamente no continuar con tu aplicación: \n 🎓 FORMACIÓN ACADÉMICA Y EXPERIENCIA: Título universitario en Contaduría Pública, Administración de Empresas, Finanzas, Auditoría o carreras afines, con un mínimo de tres (3) años de experiencia en administración y finanzas en organizaciones de desarrollo u ONG. \n 📍 SEDE Y DISPONIBILIDAD: Disponibilidad para desempeñar sus funciones en Mangulile, Olancho, y realizar desplazamientos a las comunidades de intervención del proyecto. \n 🚙 LICENCIA Y CONDUCCIÓN: Contar con licencia de conducir vigente y experiencia en el manejo de vehículos 4x4 de transmisión mecánica y automática en caminos rurales. Requisito no negociable. \n 🌍 SOBRE HEIFER INTERNATIONAL \n Organización global sin fines de lucro presente en 19 países, con más de 80 años impulsando el fin del hambre y la pobreza rural de forma sostenible. Más de 52 millones de familias han transformado sus vidas con nuestro modelo. \n Desde 1944, acompañamos a comunidades rurales en distintos países mediante soluciones sostenibles que fortalecen sus medios de vida, promueven la resiliencia y contribuyen al cierre de la brecha de ingresos \n En Honduras operamos en múltiples zonas del país con una meta clara: cerrar la brecha de ingresos para 3 0 millones de personas más antes de 2030. \n 🎯 PROPÓSITO DEL ROL \n El/la Coordinadora en"
   },
   {
-   "id_unica": "oim:24530",
-   "fuente": "OIM (IOM)",
-   "vacante": "Consultor/a de Gestión de Casos - Amazonas",
-   "empresa": "OIM (IOM)",
-   "tipo_organizacion": "ONU",
+   "id_unica": "bid:3856",
+   "fuente": "BID (IDB)",
+   "vacante": "IDB Invest - Investment Officer - Infra & Energy Sector - Paraguay",
+   "empresa": "BID Invest",
+   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
    "vertical_sugerida": [
-    "Desarrollo Social"
+    "Finanzas"
    ],
-   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24530",
+   "link": "https://jobs.iadb.org/job/Asuncion-IDB-Invest-Investment-Officer-Infra-&-Energy-Sector-Paraguay/3856-en_US/",
    "paises": [
-    "Venezuela"
+    "Paraguay"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Bolivarian Republic of Venezuela (VE) · Consultant · Bolivarian Republic of Venezuela",
+   "ubicacion_original": "Asuncion · Asuncion IDB Invest Investment Officer Infra & Energy Sector Paraguay",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-10",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-18",
+   "publicacion": "2026-12-12",
+   "publicacion_aproximada": true,
+   "deadline": "2026-12-24",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "pistas_modalidad": [],
-   "descripcion": "Título de la posición: Consultoría de Gestión de Casos - Amazonas \nCiudad de Destino: Amazonas, Venezuela \nPaís de Destino: Bolivarian Republic of Venezuela \nCategoría: Consultoría \"A\" \nDuración inicial: 6 meses (renovable) \n Contexto \n La Organización Internacional para las Migraciones (OIM), en el marco del proyecto financiado por el Fondo Humanitario de País (OCHA), implementará una respuesta multisectorial orientada a fortalecer la protección y el acceso a servicios esenciales de personas en situación de vulnerabilidad en territorios priorizados de Venezuela. El componente de Protección combinará la implementación directa de servicios con el acompañamiento técnico a socios implementadores, procurando una respuesta articulada, segura y adaptada a las necesidades identificadas en cada territorio. \n En el estado Amazonas, la intervención priorizará la atención individual de personas con necesidades específicas de Protección, mediante servicios de gestión de casos, orientación legal, asistencia individual y derivaciones seguras. La respuesta deberá considerar las características del contexto, incluidas la dispersión geográfica, las limitaciones de acceso a servicios y la necesidad de asegurar una atención culturalmente pertinente, confidencial y basada en los principios de acción sin daño y centralidad de la Protección.\n Objetivo de la consultoría \n Brindar acompañamiento individualizado a personas con necesidades específicas de Protección, mediante la aplicación de la metodología de gestión de casos de OIM, con el fin de identificar y reducir riesgos, fortalecer capacidades y facilitar el acceso seguro y oportuno a servicios, asistencia y mecanismos de protección pertinentes. \n Unidad organizacional \n Unidad de Protección \n Funciones principales / Responsabilidades \n A. Gestión de casos y asistencia individual \n Realizar evaluaciones integrales de riesgos, necesidades, capacidades y recursos, aplicando los criterios de priorización y admisibilidad establecidos por OIM. \n Desarrollar de forma conjunta con la persona, un plan de atención con objetivos, acciones y plazos definidos, y revisarlo de acuerdo con la evolución de los riesgos y necesidades. \n Gestionar casos de Protección General de personas adultas y NNA, aplicando consentimiento/asentimiento informado, interés superior, confidencialidad y demás salvaguardas correspondientes. \n Aplicar un enfoque diferencial en la evaluación y el plan de atención, considerando factores como edad, género, discapaci"
+   "pistas_modalidad": [
+    "ovides financial security and support employees in planning for their future. - On-site position with the occasional flexibility of teleworking. - Health and well-being : Access to our He"
+   ],
+   "descripcion": "We improve lives \n IDB Invest is the private sector arm of the IDB Group committed to supporting the sustainable development of Latin America and the Caribbean through the private sector. Our mission is to finance, structure, and mobilize capital for companies and projects that support economic growth, resilience, and long-term development across the region. \n IDB Invest operates in 26 countries, structured across four geographic regions and three industry verticals: Infrastructure and Energy, Financial Institutions, and Corporates. \n As part of its evolving business model, “Originate to Share,” IDB Invest is expanding its capacity to mobilize private capital and scale development impact across Latin America and the Caribbean, supported by a $3.5 billion capitalization from its shareholders. The model strengthens IDB Invest’s ability to originate high-quality assets, structure innovative financial solutions, and connect global capital with opportunities across the region. \n To deliver on the above-mentioned, “Originate to Share” business model, IDB Invest has reorganized its structure. As part of this transformation, the newly created Regions Department (RGS), in partnership with the public‑sector arm of the IDB Group, manages relationships with national governments through dual reporting and oversight of the IDB Group Country Representatives. Additionally, RGS, under dual reporting with the Industries and Cross‑Cutting Themes Department (ICT), supervises the Delivery Units responsible for executing operational programs, managing client relationships at the country level, and leading upstream pipeline development for IDB Invest. RGS is composed by four Divisions as follows: \n Southern Cone Division: Argentina, Brazil, Chile, Paraguay, and Uruguay \n Andean Region Division: Bolivia, Colombia, Ecuador, Peru, and Venezuela. \n Caribbean Division: The Bahamas, Barbados, Guyana, Jamaica, Suriname, and Trinidad and Tobago. \n Central America Division: Belize, Costa Rica, Dominican Republic, El Salvador, Guatemala, Haiti, Honduras, Mexico, Nicaragua, and Panama. \n The Industries and Cross Cutting Themes Department (ICT) manages business and client engagement from an industry perspective. It is composed of six divisions: three focused on core industries (Infrastructure and Energy, Financial Institutions, and Corporates); two focused on cross-cutting themes (Climate and Environment and Economic Opportunities); and one dedicated to Portfolio Management. \n About this po"
   },
   {
-   "id_unica": "oim:24554",
-   "fuente": "OIM (IOM)",
-   "vacante": "Consultor/a de Gestión de Casos - Sucre",
-   "empresa": "OIM (IOM)",
-   "tipo_organizacion": "ONU",
+   "id_unica": "cosecha:9ec56e8a-8674-41de-8d39-ed5f5fc1a1bc_tdr-auxiliar-contable-diciembre-2026.pdf",
+   "fuente": "Cosecha Partners",
+   "vacante": "Auxiliar Contable Temporal",
+   "empresa": "Cosecha Partners",
+   "tipo_organizacion": "Empresa de impacto (B / social / cooperativa)",
    "vertical_sugerida": [
-    "Desarrollo Social"
+    "Agro"
    ],
-   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24554",
-   "paises": [
-    "Venezuela"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Bolivarian Republic of Venezuela (VE) · Consultant · Bolivarian Republic of Venezuela",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-10",
+   "link": "https://wajniidnxdrepihwgxbi.supabase.co/storage/v1/object/public/general/vacancies/9ec56e8a-8674-41de-8d39-ed5f5fc1a1bc_tdr-auxiliar-contable-diciembre-2026.pdf",
+   "paises": [],
+   "region_sugerida": null,
+   "ubicacion_original": "está dirigida a personas que están iniciando su carrera en contabilidad. Sus principales funciones serán revisar, ordenar y archivar comprobantes físicos, apo \n ... \n yar en el control de recibos y realizar verificaciones básicas de los datos contables que figuran en estos documentos. \n Ver más \n <a",
+   "motivo_ubicacion": "region",
+   "publicacion": null,
    "publicacion_aproximada": false,
-   "deadline": "2026-12-18",
+   "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
@@ -795,27 +126,27 @@
    "nota_radar": null,
    "extra": null,
    "pistas_modalidad": [],
-   "descripcion": "Título de la posición: Consultoría de Gestión de Casos - Sucre \n Ciudad de Destino: Sucre, Venezuela \n País de Destino: Bolivarian Republic of Venezuela \n Categoría: Consultoría \"A\" \n Duración inicial: 6 meses (renovable) \n Contexto \n La Organización Internacional para las Migraciones (OIM), en el marco del proyecto financiado por el Fondo Humanitario de País (OCHA), implementará una respuesta multisectorial orientada a fortalecer la protección y el acceso a servicios esenciales de personas en situación de vulnerabilidad en territorios priorizados de Venezuela. El componente de Protección combinará la implementación directa de servicios con el acompañamiento técnico a socios implementadores, procurando una respuesta articulada, segura y adaptada a las necesidades identificadas en cada territorio. \n En el estado Sucre, la intervención priorizará la atención individual de personas con necesidades específicas de Protección mediante servicios de gestión de casos, asistencia individual y derivaciones seguras. La respuesta se desarrollará principalmente en los municipios Bermúdez y Valdez, considerando las brechas de acceso a servicios especializados, las necesidades de desplazamiento territorial y la articulación con instituciones, actores humanitarios y organizaciones socias presentes en el estado. \n Objetivo de la consultoría \n Brindar acompañamiento individualizado a personas con necesidades específicas de Protección, mediante la aplicación de la metodología de gestión de casos de OIM, con el fin de identificar y reducir riesgos, fortalecer capacidades y facilitar el acceso seguro y oportuno a servicios, asistencia y mecanismos de protección pertinentes. \n A. Gestión de casos y asistencia individual \n Realizar evaluaciones integrales de riesgos, necesidades, capacidades y recursos, aplicando los criterios de priorización y admisibilidad establecidos por OIM. \n Desarrollar de forma conjunta con la persona, un plan de atención con objetivos, acciones y plazos definidos, y revisarlo de acuerdo con la evolución de los riesgos y necesidades. \n Gestionar casos de Protección General de personas adultas y NNA, aplicando consentimiento/asentimiento informado, interés superior, confidencialidad y demás salvaguardas correspondientes. \n Aplicar un enfoque diferencial en la evaluación y el plan de atención, considerando factores como edad, género, discapacidad, pertenencia étnica y movilidad, con especial atención a mujeres y niñas expuestas a violencia, NNA, personas ma"
+   "descripcion": "\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#95c93f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> Comunicación, Medios y Tecnología \n Cosecha Partners S.A. busca incorporar temporalmente a un(a) Auxiliar Contable. La posición está dirigida a personas que están iniciando su carrera en contabilidad. Sus principales funciones serán revisar, ordenar y archivar comprobantes físicos, apo \n ... \n yar en el control de recibos y realizar verificaciones básicas de los datos contables que figuran en estos documentos. \n Ver más \n <a"
   },
   {
-   "id_unica": "oim:24555",
-   "fuente": "OIM (IOM)",
-   "vacante": "Consultor/a de Información y Orientación Migratoria",
-   "empresa": "OIM (IOM)",
-   "tipo_organizacion": "ONU",
+   "id_unica": "cimmyt:2a53c89021",
+   "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
+   "vacante": "M26392 Accounting Specialist (Locally Recruited)",
+   "empresa": "CIMMYT (CGIAR)",
+   "tipo_organizacion": "Investigación / universidad",
    "vertical_sugerida": [
-    "Desarrollo Social"
+    "Agro"
    ],
-   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24555",
+   "link": "https://apply.workable.com/j/2A53C89021",
    "paises": [
-    "Venezuela"
+    "México"
    ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Bolivarian Republic of Venezuela (VE) · Consultant · Bolivarian Republic of Venezuela",
+   "region_sugerida": "México",
+   "ubicacion_original": "Texcoco Mexico",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-10",
+   "publicacion": "2026-12-11",
    "publicacion_aproximada": false,
-   "deadline": "2026-12-18",
+   "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
@@ -823,144 +154,26 @@
    "nota_radar": null,
    "extra": null,
    "pistas_modalidad": [],
-   "descripcion": "Título de la posición: Consultor/a de Información y Orientación Migratoria \n Ciudad de Destino: San Antonio del Táchira, Venezuela \n País de Destino: Bolivarian Republic of Venezuela \n Categoría: Consultoría \"A\" \n Duración inicial: 6 meses (renovable) \n Contexto \n La Organización Internacional para las Migraciones (OIM), en el marco del proyecto financiado por el Fondo Humanitario de País (OCHA), implementará una respuesta multisectorial orientada a fortalecer la protección y el acceso a servicios esenciales de personas en situación de vulnerabilidad en territorios priorizados de Venezuela. La intervención combinará la prestación directa de servicios con la articulación territorial y el acompañamiento técnico a actores e instituciones vinculados con la atención de personas en movilidad y retornadas. \n En este contexto, OIM pondrá en funcionamiento una Ventanilla Informativa sobre Migración en San Antonio del Táchira, concebida como un espacio de información confiable, orientación personalizada e identificación inicial de necesidades. La Ventanilla facilitará el acceso de personas retornadas y en movilidad a derechos, servicios y oportunidades disponibles, mediante la actualización permanente de información y la articulación con instituciones públicas, organizaciones humanitarias, socios implementadores y otros actores territoriales. \n La Ventanilla también contribuirá a identificar necesidades y riesgos de Protección, así como realizar derivaciones seguras. Su funcionamiento deberá garantizar una atención gratuita, accesible, confidencial y centrada en la persona. \n Objetivo de la consultoría \n Brindar información confiable y orientación personalizada a personas retornadas y en movilidad, facilitando su acceso seguro y oportuno a derechos, servicios y oportunidades disponibles mediante la identificación inicial de necesidades, la derivación y la articulación con actores territoriales. \n Unidad Organizacional \n Unidad de Protección A. Información y orientación migratoria \n Facilitar información confiable, actualizada y comprensible sobre derechos, documentación, regularización, servicios públicos, protección, educación, salud, programas sociales y oportunidades de reintegración disponibles en el territorio. \n Proporcionar orientación personalizada de acuerdo con las consultas, características y necesidades iniciales de cada persona, utilizando un lenguaje claro, accesible y culturalmente pertinente. \n Facilitar información sobre oportunidades verificadas de"
-  },
-  {
-   "id_unica": "oim:24557",
-   "fuente": "OIM (IOM)",
-   "vacante": "Consultor/a de Atención y Operación del PAM",
-   "empresa": "OIM (IOM)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24557",
-   "paises": [
-    "Venezuela"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Bolivarian Republic of Venezuela (VE) · Consultant · Bolivarian Republic of Venezuela",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-10",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-18",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [],
-   "descripcion": "Título de la posición: Consultoría de Atención y Operación del PAM \n Ciudad de Destino: Santa Elena de Uairén , Venezuela \n País de Destino: Bolivarian Republic of Venezuela \n Categoría: Consultoría \"A\" \n Duración inicial: 6 meses (renovable) \n Contexto \n La Organización Internacional para las Migraciones (OIM), en el marco del proyecto financiado por el Fondo Humanitario de País (OCHA), implementará una respuesta multisectorial orientada a fortalecer la protección y el acceso a servicios esenciales de personas en situación de vulnerabilidad en territorios priorizados de Venezuela. El componente de Protección combinará la prestación directa de servicios, la articulación territorial y el acompañamiento técnico a socios implementadores, procurando respuestas seguras, accesibles y adaptadas a las necesidades de las personas y a las dinámicas de cada territorio. \n Como parte de esta respuesta, la OIM pondrá en funcionamiento un Punto de Atención a Movilidad (PAM) en Santa Elena de Uairén, destinado a brindar atención inicial, información, orientación legal, apoyo psicosocial y conexión con servicios a personas en movilidad y retornadas. El PAM funcionará mediante una atención coordinada entre distintos perfiles, así como mediante la articulación con instituciones públicas, organizaciones humanitarias y prestadores de servicios presentes en el territorio. \n Para asegurar una atención ordenada y oportuna, el PAM contará con un perfil responsable de facilitar la recepción de las personas, el registro inicial, la organización del flujo de atención, la información general y la canalización hacia el servicio correspondiente. Este perfil contribuirá también al funcionamiento cotidiano del espacio, la accesibilidad de la atención, la rendición de cuentas a las poblaciones afectadas y la coordinación operativa entre los diferentes servicios del punto. \n Objetivo de la consultoría \n Facilitar una atención inicial organizada, accesible y centrada en la persona, asegurando la adecuada recepción, información, registro y canalización de las personas atendidas, así como la coordinación operativa necesaria para el funcionamiento efectivo del PAM. \n Unidad Organizacional Unidad de Protección A. Atención inicial y canalización \n Recibir a las personas atendidas y brindar información clara sobre los servicios disponibles, su gratuidad, el tratamiento de los datos personales y los mecanismos de retroalimentación. \n Realizar el registro inicial y obtener el consentimiento correspo"
-  },
-  {
-   "id_unica": "oim:24559",
-   "fuente": "OIM (IOM)",
-   "vacante": "Consultor/a de Orientación Legal para el PAM",
-   "empresa": "OIM (IOM)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24559",
-   "paises": [
-    "Venezuela"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Bolivarian Republic of Venezuela (VE) · Consultant · Bolivarian Republic of Venezuela",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-10",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-18",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "pistas_modalidad": [],
-   "descripcion": "Título de la posición: Consultor/a de Orientación Legal para el PAM \n Ciudad de Destino: Santa Elena de Uairén, Venezuela \n País de Destino: Bolivarian Republic of Venezuela \n Categoría: Consultoría \"A\" \n Duración inicial: 6 meses (renovable) \n Contexto \n La Organización Internacional para las Migraciones (OIM), en el marco del proyecto financiado por el Fondo Humanitario de País (OCHA), implementará una respuesta multisectorial orientada a fortalecer la protección y el acceso a servicios esenciales de personas en situación de vulnerabilidad en territorios priorizados de Venezuela. El componente de Protección combinará la prestación directa de servicios, la articulación territorial y la conexión con instituciones y actores humanitarios, procurando respuestas seguras, accesibles y adaptadas a las necesidades de las personas y a las condiciones de cada territorio. \n Como parte de esta respuesta, la OIM pondrá en funcionamiento un Punto de Atención a Movilidad (PAM) en Santa Elena de Uairén, dirigido a personas en movilidad y retornadas. El punto brindará atención inicial, información, orientación legal, apoyo psicosocial, identificación de riesgos y derivaciones a servicios, mediante la coordinación entre servicios especializados y la articulación con instituciones públicas, organizaciones humanitarias y otros actores presentes en el territorio. \n En este contexto, la consultoría contribuirá a identificar necesidades y riesgos de protección, brindar orientación legal y facilitar el acceso seguro a instituciones, procedimientos y servicios competentes. La atención deberá prestarse de manera individualizada, comprensible y confidencial, considerando las condiciones de movilidad y los factores diferenciales que puedan incrementar los riesgos o limitar el acceso efectivo a derechos y servicios. \n Objetivo de la consultoría \n Brindar atención individualizada a personas en movilidad y retornadas, mediante la identificación inicial de riesgos y necesidades de Protección, la orientación legal y la derivación segura a instituciones y servicios competentes, facilitando el acceso oportuno a derechos y mecanismos de protección. \n Unidad Organizacional Unidad de Protección A. Identificación y orientación de Protección \n Realizar screening de Protección para identificar riesgos, necesidades específicas y posibles barreras de acceso a derechos y servicios. \n Brindar orientación legal individualizada sobre identidad y documentación civil, documentos de viaje, movilidad, der"
+   "descripcion": ""
   }
  ],
  "paginas_con_cambios": [
   {
-   "fuente": "Fundación Charles Darwin",
-   "prefijo": "darwin",
-   "pagina": "https://www.darwinfoundation.org/en/get-involved/vacancies",
+   "fuente": "OTS – Organization for Tropical Studies",
+   "prefijo": "ots",
+   "pagina": "https://tropicalstudies.org/wp_off/careers.php",
    "tipo_organizacion": "Investigación / universidad",
    "vertical_sugerida": [
     "Naturaleza"
    ],
-   "pais_sugerido": "Ecuador",
+   "pais_sugerido": "Costa Rica",
    "lineas_nuevas": [
-    "Communications Specialist for the FEIG-ENSO Project",
-    "Consultancy application deadline: december 28, 2026",
-    "Apply now -> /en/documents/1041/TdR_Especialista_Comunicacion_FEIG-ENSO-Final_rev_png-signed-signed-signed.pdf"
+    "Job Opportunities 0",
+    "No job opportunities available at the moment. Please check back later."
    ]
   }
  ],
- "fao_ultimos_2_dias": [
-  {
-   "titulo": "Evaluation Data Scientists for OED Data Lab",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602510",
-   "publicado": "2026-12-11",
-   "latam": false
-  },
-  {
-   "titulo": "Water Management Specialist",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602509",
-   "publicado": "2026-12-11",
-   "latam": false
-  },
-  {
-   "titulo": "National Operations Specialist",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602508",
-   "publicado": "2026-12-11",
-   "latam": false
-  },
-  {
-   "titulo": "National Project Assistant",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602507",
-   "publicado": "2026-12-11",
-   "latam": false
-  },
-  {
-   "titulo": "Programme Associate (Budget)",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602505",
-   "publicado": "2026-12-11",
-   "latam": false
-  },
-  {
-   "titulo": "Office Assistant",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602502",
-   "publicado": "2026-12-10",
-   "latam": false
-  },
-  {
-   "titulo": "Livestock Development Officer",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602498",
-   "publicado": "2026-12-10",
-   "latam": false
-  },
-  {
-   "titulo": "Bioeconomy Measurement Expert",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602501",
-   "publicado": "2026-12-10",
-   "latam": false
-  },
-  {
-   "titulo": "Pest Outbreak Alert and Response Specialist",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602500",
-   "publicado": "2026-12-10",
-   "latam": false
-  },
-  {
-   "titulo": "National Aquaculture and Recirculating Aquaculture Systems (RAS) Specialist",
-   "url": "http://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2601193",
-   "publicado": "2026-12-10",
-   "latam": false
-  }
- ],
+ "fao_ultimos_2_dias": [],
  "fuentes": [
   {
    "fuente": "Enveritas",
@@ -1012,8 +225,8 @@
    "total": 30,
    "error": null,
    "fuera": 4,
-   "antiguas": 25,
-   "duplicadas": 1,
+   "antiguas": 26,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1031,9 +244,9 @@
   {
    "fuente": "Kiwa",
    "prefijo": "kiwa",
-   "total": 174,
+   "total": 171,
    "error": null,
-   "fuera": 171,
+   "fuera": 168,
    "antiguas": 0,
    "duplicadas": 3,
    "candidatas": 0,
@@ -1064,9 +277,9 @@
   {
    "fuente": "EcoVadis",
    "prefijo": "ecovadis",
-   "total": 30,
+   "total": 31,
    "error": null,
-   "fuera": 30,
+   "fuera": 31,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1075,9 +288,9 @@
   {
    "fuente": "Assent",
    "prefijo": "assent",
-   "total": 14,
+   "total": 15,
    "error": null,
-   "fuera": 14,
+   "fuera": 15,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1089,8 +302,8 @@
    "total": 5,
    "error": null,
    "fuera": 4,
-   "antiguas": 0,
-   "duplicadas": 1,
+   "antiguas": 1,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1108,21 +321,21 @@
   {
    "fuente": "The Nature Conservancy",
    "prefijo": "tnc",
-   "total": 74,
+   "total": 70,
    "error": null,
-   "fuera": 67,
+   "fuera": 65,
    "antiguas": 2,
-   "duplicadas": 5,
+   "duplicadas": 3,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Pew Charitable Trusts",
    "prefijo": "pew",
-   "total": 0,
-   "error": "HTTP 429 (https://pewtrusts.wd5.myworkdayjobs.com/wday/cxs/pewtrusts/TrustsExternal/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 21,
+   "error": null,
+   "fuera": 17,
+   "antiguas": 4,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1130,9 +343,9 @@
   {
    "fuente": "GGGI – Global Green Growth Institute",
    "prefijo": "gggi",
-   "total": 18,
+   "total": 15,
    "error": null,
-   "fuera": 15,
+   "fuera": 12,
    "antiguas": 0,
    "duplicadas": 3,
    "candidatas": 0,
@@ -1141,9 +354,9 @@
   {
    "fuente": "Conservation International",
    "prefijo": "ci",
-   "total": 12,
+   "total": 13,
    "error": null,
-   "fuera": 10,
+   "fuera": 11,
    "antiguas": 0,
    "duplicadas": 2,
    "candidatas": 0,
@@ -1185,11 +398,11 @@
   {
    "fuente": "WRI – World Resources Institute",
    "prefijo": "wri",
-   "total": 25,
+   "total": 23,
    "error": null,
    "fuera": 20,
-   "antiguas": 1,
-   "duplicadas": 4,
+   "antiguas": 0,
+   "duplicadas": 3,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1273,9 +486,9 @@
   {
    "fuente": "Clean Air Task Force (CATF)",
    "prefijo": "catf",
-   "total": 3,
+   "total": 4,
    "error": null,
-   "fuera": 3,
+   "fuera": 4,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1317,9 +530,9 @@
   {
    "fuente": "Ember",
    "prefijo": "ember",
-   "total": 3,
+   "total": 2,
    "error": null,
-   "fuera": 3,
+   "fuera": 2,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1328,22 +541,22 @@
   {
    "fuente": "Humanity & Inclusion",
    "prefijo": "hi",
-   "total": 73,
+   "total": 72,
    "error": null,
-   "fuera": 37,
-   "antiguas": 23,
-   "duplicadas": 13,
-   "candidatas": 0,
+   "fuera": 35,
+   "antiguas": 25,
+   "duplicadas": 11,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
    "fuente": "Equality Now",
    "prefijo": "equalitynow",
-   "total": 5,
+   "total": 2,
    "error": null,
-   "fuera": 4,
+   "fuera": 2,
    "antiguas": 0,
-   "duplicadas": 1,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1361,21 +574,21 @@
   {
    "fuente": "Heifer International",
    "prefijo": "heifer",
-   "total": 16,
+   "total": 19,
    "error": null,
-   "fuera": 15,
+   "fuera": 17,
    "antiguas": 1,
    "duplicadas": 0,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
    "fuente": "Fundação Itaú",
    "prefijo": "itau",
-   "total": 9,
+   "total": 8,
    "error": null,
    "fuera": 0,
-   "antiguas": 3,
+   "antiguas": 2,
    "duplicadas": 6,
    "candidatas": 0,
    "cerradas": 0
@@ -1394,11 +607,11 @@
   {
    "fuente": "Open Society Foundations",
    "prefijo": "osf",
-   "total": 0,
-   "error": "HTTP 429 (https://osfglobal.wd5.myworkdayjobs.com/wday/cxs/osfglobal/OSF/jobs)",
-   "fuera": 0,
+   "total": 2,
+   "error": null,
+   "fuera": 1,
    "antiguas": 0,
-   "duplicadas": 0,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1460,10 +673,10 @@
   {
    "fuente": "re.green",
    "prefijo": "regreen",
-   "total": 3,
+   "total": 2,
    "error": null,
    "fuera": 1,
-   "antiguas": 2,
+   "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1504,10 +717,10 @@
   {
    "fuente": "Human Rights Watch",
    "prefijo": "hrw",
-   "total": 14,
+   "total": 13,
    "error": null,
    "fuera": 13,
-   "antiguas": 1,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1563,8 +776,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 1,
+   "duplicadas": 1,
+   "candidatas": 0,
    "cerradas": 2
   },
   {
@@ -1658,10 +871,10 @@
   {
    "fuente": "matteria",
    "prefijo": "matteria",
-   "total": 16,
+   "total": 15,
    "error": null,
    "fuera": 0,
-   "antiguas": 9,
+   "antiguas": 8,
    "duplicadas": 7,
    "candidatas": 0,
    "cerradas": 0
@@ -1669,9 +882,9 @@
   {
    "fuente": "Fairtrade International",
    "prefijo": "fairtrade",
-   "total": 4,
+   "total": 3,
    "error": null,
-   "fuera": 4,
+   "fuera": 3,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1702,10 +915,10 @@
   {
    "fuente": "Pegas con Sentido",
    "prefijo": "pegas",
-   "total": 18,
+   "total": 16,
    "error": null,
    "fuera": 0,
-   "antiguas": 15,
+   "antiguas": 13,
    "duplicadas": 3,
    "candidatas": 0,
    "cerradas": 0
@@ -1724,23 +937,23 @@
   {
    "fuente": "BID (IDB)",
    "prefijo": "bid",
-   "total": 19,
+   "total": 14,
    "error": null,
-   "fuera": 11,
+   "fuera": 7,
    "antiguas": 0,
-   "duplicadas": 8,
-   "candidatas": 0,
+   "duplicadas": 6,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
    "fuente": "CIP – Centro Internacional de la Papa (CGIAR)",
    "prefijo": "cip",
-   "total": 43,
+   "total": 42,
    "error": null,
-   "fuera": 15,
+   "fuera": 14,
    "antiguas": 22,
-   "duplicadas": 5,
-   "candidatas": 1,
+   "duplicadas": 6,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1748,9 +961,9 @@
    "prefijo": "ciat",
    "total": 52,
    "error": null,
-   "fuera": 30,
+   "fuera": 31,
    "antiguas": 18,
-   "duplicadas": 4,
+   "duplicadas": 3,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1779,20 +992,20 @@
   {
    "fuente": "Cosecha Partners",
    "prefijo": "cosecha",
-   "total": 0,
+   "total": 8,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 0,
+   "duplicadas": 7,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
    "fuente": "Prosper Global (ex Mercy Corps)",
    "prefijo": "prosper",
-   "total": 34,
+   "total": 36,
    "error": null,
-   "fuera": 28,
+   "fuera": 30,
    "antiguas": 3,
    "duplicadas": 3,
    "candidatas": 0,
@@ -1859,8 +1072,8 @@
    "total": 3,
    "error": null,
    "fuera": 0,
-   "antiguas": 1,
-   "duplicadas": 2,
+   "antiguas": 3,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1900,9 +1113,9 @@
   {
    "fuente": "J-PAL LAC",
    "prefijo": "jpal",
-   "total": 49,
+   "total": 51,
    "error": null,
-   "fuera": 48,
+   "fuera": 50,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -1915,39 +1128,39 @@
    "error": null,
    "fuera": 0,
    "antiguas": 19,
-   "duplicadas": 0,
-   "candidatas": 1,
+   "duplicadas": 1,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR)",
    "prefijo": "cimmyt",
-   "total": 96,
+   "total": 101,
    "error": null,
-   "fuera": 80,
-   "antiguas": 10,
-   "duplicadas": 6,
-   "candidatas": 0,
+   "fuera": 84,
+   "antiguas": 11,
+   "duplicadas": 5,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
    "fuente": "FHI 360",
    "prefijo": "fhi360",
-   "total": 32,
+   "total": 34,
    "error": null,
-   "fuera": 27,
+   "fuera": 29,
    "antiguas": 3,
-   "duplicadas": 0,
-   "candidatas": 2,
+   "duplicadas": 2,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Ipas",
    "prefijo": "ipas",
-   "total": 0,
-   "error": "HTTP 429 (https://ipas.wd5.myworkdayjobs.com/wday/cxs/ipas/Ipas/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 7,
+   "error": null,
+   "fuera": 6,
+   "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1977,10 +1190,10 @@
   {
    "fuente": "Mercy For Animals",
    "prefijo": "mfa",
-   "total": 5,
+   "total": 4,
    "error": null,
    "fuera": 4,
-   "antiguas": 1,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1990,97 +1203,9 @@
    "prefijo": "sgs",
    "total": 61,
    "error": null,
-   "fuera": 26,
-   "antiguas": 17,
+   "fuera": 27,
+   "antiguas": 16,
    "duplicadas": 18,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "ONU (careers.un.org)",
-   "prefijo": "onu",
-   "total": 445,
-   "error": null,
-   "fuera": 419,
-   "antiguas": 3,
-   "duplicadas": 21,
-   "candidatas": 2,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UNICEF",
-   "prefijo": "unicef",
-   "total": 7,
-   "error": null,
-   "fuera": 0,
-   "antiguas": 1,
-   "duplicadas": 5,
-   "candidatas": 1,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UN Women",
-   "prefijo": "unwomen",
-   "total": 38,
-   "error": null,
-   "fuera": 32,
-   "antiguas": 0,
-   "duplicadas": 5,
-   "candidatas": 1,
-   "cerradas": 0
-  },
-  {
-   "fuente": "PNUD (UNDP)",
-   "prefijo": "pnud",
-   "total": 117,
-   "error": null,
-   "fuera": 89,
-   "antiguas": 1,
-   "duplicadas": 22,
-   "candidatas": 5,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UNESCO",
-   "prefijo": "unesco",
-   "total": 66,
-   "error": null,
-   "fuera": 51,
-   "antiguas": 0,
-   "duplicadas": 5,
-   "candidatas": 10,
-   "cerradas": 0
-  },
-  {
-   "fuente": "OIM (IOM)",
-   "prefijo": "oim",
-   "total": 187,
-   "error": null,
-   "fuera": 174,
-   "antiguas": 0,
-   "duplicadas": 7,
-   "candidatas": 6,
-   "cerradas": 0
-  },
-  {
-   "fuente": "WMO – Organización Meteorológica Mundial",
-   "prefijo": "wmo",
-   "total": 5,
-   "error": null,
-   "fuera": 3,
-   "antiguas": 1,
-   "duplicadas": 1,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "FAO",
-   "prefijo": "fao",
-   "total": 11,
-   "error": null,
-   "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   }
@@ -2089,6 +1214,10 @@
   {
    "fuente": "Caribbean Biodiversity Fund (CBF)",
    "error": "HTTP 403 (https://caribbeanbiodiversityfund.org/join-our-team/)"
+  },
+  {
+   "fuente": "AECID",
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl (https://www.aecid.gob.es/activos)"
   }
  ]
 }

@@ -632,22 +632,6 @@ def cuso():
     return out
 
 
-_SGS_TEMA = re.compile(r"(?i)ambient|environment|sosten|sustent|sustain|\bagr[oi]|agr[ií]col|forest|florest|clima|climate|carbono|\besg\b|biodivers")
-
-
-def sgs():
-    """SGS (SmartRecruiters, más de 3.000 avisos): solo se buscan avisos ambientales, agro, forestales y de sostenibilidad."""
-    import plataformas as P
-    out, vistos = [], set()
-    for q in ["ambiental", "environmental", "sostenibilidad", "sustentabilidad", "sustainability", "sustentabilidade",
-              "agro", "agricultura", "agriculture", "forestal", "forestry", "florestal", "climate", "carbono", "ESG"]:
-        for a in P.smartrecruiters_buscar("sgs", q):
-            if a["id"] not in vistos and _SGS_TEMA.search(a["titulo"] or ""):
-                vistos.add(a["id"])
-                out.append(a)
-    return out
-
-
 def fcds():
     """FCDS (Colombia): la API trae título y fecha; el cierre y el objeto solo salen en la página de la lista."""
     out = wp_convocatorias("https://fcds.org.co/wp-json/wp/v2/oportunidad?per_page=20&_fields=id,date,link,title", "Colombia")

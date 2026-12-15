@@ -70,6 +70,15 @@ FUENTES = [
     F("Equality Now", "equalitynow", "Equality Now", ONG, [DS], lambda: P.bamboohr("equalitynow")),
     F("Teach For All", "teachforall", "Teach For All", ONG, [DS], lambda: P.greenhouse("teachforall")),
     F("Heifer International", "heifer", "Heifer International", ONG, [AGRO, DS], lambda: S.jobvite("heifer")),
+    # Organizaciones remotas (14/12/2026, pedido de Lily)
+    F("Wikimedia Foundation", "wikimedia", "Wikimedia Foundation", ONG, [DS], lambda: P.greenhouse("wikimedia")),
+    F("350.org", "350org", "350.org", ONG, [CLIMA], lambda: P.bamboohr("350")),
+    F("CPI – Climate Policy Initiative", "cpi", "Climate Policy Initiative", INV, [CLIMA, FIN], lambda: P.bamboohr("climatepolicy")),
+    F("Vital Strategies", "vitalstrategies", "Vital Strategies", ONG, [DS], lambda: P.taleo_rss("https://phg.tbe.taleo.net/phg01/ats/servlet/Rss?org=VITASTRA&cws=37")),
+    F("Global Fishing Watch", "gfw", "Global Fishing Watch", ONG, [NAT], lambda: P.greenhouse("globalfishingwatch")),
+    F("GFI – Good Food Institute", "gfi", "Good Food Institute", ONG, [AGRO], lambda: P.greenhouse("thegoodfoodinstitute80")),
+    F("Access Now", "accessnow", "Access Now", ONG, [DS], lambda: P.bamboohr("accessnow")),
+    F("Open Contracting Partnership", "ocp", "Open Contracting Partnership", ONG, [DS], lambda: P.breezy("https://open-contracting-partnership.breezy.hr/json")),
     # Mejora 4 (4/12/2026): más fundaciones, empresas de impacto, ONG e investigación
     F("Fundação Itaú", "itau", "Fundação Itaú", FUN, [DS], lambda: _itau(), pais="Brasil"),
     F("Fundación Avina", "avina", "Fundación Avina", FUN, [DS, NAT], lambda: P.bamboohr("avina"), americas=True),

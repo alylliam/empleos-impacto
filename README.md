@@ -15,6 +15,8 @@ Las reglas de Estado: con fecha de cierre, pasado ese día → Cerrada, faltan �
 
 ## Carpetas
 
+Para saber qué otros lugares (Notion, rutinas, skills) hay que revisar cuando algo cambia, ver [MAPA-DE-LUGARES.md](MAPA-DE-LUGARES.md).
+
 | Carpeta | Qué tiene |
 |---|---|
 | `site/` | La página (`index.html`, una sola página), `privacidad.html` y las fotos con sus créditos. |

@@ -20,6 +20,7 @@ MUL = "Multilateral / Banco de Desarrollo"
 ONU = "ONU"
 INV = "Investigación / universidad"
 EIM = "Empresa de impacto (B / social / cooperativa)"
+EMP = "Empresa"
 
 # nombre (igual que en la ficha técnica), prefijo, url, tipo, vertical, país
 PAGINAS = [
@@ -67,6 +68,8 @@ PAGINAS = [
     ("Mongabay", "mongabay", "https://mongabay.org/es/oportunidades-en-periodismo/empleos-y-becas/", ONG, ["Naturaleza"], None),
     ("Forest Trends", "foresttrends", "https://www.forest-trends.org/who-we-are/careers/", ONG, ["Naturaleza", "Finanzas"], None),
     ("FRIDA – Fondo de Jóvenes Feministas", "frida", "https://youngfeministfund.org/join-us/", FUN, ["Desarrollo Social"], None),
+    # Consultoras de desarrollo (15/12/2026, pedido de Lily)
+    ("Creative Associates International", "creative", "https://www.creativeassociatesinternational.com/careers/openings/", EMP, ["Desarrollo Social"], None),
 ]
 
 _EMPLEO = re.compile(

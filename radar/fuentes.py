@@ -79,6 +79,10 @@ FUENTES = [
     F("GFI – Good Food Institute", "gfi", "Good Food Institute", ONG, [AGRO], lambda: P.greenhouse("thegoodfoodinstitute80")),
     F("Access Now", "accessnow", "Access Now", ONG, [DS], lambda: P.bamboohr("accessnow")),
     F("Open Contracting Partnership", "ocp", "Open Contracting Partnership", ONG, [DS], lambda: P.breezy("https://open-contracting-partnership.breezy.hr/json")),
+    # Consultoras de desarrollo (15/12/2026, pedido de Lily)
+    F("DT Global", "dtglobal", "DT Global", EMP, [DS], lambda: P.taleo_rss("https://lde.tbe.taleo.net/lde01/ats/servlet/Rss?org=URSAUS&cws=39")),
+    F("Instiglio", "instiglio", "Instiglio", ONG, [DS], lambda: P.greenhouse("instiglio"), americas=True),
+    F("Chemonics", "chemonics", "Chemonics", EMP, [DS], lambda: P.workday("chemonics.wd108.myworkdayjobs.com", "chemonics", "chemonics_careers")),
     # Mejora 4 (4/12/2026): más fundaciones, empresas de impacto, ONG e investigación
     F("Fundação Itaú", "itau", "Fundação Itaú", FUN, [DS], lambda: _itau(), pais="Brasil"),
     F("Fundación Avina", "avina", "Fundación Avina", FUN, [DS, NAT], lambda: P.bamboohr("avina"), americas=True),

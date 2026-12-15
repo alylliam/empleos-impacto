@@ -442,7 +442,6 @@
 ],
 "https://sinergiaanimal.org/careers": [
 "0ad47e4d12a3",
-"1c8da4d0c85d",
 "34cd4e05f7fe",
 "3626dc462196",
 "46c8bef1191e",
@@ -461,6 +460,7 @@
 "cde1180bad40",
 "ce983b3f415a",
 "dbed00b56051",
+"efb72add45d9",
 "f32837dfe75b",
 "f679cd0c84fb",
 "f7db710153c8"
@@ -521,5 +521,33 @@
 "0054301bb4b6",
 "4b4849beafb0",
 "9eea74723160"
+],
+"https://mongabay.org/es/oportunidades-en-periodismo/empleos-y-becas/": [
+"077ab2adbb54",
+"09d32de90e10",
+"0ba00ffa4c36",
+"2bd412cdcf75",
+"458bc9fd542e",
+"4baf8722f8e2",
+"4e2bda40f5ac",
+"6133c787ace3",
+"66dc29a0103d",
+"6ba628c4bd9e",
+"6bb398f5baaa",
+"6d102c9766f5",
+"749f0ea89db6",
+"aaafabf085b6",
+"af20f77af051",
+"afe9d66ab6df",
+"cd40b7494bfc",
+"cefb9c1e1f2c",
+"d54847e9222c",
+"e5c5f855209f",
+"e86f342837ed",
+"fa630d0b5dde"
+],
+"https://youngfeministfund.org/join-us/": [
+"0c1ef45faf1d",
+"5fa5b52f840a"
 ]
 }

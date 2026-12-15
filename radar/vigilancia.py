@@ -63,6 +63,10 @@ PAGINAS = [
     ("GIZ", "giz", "https://www.giz.de/en/pt-br/brasil/jobs", MUL, ["Desarrollo Social", "Clima"], "Brasil"),
     # AECID: plazas de las Oficinas de Cooperación en el exterior (todos los países; filtrar las de la región)
     ("AECID", "aecid", "https://www.aecid.gob.es/activos", MUL, ["Desarrollo Social"], None),
+    # Organizaciones remotas sin lista legible (15/12/2026, pedido de Lily)
+    ("Mongabay", "mongabay", "https://mongabay.org/es/oportunidades-en-periodismo/empleos-y-becas/", ONG, ["Naturaleza"], None),
+    ("Forest Trends", "foresttrends", "https://www.forest-trends.org/who-we-are/careers/", ONG, ["Naturaleza", "Finanzas"], None),
+    ("FRIDA – Fondo de Jóvenes Feministas", "frida", "https://youngfeministfund.org/join-us/", FUN, ["Desarrollo Social"], None),
 ]
 
 _EMPLEO = re.compile(

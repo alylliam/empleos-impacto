@@ -87,7 +87,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 
 | Cambio | Lugares |
 |---|---|
-| Sumar o sacar una organización | `radar/fuentes.py` o `radar/vigilancia.py` (y su lector en `sitios.py`); ficha técnica (Estado y Notas); Organizaciones propuestas; vacantes vigentes en Vacantes (pasarlas a Descartar si sale); `bloqueadas.py` si se lee desde la Mac; republicar el sitio; memoria |
+| Sumar o sacar una organización | Lugares: `radar/fuentes.py` o `radar/vigilancia.py` con su lector en `sitios.py` (el código queda limpio: lo que sale se borra, no se comenta); ficha técnica (Estado y Notas, es el interruptor del Radar y del catálogo del sitio); Organizaciones propuestas (decisión y porqué); vacantes vigentes en Vacantes (a Descartar si sale). Pasos: `bloqueadas.py` solo si se lee desde la Mac; republicar el sitio; memoria |
 | Regla de qué se carga (impacto, país, pasantías, modalidad) | `radar/INSTRUCCIONES-CLAUDE.md`; skill agregar-vacantes; `explorador-prompt.md` y rutina Explorador si toca el criterio de impacto; descripciones de campos en Vacantes; memoria |
 | Etiquetas o campos (tipo de organización, vertical, país, estado) | Opciones en Vacantes y en la ficha técnica; `radar/fuentes.py`; `radar/INSTRUCCIONES-CLAUDE.md`; skill agregar-vacantes; `site/index.html` (filtros); `boletin/calce.mjs`; `suscripcion/opciones.js`; skill post-vacante-linkedin; memoria |
 | Horarios | Workflows de GitHub; rutinas en la nube; tareas de la Mac; `README.md`; `radar/GUIA.md`; textos del sitio o del boletín que nombren la hora; memoria |

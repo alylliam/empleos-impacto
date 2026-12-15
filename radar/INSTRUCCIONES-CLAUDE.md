@@ -50,7 +50,7 @@ Para cada candidata, una de tres:
 - Es un empleo o consultoría individual. No: pasantías, internships, prácticas profesionales ni fellowships (tampoco en portugués, "estágio"; decisión de Lily, 4/12/2026; un empleo que administra un programa de pasantías o fellowships sí entra), becas, premios, grants, cursos, licitaciones o propuestas de firmas, auditorías, "talent pool", postulaciones generales ni convocatorias internas.
 - Lugar: trabajo o elegibilidad en LATAM/Caribe; o remoto con elegibilidad LATAM + EE. UU./Canadá; o remoto global. Si limita a un país fuera de LATAM (salvo el caso Américas), no se carga. "Flexible" o "Approved Locations" sin país LATAM (hay una lista que no se ve): va como Por revisar (caso C). Sin país: aplica la regla "Vacantes sin país".
 - Tiene link propio (`sin_link_propio` = false).
-- La organización es de impacto (importa sobre todo en los agregadores: Pegas con Sentido y matteria).
+- La organización es de impacto (importa sobre todo en los agregadores: Pegas con Sentido y matteria). La misión de la organización manda, no el puesto: una empresa grande de inspección, certificación industrial, minería o consultoría genérica no cuenta aunque el puesto diga "ambiental" o "sostenibilidad" (por eso SGS salió del Radar el 15/12/2026).
 
 **B. Descartar**: no cumple lo anterior. Las convocatorias "Roster" (bancos de postulantes) se descartan siempre, sin dejarlas en duda: Motivo "No es empleo". Se anota en "Radar · Descartadas" (paso 4) para que el programa no la vuelva a mostrar.
 

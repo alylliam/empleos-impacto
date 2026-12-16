@@ -1,11 +1,11 @@
 {
  "resumen": {
-  "fecha": "2026-12-16 13:31",
+  "fecha": "2026-12-16 16:08",
   "bloque_onu": "procesado",
-  "fuentes_revisadas": 112,
+  "fuentes_revisadas": 114,
   "fuentes_caidas": 6,
-  "conocidas_en_notion": 1912,
-  "candidatas": 20,
+  "conocidas_en_notion": 1913,
+  "candidatas": 25,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
@@ -26,9 +26,42 @@
     "México"
    ],
    "region_sugerida": "México",
-   "ubicacion_original": "Mexico City, Mexico / Mexico (Office Flex)",
+   "ubicacion_original": "Mexico City, Mexico",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-15",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": "HTTP 429 (https://wri.wd501.myworkdayjobs.com/wday/cxs/wri/WRI/job/Mexico-City-Mexico/Direccin-de-En)",
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": ""
+  },
+  {
+   "id_unica": "amazonfrontlines:91",
+   "fuente": "Amazon Frontlines",
+   "vacante": "Case Study of the Ceibo Alliance Indigenous Organizational Model",
+   "empresa": "Amazon Frontlines",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Naturaleza",
+    "Clima"
+   ],
+   "link": "https://amazonfrontlines.bamboohr.com/careers/91",
+   "paises": [
+    "Ecuador",
+    "Perú",
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Lago Agrio, Sucumbios, Lago Agrio, Sucumbios, Ecuador",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-16",
    "publicacion_aproximada": false,
    "deadline": null,
    "posible_no_empleo": null,
@@ -38,9 +71,9 @@
    "nota_radar": null,
    "extra": null,
    "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
    "pistas_modalidad": [],
-   "descripcion": "DIRECTOR DE ENERGÍA \n ACERCA DEL ÁREA: \n El Programa de Energía de WRI México forma parte del WRI Polsky Energy Center, el cual trabaja con gobiernos, empresas, instituciones financieras, empresas de servicios públicos y organizaciones de la sociedad civil para impulsar soluciones que aceleren la transición energética. A través de investigación rigurosa, colaboración estratégica e incidencia, el programa promueve la modernización de los sistemas eléctricos, el desarrollo de energías renovables, el almacenamiento de energía, la eficiencia energética y la transición hacia un sistema energético libre de carbono, contribuyendo a los objetivos nacionales y globales de descarbonización. \n OBJETIVO DEL PUESTO: \n Liderar el Programa de Energía de WRI México mediante el diseño e implementación de su estrategia, la gestión de proyectos y del equipo de trabajo, así como el desarrollo de alianzas y la procuración de fondos que permitan fortalecer el impacto del programa. Asimismo, asegurar el cumplimiento de los objetivos estratégicos, impulsar la generación de conocimiento técnico de alta calidad y posicionar a WRI México como un referente en la transición energética, promoviendo soluciones que contribuyan al desarrollo de políticas públicas y a la transformación del sector energético. \n PRINCIPALES FUNCIONES:   \n Diseñar e implementar la estrategia del Programa de Energía de WRI México en coordinación con el WRI Polsky Energy Center y la Dirección Ejecutiva de WRI México. \n Liderar el desarrollo de planes de trabajo, teoría del cambio, objetivos y resultados clave para asegurar la implementación de la estrategia del programa. \n Supervisar la ejecución de proyectos, asegurando el cumplimiento de los resultados, indicadores de desempeño y objetivos establecidos. \n Gestionar los recursos financieros del programa, incluyendo el seguimiento presupuestal y la supervisión de subvenciones en coordinación con las áreas correspondientes. \n Identificar oportunidades de financiamiento, liderar los esfuerzos de procuración de fondos y fortalecer las relaciones con donantes institucionales y aliados estratégicos. \n Dar seguimiento al pipeline de recaudación de fondos y elaborar proyecciones de ingresos que apoyen la toma de decisiones institucionales. \n Establecer y fortalecer relaciones de colaboración con instituciones gubernamentales, sector privado, organizaciones de la sociedad civil, academia, organismos financiadores y otros actores estratégicos. \n Promover la colaboración"
+   "descripcion": "Organization: Amazon Frontlines & Ceibo Alliance (Alianza Ceibo). \n Contracting entity: Amazon Frontlines (AF), in collaboration with the Ceibo Alliance (AC). \n Duration: 6 months \n Modality: Independent consultancy, including fieldwork. \n Geographic scope: Primarily Ecuador, with some activities in Peru and Colombia. \n Expected start date: February 2027 \n End date: July 2027 \n Languages: English and Spanish \n About Amazon Frontlines \n Amazon Frontlines (amazonfrontlines.org) is a 501(c)(3) nonprofit organization based in the Amazon region of Ecuador. Amazon Frontlines fights the climate crisis by securing Indigenous stewardship of the Amazon rainforest. We build power alongside Indigenous leaders to create a stronghold of resistance across the Upper Amazon, working together deep in the forest, at our organizing hub in northeastern Ecuador, and in spaces of power around the world. Our mission is guided by a commitment to environmental conservation and the empowerment of Indigenous communities through partnerships and sustainable practices. \n Consultancy context \n The Ceibo Alliance is a nonprofit cross-cultural alliance of the A'i Kofan, Siekopai, Waorani and Siona peoples, across Ecuador, Peru and Colombia.. Its model combines shared leadership, transparency, equal representation of the four nations and a gender-inclusive charter. Its programs (territorial defense, land titling, intercultural education, solar energy and sustainable livelihoods) are driven by community priorities. The model has also become a school for Indigenous leaders who now hold roles in political organizations across the region. Ceibo Alliance collaborates within a global network of civil society organizations. \n AF has accompanied the Ceibo Alliance since its founding. After more than ten years, AF and Ceibo Alliance want to effectively document the essence of Ceibo’s model, the successes, challenges, changes and learnings. \n AF and the Ceibo Alliance see the case study as a longer-term investment: a process to collect evidence, learning and stories that will feed other products and spaces, and a step in AF's effort to identify and document the impact of its work. \n Objective of the consultancy \n Produce a rigorous, evidence-based and participatory case study that explains how the Ceibo Alliance model works, how it has changed over ten years, why and under what conditions it works, and what results it has achieved for communities and their territories. \n Approach \n The study should "
   },
   {
    "id_unica": "osf:project-manager_jr-0003834",
@@ -108,34 +141,99 @@
    "descripcion": "The International Potato Center (CIP) is seeking an AI-Assisted Communications Consultant to help its Communications team work more efficiently and consistently with the support of AI. The consultant will diagnose current communications processes and tools, and redesign key workflows with appropriate AI support, including photo database management and the standardization of printed and online publications based on CIP’s branding guidelines. The consultant will also train the team to run these workflows independently: when and how to use AI tools, which steps can run automatically, and where human checks are required. The consultancy is organized in two phases. Phase 1 (this request) covers diagnosis, design, set-up of tools CIP already licenses, and training. Phase 2 (optional, subject to procurement) would cover set-up of any new tool that Phase 1 recommends and CIP decides to procure. The consultancy hiring will be focusing on Phase 1. The consultant will work under the supervision of CIP Communications and in coordination with CIP’s Digital and Data team. Objective of Phase 1: Lead the diagnosis, redesign and AI-assisted set-up of CIP’s communications workflows, and train the team to run them independently. Deliverables: Deliverable 1 (Report): Inception report: diagnosis of current communications processes, AI/digital tools and licenses; gaps identified; and detailed workplan, including the due date and estimated working days for each deliverable. Deliverable 2 (Report): Workflow redesign Process maps of current and simplified processes. Task classification: fully automated, AI-assisted with human review, or human-led. Compliance-by-default design (consent and credit fields, approved tools, brand checks, human quality control points). Deliverable 3 (Report and set-up): Photo library solution Comparison of the recommended solution with at least two alternatives. Set-up of the solution if CIP already licenses a suitable tool; otherwise, a procurement-ready comparison and implementation plan for Phase 2. Deliverable 4 (Strategy and set-up): AI-assisted content production Strategy and roadmap covering video, editing to the CIP style guide and publication formatting, including brand-consistency guidance across AI tools and tool comparisons. Set-up and testing of two to three priority AI-assisted workflows in tools CIP already licenses, ready for the team to use. Deliverable 5 (Report): Digital communications measurement framework Indicators and data sources"
   },
   {
-   "id_unica": "onu:289971",
+   "id_unica": "onu:290525",
    "fuente": "ONU (careers.un.org)",
-   "vacante": "Partnerships and Financing for Development",
-   "empresa": "Resident Coordinator System",
+   "vacante": "Local Consultant Expert in the design, facilitation and systematization of the 6th Open Government Action Plan, Honduras",
+   "empresa": "United Nations Office on Drugs and Crime",
    "tipo_organizacion": "ONU",
    "vertical_sugerida": [
     "Desarrollo Social"
    ],
-   "link": "https://careers.un.org/jobSearchDescription/289971?language=en",
+   "link": "https://careers.un.org/jobSearchDescription/290525?language=en",
    "paises": [
-    "El Salvador"
+    "Honduras"
    ],
    "region_sugerida": "Centroamérica",
-   "ubicacion_original": "SAN SALVADOR",
+   "ubicacion_original": "VIENNA",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-15",
+   "publicacion": "2026-12-16",
    "publicacion_aproximada": false,
-   "deadline": "2027-01-10",
+   "deadline": "2026-12-27",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
-   "extra": "Affiliate Personnel – Internships · I-1",
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice que se trabaja desde casa",
+   "pistas_modalidad": [
+    "s) ready for submission to the Open Government Partnership (OGP). Work Location Home-based (Honduras) Expected duration 20.01.-11.06.2027 Duties and Responsibilities Under the supervision of",
+    "systematize and compile proposals resulting from public consultations, whether in-person or virtual, with nationwide coverage, from dialogue sessions and thematic forums. 7. Support the In"
+   ],
+   "descripcion": "Result of Service At the conclusion of the consultancy, the Consultant is expected to have produced the following tangible and measurable deliverables: Product 1: Initial Work Plan. A roadmap agreed upon with the governing institutions, including an operational risk matrix and communication mechanisms. Product 2: Methodological Plan for the Process and Open Government Training Toolkit, containing a structured timeline, stakeholder mapping matrix, and validated training materials. Product 3: Systematized Matrix of Citizen Demands and Prioritized Proposal Repository, including an analytical report disaggregated by age, gender, sector, and department, duly indexed and linked to transparency objectives. Product 4: Final Document of the 6th PAGAH and Methodological Report, incorporating the final approved text with institutional technical sheets (milestones, budgets, and verification timelines) ready for submission to the Open Government Partnership (OGP). \n Work Location Home-based (Honduras) \n Expected duration 20.01.-11.06.2027 \n Duties and Responsibilities Under the supervision of the United Nations Office on Drugs and Crime (UNODC) in Honduras and in coordination with the Institute for Access to Public Information (IAIP), which will have the validation of the AGAH governance bodies, the Consultant will perform the following specific tasks: 1. Develop a national awareness strategy on transparency, open data and the pillars of Open Government. 2. Develop a detailed mapping of actors from civil society, the private sector, academia, and state agencies at the national level, as well as regional and/or international organisations. 3. Develop a training plan to strengthen the capacities of the Steering Committee, Advisory Council and Change Agents in Open Government processes. It must include a schedule of the workshops detailing the topics to be covered. 4. Conduct capacity-building workshops for the Steering Committee, Advisory Council and Change Agents, according to the schedule. 5. Support the Institute for Access to Public Information, IAIP and UNODC, in convening and moderating citizen consultation spaces. 6. Within the framework of operational and legal guidelines, collaborate with the Institute for Access to Public Information (IAIP), to systematize and compile proposals resulting from public consultations, whether in-person or virtual, with nationwide coverage, from dialogue sessions and thematic forums. 7. Support the Institute for Access to Public Inf"
+  },
+  {
+   "id_unica": "onu:290554",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Líder del Programa Conjunto de Financiamiento Metropolitano para Infraestructura Verde y Azul",
+   "empresa": "United Nations Human Settlements Programme",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290554?language=en",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "MEXICO CITY",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-16",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-22",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
    "modalidad_sugerida": "Presencial",
    "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
    "pistas_modalidad": [],
-   "descripcion": "Work Location El Salvador \n Expected duration 6 months start date February 1, 2027 \n Duties and Responsibilities The UN Secretary-General launched on 1 January 2019 a bold new global reform that repositioned the UN Development System to deliver more effectively and efficiently in support of the achievement of the 2030 Agenda and the Sustainable Development Goals (SDGs). As part of this reform, UN Resident Coordinator Offices (UN RCO), under the leadershipo of an empowered and independent UN Resident Coordinator - the highest ranking official of the UN Development System and Representative of the UN Secretary-General at the country level - support countries in the achievement of their development priorities and the attainment of the SDGs. This insternship is in the United Nations Resident Coordinator Office (RCO) in San Salvador, El Salvador. The intern reports to the Partnership and Resource Mobilization Officer in the RCO and will last 4-6 months. Candidates may be selected throughourt the posting period, on an \"as-needed\" basis. Under the direct supervision of the Partnerships and Resource Mobilization Officer, the intern will be integrated into the Resident Coordinator’s Office (RCO), contributing to key processes that support interagency coordination, strategic planning, and financing for development. The internship is designed as a formative and immersive experience, providing the intern with a unique opportunity to deepen their understanding of the United Nations system and its collaborative work across agencies and stakeholders. The intern will support the following areas of work: • Contribute to the organization and systematization of interagency and multi-stakeholder meetings, promoting coherence and joint action across UN entities. • Assist in the coordination and follow-up of interagency initiatives aligned with the UN Cooperation Framework and national development priorities. • Support research and the development of knowledge products and tools related to innovative financing, including concept notes, briefs, and bulletins. • Assist in the consultation processes for strategic planning exercises, including the Country Analysis, by compiling and organizing relevant inputs. • Contribute to the design and implementation of resource mobilization strategies, including support to pooled funding mechanisms. Through these tasks, the intern will strengthen their analytical, organizational, and communication skills, while gaining practical experience in "
+   "descripcion": "Result of Service Al término de la contratación, la Fase I del Programa Conjunto contará con un plan de trabajo integrado y actualizado, con avances, acuerdos y decisiones pendientes documentados entre ONU-Habitat, PNUD, CEPAL y las contrapartes gubernamentales. Los productos a cargo de ONU-Habitat previstos para el periodo se habrán entregado a las instancias competentes para su validación. Los insumos para los informes al Fondo Conjunto ODS y, cuando corresponda, para la transición a la Fase II estarán integrados para su revisión por las instancias responsables. \n Work Location Ciudad de Mexico \n Expected duration 6 meses \n Duties and Responsibilities El Programa de las Naciones Unidas para los Asentamientos Humanos (ONU-Hábitat) tiene el mandato de la Asamblea General de las Naciones Unidas de promover pueblos y ciudades que sean social y ambientalmente sostenibles. ONU-Hábitat es el organismo de referencia para todas las cuestiones relacionadas con la urbanización y los asentamientos humanos dentro del sistema de las Naciones Unidas. ONU-Hábitat colabora con diversos socios para construir ciudades y comunidades inclusivas, seguras, resilientes y sostenibles. Asimismo, promueve la urbanización como una fuerza transformadora positiva para las personas y las comunidades, contribuyendo a reducir la desigualdad, la discriminación y la pobreza. El Programa Conjunto « Valle Esponja. Hacia una metrópoli resiliente al cambio climático » es una iniciativa del Sistema de las Naciones Unidas en México, implementada por el Programa de las Naciones Unidas para los Asentamientos Humanos (ONU-Habitat), el Programa de las Naciones Unidas para el Desarrollo (PNUD) y la Comisión Económica para América Latina y el Caribe (CEPAL). Su objetivo es fortalecer las condiciones técnicas, institucionales y financieras para avanzar en la preparación de proyectos de infraestructura verde y azul, a partir de las prioridades de la planeación metropolitana de la Zona Metropolitana del Valle de México, con el propósito de facilitar su acceso al financiamiento y contribuir tanto a la resiliencia climática, como a la seguridad hídrica de la región. El Programa se desarrollará en coordinación con la SEDATU y los gobiernos de la Ciudad de México, el Estado de México, Hidalgo y Morelos en el marco de las prioridades acordadas por el Consejo de Desarrollo Metropolitano del Valle de México en articulación con su Secretariado Técnico Conjunto. Las contrapartes gubernamentales, a través de los "
+  },
+  {
+   "id_unica": "onu:290442",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Manœuvre/Casual Labourer",
+   "empresa": "UN Support Office in Haiti",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290442?language=en",
+   "paises": [
+    "Haití"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "PORT-AU-PRINCE - LOCAL",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-15",
+   "publicacion_aproximada": false,
+   "deadline": "2027-06-30",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice presencial",
+   "pistas_modalidad": [
+    "lies and other items. 4. Assemble, dismantle and install furniture and fittings in offices, accommodation and other facilities. 5. Perform digging, trenching, backfilling and levelling work"
+   ],
+   "descripcion": "Result of Service Provide reliable, safe and responsive general labour capacity to UNSOH, completing assigned labour tasks independently and on schedule. Ensure that work sites, compounds and drainage are kept clear, clean and safe, that materials, furniture and equipment are moved where and when needed, and that tools are used and kept in good condition. \n Work Location Port-au-Prince \n Expected duration Contract may be up to a maximum of 9 months. \n Duties and Responsibilities Under the supervision of the designated supervisor of UNSOH, the Casual Labourer will independently perform the following duties at any UNSOH-assigned location in Port-au-Prince: 1. Carry out assigned general labour tasks independently, following the instructions of the supervisor. 2. Clear, clean and prepare work sites, compounds and grounds, including removal of debris and waste. 3. Unload and empty containers and trucks, and load, move and stack materials, furniture, equipment, supplies and other items. 4. Assemble, dismantle and install furniture and fittings in offices, accommodation and other facilities. 5. Perform digging, trenching, backfilling and levelling works as directed. 6. Clear drains, culverts and gutters, and carry out vegetation control and grounds upkeep. 7. Fill and place sandbags and assist with temporary flood and erosion protection measures. 8. Mix and carry concrete, mortar and other basic construction materials when required. 9. Support office relocations, furniture movement and equipment installation. 10. Use, clean and safely store hand tools and basic equipment, and report any damage or loss. 11. Report damaged facilities, equipment or safety hazards to the supervisor. 12. Comply fully with health and safety procedures and wear the personal protective equipment provided. 13. Perform other duties as required, including emergency call-out and standby duties. \n Qualifications/special skills Academic Qualifications: • High school diploma or equivalent, or a technical or vocational certificate, is desirable. Experience: • A minimum of 1 year of relevant work experience in general labour in building, facilities, grounds or construction works, is required. • Experience working in international operations and/or field missions in complex or post-conflict environments is desirable. Language: English and French are the working languages of the United Nations Secretariat. For this position knowledge of English and French is desirable. \n Additional Information Not "
   },
   {
    "id_unica": "onu:289784",
@@ -201,36 +299,34 @@
    "descripcion": "Result of Service El resultado principal de esta contratación será brindar al INEC asistencia técnica especializada y asesoría estratégica para fortalecer sus capacidades de gestión de información geoespacial, contribuir al desarrollo progresivo de los siete proyectos estratégicos y apoyar los procesos preparatorios de los próximos censos nacionales, incluido el precenso. La asistencia se orientará a facilitar la toma de decisiones institucionales mediante conocimiento experto, criterios técnicos y recomendaciones, de acuerdo con las necesidades y avances del INEC. El cumplimiento de la consultoría se evaluará en función de los servicios de asesoría prestados y no de la culminación de los proyectos institucionales. \n Work Location CELADE - División de Población \n Expected duration 7 meses \n Duties and Responsibilities Bajo la supervisión de la jefa del Área de Demografía e Información sobre Población del CELADE, en el marco del mencionado programa de colaboración, el/la consultor/a deberá realizar las siguientes actividades de acuerdo con las prioridades y necesidades que se identifiquen conjuntamente entre el CELADE y el INEC durante la vigencia contractual: • Asesorar la planificación, priorización y seguimiento de los proyectos e iniciativas estratégicas de gestión de información geoespacial del INEC. • Acompañar técnicamente la consolidación y apropiación institucional de la arquitectura empresarial para la gestión de información geoespacial. • Brindar asesoría especializada para la actualización permanente y sostenibilidad del Marco Geoestadístico Nacional (MGN). • Orientar los aspectos geoestadísticos y cartográficos asociados al precenso y a la preparación de los próximos censos nacionales. • Asesorar la identificación de oportunidades de modernización, automatización y mejora de los procesos de gestión de información geoespacial. • Acompañar las iniciativas relacionadas con la infraestructura de datos espaciales, la integración, gestión y difusión de información geoespacial, conforme a las prioridades institucionales. • Brindar orientaciones sobre criterios de calidad, interoperabilidad, monitoreo y seguimiento de las iniciativas priorizadas. • Apoyar el fortalecimiento de capacidades institucionales mediante espacios de asesoría, intercambio de experiencias y transferencia de conocimiento experto. • Participar en espacios de trabajo y revisión técnica, aportando recomendaciones sobre avances, oportunidades de mejora, riesgos y alternativas de solu"
   },
   {
-   "id_unica": "onu:290442",
+   "id_unica": "onu:289971",
    "fuente": "ONU (careers.un.org)",
-   "vacante": "Manœuvre/Casual Labourer",
-   "empresa": "UN Support Office in Haiti",
+   "vacante": "Partnerships and Financing for Development",
+   "empresa": "Resident Coordinator System",
    "tipo_organizacion": "ONU",
    "vertical_sugerida": [
     "Desarrollo Social"
    ],
-   "link": "https://careers.un.org/jobSearchDescription/290442?language=en",
+   "link": "https://careers.un.org/jobSearchDescription/289971?language=en",
    "paises": [
-    "Haití"
+    "El Salvador"
    ],
-   "region_sugerida": "Caribe",
-   "ubicacion_original": "PORT-AU-PRINCE - LOCAL",
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "SAN SALVADOR",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-15",
    "publicacion_aproximada": false,
-   "deadline": "2027-06-30",
+   "deadline": "2027-01-10",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
-   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "extra": "Affiliate Personnel – Internships · I-1",
    "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice presencial",
-   "pistas_modalidad": [
-    "lies and other items. 4. Assemble, dismantle and install furniture and fittings in offices, accommodation and other facilities. 5. Perform digging, trenching, backfilling and levelling work"
-   ],
-   "descripcion": "Result of Service Provide reliable, safe and responsive general labour capacity to UNSOH, completing assigned labour tasks independently and on schedule. Ensure that work sites, compounds and drainage are kept clear, clean and safe, that materials, furniture and equipment are moved where and when needed, and that tools are used and kept in good condition. \n Work Location Port-au-Prince \n Expected duration Contract may be up to a maximum of 9 months. \n Duties and Responsibilities Under the supervision of the designated supervisor of UNSOH, the Casual Labourer will independently perform the following duties at any UNSOH-assigned location in Port-au-Prince: 1. Carry out assigned general labour tasks independently, following the instructions of the supervisor. 2. Clear, clean and prepare work sites, compounds and grounds, including removal of debris and waste. 3. Unload and empty containers and trucks, and load, move and stack materials, furniture, equipment, supplies and other items. 4. Assemble, dismantle and install furniture and fittings in offices, accommodation and other facilities. 5. Perform digging, trenching, backfilling and levelling works as directed. 6. Clear drains, culverts and gutters, and carry out vegetation control and grounds upkeep. 7. Fill and place sandbags and assist with temporary flood and erosion protection measures. 8. Mix and carry concrete, mortar and other basic construction materials when required. 9. Support office relocations, furniture movement and equipment installation. 10. Use, clean and safely store hand tools and basic equipment, and report any damage or loss. 11. Report damaged facilities, equipment or safety hazards to the supervisor. 12. Comply fully with health and safety procedures and wear the personal protective equipment provided. 13. Perform other duties as required, including emergency call-out and standby duties. \n Qualifications/special skills Academic Qualifications: • High school diploma or equivalent, or a technical or vocational certificate, is desirable. Experience: • A minimum of 1 year of relevant work experience in general labour in building, facilities, grounds or construction works, is required. • Experience working in international operations and/or field missions in complex or post-conflict environments is desirable. Language: English and French are the working languages of the United Nations Secretariat. For this position knowledge of English and French is desirable. \n Additional Information Not "
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Work Location El Salvador \n Expected duration 6 months start date February 1, 2027 \n Duties and Responsibilities The UN Secretary-General launched on 1 January 2019 a bold new global reform that repositioned the UN Development System to deliver more effectively and efficiently in support of the achievement of the 2030 Agenda and the Sustainable Development Goals (SDGs). As part of this reform, UN Resident Coordinator Offices (UN RCO), under the leadershipo of an empowered and independent UN Resident Coordinator - the highest ranking official of the UN Development System and Representative of the UN Secretary-General at the country level - support countries in the achievement of their development priorities and the attainment of the SDGs. This insternship is in the United Nations Resident Coordinator Office (RCO) in San Salvador, El Salvador. The intern reports to the Partnership and Resource Mobilization Officer in the RCO and will last 4-6 months. Candidates may be selected throughourt the posting period, on an \"as-needed\" basis. Under the direct supervision of the Partnerships and Resource Mobilization Officer, the intern will be integrated into the Resident Coordinator’s Office (RCO), contributing to key processes that support interagency coordination, strategic planning, and financing for development. The internship is designed as a formative and immersive experience, providing the intern with a unique opportunity to deepen their understanding of the United Nations system and its collaborative work across agencies and stakeholders. The intern will support the following areas of work: • Contribute to the organization and systematization of interagency and multi-stakeholder meetings, promoting coherence and joint action across UN entities. • Assist in the coordination and follow-up of interagency initiatives aligned with the UN Cooperation Framework and national development priorities. • Support research and the development of knowledge products and tools related to innovative financing, including concept notes, briefs, and bulletins. • Assist in the consultation processes for strategic planning exercises, including the Country Analysis, by compiling and organizing relevant inputs. • Contribute to the design and implementation of resource mobilization strategies, including support to pooled funding mechanisms. Through these tasks, the intern will strengthen their analytical, organizational, and communication skills, while gaining practical experience in "
   },
   {
    "id_unica": "onu:290260",
@@ -498,6 +594,36 @@
    "descripcion": "ASESOR CAMBIO IE 43022 A BALUARTE E IE SAN ANTONIO_PROY ED UNESCO_QUELLAVECO_REIMAGINA 2024-2027 MOQ Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n ASESOR CAMBIO IE 43022 A BALUARTE E IE SAN ANTONIO_PROY ED UNESCO_QUELLAVECO_REIMAGINA 2024-2027 MOQ\n JOB DETAILS \n Type of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : Education Sector (ED) \n Duty Station : Lima \n Work location : On site \n Duration of contract : 10 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−5 Time) : 28/12/2026 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n Applicants must be entitled to work in Perú \n .\n ASESOR PARA EL CAMBIO PARA LA IE 43022 AMPARO BALUARTE E IE MODELO SAN ANTONIO D EL PROYECTO DE EDUCACIÓN “UNESCO-QUELLAVECO-REIMAGINA 2024-2027”, MOQUEGUA, PERÚ \n 01 ANTECEDENTES \n La educación es un derecho humano fundamental y un bien público. En el marco del convenio entre la Oficina de la UNESCO en el Perú y la Asociación Quellaveco de Anglo American, el Proyecto UNESCO–Quellaveco–Reimagina impulsa la transformación de instituciones educativas de primaria y secundaria de Moquegua en centros de inspiración y creación. La intervención promueve aprendizaje a"
   },
   {
+   "id_unica": "unesco:1380356457",
+   "fuente": "UNESCO",
+   "vacante": "Public Communications Consultant",
+   "empresa": "UNESCO",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.unesco.org/job/San-Jose-Public-Communications-Consultant/1380356457/",
+   "paises": [
+    "Costa Rica"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "San Jose  · San Jose Public Communications Consultant",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-16",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-15",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": null,
+   "modalidad_razon": "consultoría y el aviso no dice dónde se trabaja: decidir por los entregables",
+   "pistas_modalidad": [],
+   "descripcion": "OVERVIEW \n The purpose of the consultancy is to strategize, coordinate and implement the communication efforts of the UNESCO Office in San Jose, in order to significantly enhance UNESCO’s visibility in the countries under the office’s responsibility and in the region.\n CONTRACT DURATION \n 11 months\n DELIVERABLES \n 1. Expand and regularly update a clear and practical communication strategy of the office, adapting it to evolving circumstances and strategic priorities\n • Identify communication tools, channels, products, key messages, stories, news\n • Identify key audiences and key communication partners\n • Align with UNESCO and UNCT communication priorities and practices, including coordination with the respective UN communication groups (GICOMs)\n • A specific thematic focus in 2027 will lie on enhancing the visibility of UNESCO sites in the region with special attention on publications and promotion related to Biosphere Reserves and their relevance for nature based solutions and indigenous knowledge. Communication around extrabudgetary projects in line with donor expectations will be another priority. Additional priorities will be defined at the beginning of the year.\n 2. Implement the communication strategy on a daily basis\n • Prepare and timely publish news items, stories, posts, visual materials, advocacy and information materials, brochures and a range of other content for publication through UNESCO channels or through partners, both social and traditional media.\n • Develop and maintain the necessary dissemination networks\n • Continuously revise and update the office website as well as the office’s information folder\n • Provide communication support to the office during public activities such as workshops, events, meetings, high level visits, etc.\n • Coordinate with partners, counterparts and the relevant units at UNESCO’s headquarters\n • Coordinate all communication efforts within the office to ensure full coherence of all products and messages\n Access to relevant content can often be provided by programme specialists, but it is the consultant’s responsibility to proactively seek out this content and develop it further. Additional desk research will also be required.\n 3. Prepare and update additional communication products, provide other drafting and editorial support, and undertake other assignments as required\n • Provide editorial and drafting support for selected programme documents, statements, speeches, opinion articles and others.\n • Prepare layou"
+  },
+  {
    "id_unica": "fao:2602493",
    "fuente": "FAO",
    "vacante": "IPC Senior AI Advisor",
@@ -638,6 +764,36 @@
    "modalidad_razon": "el aviso no dice la modalidad ni el lugar",
    "pistas_modalidad": [],
    "descripcion": "CALL FOR EXPRESSIONS OF INTEREST - VACANCY ANNOUNCEMENT : IMPORTANT NOTICE: Please note that Closure Date and Time displayed above are based on date and time settings of your personal device \n FAO is committed to achieving workforce diversity in terms of gender, nationality, background and culture. \n Qualified female applicants, qualified nationals of non-and under-represented Members and person with disabilities are encouraged to apply; \n Everyone who works for FAO is required to adhere to the highest standards of integrity and professional conduct, and to uphold FAO's values \n FAO, as a Specialized Agency of the United Nations, has a zero-tolerance policy for conduct that is incompatible with its status, objectives and mandate, including sexual exploitation and abuse, sexual harassment, abuse of authority and discrimination　　 \n All selected candidates will undergo rigorous reference and background checks \n All applications will be treated with the strictest confidentiality \n FAO’s commitment to environmental sustainability is integral to our strategic objectives and operations. \n Organizational Setting \n The Office of the Chief Scientist (OCS) of the Food and Agriculture Organization of the United Nations (FAO) leads the Organisation's science, technology and innovation (STI) agenda in support of its mandate to achieve food security, improve nutrition, promote sustainable agriculture and contribute to poverty reduction. The OCS works to ensure that the most rigorous and current scientific evidence shapes FAO's programmes, standards and policy advice. It oversees FAO's engagement with the global scientific community, manages the Organisation's research partnerships and coordinates the application of transformative technologies — including digital agriculture, biotechnology and data science — to FAO's work across its five strategic programme areas. The OCS operates globally, engaging with national governments, research institutions, universities, international organisations and the private sector to accelerate the translation of science and innovation into lasting improvements in people's lives. \n The Office of Chief Scientist is seeking motivated early-career specialists who can be called upon to conduct defined assignments in their areas of technical expertise. The specialists will contribute to the strategic and analytical work of the OCS on a flexible, assignment-by-assignment basis. \n Typical candidates must be highly motivated, intellectually rigorou"
+  },
+  {
+   "id_unica": "oit:1465618633",
+   "fuente": "OIT – Organización Internacional del Trabajo",
+   "vacante": "Coordinador (a) Nacional de Proyecto - NOA (DC)",
+   "empresa": "OIT",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://jobs.ilo.org/job/Tegucigalpa-Coordinador-%28a%29-Nacional-de-Proyecto-NOA-%28DC%29/1465618633/",
+   "paises": [
+    "Honduras"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "Tegucigalpa  · Tegucigalpa Coordinador (a) Nacional de Proyecto NOA (DC)",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-12",
+   "publicacion_aproximada": true,
+   "deadline": "2026-12-22",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Coordinador (a) Nacional de Proyecto - NOA (DC) Detalles del puesto | International Labour Organization \n Saltar al contenido principal \n Categorías de empleo \n Internacional \n Cooperación para el desarrollo \n Local \n Temporal \n Oficiales Profesionales Jóvenes y Pasantías \n Pasantías \n Ver todas las ofertas de trabajo \n Consultorías \n Trabajar en la OIT \n Idioma \n English (United Kingdom) \n Español (España) \n Français (France) \n Iniciar sesión / Consulte el perfil \n Categorías de empleo \n Internacional \n Cooperación para el desarrollo \n Local \n Temporal \n Oficiales Profesionales Jóvenes y Pasantías \n Pasantías \n Ver todas las ofertas de trabajo \n Consultorías \n Trabajar en la OIT \n Idioma \n English (United Kingdom) \n Español (España) \n Français (France) \n Iniciar sesión / Consulte el perfil \n Trabajar en la OIT \n Categorías de empleo \n Internacional \n Cooperación al desarrollo \n Local \n Temporal \n Oficiales Profesionales Jóvenes \n Pasantías \n Ver todas las ofertas de trabajo \n Consultorías \n Idioma \n English (United Kingdom) \n Español (España) \n Français (France) \n Iniciar sesión / Consulte el perfil \n Descripción del puesto \n Postular ahora\n Coordinador (a) Nacional de Proyecto - NOA (DC)\n Grado: NOA \n Número de la vacante: DC/TGU/NOA/2026/072\n Fecha de publicación: 11-12-2026\nFecha de cierre ( medianoche hora local ): 22-12-2026 \n Job ID: 13984 \n Departamento: OR–América Latina y el Caribe \n Unidad: ETD/OP-San José \n Lugar de destino: Tegucigalpa \n Tipo de contrato: Duración determinada \n Duración del contrato: 12 meses \n Pueden someter su candidatura:\n Los candidatos internos\n Los candidatos externos*\n *El proceso de reclutamiento para los puestos de funcionarios nacionales está sujeto a criterios específicos de contratación local y de elegibilidad.\n La OIT valora positivamente la diversidad de su personal y alienta las candidaturas de mujeres y hombres cualificados, con o sin discapacidad. Si no puede completar nuestro formulario de solicitud en línea debido a una discapacidad, por favor envíe un correo electrónico a nzuniga@ilo.org\n Los nombramientos efectuados con contrato de cooperación técnica no confieren expectativas de carrera en la OIT, una renovación automática de contrato, ni la conversión de éste con miras a una contratación de distinta índole en la Organización. Un año de contrato a plazo fijo será otorgado. Además, la prórroga de los contratos de cooperación técnica queda subordinada a varias condiciones incluyendo: la disponibilidad de fo"
   }
  ],
  "paginas_con_cambios": [],
@@ -744,9 +900,9 @@
   {
    "fuente": "EcoVadis",
    "prefijo": "ecovadis",
-   "total": 29,
+   "total": 30,
    "error": null,
-   "fuera": 29,
+   "fuera": 30,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -799,10 +955,10 @@
   {
    "fuente": "Pew Charitable Trusts",
    "prefijo": "pew",
-   "total": 0,
-   "error": "HTTP 429 (https://pewtrusts.wd5.myworkdayjobs.com/wday/cxs/pewtrusts/TrustsExternal/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 22,
+   "error": null,
+   "fuera": 18,
+   "antiguas": 4,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -865,9 +1021,9 @@
   {
    "fuente": "WRI – World Resources Institute",
    "prefijo": "wri",
-   "total": 21,
+   "total": 18,
    "error": null,
-   "fuera": 16,
+   "fuera": 13,
    "antiguas": 1,
    "duplicadas": 3,
    "candidatas": 1,
@@ -931,12 +1087,12 @@
   {
    "fuente": "Amazon Frontlines",
    "prefijo": "amazonfrontlines",
-   "total": 0,
+   "total": 1,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -989,8 +1145,8 @@
    "total": 49,
    "error": null,
    "fuera": 26,
-   "antiguas": 18,
-   "duplicadas": 5,
+   "antiguas": 17,
+   "duplicadas": 6,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1008,9 +1164,9 @@
   {
    "fuente": "Humanity & Inclusion",
    "prefijo": "hi",
-   "total": 74,
+   "total": 71,
    "error": null,
-   "fuera": 35,
+   "fuera": 32,
    "antiguas": 30,
    "duplicadas": 9,
    "candidatas": 0,
@@ -1030,10 +1186,10 @@
   {
    "fuente": "Teach For All",
    "prefijo": "teachforall",
-   "total": 8,
+   "total": 7,
    "error": null,
    "fuera": 2,
-   "antiguas": 5,
+   "antiguas": 4,
    "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
@@ -1206,9 +1362,9 @@
   {
    "fuente": "Ford Foundation",
    "prefijo": "ford",
-   "total": 5,
-   "error": null,
-   "fuera": 5,
+   "total": 0,
+   "error": "HTTP 429 (https://fordfoundation.wd1.myworkdayjobs.com/wday/cxs/fordfoundation/FordFoundationCareerP)",
+   "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1536,10 +1692,10 @@
   {
    "fuente": "CIP – Centro Internacional de la Papa (CGIAR)",
    "prefijo": "cip",
-   "total": 24,
+   "total": 14,
    "error": null,
-   "fuera": 9,
-   "antiguas": 7,
+   "fuera": 3,
+   "antiguas": 3,
    "duplicadas": 7,
    "candidatas": 1,
    "cerradas": 0
@@ -1701,9 +1857,9 @@
   {
    "fuente": "J-PAL LAC",
    "prefijo": "jpal",
-   "total": 51,
+   "total": 52,
    "error": null,
-   "fuera": 50,
+   "fuera": 51,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -1745,10 +1901,10 @@
   {
    "fuente": "Ipas",
    "prefijo": "ipas",
-   "total": 0,
-   "error": "HTTP 429 (https://ipas.wd5.myworkdayjobs.com/wday/cxs/ipas/Ipas/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 8,
+   "error": null,
+   "fuera": 7,
+   "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1789,12 +1945,12 @@
   {
    "fuente": "ONU (careers.un.org)",
    "prefijo": "onu",
-   "total": 411,
+   "total": 440,
    "error": null,
-   "fuera": 375,
+   "fuera": 403,
    "antiguas": 4,
-   "duplicadas": 26,
-   "candidatas": 6,
+   "duplicadas": 24,
+   "candidatas": 8,
    "cerradas": 0
   },
   {
@@ -1811,9 +1967,9 @@
   {
    "fuente": "UN Women",
    "prefijo": "unwomen",
-   "total": 31,
+   "total": 30,
    "error": null,
-   "fuera": 28,
+   "fuera": 27,
    "antiguas": 0,
    "duplicadas": 3,
    "candidatas": 0,
@@ -1822,23 +1978,23 @@
   {
    "fuente": "PNUD (UNDP)",
    "prefijo": "pnud",
-   "total": 106,
+   "total": 107,
    "error": null,
    "fuera": 86,
    "antiguas": 1,
-   "duplicadas": 19,
+   "duplicadas": 20,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "UNESCO",
    "prefijo": "unesco",
-   "total": 70,
+   "total": 72,
    "error": null,
-   "fuera": 45,
+   "fuera": 46,
    "antiguas": 0,
    "duplicadas": 19,
-   "candidatas": 6,
+   "candidatas": 7,
    "cerradas": 0
   },
   {
@@ -1872,6 +2028,28 @@
    "antiguas": 5,
    "duplicadas": 0,
    "candidatas": 5,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PMA – Programa Mundial de Alimentos (WFP)",
+   "prefijo": "pma",
+   "total": 0,
+   "error": "HTTP 429 (https://wfp.wd3.myworkdayjobs.com/wday/cxs/wfp/job_openings/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIT – Organización Internacional del Trabajo",
+   "prefijo": "oit",
+   "total": 34,
+   "error": null,
+   "fuera": 33,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 1,
    "cerradas": 0
   }
  ],

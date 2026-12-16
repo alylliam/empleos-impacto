@@ -776,8 +776,8 @@ def panda(url, raiz, pais):
 # abiertas con país, tipo de contrato y cierre. El RSS que se usaba antes traía solo las 11 últimas,
 # sin país ni cierre; por eso la FAO estuvo en "Solo aviso" hasta el 16/12/2026.
 FAO_PORTAL = "https://jobs.fao.org/careersection"
-# Programas que no son empleos: pasantías y fellows (regla del 4/12/2026). Voluntariado: fuera
-# mientras Lily no decida si entra (16/12/2026).
+# Programas que no son empleos: pasantías y fellows (regla del 4/12/2026) y voluntariado
+# (decisión de Lily, 16/12/2026).
 FAO_FUERA = ("Internship", "Fellows Programme", "Volunteer Programme")
 
 

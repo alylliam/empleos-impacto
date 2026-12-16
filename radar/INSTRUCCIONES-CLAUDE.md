@@ -40,7 +40,7 @@ python3 -c "import json; print(json.load(open('candidatas.json'))['resumen'])"
 - Revisa que `resumen.fecha` sea de hoy y de hace menos de 30 minutos. Si es vieja, trátalo igual que el caso anterior.
 - Si el archivo dice `"error": "notion"`: no cargues nada. Crea la fila de la corrida con Resultado = Falló y Notas = ese error y termina.
 
-El archivo tiene `resumen`, `candidatas`, `paginas_con_cambios`, `fao_ultimos_2_dias` y `fuentes`. Si `candidatas` y `paginas_con_cambios` están vacías, solo registra la corrida.
+El archivo tiene `resumen`, `candidatas`, `paginas_con_cambios` y `fuentes`. Si `candidatas` y `paginas_con_cambios` están vacías, solo registra la corrida.
 
 ## 2. Decidir cada candidata
 
@@ -141,7 +141,7 @@ Base "Radar · Corridas": `collection://42957661-8de0-8137-ba6a-000b91e366c8`. U
 - Fuentes caídas: las del `informe.md` (nombre y error, una por línea). Si una fuente aparece caída en la corrida anterior también, agrega "(2ª vez: revisar)". WWF México, Paraguay y Chile y Caribbean Biodiversity Fund bloquean a GitHub (403) y se leen desde la Mac los lunes y jueves: anótalas en una sola línea como "WWF MX/PY/CL y CBF: bloqueo conocido, se leen desde la Mac".
 - Para validar: "N en Para decidir" (las cargadas como Por revisar), o vacío si no hubo.
 - Resultado: OK (o Falló en los casos del paso 1). El vigía de GitHub le avisa a Lily por correo si una corrida falla o no aparece.
-- Notas: FAO de los últimos 2 días (título + link; 🌎 si nombra LATAM) y cualquier cosa rara.
+- Notas: cualquier cosa rara.
 
 No escribas en la página "Documentación Proceso" ni en la ficha técnica.
 

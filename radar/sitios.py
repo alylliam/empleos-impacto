@@ -2,9 +2,10 @@
 import html as htmlmod
 import json
 import re
+import urllib.parse
 import xml.etree.ElementTree as ET
 
-from util import (LARGO, FalloFuente, bajar, bajar_json, fecha_iso, fecha_texto, texto, paises_en, hoy)
+from util import (LARGO, FalloFuente, bajar, bajar_json, fecha_iso, fecha_texto, texto, paises_en, menciona_region, hoy)
 from plataformas import cierre_en_texto
 
 try:
@@ -771,16 +772,63 @@ def panda(url, raiz, pais):
     return out
 
 
+# FAO: se lee la búsqueda del portal Taleo (la misma que usa su página), que trae todas las vacantes
+# abiertas con país, tipo de contrato y cierre. El RSS que se usaba antes traía solo las 11 últimas,
+# sin país ni cierre; por eso la FAO estuvo en "Solo aviso" hasta el 16/12/2026.
+FAO_PORTAL = "https://jobs.fao.org/careersection"
+# Programas que no son empleos: pasantías y fellows (regla del 4/12/2026). Voluntariado: fuera
+# mientras Lily no decida si entra (16/12/2026).
+FAO_FUERA = ("Internship", "Fellows Programme", "Volunteer Programme")
+
+
 def fao():
-    url = ("https://jobs.fao.org/careersection/feed/joblist.rss?lang=en&portal=8105120163&searchtype=3"
-           "&f=null&s=1%7CD&a=null&multiline=true")
-    raw = bajar(url)
-    raiz = ET.fromstring(raw.encode("utf-8"))
-    out = []
-    for it in raiz.iter("item"):
-        link = htmlmod.unescape((it.findtext("link") or "").strip())
-        m = re.search(r"job=(\d+)", link)
-        desc = texto(it.findtext("description") or "", 1500)
-        out.append({"id": m.group(1) if m else link, "titulo": texto(it.findtext("title")), "url": link,
-                    "ubicacion": desc[:400], "publicado": fecha_iso(it.findtext("pubDate")), "cierre": None, "descripcion": desc})
+    out, pagina, total = [], 1, 1
+    while (pagina - 1) * 25 < total and pagina <= 10:
+        d = bajar_json(FAO_PORTAL + "/rest/jobboard/searchjobs?lang=en&portal=8105120163", metodo="POST",
+                       cabeceras={"tz": "GMT-04:00"},
+                       datos={"multilineEnabled": True, "pageNo": pagina,
+                              "sortingSelection": {"sortBySelectionParam": "3", "ascendingSortingOrder": "false"},
+                              "fieldData": {"fields": {"KEYWORD": "", "LOCATION": ""}, "valid": True},
+                              "filterSelectionParam": {"searchFilterSelections": []},
+                              "advancedSearchFiltersSelectionParam": {"searchFilterSelections": []}})
+        total = int((d.get("pagingData") or {}).get("totalCount") or 0)
+        lista = d.get("requisitionList") or []
+        for r in lista:
+            # columnas: título, n.º de aviso, categoría, tipo de contrato, lugares, publicación, cierre
+            c = r.get("column") or []
+            if len(c) < 7:
+                raise FalloFuente("la FAO cambió las columnas de su búsqueda")
+            numero, categoria, contrato = r.get("contestNo") or c[1], c[2] or "", c[3] or ""
+            if any(x in categoria or x in contrato for x in FAO_FUERA):
+                continue
+            try:
+                lugares = ", ".join(json.loads(c[4] or "[]"))
+            except ValueError:
+                lugares = c[4] or ""
+            out.append({"id": numero, "titulo": re.sub(r"\s+", " ", c[0] or "").strip(),
+                        "url": FAO_PORTAL + "/fao_external/jobdetail.ftl?lang=en&job=" + numero,
+                        "ubicacion": lugares, "remoto": "home-based" in lugares.lower(),
+                        "publicado": fecha_texto(c[5]), "cierre": fecha_texto((c[6] or "").split(",")[0]),
+                        "descripcion": "", "extra": "%s · %s" % (categoria, contrato), "detalle": _fao_detalle(numero)})
+        if not lista:
+            break
+        pagina += 1
     return out
+
+
+def _fao_detalle(numero):
+    """La ficha de la vacante trae sus datos en un campo oculto (initialHistory), separados por !|!."""
+    def f(a):
+        t = bajar(FAO_PORTAL + "/fao_external/jobdetail.ftl?lang=en&job=" + numero)
+        m = re.search(r'id="initialHistory"[^>]*value="([^"]*)"', t)
+        if not m:
+            raise FalloFuente("ficha de la FAO sin datos")
+        partes = [urllib.parse.unquote(x).replace("\\:", ":") for x in htmlmod.unescape(m.group(1)).split("!|!")]
+        a["descripcion"] = texto(" ".join(x[3:] for x in partes if x.startswith("!*!")), LARGO)
+        unidad = next((x for x in partes if re.match(r"^[A-Z]{2,8} - \S", x)), "")  # p. ej. "FRBOT - FAO Representation in Botswana"
+        a["ubicacion"] = " · ".join(filter(None, [a["ubicacion"], unidad]))
+        # "Home-Based" o "Various Locations" de una oficina de país o subregional fuera de LATAM no es
+        # remoto abierto: el Radar la deja fuera si esa oficina no está en LATAM.
+        if re.search(r"Representation in|Office (in|for)\b|Liaison Office", unidad) and not menciona_region(unidad):
+            a["lugar"] = unidad
+    return f

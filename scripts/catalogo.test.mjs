@@ -7,7 +7,7 @@ const ONG = 'ONG / sin fines de lucro';
 const cat = armarCatalogo([
   f('WWF (SmartRecruiters)', 'En el radar', ONG, 'WWF', 'WWF Ecuador'),
   f('WWF-Brasil (Gupy)', 'En el radar', ONG, 'WWF', 'WWF-Brasil'),
-  f('FAO', 'Solo aviso', 'ONU'),
+  f('FAO', 'En el radar', 'ONU'),
   f('BID (IDB)', 'En el radar', 'Multilateral / Banco de Desarrollo', 'BID'),
   f('matteria', 'En el radar', 'Agregador / bolsa de empleo'),
   f('PNUMA', 'Llega por otra fuente', 'ONU', 'PNUMA', 'UNEP; United Nations Environment Programme'),

@@ -2,9 +2,9 @@
 // Reglas simples y sin conexión, para poder probarlas (catalogo.test.mjs).
 //   - Nombre público (si está vacío, el de Fuente): el que se muestra. Mismo nombre = una sola organización.
 //   - Otros nombres (separados por ;): variantes que se unen bajo el nombre público.
-//   - Cuentan como revisadas las que están "En el radar" o "Solo aviso", sin los agregadores.
+//   - Cuentan como revisadas las que están "En el radar", sin los agregadores.
 
-const REVISADAS = new Set(['En el radar', 'Solo aviso']);
+const REVISADAS = new Set(['En el radar']);
 const TIPOS = {
   'ONG / sin fines de lucro': 'ong',
   'Investigación / universidad': 'inv',

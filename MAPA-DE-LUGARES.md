@@ -39,7 +39,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Base o página | Qué tiene |
 |---|---|
 | Vacantes Nuevas (`collection://89de640a-9552-465f-82f9-59ee24e9539e`) | Cada vacante. Opciones de Estado, País, Región, Tipo de organización, Modalidad, Vertical, Enfoque de impacto, Idioma. Las descripciones de los campos explican cada uno |
-| Sitios Web - Auditoría de APIs = ficha técnica (`collection://c7a3f02c-834f-4cdc-bb1b-40cbda4ebbe9`) | Una fila por fuente. Su Estado decide si el Radar la lee ("En el radar", "Solo aviso") y el sitio arma el catálogo de organizaciones con ella |
+| Sitios Web - Auditoría de APIs = ficha técnica (`collection://c7a3f02c-834f-4cdc-bb1b-40cbda4ebbe9`) | Una fila por fuente. Su Estado decide si el Radar la lee ("En el radar") y el sitio arma el catálogo de organizaciones con ella |
 | Radar · Organizaciones propuestas (`collection://42c57661-8de0-818e-87b9-000bead6feaa`) | Organizaciones propuestas por el Explorador y su decisión |
 | Radar · Descartadas | Vacantes revisadas y no cargadas (para no repetirlas) |
 | Radar · Corridas | Historial de cada corrida (no se edita) |

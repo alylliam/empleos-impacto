@@ -198,7 +198,7 @@ def main():
     if not solo:
         fuentes = [f for f in fuentes if con_onu or not f.get("onu")]
 
-    # La ficha técnica de Notion manda: si una fuente no está "En el radar" o "Solo aviso", no se lee.
+    # La ficha técnica de Notion manda: si una fuente no está "En el radar", no se lee.
     omitidas, aviso_ficha, ficha = [], None, None
     if not args.sin_notion:
         try:
@@ -213,7 +213,7 @@ def main():
         activas = []
         for f in fuentes:
             fila = por_prefijo.get(f["prefijo"])
-            if fila and fila["estado"] not in ("En el radar", "Solo aviso"):
+            if fila and fila["estado"] != "En el radar":
                 omitidas.append("%s (%s)" % (f["nombre"], fila["estado"]))
             else:
                 activas.append(f)
@@ -236,7 +236,7 @@ def main():
     with ThreadPoolExecutor(args.hilos) as ex:
         resultados = list(ex.map(correr_fuente, fuentes))
 
-    estado, pendientes, avisos_fao = [], [], []
+    estado, pendientes = [], []
     for f, avisos, err in resultados:
         e = {"fuente": f["nombre"], "prefijo": f["prefijo"], "total": len(avisos), "error": err,
              "fuera": 0, "antiguas": 0, "duplicadas": 0, "candidatas": 0, "cerradas": 0}
@@ -244,11 +244,6 @@ def main():
         for a in avisos:
             if not a.get("id") or not a.get("url"):
                 e["fuera"] += 1
-                continue
-            if f.get("aviso"):  # FAO: solo se lista
-                if a.get("publicado") and dias_desde(a["publicado"]) is not None and dias_desde(a["publicado"]) <= 2:
-                    a["paises"], _ = ubicar(a)
-                    avisos_fao.append({"titulo": a["titulo"], "url": a["url"], "publicado": a["publicado"], "latam": bool(a["paises"])})
                 continue
             if any((" " + norm(x) + " ") in (" " + norm(a.get("titulo")) + " ") for x in EXCLUIR):
                 e["fuera"] += 1
@@ -379,8 +374,8 @@ def main():
         "candidatas": len(candidatas), "aviso_notion": aviso_notion, "aviso_ficha": aviso_ficha,
         "omitidas_por_ficha": omitidas, "paginas_con_cambios": len(cambios),
     }
-    json.dump({"resumen": resumen, "candidatas": candidatas, "paginas_con_cambios": cambios,
-               "fao_ultimos_2_dias": avisos_fao, "fuentes": estado, "paginas_con_error": errores_vig},
+    json.dump({"resumen": resumen, "candidatas": candidatas, "paginas_con_cambios": cambios, "fuentes": estado,
+               "paginas_con_error": errores_vig},
               open(os.path.join(SALIDA, "candidatas.json"), "w"), ensure_ascii=False, indent=1)
 
     lineas = ["# Corrida del Radar %s" % resumen["fecha"], "",
@@ -406,8 +401,6 @@ def main():
     for e in sorted(estado, key=lambda x: -x["candidatas"]):
         lineas.append("| %s | %s | %d | %d | %d | %d | %d |" % (e["fuente"], "caída" if e["error"] else e["total"], e["fuera"],
                                                              e["antiguas"], e["duplicadas"], e["cerradas"], e["candidatas"]))
-    if avisos_fao:
-        lineas += ["", "## FAO (solo aviso, últimos 2 días)", ""] + ["- %s%s — %s" % ("🌎 " if x["latam"] else "", x["titulo"], x["url"]) for x in avisos_fao]
     open(os.path.join(SALIDA, "informe.md"), "w").write("\n".join(lineas) + "\n")
 
     print("\n".join(lineas[:6]))

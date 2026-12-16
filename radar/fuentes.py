@@ -9,7 +9,6 @@ Campos:
   vertical : lista de Vertical por defecto
   leer     : función que trae los avisos
   onu      : True = bloque ONU (solo en la corrida de la tarde)
-  aviso    : True = "Solo aviso" (no crea filas; se lista para Lily)
 """
 import plataformas as P
 import sitios as S
@@ -159,7 +158,7 @@ FUENTES = [
     F("UNESCO", "unesco", "UNESCO", ONU, [DS], lambda: S.sitemap_successfactors("careers.unesco.org", "DMY"), onu=True),
     F("OIM (IOM)", "oim", "OIM (IOM)", ONU, [DS], lambda: P.oracle_hcm("fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com", "CX_1001"), onu=True),
     F("WMO – Organización Meteorológica Mundial", "wmo", "OMM (WMO)", ONU, [CLIMA], lambda: P.oracle_hcm("estm.fa.em2.oraclecloud.com", "CX_5001"), onu=True),
-    F("FAO", "fao", "FAO", ONU, [AGRO], S.fao, onu=True, aviso=True),
+    F("FAO", "fao", "FAO", ONU, [AGRO], S.fao, onu=True),
 ]
 
 

@@ -13,7 +13,7 @@ Lo que Claude descarta queda en **Radar · Descartadas**, con el motivo, para qu
 
 ## La ficha técnica es el panel de control
 En "Sitios Web - Auditoría de APIs", la columna **Estado** decide qué se lee:
-- **En el radar** o **Solo aviso**: el programa la lee.
+- **En el radar**: el programa la lee.
 - **Fuera**, **Por decidir**, **Aprobada - bloqueada**: no se lee.
 - Páginas vigiladas: se vigilan salvo que estén en **Fuera**.
 

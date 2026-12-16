@@ -1,8 +1,8 @@
-# Corrida del Radar 2026-12-16 10:08
+# Corrida del Radar 2026-12-16 13:31
 
-- Fuentes revisadas: 104 · caídas: 9 · bloque ONU: omitido (mañana)
-- Vacantes ya conocidas en Notion: 1906
-- **Candidatas nuevas para revisar: 6**
+- Fuentes revisadas: 112 · caídas: 6 · bloque ONU: procesado
+- Vacantes ya conocidas en Notion: 1912
+- **Candidatas nuevas para revisar: 20**
 
 ## Páginas vigiladas con error
 
@@ -12,9 +12,6 @@
 ## Fuentes caídas
 
 - Pew Charitable Trusts: HTTP 429 (https://pewtrusts.wd5.myworkdayjobs.com/wday/cxs/pewtrusts/TrustsExternal/jobs)
-- WRI – World Resources Institute: HTTP 429 (https://wri.wd501.myworkdayjobs.com/wday/cxs/wri/WRI/jobs)
-- Open Society Foundations: HTTP 429 (https://osfglobal.wd5.myworkdayjobs.com/wday/cxs/osfglobal/OSF/jobs)
-- Ford Foundation: HTTP 429 (https://fordfoundation.wd1.myworkdayjobs.com/wday/cxs/fordfoundation/FordFoundationCareerP)
 - WWF México: HTTP 403 (https://www.wwf.org.mx/el_panda/convocatorias_y_bolsa_de_trabajo/)
 - WWF Paraguay: HTTP 403 (https://www.wwf.org.py/informate/convocatorias/)
 - WWF Chile: HTTP 403 (https://www.wwf.cl/quienes_somos/trabaja_con_nosotros/)
@@ -44,33 +41,32 @@
 
 | Fuente | Total | Fuera de LATAM | Antiguas | Ya cargadas | Cerradas | Candidatas |
 |---|---|---|---|---|---|---|
-| Humanity & Inclusion | 73 | 35 | 30 | 7 | 0 | 1 |
-| DT Global | 53 | 52 | 0 | 0 | 0 | 1 |
-| Instiglio | 1 | 0 | 0 | 0 | 0 | 1 |
-| CIP – Centro Internacional de la Papa (CGIAR) | 42 | 14 | 21 | 6 | 0 | 1 |
-| Prosper Global (ex Mercy Corps) | 35 | 28 | 3 | 3 | 0 | 1 |
-| CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR) | 99 | 82 | 10 | 6 | 0 | 1 |
+| ONU (careers.un.org) | 411 | 375 | 4 | 26 | 0 | 6 |
+| UNESCO | 70 | 45 | 0 | 19 | 0 | 6 |
+| FAO | 74 | 64 | 5 | 0 | 0 | 5 |
+| WRI – World Resources Institute | 21 | 16 | 1 | 3 | 0 | 1 |
+| Open Society Foundations | 3 | 1 | 0 | 1 | 0 | 1 |
+| CIP – Centro Internacional de la Papa (CGIAR) | 24 | 9 | 7 | 7 | 0 | 1 |
 | Enveritas | 4 | 0 | 3 | 1 | 0 | 0 |
 | FSC International | 3 | 3 | 0 | 0 | 0 | 0 |
 | Preferred by Nature | 10 | 10 | 0 | 0 | 0 | 0 |
 | Agroecology Fund | 0 | 0 | 0 | 0 | 0 | 0 |
 | Solidaridad LATAM | 30 | 4 | 25 | 1 | 0 | 0 |
 | IICA | 50 | 0 | 50 | 0 | 0 | 0 |
-| Kiwa | 170 | 167 | 0 | 3 | 0 | 0 |
+| Kiwa | 172 | 169 | 0 | 3 | 0 | 0 |
 | Sistema B | 1 | 1 | 0 | 0 | 0 | 0 |
 | Oxfam LAC | 0 | 0 | 0 | 0 | 0 | 0 |
 | EcoVadis | 29 | 29 | 0 | 0 | 0 | 0 |
 | Assent | 15 | 15 | 0 | 0 | 0 | 0 |
-| Sedex | 8 | 7 | 1 | 0 | 0 | 0 |
+| Sedex | 7 | 6 | 1 | 0 | 0 | 0 |
 | Prewave | 8 | 8 | 0 | 0 | 0 | 0 |
-| The Nature Conservancy | 77 | 70 | 2 | 5 | 0 | 0 |
+| The Nature Conservancy | 78 | 71 | 2 | 5 | 0 | 0 |
 | Pew Charitable Trusts | caída | 0 | 0 | 0 | 0 | 0 |
 | GGGI – Global Green Growth Institute | 16 | 13 | 0 | 3 | 0 | 0 |
 | Conservation International | 14 | 12 | 0 | 2 | 0 | 0 |
 | Ashoka | 9 | 9 | 0 | 0 | 0 | 0 |
 | IDRC – Centro Internacional de Investigaciones para el Desarrollo | 1 | 1 | 0 | 0 | 0 | 0 |
 | IFPRI – International Food Policy Research Institute | 8 | 8 | 0 | 0 | 0 | 0 |
-| WRI – World Resources Institute | caída | 0 | 0 | 0 | 0 | 0 |
 | MiracleFeet | 3 | 2 | 0 | 1 | 0 | 0 |
 | Thousand Currents | 0 | 0 | 0 | 0 | 0 | 0 |
 | Sustainable Harvest International | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -80,9 +76,10 @@
 | Climate Tracker América Latina | 20 | 0 | 19 | 1 | 0 | 0 |
 | Clean Air Task Force (CATF) | 4 | 4 | 0 | 0 | 0 | 0 |
 | CARDI | 20 | 0 | 20 | 0 | 0 | 0 |
-| CARE USA | 20 | 18 | 0 | 2 | 0 | 0 |
-| WWF (SmartRecruiters) | 50 | 27 | 18 | 5 | 0 | 0 |
+| CARE USA | 22 | 20 | 0 | 2 | 0 | 0 |
+| WWF (SmartRecruiters) | 49 | 26 | 18 | 5 | 0 | 0 |
 | Ember | 2 | 2 | 0 | 0 | 0 | 0 |
+| Humanity & Inclusion | 74 | 35 | 30 | 9 | 0 | 0 |
 | Equality Now | 2 | 2 | 0 | 0 | 0 | 0 |
 | Teach For All | 8 | 2 | 5 | 1 | 0 | 0 |
 | Heifer International | 19 | 17 | 1 | 1 | 0 | 0 |
@@ -94,11 +91,12 @@
 | GFI – Good Food Institute | 0 | 0 | 0 | 0 | 0 | 0 |
 | Access Now | 0 | 0 | 0 | 0 | 0 | 0 |
 | Open Contracting Partnership | 0 | 0 | 0 | 0 | 0 | 0 |
+| DT Global | 52 | 51 | 0 | 1 | 0 | 0 |
+| Instiglio | 1 | 0 | 0 | 1 | 0 | 0 |
 | Chemonics | 2 | 1 | 1 | 0 | 0 | 0 |
 | Fundação Itaú | 9 | 0 | 4 | 5 | 0 | 0 |
 | Fundación Avina | 1 | 1 | 0 | 0 | 0 | 0 |
-| Open Society Foundations | caída | 0 | 0 | 0 | 0 | 0 |
-| Ford Foundation | caída | 0 | 0 | 0 | 0 | 0 |
+| Ford Foundation | 5 | 5 | 0 | 0 | 0 | 0 |
 | Luminate | 5 | 5 | 0 | 0 | 0 | 0 |
 | Fondo Acción | 30 | 0 | 29 | 1 | 0 | 0 |
 | IPAM Amazônia | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -110,7 +108,7 @@
 | Human Rights Watch | 18 | 18 | 0 | 0 | 0 | 0 |
 | Watershed | 42 | 31 | 8 | 3 | 0 | 0 |
 | Sylvera | 10 | 9 | 1 | 0 | 0 | 0 |
-| FAS – Fundação Amazônia Sustentável | 6 | 0 | 3 | 3 | 0 | 0 |
+| FAS – Fundação Amazônia Sustentável | 5 | 0 | 3 | 2 | 0 | 0 |
 | Idesam | 7 | 4 | 0 | 3 | 0 | 0 |
 | ISA – Instituto Socioambiental | 3 | 1 | 0 | 2 | 0 | 0 |
 | ICV – Instituto Centro de Vida | 8 | 0 | 8 | 0 | 0 | 0 |
@@ -127,11 +125,12 @@
 | Control Union Chile | 1 | 0 | 0 | 1 | 0 | 0 |
 | Pegas con Sentido | 15 | 0 | 13 | 2 | 0 | 0 |
 | Ecocert | 0 | 0 | 0 | 0 | 0 | 0 |
-| BID (IDB) | 20 | 9 | 0 | 11 | 0 | 0 |
+| BID (IDB) | 21 | 10 | 0 | 11 | 0 | 0 |
 | Alliance Bioversity-CIAT | 52 | 32 | 17 | 3 | 0 | 0 |
 | IPA (Innovations for Poverty Action) | 24 | 22 | 0 | 1 | 1 | 0 |
 | SIG (Spatial Informatics Group) | 14 | 12 | 0 | 2 | 0 | 0 |
 | Cosecha Partners | 8 | 0 | 0 | 8 | 0 | 0 |
+| Prosper Global (ex Mercy Corps) | 35 | 28 | 3 | 4 | 0 | 0 |
 | Rare | 7 | 4 | 0 | 3 | 0 | 0 |
 | Caribbean Climate-Smart Accelerator (CCSA) | 0 | 0 | 0 | 0 | 0 | 0 |
 | CCCCC – Centro de Cambio Climático de la Comunidad del Caribe | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -143,8 +142,14 @@
 | WWF Bolivia | 0 | 0 | 0 | 0 | 0 | 0 |
 | J-PAL LAC | 51 | 50 | 0 | 1 | 0 | 0 |
 | CATIE – Centro Agronómico Tropical de Investigación y Enseñanza | 20 | 0 | 19 | 1 | 0 | 0 |
+| CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR) | 99 | 82 | 10 | 7 | 0 | 0 |
 | FHI 360 | caída | 0 | 0 | 0 | 0 | 0 |
 | Ipas | caída | 0 | 0 | 0 | 0 | 0 |
-| WUSC – World University Service of Canada | 13 | 11 | 2 | 0 | 0 | 0 |
+| WUSC – World University Service of Canada | 12 | 10 | 2 | 0 | 0 | 0 |
 | Cuso International | 0 | 0 | 0 | 0 | 0 | 0 |
 | Mercy For Animals | 4 | 4 | 0 | 0 | 0 | 0 |
+| UNICEF | 6 | 0 | 1 | 5 | 0 | 0 |
+| UN Women | 31 | 28 | 0 | 3 | 0 | 0 |
+| PNUD (UNDP) | 106 | 86 | 1 | 19 | 0 | 0 |
+| OIM (IOM) | 147 | 135 | 0 | 12 | 0 | 0 |
+| WMO – Organización Meteorológica Mundial | 3 | 2 | 0 | 1 | 0 | 0 |

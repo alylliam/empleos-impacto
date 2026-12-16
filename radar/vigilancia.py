@@ -70,6 +70,10 @@ PAGINAS = [
     ("FRIDA – Fondo de Jóvenes Feministas", "frida", "https://youngfeministfund.org/join-us/", FUN, ["Desarrollo Social"], None),
     # Consultoras de desarrollo (15/12/2026, pedido de Lily)
     ("Creative Associates International", "creative", "https://www.creativeassociatesinternational.com/careers/openings/", EMP, ["Desarrollo Social"], None),
+    # Multilaterales y bancos con página fija (16/12/2026, pedido de Lily)
+    ("FONPLATA – Banco de Desarrollo", "fonplata", "https://fonplata.org/en/opportunities/staff-recruitment", MUL, ["Finanzas", "Desarrollo Social"], None),
+    ("Banco de Desarrollo del Caribe (CDB)", "cdb", "https://www.caribank.org/work-with-us/careers/open-positions", MUL, ["Finanzas", "Desarrollo Social"], "Barbados"),
+    ("UICN – Unión Internacional para la Conservación de la Naturaleza", "uicn", "https://www.iucn.org/involved/jobs/", MUL, ["Naturaleza"], None),
 ]
 
 _EMPLEO = re.compile(

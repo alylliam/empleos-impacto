@@ -159,6 +159,9 @@ FUENTES = [
     F("OIM (IOM)", "oim", "OIM (IOM)", ONU, [DS], lambda: P.oracle_hcm("fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com", "CX_1001"), onu=True),
     F("WMO – Organización Meteorológica Mundial", "wmo", "OMM (WMO)", ONU, [CLIMA], lambda: P.oracle_hcm("estm.fa.em2.oraclecloud.com", "CX_5001"), onu=True),
     F("FAO", "fao", "FAO", ONU, [AGRO], S.fao, onu=True),
+    # Multilaterales (16/12/2026, pedido de Lily). El PMA usa Workday: se lee desde la Mac (bloqueadas.py)
+    F("PMA – Programa Mundial de Alimentos (WFP)", "pma", "PMA (WFP)", ONU, [AGRO], lambda: P.workday("wfp.wd3.myworkdayjobs.com", "wfp", "job_openings"), onu=True),
+    F("OIT – Organización Internacional del Trabajo", "oit", "OIT", ONU, [DS], lambda: S.sitemap_successfactors("jobs.ilo.org", "DMY"), onu=True),
 ]
 
 

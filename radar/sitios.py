@@ -141,7 +141,7 @@ def _detalle_sf(url, formato_cierre):
             a["clave_id"], a["url"] = n.group(1), final
         m = re.search(r'<title>([^<]+)</title>', t)
         if m:
-            a["titulo"] = re.sub(r"\s*Job Details\s*$", "", htmlmod.unescape(m.group(1)).split("|")[0]).strip()
+            a["titulo"] = re.sub(r"\s*(Job Details|Detalles del puesto|Détails de l'offre)\s*$", "", htmlmod.unescape(m.group(1)).split("|")[0]).strip()
         m = re.search(r'Posted"\s+content="([^"]+)"', t) or re.search(r'datePosted"\s*:\s*"([^"]+)"', t)
         if m:
             a["publicado"] = fecha_iso(m.group(1))

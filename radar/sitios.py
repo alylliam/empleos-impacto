@@ -864,3 +864,50 @@ def _fao_detalle(numero):
         if re.search(r"Representation in|Office (in|for)\b|Liaison Office", unidad) and not menciona_region(unidad):
             a["lugar"] = unidad
     return f
+
+
+# EEAS: cada delegación de la UE tiene una dirección /delegations/<slug>/. Solo las de LATAM y el Caribe.
+_EEAS_DELEGACIONES = {
+    "argentina": "Argentina", "bolivia": "Bolivia", "brazil": "Brasil", "chile": "Chile", "colombia": "Colombia",
+    "costa-rica": "Costa Rica", "cuba": "Cuba", "dominican-republic": "República Dominicana", "ecuador": "Ecuador",
+    "el-salvador": "El Salvador", "guatemala": "Guatemala", "guyana": "Guyana", "haiti": "Haití",
+    "honduras": "Honduras", "jamaica": "Jamaica", "mexico": "México", "nicaragua": "Nicaragua", "panama": "Panamá",
+    "paraguay": "Paraguay", "peru": "Perú", "uruguay": "Uruguay", "venezuela": "Venezuela", "barbados": "Barbados",
+    "trinidad-and-tobago": "Trinidad y Tobago", "belize": "Belice",
+}
+
+
+def eeas():
+    """Delegaciones de la UE en LATAM (EEAS). La lista general trae todas las delegaciones del mundo; robots.txt
+    no deja usar sus filtros (?f[...]) ni /vacancies/*, así que se leen las 2 primeras páginas sin filtro (cerca
+    de un mes) y se filtra aquí. El sitio responde 429 si se piden muchas páginas seguidas: pausa entre páginas.
+    Las pasantías ("Trainee") quedan fuera."""
+    import time
+    out, vistos = [], set()
+    for p in range(2):
+        if p:
+            time.sleep(6)
+        t = bajar("https://www.eeas.europa.eu/filter-page/vacancies_en?page=%d" % p)
+        for b in t.split("node--type-vacancy node--view-mode")[1:]:
+            m = re.search(r'card-title">\s*<a\s+href="?(/delegations/([a-z-]+)/([^" >]+?)_en)"?\s*>(.*?)</a>', b, re.S)
+            if not m or m.group(1) in vistos:
+                continue
+            vistos.add(m.group(1))
+            pais = _EEAS_DELEGACIONES.get(m.group(2))
+            cat = re.search(r'field--name-field-category.*?field__item">(.*?)<', b, re.S)
+            categoria = texto(cat.group(1)) if cat else ""
+            if not pais or re.search(r"(?i)trainee", categoria):
+                continue
+            cierre = re.search(r'field--name-field-deadline.*?datetime="([^"]+)"', b, re.S)
+            cierre = fecha_iso(cierre.group(1)) if cierre else None
+            if cierre and cierre < hoy().isoformat():
+                continue
+            lugar = re.search(r'field--name-field-location-text.*?field__item">(.*?)<', b, re.S)
+            url = "https://www.eeas.europa.eu" + m.group(1)
+            a = {"id": m.group(3), "titulo": texto(m.group(4)), "url": url,
+                 "empresa": "Delegación de la Unión Europea en " + pais,
+                 "ubicacion": ", ".join(filter(None, [texto(lugar.group(1)) if lugar else "", pais])),
+                 "publicado": None, "cierre": cierre, "descripcion": ""}
+            a["detalle"] = _detalle_texto(url)
+            out.append(a)
+    return out

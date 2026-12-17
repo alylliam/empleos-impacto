@@ -335,7 +335,38 @@ def workable(cuenta):
         out.append({"id": j.get("shortcode"), "titulo": j.get("title"), "url": j.get("url"),
                     "ubicacion": locs + (" (remote)" if j.get("telecommuting") else ""), "remoto": bool(j.get("telecommuting")),
                     "publicado": fecha_iso(j.get("published_on") or j.get("created_at")), "cierre": None, "descripcion": ""})
+    vistos = {}
+    for a in out:
+        if a.get("id") in vistos:  # mismo aviso en varias ciudades: se baja una vez
+            a["cierre"], a["descripcion"] = vistos[a["id"]]
+            continue
+        _workable_detalle(cuenta, a)
+        vistos[a.get("id")] = (a["cierre"], a["descripcion"])
     return out
+
+
+_CIERRE_FUERTE = r"(fecha m[aá]xima|fecha l[ií]mite|deadline|closing date|apply by|date limite|data limite)"
+
+
+def _workable_detalle(cuenta, a):
+    """Workable no trae cierre en un campo: se baja el aviso y se busca la fecha en el texto
+    (ej. HI "Fecha máxima de postulación: 03 de enero de 2027"). Solo avisos de LATAM o remotos.
+    Primero las palabras fuertes, para no tomar "contrato hasta el 30 de septiembre" como cierre."""
+    if not a.get("id") or not (a.get("remoto") or paises_en((a.get("ubicacion") or "") + " " + (a.get("titulo") or ""))):
+        return
+    try:
+        d = bajar_json("https://apply.workable.com/api/v2/accounts/%s/jobs/%s" % (cuenta, a["id"]))
+    except Exception:
+        return
+    cuerpo = texto(" ".join(d.get(k) or "" for k in ("description", "requirements", "benefits")), 20000)
+    cierre = None
+    for m in re.finditer(_CIERRE_FUERTE, cuerpo, re.I):
+        cierre = fecha_texto(cuerpo[m.start():m.start() + 120])
+        if cierre:
+            break
+    a["cierre"] = a.get("cierre") or cierre
+    if not a.get("descripcion"):
+        a["descripcion"] = cuerpo[:LARGO]
 
 
 def sig():
@@ -629,6 +660,7 @@ def cuso():
         if re.search(r"(?i)volunteer placement|as a volunteer|canadian citizens|permanent residents? of canada", cuerpo):
             continue
         a["descripcion"] = cuerpo[:LARGO]
+        a["cierre"] = cierre_en_texto(cuerpo)
         out.append(a)
     return out
 

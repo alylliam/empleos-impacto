@@ -75,6 +75,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | bandeja-de-vacantes | Mac, lunes a viernes 9:00 y 15:00 (1 h antes de cada Radar) | Skill agregar-vacantes |
 | fuentes-desde-la-mac | Mac | `radar/bloqueadas.py` y skill agregar-vacantes |
 | carruseles-del-lunes | Mac, viernes | Skill post-vacante-linkedin |
+| lista-cierran-28-12 | Mac, una vez: mié 23/12 17:00 Chile (post del lun 28/12, feriado de Lily) | Skill post-vacante-linkedin |
 | Workflows de GitHub | GitHub | Ver `.github/workflows/` |
 
 ### 5. Fuera de Claude

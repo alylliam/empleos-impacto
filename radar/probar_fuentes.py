@@ -57,3 +57,13 @@ def leer(f):
 with ThreadPoolExecutor(3) as ex:
     for linea in ex.map(leer, [f for f in fuentes.FUENTES if f["prefijo"] in ("tnc", "pew", "wri")]):
         print(linea, flush=True)
+
+# Sitios que no envían su certificado intermedio: se leen con radar/certificados/intermedios.pem (util.bajar).
+from util import FalloFuente, bajar
+
+for nombre, url in (("AECID", "https://www.aecid.gob.es/activos"),):
+    t = time.time()
+    try:
+        print("certific.  %-13s OK: %d caracteres (%ds)" % (nombre, len(bajar(url)), time.time() - t), flush=True)
+    except FalloFuente as e:
+        print("certific.  %-13s FALLA: %s" % (nombre, str(e)[:80]), flush=True)

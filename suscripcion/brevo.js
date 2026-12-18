@@ -1,7 +1,16 @@
 // Lo único que habla con Brevo.
+// CAMPOS: la única lista de datos que se guardan de cada suscriptor, con las palabras con que los nombra la política de privacidad.
+// Para sumar un campo: agregarlo aquí y nombrarlo en site/privacidad.html (una prueba lo exige), y actualizar la página
+// "Manejo de datos brevo" en Notion (ver la fila "Datos de suscriptores" en MAPA-DE-LUGARES.md). brevo() no guarda campos que no estén aquí.
+export const CAMPOS = {
+  REGIONES: 'lugares', PAISES: 'lugares', MODALIDADES: 'modalidad', TEMAS: 'temas', FRECUENCIA: 'frecuencia',
+  CONFIRMADO: 'la fecha en que confirmaste', ULTIMO_ENVIO: 'la del último correo', ORIGEN: 'si llegaste desde un enlace', MOTIVO_BAJA: 'el motivo',
+};
 export const LISTAS = { diaria: 'Boletín diario', semanal: 'Boletín cada lunes' };
 const REMITENTE = { name: 'Empleos con Impacto LATAM', email: 'boletin@empleosconimpacto.com' };
 export async function brevo(clave, metodo, ruta, cuerpo) {
+  const otro = Object.keys(cuerpo?.attributes || {}).find(k => !(k in CAMPOS));
+  if (otro) throw new Error(`Campo ${otro} sin registrar en CAMPOS (brevo.js) ni en la política de privacidad`);
   const r = await fetch('https://api.brevo.com/v3' + ruta, {
     method: metodo,
     headers: { 'api-key': clave, 'content-type': 'application/json', accept: 'application/json' },
@@ -45,7 +54,7 @@ export async function leer(clave, correo) {
 // Baja: deja el correo bloqueado (para no volver a escribirle) y el motivo, si lo dio. Borra todo lo demás.
 export async function baja(clave, correo, motivo) {
   const ids = await idsListas(clave);
-  const attributes = { REGIONES: '', PAISES: '', MODALIDADES: '', TEMAS: '', FRECUENCIA: '', CONFIRMADO: '', ULTIMO_ENVIO: '', ORIGEN: '' };
+  const attributes = Object.fromEntries(Object.keys(CAMPOS).filter(k => k !== 'MOTIVO_BAJA').map(k => [k, '']));
   if (motivo) attributes.MOTIVO_BAJA = motivo;
   const ruta = '/contacts/' + encodeURIComponent(correo);
   try {

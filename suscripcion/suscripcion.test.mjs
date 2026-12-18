@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { limpiar, correoValido, origenValido, resumen } from './opciones.js';
 import { crear, abrir } from './token.js';
 import worker, { Contador } from './index.js';
-import { brevo } from './brevo.js';
+import { brevo, CAMPOS } from './brevo.js';
+import { readFileSync } from 'node:fs';
 import { CORREOS_DIA } from './opciones.js';
 
 const K = 'x'.repeat(40), S = 'https://empleosconimpacto.com';
@@ -147,4 +148,13 @@ test('los errores de Brevo nunca muestran el correo', async () => {
   const error = await brevo('k', 'PUT', '/falla/ana%40correo.com').catch(x => x);
   assert.equal(error.message, 'Brevo PUT /falla: 400 invalid_parameter');
   assert.ok(!JSON.stringify({ ...error }).includes('ana'));
+});
+
+test('cada dato que se guarda en Brevo está en la política de privacidad', async () => {
+  const pol = readFileSync(new URL('../site/privacidad.html', import.meta.url), 'utf8').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ');
+  for (const [k, palabras] of Object.entries(CAMPOS)) assert.ok(pol.includes(palabras), `${k}: privacidad.html no dice "${palabras}"`);
+  // Un campo sin registrar no se guarda.
+  await assert.rejects(brevo('k', 'PUT', '/contacts/a', { attributes: { NOMBRE: 'Ana' } }), /sin registrar/);
+  // preparar-brevo.mjs crea los campos desde la misma lista.
+  assert.ok(readFileSync(new URL('./preparar-brevo.mjs', import.meta.url), 'utf8').includes('Object.keys(CAMPOS)'));
 });

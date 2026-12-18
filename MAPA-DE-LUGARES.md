@@ -45,6 +45,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Radar · Corridas | Historial de cada corrida (no se edita) |
 | Bandeja de vacantes (`collection://42c57661-8de0-816b-975d-000b1fb81fde`) | Links que Lily guarda para cargar |
 | Métricas semanales | Números de cada semana |
+| Manejo de datos brevo (`42d57661-8de0-81ba-9a74-cd059bb2a51c`) | Qué datos guarda Brevo de cada suscriptor y qué hacer si alguien pide verlos, corregirlos o borrarlos |
 | Página "Empleos con Impacto LATAM" y "3. Documentación" | Resumen del proyecto y documentos de trabajo |
 
 ### 3. Carpeta local "Claude-Job Board" (Mac)
@@ -94,4 +95,5 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Lista de países (sumar o sacar un país) | Opción de País en Vacantes (Notion); `radar/util.py` (PAISES y sus alias); `suscripcion/opciones.js` (REGIONES; la prueba `scripts/paises.test.mjs` exige que sea igual a la del Radar); republicar el sitio; memoria. País nunca lleva "Otro" ni "Remoto" |
 | Textos públicos (nombre, lema, promesas) | `site/index.html`; `site/privacidad.html`; `boletin/`; `suscripcion/`; `marca/`; página de LinkedIn; memoria |
 | Diseño o marca | `marca/`; `site/index.html`; `boletin/correo.mjs`; skill post-vacante-linkedin; memoria |
+| Datos de suscriptores (un campo nuevo en Brevo, otro plazo, otra herramienta que reciba datos) | `CAMPOS` en `suscripcion/brevo.js` (la única lista; `brevo()` no guarda campos que no estén ahí); `site/privacidad.html` (la prueba `suscripcion.test.mjs` exige que nombre cada campo); página "Manejo de datos brevo" en Notion; `README.md` si cambia una herramienta; memoria |
 | Servicio o herramienta nueva | Workflows y secretos de GitHub; `README.md`; este mapa; memoria |

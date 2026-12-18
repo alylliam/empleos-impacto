@@ -90,7 +90,7 @@ Qué haces tú:
 - Si viene vacía, lee el aviso y decide tú con los mismos tres pasos:
   - **Consultorías:** si los entregables piden ir a un lugar (terreno, visitas, atención a personas, talleres presenciales, oficina), es Presencial. Si solo son documentos o productos y no piden estar en un lugar, es Remoto.
   - **Si el aviso habla de remoto y de presencial a la vez:** si dice días en oficina, es Híbrido; si no, manda la frase más concreta sobre este cargo.
-  - **Si con todo eso no se puede saber:** déjala vacía y escribe en Notas "Modalidad no indicada en el aviso". **No es una duda:** se carga como Nueva y se publica.
+  - **Si con todo eso no se puede saber:** déjala vacía y escribe en Notas "Modalidad no indicada en el aviso". **No es una duda:** se carga como Nueva y se publica. Le llega igual a quien filtra por modalidad, con la etiqueta "Modalidad no indicada" (Lily, 18/12/2026). La Región, en cambio, nunca queda vacía: sin ella no le llega a quien filtra por lugar.
 
 Valores: Presencial / Híbrido / Remoto, o vacía (la web la muestra como "No indicada"). Desde dónde se puede postular una remota lo dice la Región (LATAM, Américas, Global), no la Modalidad. Las opciones viejas "Remoto – LATAM", "Remoto – Américas" y "Remoto – global" ya no existen (el 18/12/2026 todas las vacantes pasaron a "Remoto").
 

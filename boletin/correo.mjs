@@ -1,8 +1,9 @@
 // Arma el correo de una persona: { asunto, html }, o null si no hay nada que mandarle.
 import { cierraPronto, delCorreo, dias, paramsSuscripcion, ponerCorreo, restar } from './calce.mjs';
+import { COLOR, SERIF, SANS, botonCorreo, marcoCorreo } from './marca.mjs'; // letras, colores y logo: la única copia
+import { resumen } from '../suscripcion/opciones.js';
 const COL = { 'Desarrollo Social': '#FFB39B', Naturaleza: '#B9E68A', Agro: '#F5C451', Clima: '#8FD3F4', Finanzas: '#CBBEFF' };
-const SERIF = "'IBM Plex Serif',Georgia,'Times New Roman',serif", SANS = "'Familjen Grotesk','Helvetica Neue',Arial,sans-serif";
-const NAVY = '#1B2A41', VERDE = '#0E6655', SUAVE = '#4A5263', FINA = '#CDBFA3', PAPEL = '#F3ECDD', ROJO = '#9B1C10';
+const { navy: NAVY, verde: VERDE, suave: SUAVE, fina: FINA, rojo: ROJO } = COLOR;
 const MES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' ');
 const DIA = 'Domingo Lunes Martes Miércoles Jueves Viernes Sábado'.split(' ');
 // Remota sin país: la Región dice desde dónde se puede postular.
@@ -34,7 +35,7 @@ function seccion(titulo, color, l, tope, hoy, sitio, resto = l.length - tope) {
   return `<tr><td style="padding:0 0 30px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">${cab}<tr>${c('Cierre')}${c('Vacante')}</tr>${l.slice(0, tope).map(v => fila(v, hoy)).join('')}${mas}</table></td></tr>`;
 }
 const L = (u, x) => `<a href="${u}" style="color:${NAVY}">${x}</a>`;
-const boton = (sitio, texto) => `<a href="${sitio}" target="_blank" style="display:inline-block;background:${NAVY};color:#FFFDF8;font-family:${SANS};font-size:16px;font-weight:600;text-decoration:none;padding:13px 20px;border-radius:3px">${texto}</a>`;
+const boton = botonCorreo;
 // Enlaces al sitio. Sin `correo`: todas las abiertas que calzan con la suscripción (misma regla, calza).
 // Con `correo` (delCorreo): solo las vacantes de ese correo, las mismas y en el mismo número.
 // utm_campaign dice de qué correo vino el clic: diario-26-12-16, semanal-26-12-14 o bienvenida.
@@ -47,17 +48,11 @@ const enlaceSitio = (p, campana, correo) => {
 const perfil = p => [[...p.regiones, ...p.paises].join(', ') || 'Toda LATAM', p.modalidades.join(', ') || 'Todas las modalidades', p.temas.join(', ') || 'Todos los temas'].join(' · ');
 const fechaLarga = hoy => { const [a, m, d] = hoy.split('-').map(Number); return `${DIA[new Date(hoy + 'T12:00:00Z').getUTCDay()]} ${d} de ${MES[m - 1]} de ${a}`; };
 const cambiar = (p, enlaces, extra = '') => `<tr><td style="padding:0 0 ${extra ? 22 : 18}px;font-family:${SANS};font-size:15px;line-height:1.55;color:${SUAVE}">Pediste: <b style="color:${NAVY}">${e(perfil(p))}${extra}</b><br><a href="${enlaces.cambiar}" style="color:${VERDE};font-weight:600">Cambiar lo que recibo</a></td></tr>`;
-// Lo que comparten todos los correos: cabecera, cuerpo y pie.
-const pagina = ({ titulo, previa, fecha, cuerpo, pie }) => `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>${e(titulo)}</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=Familjen+Grotesk:wght@400;600;700&display=swap"></head>
-<body style="margin:0;padding:0;background:${PAPEL}">${previa ? `<div style="display:none;max-height:0;overflow:hidden">${previa}</div>` : ''}
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${PAPEL}"><tr><td align="center" style="padding:20px 16px">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;text-align:left">
-<tr><td align="center" style="font-family:${SERIF};font-size:33px;line-height:1.05;font-weight:600;color:${NAVY};letter-spacing:-.5px;padding:6px 0 14px">Empleos <em style="font-weight:400">con</em> Impacto<div style="font-family:${SANS};font-size:12px;letter-spacing:3px;color:${VERDE};padding-top:7px">LATAM</div></td></tr>
-<tr><td style="border-top:3px solid ${NAVY};border-bottom:1px solid ${NAVY};height:4px;line-height:4px;font-size:0">&nbsp;</td></tr>
-${fecha ? `<tr><td align="center" style="border-bottom:1px solid ${NAVY};padding:9px 0;font-family:${SANS};font-size:14px;color:${NAVY}">${fecha}</td></tr>\n` : ''}<tr><td style="padding:26px 0 ${fecha ? 16 : 12}px;font-family:${SERIF};font-size:32px;line-height:1.14;font-weight:600;color:${NAVY}">${e(titulo)}</td></tr>
+// Lo que comparten el boletín y la bienvenida: fecha, título, cuerpo y pie, dentro del marco de la marca (marca.mjs).
+const pagina = ({ titulo, previa, fecha, cuerpo, pie }) => marcoCorreo({ titulo: e(titulo), previa,
+  cuerpo: `${fecha ? `<tr><td align="center" style="border-bottom:1px solid ${NAVY};padding:9px 0;font-family:${SANS};font-size:14px;color:${NAVY}">${fecha}</td></tr>\n` : ''}<tr><td style="padding:26px 0 ${fecha ? 16 : 12}px;font-family:${SERIF};font-size:32px;line-height:1.14;font-weight:600;color:${NAVY}">${e(titulo)}</td></tr>
 ${cuerpo}<tr><td style="padding:22px 0 0"><div style="border-top:3px solid ${NAVY};padding-top:16px;font-family:${SANS};font-size:14px;line-height:1.6;color:${SUAVE}">${pie}</div></td></tr>
-</table></td></tr></table></body></html>`;
+` });
 
 // completo = sin tope de vacantes (para la muestra que revisa Lily).
 // abiertas = todas las abiertas que calzan con la persona; desde = el corte de las nuevas (elegir).
@@ -108,6 +103,14 @@ ${punto(`<b style="color:${NAVY}">${primerBoletin(p, hoy)}</b>`)}${punto(p.frecu
   : 'Cada lunes recibirás las vacantes nuevas de la semana y las que cierran en los próximos 7 días, para que no se te pasen. Si no hay nada que calce, esa semana no te escribimos.')}${punto(`Agrega <b style="color:${NAVY}">boletin@empleosconimpacto.com</b> a tus contactos, para no caer en spam.`)}`,
     pie: `Recibes este correo porque confirmaste tu suscripción en ${L('https://empleosconimpacto.com', 'empleosconimpacto.com')}.<br><br>${L(enlaces.baja, 'Darme de baja')} &nbsp;·&nbsp; ${L('https://empleosconimpacto.com/privacidad.html', 'Política de privacidad')}` });
   return { asunto: 'Te damos la bienvenida a Empleos con Impacto LATAM', html };
+}
+// Correo "Confirma tu suscripción": lo manda el Worker al llenar el cuadro. Mismo marco y letras que la bienvenida.
+export function armarConfirmacion(p, enlace) {
+  const html = pagina({ titulo: 'Confirma tu suscripción', previa: 'Un paso más para recibir vacantes con impacto.',
+    cuerpo: `<tr><td style="padding:0 0 20px;font-family:${SANS};font-size:16px;line-height:1.55;color:${NAVY}">Pediste recibir vacantes así:<br><b>${e(resumen(p))}</b></td></tr>
+<tr><td style="padding:0 0 26px">${boton(e(enlace), 'Confirmar mi suscripción')}</td></tr>\n`,
+    pie: 'El enlace dura 7 días. Si no fuiste tú, no hagas nada: no guardaremos tu suscripción.' });
+  return { asunto: 'Confirma tu suscripción a Empleos con Impacto LATAM', html };
 }
 // "10-12-2026, 1:30 a. m. (hora de Chile)" → { dia: '2026-12-10', hora: 1 }
 export function leerActualizado(s) {

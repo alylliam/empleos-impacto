@@ -9,7 +9,7 @@ import { brevo, guardar, leer, baja, enviar } from './brevo.js';
 import { pagina } from './pagina.js';
 import { esPersona, hayCupo } from './robots.js';
 import { enChile, paraBienvenida, restar } from '../boletin/calce.mjs';
-import { armarBienvenida } from '../boletin/correo.mjs';
+import { armarBienvenida, armarConfirmacion } from '../boletin/correo.mjs';
 export { Contador } from './robots.js';
 
 const DIA = 86400000;
@@ -27,15 +27,6 @@ async function bienvenida(env, origen, correo, p) {
     await brevo(env.BREVO_API_KEY, 'PUT', '/contacts/' + encodeURIComponent(correo), { attributes: { ULTIMO_ENVIO: restar(hoy, 1) } });
   } catch (e) { console.error('Bienvenida: ' + e.message); }
 }
-
-const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const correoConfirmar = (enlace, p) => `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Confirma tu suscripción</title></head>
-<body style="margin:0;background:#F3ECDD"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 16px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;text-align:left;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55;color:#1B2A41">
-<tr><td align="center" style="font-family:Georgia,serif;font-size:32px;font-weight:600;padding-bottom:14px;border-bottom:3px solid #1B2A41">Empleos <em style="font-weight:400">con</em> Impacto<div style="font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:3px;color:#0E6655;padding-top:4px">LATAM</div></td></tr>
-<tr><td style="padding:26px 0 8px;font-family:Georgia,serif;font-size:28px;line-height:1.2;font-weight:600">Confirma tu suscripción</td></tr>
-<tr><td style="padding-bottom:20px">Pediste recibir vacantes así:<br><b>${esc(resumen(p))}</b></td></tr>
-<tr><td style="padding-bottom:24px"><a href="${enlace}" style="display:inline-block;background:#1B2A41;color:#FFFDF8;font-weight:600;text-decoration:none;padding:13px 20px;border-radius:3px">Confirmar mi suscripción</a></td></tr>
-<tr><td style="font-size:14px;color:#4A5263">El enlace dura 7 días. Si no fuiste tú, no hagas nada: no guardaremos tu suscripción.</td></tr></table></td></tr></table></body></html>`;
 
 export default {
   async fetch(req, env) {
@@ -75,7 +66,8 @@ export default {
           if (env.CONTADOR && !(await hayCupo(env.CONTADOR, env.TOKEN_KEY, correo))) return json({ error: 'tope' }, 429);
           const p = limpiar(b);
           const t = await crear(env.TOKEN_KEY, { tipo: 'confirmar', correo, p, o: origenValido(b.origen), vence: Date.now() + 7 * DIA });
-          await enviar(env.BREVO_API_KEY, correo, 'Confirma tu suscripción a Empleos con Impacto LATAM', correoConfirmar(`${url.origin}/p#c=${t}`, p));
+          const c = armarConfirmacion(p, `${url.origin}/p#c=${t}`);
+          await enviar(env.BREVO_API_KEY, correo, c.asunto, c.html);
           return json({ ok: true });
         }
         case '/confirmar': {

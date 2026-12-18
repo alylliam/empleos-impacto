@@ -624,7 +624,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     const nums = [...new Set([1, pagina - 1, pagina, pagina + 1, paginas])].filter(p => p >= 1 && p <= paginas).sort((a, b) => a - b);
     let bot = '', prev = 0;
     nums.forEach(p => { if (p - prev > 1) bot += '<span aria-hidden="true">…</span>'; bot += `<button type="button" class="pg${p === pagina ? ' on' : ''}" data-p="${p}" aria-label="Página ${p}"${p === pagina ? ' aria-current="page"' : ''}>${p}</button>`; prev = p; });
-    const titulo = correo ? `${l.length === 1 ? '1 vacante' : l.length + ' vacantes'}${correo.pronto.length ? '' : l.length === 1 ? ' nueva' : ' nuevas'} de tu correo del ${corta(correo.dia)}`
+    const titulo = correo ? `${l.length === 1 ? '1 vacante' : l.length + ' vacantes'}${correo.pronto.length ? ': nuevas desde el ' + corta(correo.desde) + ' y las que cierran pronto' : (l.length === 1 ? ' nueva' : ' nuevas') + ' desde el ' + corta(correo.desde)}`
       : `${l.length === 1 ? '1 vacante' : l.length + ' vacantes'}${sus ? ' según tu suscripción' : ''}`;
     // Del correo: si alguna ya cerró, se dice; y un enlace a todas las abiertas que calzan con la suscripción.
     let nota = '';
@@ -664,7 +664,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     const n = nFiltros();
     $('nf').hidden = !n; $('nf').textContent = n;
     const t = $('q').value.trim();
-    $('chips').innerHTML = (correo ? `<button type="button" data-correo aria-label="Quitar: de tu correo">De tu correo del ${corta(correo.dia)} ✕</button>` : '') +
+    $('chips').innerHTML = (correo ? `<button type="button" data-correo aria-label="Quitar: nuevas de tu correo">Nuevas desde el ${corta(correo.desde)} ✕</button>` : '') +
       (sus ? '<button type="button" data-sus aria-label="Quitar: según tu suscripción">Según tu suscripción ✕</button>' : '') + (t ? `<button type="button" data-qx>“${esc(t)}” ✕</button>` : '') +
       GRUPOS.flatMap(g => [...sel[g.k]].map(x => `<button type="button" data-g="${g.k}" data-v="${esc(x)}" aria-label="Quitar ${esc(nombre(g, x))}">${esc(nombre(g, x))} ✕</button>`)).join('');
   }

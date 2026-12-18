@@ -59,8 +59,8 @@ ${cuerpo}<tr><td style="padding:22px 0 0"><div style="border-top:3px solid ${NAV
 </table></td></tr></table></body></html>`;
 
 // completo = sin tope de vacantes (para la muestra que revisa Lily).
-// abiertas = todas las abiertas que calzan con la persona (elegir).
-export function armar(p, { pronto, nuevas, abiertas }, hoy, enlaces, completo = false) {
+// abiertas = todas las abiertas que calzan con la persona; desde = el corte de las nuevas (elegir).
+export function armar(p, { pronto, nuevas, abiertas, desde }, hoy, enlaces, completo = false) {
   const total = pronto.length + nuevas.length, lunes = p.frecuencia !== 'diaria';
   if (!total) return null;
   const lugares = [...p.regiones.map(x => x === 'Caribe' ? 'el Caribe' : x), ...p.paises], t = p.temas;
@@ -69,7 +69,7 @@ export function armar(p, { pronto, nuevas, abiertas }, hoy, enlaces, completo = 
   else if (lugares.length > 2 || t.length > 2) titulo += ' para ti';
   else titulo += (t.length ? ' de ' + y(t) : '') + (lugares.length ? ' en ' + y(lugares) : '') + (lugares.length && (!p.modalidades.length || p.modalidades.includes('Remoto')) ? ' y remotas' : '');
   const campana = (lunes ? 'semanal-' : 'diario-') + hoy.slice(2);
-  const sitio = enlaceSitio(p, campana, delCorreo(hoy, { pronto, nuevas })), primera = pronto[0] || nuevas[0];
+  const sitio = enlaceSitio(p, campana, delCorreo({ desde, pronto, nuevas })), primera = pronto[0] || nuevas[0];
   const arriba = boton(sitio, lunes ? (total === 1 ? 'Ver la vacante de este correo' : `Ver las ${total} vacantes de este correo`) : `Ver mis vacantes nuevas (${total})`);
   const abajo = boton(enlaceSitio(p, campana), `Ver todas mis vacantes abiertas (${abiertas})`);
   const html = pagina({ titulo, previa: `${e(primera.t)}, ${e(primera.o)}`, fecha: fechaLarga(hoy),

@@ -84,7 +84,7 @@ test('el botón de arriba lleva exactamente las vacantes del correo; el de abajo
   const enlaces = [...html.matchAll(/href="(https:\/\/empleosconimpacto\.com\/\?[^"]+)"/g)].map(m => new URL(m[1]));
   const arriba = enlaces[0].searchParams, abajo = enlaces.at(-1).searchParams;
   const c = leerCorreo(arriba);
-  assert.equal(c.dia, '2026-12-16');
+  assert.equal(c.desde, '2026-12-15'); // el sitio dice "nuevas desde el 15 dic": el día del correo anterior
   assert.deepEqual(new Set(c.nuevas), new Set(b.nuevas.map(v => codigo(v.u)))); // las 21, también las que no caben en el correo
   assert.deepEqual(leerSuscripcion(arriba).paises, ['Chile']);
   assert.equal(arriba.get('utm_source'), 'boletin'); assert.equal(arriba.get('utm_campaign'), 'diario-26-12-16');
@@ -93,18 +93,18 @@ test('el botón de arriba lleva exactamente las vacantes del correo; el de abajo
   assert.ok(enlaces.filter(u => leerCorreo(u.searchParams)).length >= 2);
 });
 test('semanal: el botón dice cuántas trae el correo y separa cierran pronto de nuevas', () => {
-  const b = { pronto: [V({ u: 'https://x.org/p', dl: '2026-12-16' })], nuevas: [V({ u: 'https://x.org/n' })], abiertas: 9 };
+  const b = { pronto: [V({ u: 'https://x.org/p', dl: '2026-12-16' })], nuevas: [V({ u: 'https://x.org/n' })], abiertas: 9, desde: '2026-12-07' };
   const html = armar(P(), b, '2026-12-14', N).html.replace(/&amp;/g, '&');
   assert.ok(html.includes('Ver las 2 vacantes de este correo') && html.includes('Ver todas mis vacantes abiertas (9)'));
   const c = leerCorreo(new URL(html.match(/href="(https:\/\/empleosconimpacto\.com\/\?[^"]+)"/)[1]).searchParams);
-  assert.deepEqual(c, { dia: '2026-12-14', nuevas: [codigo('https://x.org/n')], pronto: [codigo('https://x.org/p')] });
+  assert.deepEqual(c, { desde: '2026-12-07', nuevas: [codigo('https://x.org/n')], pronto: [codigo('https://x.org/p')] });
   assert.ok(html.includes('utm_campaign=semanal-26-12-14'));
 });
 test('el sitio no acepta cualquier cosa como vacantes del correo', () => {
-  assert.equal(leerCorreo(new URLSearchParams('correo=2026-12-16')), null);
+  assert.equal(leerCorreo(new URLSearchParams('desde=2026-12-16')), null);
   assert.equal(leerCorreo(new URLSearchParams('cv=abc')), null);
-  assert.deepEqual(leerCorreo(new URLSearchParams('correo=2026-12-16&cv=abc.<b>.zz')).nuevas, ['abc', 'zz']);
-  const c = delCorreo('2026-12-16', { nuevas: [V({ u: 'a' })] });
+  assert.deepEqual(leerCorreo(new URLSearchParams('desde=2026-12-16&cv=abc.<b>.zz')).nuevas, ['abc', 'zz']);
+  const c = delCorreo({ desde: '2026-12-16', nuevas: [V({ u: 'a' })] });
   assert.deepEqual(leerCorreo(ponerCorreo(new URLSearchParams(), c)), c);
 });
 test('bienvenida: hasta 10, primero las que cierran pronto, y el mismo total que el sitio', () => {

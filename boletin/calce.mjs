@@ -48,20 +48,20 @@ export function codigo(u) {
   for (const c of String(u)) h = Math.imul(h ^ c.codePointAt(0), 0x01000193) >>> 0;
   return h.toString(36);
 }
-// Las vacantes de un correo: su día y los códigos de sus "nuevas" y sus "cierran pronto".
-export const delCorreo = (dia, { nuevas = [], pronto = [] }) => ({ dia, nuevas: nuevas.map(v => codigo(v.u)), pronto: pronto.map(v => codigo(v.u)) });
-// En el enlace: &correo=AAAA-MM-DD&cv=códigos.nuevas&cp=códigos.pronto
+// Las vacantes de un correo: desde qué día cuentan como nuevas (el corte, de elegir) y los códigos de sus "nuevas" y sus "cierran pronto".
+export const delCorreo = ({ desde, nuevas = [], pronto = [] }) => ({ desde, nuevas: nuevas.map(v => codigo(v.u)), pronto: pronto.map(v => codigo(v.u)) });
+// En el enlace: &desde=AAAA-MM-DD&cv=códigos.nuevas&cp=códigos.pronto
 export function ponerCorreo(q, c) {
-  q.set('correo', c.dia);
+  q.set('desde', c.desde);
   if (c.nuevas.length) q.set('cv', c.nuevas.join('.'));
   if (c.pronto.length) q.set('cp', c.pronto.join('.'));
   return q;
 }
 // Lo contrario. null si el enlace no trae las vacantes de un correo.
 export function leerCorreo(q) {
-  const dia = q.get('correo') || '', l = k => (q.get(k) || '').split('.').filter(x => /^[0-9a-z]{1,7}$/.test(x));
-  const c = { dia, nuevas: l('cv'), pronto: l('cp') };
-  return /^\d{4}-\d{2}-\d{2}$/.test(dia) && (c.nuevas.length || c.pronto.length) ? c : null;
+  const desde = q.get('desde') || '', l = k => (q.get(k) || '').split('.').filter(x => /^[0-9a-z]{1,7}$/.test(x));
+  const c = { desde, nuevas: l('cv'), pronto: l('cp') };
+  return /^\d{4}-\d{2}-\d{2}$/.test(desde) && (c.nuevas.length || c.pronto.length) ? c : null;
 }
 // Evita dos seguidas de la misma organización, mientras se pueda.
 export function mezclar(l) {
@@ -84,15 +84,15 @@ export const tocaSemanal = (estado, hoy) => estado.ultimoLunes < lunesDe(hoy);
 export const leToca = (frecuencia, ultimo, estado, hoy) => frecuencia === 'diaria' ? ultimo !== hoy : tocaSemanal(estado, hoy) && !(ultimo >= lunesDe(hoy));
 // Lo nuevo para una persona es lo que apareció después de su último correo (hasta 14 días atrás). Si nunca recibió uno: lo de hoy o lo de la semana.
 const desdeCuando = (p, estado, hoy, ultimo) => ultimo ? [ultimo, restar(hoy, 14)].sort()[1] : p.frecuencia === 'diaria' ? restar(hoy, 1) : estado.ultimoLunes;
-// estado.vistas = { url: día en que apareció en un envío }. abiertas = todas las abiertas que calzan (botón de abajo del correo).
+// estado.vistas = { url: día en que apareció en un envío }. abiertas = todas las abiertas que calzan (botón de abajo del correo); desde = el corte ("nuevas desde el 17 dic" en el sitio).
 // Corte del diario: lo publicado desde el envío anterior, o sea lo de la tarde de ayer (16:00) más lo de hoy en la mañana (10:00).
 export function elegir(vacantes, p, estado, hoy, ultimo) {
   const mias = vacantes.filter(v => abiertaEl(v, hoy) && calza(v, p)), abiertas = mias.length;
   const vista = v => estado.vistas[v.u] || hoy, desde = desdeCuando(p, estado, hoy, ultimo);
   const orden = l => mezclar(l.sort((a, b) => vista(b).localeCompare(vista(a)) || (b.fd || '').localeCompare(a.fd || '')));
-  if (p.frecuencia === 'diaria') return { pronto: [], nuevas: orden(mias.filter(v => vista(v) > desde)), abiertas };
+  if (p.frecuencia === 'diaria') return { pronto: [], nuevas: orden(mias.filter(v => vista(v) > desde)), abiertas, desde };
   const pronto = mias.filter(v => cierraPronto(v.dl, hoy)).sort((a, b) => a.dl.localeCompare(b.dl));
-  return { pronto, nuevas: orden(mias.filter(v => vista(v) > desde && !pronto.includes(v))), abiertas };
+  return { pronto, nuevas: orden(mias.filter(v => vista(v) > desde && !pronto.includes(v))), abiertas, desde };
 }
 // Bienvenida: hasta `tope` vacantes abiertas que calzan. Primero las que cierran en 7 días, después las más recientes.
 export function paraBienvenida(vacantes, p, hoy, tope = 10) {

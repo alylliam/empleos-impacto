@@ -92,7 +92,7 @@ Qué haces tú:
   - **Si el aviso habla de remoto y de presencial a la vez:** si dice días en oficina, es Híbrido; si no, manda la frase más concreta sobre este cargo.
   - **Si con todo eso no se puede saber:** déjala vacía y escribe en Notas "Modalidad no indicada en el aviso". **No es una duda:** se carga como Nueva y se publica.
 
-Valores: Presencial / Híbrido / Remoto, o vacía (la web la muestra como "No indicada"). Desde dónde se puede postular una remota lo dice la Región (LATAM, Américas, Global), no la Modalidad. Las opciones viejas "Remoto – LATAM", "Remoto – Américas" y "Remoto – global" quedan solo en vacantes cerradas (historial): no las uses.
+Valores: Presencial / Híbrido / Remoto, o vacía (la web la muestra como "No indicada"). Desde dónde se puede postular una remota lo dice la Región (LATAM, Américas, Global), no la Modalidad. Las opciones viejas "Remoto – LATAM", "Remoto – Américas" y "Remoto – global" ya no existen (el 18/12/2026 todas las vacantes pasaron a "Remoto").
 
 ### Páginas vigiladas (`paginas_con_cambios`)
 

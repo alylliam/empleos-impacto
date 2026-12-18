@@ -12,7 +12,7 @@ Cada vez que cambie algo (una organización, una regla, una etiqueta, un horario
 4. Avisarle a Lily con una lista corta: qué se cambió, dónde, y qué se dejó igual a propósito (por ejemplo, el historial).
 5. Si aparece un lugar que no está en este mapa, sumarlo aquí.
 
-No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o descartadas, posts ya publicados.
+No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o descartadas, posts ya publicados. Excepción, solo si Lily lo decide: cuando se junta o renombra una opción de un campo sin perder información, se pueden pasar también las cerradas y borrar la opción vieja (así se hizo con Modalidad el 18/12/2026: 188 vacantes "Remoto – …" pasaron a "Remoto"; la Región guarda desde dónde se postula).
 
 ## Lugares
 

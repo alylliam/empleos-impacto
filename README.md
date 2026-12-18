@@ -39,9 +39,8 @@ Para saber qué otros lugares (Notion, rutinas, skills) hay que revisar cuando a
 - La rama `boletin-estado` guarda qué se envió a quién: no borrarla.
 - En la Mac no hay Node: las pruebas de JavaScript corren en GitHub.
 
-## Suscripción y boletín: para abrir
+## Suscripción y boletín: estado
 
-La rama `apertura` trae el cuadro, la política de privacidad y los interruptores encendidos. Para abrir:
-
-1. Poner la fecha de vigencia en `site/privacidad.html` y `REVISAR_HASTA` (una semana después) en `boletin.yml`.
-2. Unir `apertura` a `main` y correr `actualizar.yml`.
+- **Abiertos al público desde el 14/12/2026**: `ABIERTA = "si"` en `suscripcion/wrangler.toml` y `BOLETIN_ABIERTO: 'si'` en `.github/workflows/boletin.yml`.
+- **Revisión con muestra** hasta `REVISAR_HASTA` en `boletin.yml`: cada día hábil llega primero una muestra a `CORREO_PRUEBA` y un aviso en GitHub; el boletín sale cuando Lily cierra el aviso (hasta las 21:00 de Chile). Después de esa fecha sale solo.
+- **Para frenar todo en una emergencia**: poner `"no"` en esos dos interruptores y subir. Solo quedan activos los dos correos de prueba.

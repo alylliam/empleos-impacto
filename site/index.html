@@ -798,7 +798,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     $('susPais').innerHTML = '<option value="">+ Agregar un país</option>' + SUS_PAIS.filter(p => !susP.has(p)).map(p => `<option>${p}</option>`).join('');
     $('susPaises').innerHTML = [...susP].map(p => `<button type="button" data-p="${p}" aria-label="Quitar ${p}">${p} ✕</button>`).join('');
     const n = jobs.filter(susCalza).length;
-    const que = 'vacantes nuevas' + (mods.length ? ' en modalidad ' + mods.map(m => m.toLowerCase().replace(/o$/, 'a')).join(', ').replace(/, ([^,]*)$/, ' o $1') : '') + (temas.length ? ' de ' + y(temas) : ' de todos los temas');
+    const que = 'vacantes nuevas' + (mods.length ? ' en modalidad ' + mods.map(m => m.toLowerCase().replace(/o$/, 'a')).join(', ').replace(/, ([^,]*)$/, ' o $1') + ' (o sin modalidad indicada)' : '') + (temas.length ? ' de ' + y(temas) : ' de todos los temas');
     const donde = todo ? 'en toda LATAM' : 'en ' + y([...susR, ...susP].map(x => x === 'Caribe' ? 'el Caribe' : x)) + (!mods.length || mods.includes('Remoto') ? `, más las ${rem ? '' : 'remotas '}abiertas a toda LATAM` : '');
     $('susResumen').innerHTML = `<b>Recibirás ${f.elements.frec.value === 'diaria' ? 'cada día' : 'cada lunes'}:</b> ${que} ${donde}.<br>${falla ? '' : n ? `Hoy hay <b>${n}</b> ${n === 1 ? 'vacante abierta' : 'vacantes abiertas'} así.` : 'Hoy no hay ninguna así. Te escribiremos cuando aparezca.'}`;
   }

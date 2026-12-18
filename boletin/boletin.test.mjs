@@ -15,6 +15,8 @@ test('calce por lugar, modalidad y tema', () => {
   assert.ok(calza(V({ p: [], r: 'LATAM', m: 'Remoto' }), P({ regiones: ['Caribe'] })));
   assert.ok(!calza(V({ m: 'Remoto' }), P({ paises: ['Perú'] })));
   assert.ok(!calza(V(), P({ modalidades: ['Remoto'] })));
+  // modalidad no indicada: le llega igual a quien filtra por modalidad (también como la muestra el sitio)
+  assert.ok(calza(V({ m: null }), P({ modalidades: ['Remoto'] })) && calza(V({ m: 'No indicada' }), P({ modalidades: ['Presencial'] })));
   assert.ok(!calza(V(), P({ temas: ['Agro'] })));
 });
 test('abiertas', () => { assert.ok(abiertaEl(V({ dl: '2026-12-14' }), '2026-12-14')); assert.ok(!abiertaEl(V({ dl: '2026-12-13' }), '2026-12-14')); assert.ok(!abiertaEl(V({ dl: null, fd: '2026-11-01' }), '2026-12-14')); });

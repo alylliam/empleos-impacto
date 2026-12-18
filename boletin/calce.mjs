@@ -1,5 +1,5 @@
 // Qué vacantes le tocan a cada persona. Mismas reglas que el resumen del cuadro de suscripción.
-import { REGIONES, limpiar } from '../suscripcion/opciones.js';
+import { MODALIDADES, REGIONES, limpiar } from '../suscripcion/opciones.js';
 const num = f => Date.parse(f + 'T12:00:00Z') / 86400000;
 export const dias = (a, b) => Math.round(num(a) - num(b));
 
@@ -22,7 +22,9 @@ export function estadoEl(fd, dl, hoy) {
 }
 export function calza(v, p) {
   const m = v.m || '', paises = v.p || [];
-  if (p.modalidades.length && !p.modalidades.some(x => m.startsWith(x))) return false;
+  // Modalidad no indicada en el aviso: le llega igual a quien filtra por modalidad (decisión de Lily, 18/12/2026).
+  const conocida = MODALIDADES.some(x => m.startsWith(x));
+  if (p.modalidades.length && conocida && !p.modalidades.some(x => m.startsWith(x))) return false;
   if (p.temas.length && !(v.v || []).some(x => p.temas.includes(x))) return false;
   if (!p.regiones.length && !p.paises.length) return true;
   // Remota sin país: abierta a toda la Región (LATAM, Américas o Global), le sirve a cualquier lugar.

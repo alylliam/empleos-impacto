@@ -105,6 +105,7 @@ for (const pg of filas) {
   if (actual === 'Cerrada') nuevo = 'Cerrada'; // una vacante cerrada no se reabre sola
   if (nuevo !== actual) cambios.push({ id: pg.id, vacante: txt(P['Vacante']), de: actual || '(vacío)', a: nuevo });
   if (nuevo !== 'Cerrada') {
+    if (!sel(P['Región'])) console.warn(`Aviso: "${txt(P['Vacante'])}" no tiene Región: no le llegará a quien filtra por lugar. Complétala en Notion.`);
     publicables.push({
       t: txt(P['Vacante']), o: txt(P['Empresa/Organización']), to: sel(P['Tipo de organización']),
       u: P['Fuente']?.url || null, fd, dl,

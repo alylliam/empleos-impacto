@@ -72,6 +72,10 @@ def bajar(url, metodo="GET", datos=None, cabeceras=None, tiempo=40, intentos=2, 
                 espera = ESPERAS_429[min(i, len(ESPERAS_429) - 1)]
         except Exception as e:  # timeout, DNS, SSL
             ultimo = type(e).__name__ + ": " + str(e)[:80]
+            if "CERTIFICATE_VERIFY_FAILED" in str(e):
+                r = _con_intermedios(req, tiempo)
+                if r is not None:
+                    return (r, url) if con_url else r
             if "SSL" in str(e) or "TLS" in str(e):
                 r = _con_curl(url, metodo, cuerpo, cab, tiempo)
                 if r is not None:
@@ -87,6 +91,23 @@ def _abrir(req, tiempo, calma):
     with _TURNO_WORKDAY:
         time.sleep(PAUSA_WORKDAY)
         return urllib.request.urlopen(req, timeout=tiempo)
+
+
+def _con_intermedios(req, tiempo):
+    """Respaldo para sitios que no envían su certificado intermedio (AECID): reintenta sumando
+    los de radar/certificados/intermedios.pem a los de siempre. La verificación sigue igual de estricta."""
+    import os
+    import ssl
+    try:
+        ctx = ssl.create_default_context()
+        ctx.load_verify_locations(os.path.join(os.path.dirname(os.path.abspath(__file__)), "certificados", "intermedios.pem"))
+        with urllib.request.urlopen(req, timeout=tiempo, context=ctx) as r:
+            raw = r.read()
+            if r.headers.get("Content-Encoding") == "gzip" or raw[:2] == b"\x1f\x8b":
+                raw = gzip.decompress(raw)
+            return raw.decode(r.headers.get_content_charset() or "utf-8", errors="replace")
+    except Exception:
+        return None
 
 
 def _con_curl(url, metodo, cuerpo, cab, tiempo):

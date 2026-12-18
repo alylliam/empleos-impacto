@@ -7,7 +7,8 @@ const MES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubr
 const DIA = 'Domingo Lunes Martes Miércoles Jueves Viernes Sábado'.split(' ');
 // Remota sin país: la Región dice desde dónde se puede postular.
 const DESDE = { Global: 'Remoto, desde cualquier país', LATAM: 'Remoto, desde América Latina', 'Américas': 'Remoto, desde América' };
-const TOPE_PRONTO = 10, TOPE_NUEVAS = 15;
+// Cuántas vacantes van en el correo (corto para leer en el celular); el resto, con "Y N más en el sitio". Lily, 18/12/2026.
+const TOPES = { diaria: { pronto: 3, nuevas: 5 }, semanal: { pronto: 5, nuevas: 7 } };
 const e = s => String(s ?? '').replace(/\s*[–—]\s*/g, ' - ').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const y = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' y ' + l.at(-1);
 const n = (k, s, p) => `${k} ${k === 1 ? s : p}`;
@@ -62,6 +63,7 @@ ${cuerpo}<tr><td style="padding:22px 0 0"><div style="border-top:3px solid ${NAV
 // abiertas = todas las abiertas que calzan con la persona; desde = el corte de las nuevas (elegir).
 export function armar(p, { pronto, nuevas, abiertas, desde }, hoy, enlaces, completo = false) {
   const total = pronto.length + nuevas.length, lunes = p.frecuencia !== 'diaria';
+  const tope = TOPES[lunes ? 'semanal' : 'diaria'];
   if (!total) return null;
   const lugares = [...p.regiones.map(x => x === 'Caribe' ? 'el Caribe' : x), ...p.paises], t = p.temas;
   let titulo = lunes ? n(total, 'vacante', 'vacantes') : n(total, 'vacante nueva', 'vacantes nuevas');
@@ -75,7 +77,7 @@ export function armar(p, { pronto, nuevas, abiertas, desde }, hoy, enlaces, comp
   const html = pagina({ titulo, previa: `${e(primera.t)}, ${e(primera.o)}`, fecha: fechaLarga(hoy),
     cuerpo: `${cambiar(p, enlaces)}
 <tr><td style="padding:0 0 30px">${arriba}</td></tr>
-${seccion('Cierran pronto', ROJO, pronto, completo ? Infinity : TOPE_PRONTO, hoy, sitio)}${seccion(lunes ? 'Nuevas desde el lunes pasado' : '', VERDE, nuevas, completo ? Infinity : TOPE_NUEVAS, hoy, sitio)}<tr><td style="padding:6px 0 10px">${abajo}</td></tr>\n`,
+${seccion('Cierran pronto', ROJO, pronto, completo ? Infinity : tope.pronto, hoy, sitio)}${seccion(lunes ? 'Nuevas desde el lunes pasado' : '', VERDE, nuevas, completo ? Infinity : tope.nuevas, hoy, sitio)}<tr><td style="padding:6px 0 10px">${abajo}</td></tr>\n`,
     pie: `Recibes este correo ${lunes ? 'cada lunes' : 'a diario'} porque te suscribiste en ${L('https://empleosconimpacto.com', 'empleosconimpacto.com')}.<br><br>¿Encontraste trabajo? ${L(enlaces.baja, 'Cuéntanos y date de baja')}<br>${L(enlaces.baja, 'Darme de baja')} &nbsp;·&nbsp; ${L('https://empleosconimpacto.com/privacidad.html', 'Política de privacidad')}` });
   return { asunto: titulo, html };
 }

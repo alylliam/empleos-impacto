@@ -559,7 +559,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     const regs = GRUPOS[2].order.map(r => [r, jobs.filter(j => enRegion(j.r, r)).length]).filter(([, n]) => n);
     $('lugar').innerHTML = (varias ? `<option value="__" selected>${sel.r.size + sel.p.size} ubicaciones</option>` : '') + op('', 'Toda América Latina') +
       `<optgroup label="Regiones">${regs.map(([r, n]) => op('r:' + r, `${r} (${n})`)).join('')}</optgroup>` +
-      `<optgroup label="Países">${[...nPais].filter(([x]) => !['Otro', 'Remoto sin país específico'].includes(x)).sort((a, b) => a[0].localeCompare(b[0], 'es')).map(([x, n]) => op('p:' + x, `${x} (${n})`)).join('')}</optgroup>`;
+      `<optgroup label="Países">${[...nPais].sort((a, b) => a[0].localeCompare(b[0], 'es')).map(([x, n]) => op('p:' + x, `${x} (${n})`)).join('')}</optgroup>`;
   }
 
   function fila(j) {

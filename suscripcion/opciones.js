@@ -1,10 +1,14 @@
 // Opciones del cuadro de suscripción. Todo lo que no esté aquí se descarta.
+// Los países de LATAM son los mismos de radar/util.py y del campo País en Notion (una prueba lo revisa: scripts/paises.test.mjs).
 export const REGIONES = {
   'Centroamérica': ['Belice', 'Costa Rica', 'El Salvador', 'Guatemala', 'Honduras', 'Nicaragua', 'Panamá'],
   'Sudamérica': ['Argentina', 'Bolivia', 'Brasil', 'Chile', 'Colombia', 'Ecuador', 'Guyana', 'Paraguay', 'Perú', 'Suriname', 'Uruguay', 'Venezuela'],
-  'Caribe': ['Barbados', 'Cuba', 'Dominica', 'Granada', 'Haití', 'Jamaica', 'Puerto Rico', 'República Dominicana', 'Trinidad y Tobago'],
+  'Caribe': ['Antigua y Barbuda', 'Bahamas', 'Barbados', 'Cuba', 'Curaçao', 'Dominica', 'Granada', 'Haití', 'Jamaica', 'Puerto Rico', 'República Dominicana',
+    'San Cristóbal y Nieves', 'San Vicente y las Granadinas', 'Santa Lucía', 'Trinidad y Tobago'],
 };
 export const PAISES = [...Object.values(REGIONES).flat(), 'México'];
+// Países fuera de LATAM que se aceptan en una vacante (sedes, como Washington). No se ofrecen en el cuadro.
+export const FUERA_DE_LATAM = ['España', 'Estados Unidos'];
 export const MODALIDADES = ['Presencial', 'Híbrido', 'Remoto'];
 export const TEMAS = ['Desarrollo Social', 'Naturaleza', 'Agro', 'Clima', 'Finanzas'];
 export const FRECUENCIAS = ['diaria', 'semanal'];

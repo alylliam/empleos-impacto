@@ -9,6 +9,7 @@ import { createHash } from 'node:crypto';
 import { armarCatalogo, elegirCatalogo, nombrePublico } from './catalogo.mjs';
 import { linkValido, revisar, vigentes } from './freno.mjs';
 import { estadoEl } from '../boletin/calce.mjs'; // plazos de las vacantes: los mismos del sitio y del boletín
+import { FUERA_DE_LATAM, PAISES } from '../suscripcion/opciones.js';
 
 const DB_ID = 'f3819c15afe2437e9245d2cd28e8b622';
 const FICHA_ID = 'e8f09b5197e04ebfb5e2b3e21c0eac96'; // Sitios Web - Auditoría de APIs (catálogo de organizaciones)
@@ -86,6 +87,11 @@ async function leerCatalogo() {
 const filas = await leerBase(DB_ID);
 console.log(`Leídas ${filas.length} vacantes. Hoy (Chile): ${hoy}. Modo: ${MODO}.`);
 
+// País: solo países reales. Una remota sin país va vacía (la Región dice desde dónde se postula).
+// Cualquier otro valor ("Remoto", "Otro") se saca y se avisa, para corregirlo en Notion.
+const PAISES_OK = new Set([...PAISES, ...FUERA_DE_LATAM]);
+const soloPaises = (l, vacante) => l.filter(x => PAISES_OK.has(x) || void console.warn(`Aviso: "${vacante}" tiene País "${x}", que no es un país de la lista: no se publica ese valor.`));
+
 // 2. Calcular estados
 const cambios = [];
 const publicables = [];
@@ -102,7 +108,7 @@ for (const pg of filas) {
     publicables.push({
       t: txt(P['Vacante']), o: txt(P['Empresa/Organización']), to: sel(P['Tipo de organización']),
       u: P['Fuente']?.url || null, fd, dl,
-      p: multi(P['País']), r: sel(P['Región']), m: (sel(P['Modalidad']) || '').startsWith('Remoto') ? 'Remoto' : sel(P['Modalidad']), // las opciones viejas "Remoto – …" valen como Remoto
+      p: soloPaises(multi(P['País']), txt(P['Vacante'])), r: sel(P['Región']), m: (sel(P['Modalidad']) || '').startsWith('Remoto') ? 'Remoto' : sel(P['Modalidad']), // las opciones viejas "Remoto – …" valen como Remoto
       v: multi(P['Vertical']), i: multi(P['Idioma']), s: txt(P['Salario']) || null,
     });
   }

@@ -14,7 +14,7 @@ const n = (k, s, p) => `${k} ${k === 1 ? s : p}`;
 
 function fila(v, hoy) {
   const temas = (v.v || []).filter(x => COL[x]).map(x => `<span style="white-space:nowrap;margin-right:12px"><span style="display:inline-block;width:10px;height:10px;background:${COL[x]};margin-right:6px"></span>${x}</span>`).join('');
-  const ps = (v.p || []).filter(x => !['Remoto', 'Otro', 'Remoto sin país específico'].includes(x));
+  const ps = v.p || [];
   const lugar = ps.length > 2 ? `${ps[0]}, ${ps[1]} y ${ps.length - 2} más` : y(ps);
   const m = (v.m || '').startsWith('Remoto') ? 'Remoto' : v.m || '', mod = (m === 'Remoto' && !ps.length && DESDE[v.r]) || m;
   let f = '<div style="font-size:13px;line-height:1.35;padding-top:2px">Sin fecha<br>de cierre</div>';

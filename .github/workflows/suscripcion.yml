@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     # El Worker también usa la plantilla y las reglas del boletín.
-    paths: ['suscripcion/**', 'boletin/calce.mjs', 'boletin/correo.mjs', '.github/workflows/suscripcion.yml']
+    paths: ['suscripcion/**', 'boletin/calce.mjs', 'boletin/correo.mjs', 'boletin/marca.mjs', '.github/workflows/suscripcion.yml']
   workflow_dispatch:
 permissions:
   contents: read

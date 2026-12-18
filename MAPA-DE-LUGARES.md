@@ -27,9 +27,10 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | `radar/INSTRUCCIONES-CLAUDE.md` | Reglas para cargar vacantes: qué es de impacto, campos, Estado, descartes | Rutina "Radar de empleos (nuevo)" en la nube |
 | `radar/GUIA.md`, `README.md` | Cómo funciona todo, horarios, carpetas | Lily y Claude |
 | `site/index.html`, `site/privacidad.html` | La página: textos, filtros, etiquetas, mezcla de portada | Público |
+| `site/fuentes/` | Letras de la marca (IBM Plex Serif y Familjen Grotesk, licencia OFL), guardadas en el sitio: no se piden a Google | Sitio, privacidad, página de la suscripción y correos |
 | `scripts/actualizar.mjs`, `scripts/catalogo.mjs` | Estados de vacantes, publicación, catálogo de organizaciones (sale de la ficha técnica) | `actualizar.yml` |
-| `boletin/` | Correos del boletín y `calce.mjs` (qué vacante calza con cada suscriptor; el sitio usa el mismo) | `boletin.yml` |
-| `suscripcion/` | Cuadro de suscripción, `opciones.js` (opciones que elige el suscriptor), Brevo | Worker de Cloudflare |
+| `boletin/` | Correos (bienvenida, diario, semanal y confirmación en `correo.mjs`), `marca.mjs` (letras, colores, logo y marco de todos los correos y de la página de la suscripción: la única copia) y `calce.mjs` (qué vacante calza con cada suscriptor; el sitio usa el mismo) | `boletin.yml` y Worker de suscripción |
+| `suscripcion/` | `opciones.js` (opciones que elige el suscriptor), Brevo, `pagina.js` (página de confirmar, cambiar lo que recibo y darse de baja); el correo de confirmación lo arma `boletin/correo.mjs` | Worker de Cloudflare |
 | `clics/` | Contador de clics | Worker de Cloudflare |
 | `marca/` | Logo, colores, imágenes para redes | Sitio, LinkedIn |
 | `.github/workflows/` | Horarios y tareas automáticas (Radar, publicación, boletín, vigía, resumen semanal, métricas) | GitHub |
@@ -96,7 +97,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Horarios | Workflows de GitHub; rutinas en la nube; tareas de la Mac; `README.md`; `radar/GUIA.md`; textos del sitio o del boletín que nombren la hora; memoria |
 | Lista de países (sumar o sacar un país) | Opción de País en Vacantes (Notion); `radar/util.py` (PAISES y sus alias); `suscripcion/opciones.js` (REGIONES; la prueba `scripts/paises.test.mjs` exige que sea igual a la del Radar); republicar el sitio; memoria. País nunca lleva "Otro" ni "Remoto" |
 | Textos públicos (nombre, lema, promesas) | `site/index.html`; `site/privacidad.html`; `boletin/`; `suscripcion/`; `marca/`; página de LinkedIn; memoria |
-| Diseño o marca | `marca/`; `site/index.html`; `boletin/correo.mjs`; skill post-vacante-linkedin; memoria |
+| Diseño o marca | `marca/`; `site/index.html` y `site/privacidad.html`; letras en `site/fuentes/`; `boletin/marca.mjs` (correos y página de la suscripción; con eso cambian solos la bienvenida, el diario, el semanal, la confirmación y la página de confirmar o darse de baja); skill post-vacante-linkedin; memoria. Una letra nueva: sumar su archivo a `site/fuentes/` y a `ARCHIVOS` en `marca.mjs` |
 | Datos de suscriptores (un campo nuevo en Brevo, otro plazo, otra herramienta que reciba datos) | `CAMPOS` en `suscripcion/brevo.js` (la única lista; `brevo()` no guarda campos que no estén ahí); `site/privacidad.html` (la prueba `suscripcion.test.mjs` exige que nombre cada campo); página "Manejo de datos brevo" en Notion; `README.md` si cambia una herramienta; memoria |
 | Cambio de etapa o pendiente resuelto (algo se abre, se cierra o se decide) | Memoria: `estado-actual.md` (la única "LEER PRIMERO"), HECHO en la nota de origen, HISTORIAL e índice `MEMORY.md` si una nota queda vieja; `README.md` si nombra la etapa; `CLAUDE.md` tiene la regla y `.claude/hooks/revisar-memoria.sh` avisa si se desordena |
 | Servicio o herramienta nueva | Workflows y secretos de GitHub; `README.md`; este mapa; memoria |

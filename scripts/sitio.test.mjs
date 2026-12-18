@@ -3,6 +3,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { PAISES, TEMAS } from '../suscripcion/opciones.js';
+import { ARCHIVOS, FUENTES } from '../boletin/marca.mjs';
+import { access } from 'node:fs/promises';
 
 const sitio = await readFile(new URL('../site/index.html', import.meta.url), 'utf8');
 const actualizar = await readFile(new URL('./actualizar.mjs', import.meta.url), 'utf8');
@@ -37,4 +39,20 @@ test('"Ver mis vacantes nuevas" del correo: el sitio usa el mismo código de vac
   assert.match(sitio, /reglas\.leerCorreo\(ps\)/);
   assert.match(sitio, /reglas\.ponerCorreo\(ps, correo\)/);
   assert.equal(/0x811c9dc5|0x01000193/.test(sitio), false, 'el sitio tiene su propia copia del código de vacante');
+});
+
+test('letras de la marca: guardadas en nuestro sitio, una sola regla, nada pide letras a Google', async () => {
+  for (const [, , , a] of ARCHIVOS) await access(new URL(`../site/fuentes/${a}.woff2`, import.meta.url));
+  for (const l of ['OFL-ibm-plex-serif.txt', 'OFL-familjen-grotesk.txt']) await access(new URL(`../site/fuentes/${l}`, import.meta.url));
+  assert.ok(FUENTES.includes('https://empleosconimpacto.com/fuentes/plex-serif-600.woff2'));
+  assert.ok(actualizar.includes("cp('site/fuentes', 'dist/fuentes'") && actualizar.includes('FUENTES'), 'actualizar.mjs no publica las letras');
+  const archivos = ['../site/index.html', '../site/privacidad.html', '../boletin/correo.mjs', '../boletin/revision.mjs', '../boletin/enviar.mjs', '../suscripcion/index.js', '../suscripcion/pagina.js'];
+  for (const r of archivos) {
+    const t = await leer(r);
+    assert.equal(/fonts\.(googleapis|gstatic)\.com/.test(t), false, `${r} pide letras a Google`);
+    // Las letras y sus respaldos se escriben solo en boletin/marca.mjs (y en las variables --serif/--grot del sitio).
+    if (r.includes('../boletin/') || r.includes('../suscripcion/')) assert.equal(/Georgia|Helvetica|IBM Plex|Familjen/.test(t), false, `${r} tiene su propia letra`);
+  }
+  for (const r of ['../site/index.html', '../site/privacidad.html']) assert.ok((await leer(r)).includes('href="/fuentes/fuentes.css"'), `${r} no carga /fuentes/fuentes.css`);
+  assert.ok((await leer('../suscripcion/pagina.js')).includes('font-src https://empleosconimpacto.com'), 'la página de la suscripción no puede cargar las letras');
 });

@@ -49,6 +49,9 @@ test('en modo de prueba solo acepta el correo de prueba', async () => {
   assert.equal((await post('/suscribir', { correo: 'Prueba@example.com' })).status, 200);
   assert.equal(pedidos.length, 1); // solo el correo de confirmación: aún no guarda
   assert.match(pedidos[0].u, /smtp\/email/);
+  // Mismo marco y letras de la marca que la bienvenida, guardadas en nuestro sitio.
+  const c = pedidos[0].b;
+  assert.ok(c.subject.startsWith('Confirma tu suscripción') && c.htmlContent.includes('Confirmar mi suscripción') && c.htmlContent.includes('empleosconimpacto.com/fuentes/') && c.htmlContent.includes('IBM Plex Serif'));
 });
 test('otro sitio no puede usarla', async () => assert.equal((await post('/suscribir', { correo: 'prueba@example.com' }, 'https://malo.test')).status, 403));
 test('robots: el campo trampa no manda nada', async () => { await post('/suscribir', { correo: 'prueba@example.com', web: 'x' }); assert.equal(pedidos.length, 0); });

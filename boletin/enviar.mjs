@@ -1,7 +1,7 @@
 // Envía el boletín después de la publicación del Radar de la mañana (lunes a viernes).
 //   MODO=auto    → lo normal. Solo sale si el sitio ya se publicó hoy desde las 10:00 de Chile
 //                  (el Radar de las 10:00 publica cerca de las 10:15; la Bandeja de las 9:00 no cuenta; si el Radar falla, sale con el respaldo de las 11:00).
-//   MODO=prueba  → manda UN correo a CORREO_PRUEBA, o a CORREO_PRUEBA_2 con PARA=segundo (TIPO=semanal, diaria o bienvenida). No marca nada como enviado.
+//   MODO=prueba  → manda UN correo a CORREO_PRUEBA, o a CORREO_PRUEBA_2 con PARA=segundo (TIPO=semanal, diaria, bienvenida o confirmacion). No marca nada como enviado.
 //   MODO=aprobado → Lily dio su OK a la muestra de hoy (cerró el aviso TITULO).
 //   REVISAR_HASTA=AAAA-MM-DD → hasta ese día, primero va una muestra a CORREO_PRUEBA y se espera el OK.
 //   ABIERTO=si   → escribe a todas las personas suscritas; con cualquier otro valor, solo a CORREO_PRUEBA y CORREO_PRUEBA_2.
@@ -10,7 +10,7 @@ import { brevo, idsListas } from '../suscripcion/brevo.js';
 import { CORREOS_DIA, limpiar } from '../suscripcion/opciones.js';
 import { crear } from '../suscripcion/token.js';
 import { elegir, enChile, lunesDe, paraBienvenida, restar, leToca, tocaSemanal } from './calce.mjs';
-import { armar, armarBienvenida, leerActualizado } from './correo.mjs';
+import { armar, armarBienvenida, armarConfirmacion, leerActualizado } from './correo.mjs';
 import { conFranja, queHacer, soloRevisadas, textoAviso, tituloAviso } from './revision.mjs';
 
 const { BREVO_API_KEY: CLAVE, TOKEN_KEY, GITHUB_TOKEN, GITHUB_REPOSITORY: REPO, MODO = 'prueba', TIPO = 'semanal', ABIERTO = 'no', AVISAR = 'no', REVISAR_HASTA = '', TITULO = '' } = process.env;
@@ -86,6 +86,11 @@ if (MODO === 'prueba') {
   const para = process.env.PARA === 'segundo' ? PRUEBA_2 : PRUEBA;
   if (!para) salir('Falta CORREO_PRUEBA_2.', true);
   const c = await brevo(CLAVE, 'GET', '/contacts/' + encodeURIComponent(para));
+  if (TIPO === 'confirmacion') { // el mismo correo que manda el Worker al llenar el cuadro; su botón no confirma nada
+    const k = armarConfirmacion(perfil(c.attributes || {}), `${SERVICIO}/p`);
+    await brevo(CLAVE, 'POST', '/smtp/email', { sender: { name: 'Empleos con Impacto LATAM', email: 'boletin@empleosconimpacto.com' }, to: [{ email: para }], subject: '[Prueba] ' + k.asunto, htmlContent: k.html, tags: ['confirmacion-prueba'] });
+    salir('Confirmación de prueba enviada.');
+  }
   if (TIPO === 'bienvenida') { // la misma bienvenida que manda el Worker al confirmar, con lo que esa persona eligió
     const p = perfil(c.attributes || {}), t = await crear(TOKEN_KEY, { tipo: 'gestion', correo: para });
     const b = armarBienvenida(p, paraBienvenida(datos.vacantes, p, hoy), hoy, { cambiar: `${SERVICIO}/p#g=${t}`, baja: '#' });

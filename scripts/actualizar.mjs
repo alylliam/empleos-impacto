@@ -8,6 +8,7 @@ import { copyFile, cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { armarCatalogo, elegirCatalogo, nombrePublico } from './catalogo.mjs';
 import { linkValido, revisar, vigentes } from './freno.mjs';
+import { FUENTES } from '../boletin/marca.mjs'; // letras de la marca: las mismas reglas que los correos
 import { estadoEl } from '../boletin/calce.mjs'; // plazos de las vacantes: los mismos del sitio y del boletín
 import { FUERA_DE_LATAM, PAISES } from '../suscripcion/opciones.js';
 
@@ -168,6 +169,9 @@ for (const f of ['favicon.svg', 'apple-touch-icon.png', 'imagen-redes.png']) {
 // Fotos del sitio (carpeta site/fotos/)
 try { await cp('site/fotos', 'dist/fotos', { recursive: true }); }
 catch (e) { console.warn('Aviso: no encontré site/fotos; la web se publica sin fotos.'); }
+// Letras de la marca (carpeta site/fuentes/): guardadas en nuestro sitio, no en Google. fuentes.css sale de boletin/marca.mjs.
+await cp('site/fuentes', 'dist/fuentes', { recursive: true });
+await writeFile('dist/fuentes/fuentes.css', FUENTES + '\n');
 // Reglas del cuadro de suscripción: el sitio usa los mismos archivos que el boletín, no una copia.
 await mkdir('dist/suscripcion', { recursive: true }); await mkdir('dist/boletin', { recursive: true });
 // Cada publicación les pone su versión (?v=…): así el navegador nunca mezcla una página nueva con reglas viejas

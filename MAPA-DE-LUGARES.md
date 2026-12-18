@@ -53,6 +53,8 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Lugar | Qué tiene |
 |---|---|
 | `CLAUDE.md` | Esta regla, para que toda sesión la lea |
+| `.claude/settings.json`, `.claude/hooks/revisar-memoria.sh` | Aviso al comenzar cada conversación si la memoria se desordena (más de una "LEER PRIMERO", estado viejo, nota fuera del índice) |
+| `.claude/launch.json` | Vista previa local (`vista-previa/`) |
 | `explorador-prompt.md` | Copia de las instrucciones de la rutina Explorador. Si cambia, cambiar también la rutina en la nube |
 | `.claude/skills/agregar-vacantes/` | Reglas para cargar vacantes a mano (deben decir lo mismo que `radar/INSTRUCCIONES-CLAUDE.md`) |
 | `.claude/skills/post-vacante-linkedin/` | Diseño y textos de los posts de LinkedIn |
@@ -82,7 +84,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Brevo | Suscriptores y envío del boletín |
 | Cloudflare | Workers de suscripción y clics, Web Analytics |
 | LinkedIn | Página de empresa y posts publicados |
-| Memoria de Claude | Decisiones y su porqué, fecha por fecha |
+| Memoria de Claude | `estado-actual.md` (lo de hoy y los pendientes) y una nota por decisión, con su porqué |
 
 ## Qué revisar según el cambio
 
@@ -96,4 +98,5 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Textos públicos (nombre, lema, promesas) | `site/index.html`; `site/privacidad.html`; `boletin/`; `suscripcion/`; `marca/`; página de LinkedIn; memoria |
 | Diseño o marca | `marca/`; `site/index.html`; `boletin/correo.mjs`; skill post-vacante-linkedin; memoria |
 | Datos de suscriptores (un campo nuevo en Brevo, otro plazo, otra herramienta que reciba datos) | `CAMPOS` en `suscripcion/brevo.js` (la única lista; `brevo()` no guarda campos que no estén ahí); `site/privacidad.html` (la prueba `suscripcion.test.mjs` exige que nombre cada campo); página "Manejo de datos brevo" en Notion; `README.md` si cambia una herramienta; memoria |
+| Cambio de etapa o pendiente resuelto (algo se abre, se cierra o se decide) | Memoria: `estado-actual.md` (la única "LEER PRIMERO"), HECHO en la nota de origen, HISTORIAL e índice `MEMORY.md` si una nota queda vieja; `README.md` si nombra la etapa; `CLAUDE.md` tiene la regla y `.claude/hooks/revisar-memoria.sh` avisa si se desordena |
 | Servicio o herramienta nueva | Workflows y secretos de GitHub; `README.md`; este mapa; memoria |

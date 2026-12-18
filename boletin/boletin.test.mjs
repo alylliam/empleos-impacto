@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { calza, elegir, abiertaEl, estadoEl, esNueva, cierraPronto, leToca, lunesDe, mezclar, tocaSemanal, paramsSuscripcion, leerSuscripcion, paraBienvenida, enChile } from './calce.mjs';
+import { calza, elegir, abiertaEl, estadoEl, esNueva, cierraPronto, leToca, lunesDe, mezclar, tocaSemanal, paramsSuscripcion, leerSuscripcion, paraBienvenida, enChile, codigo, delCorreo, ponerCorreo, leerCorreo } from './calce.mjs';
 import { armar, armarBienvenida, leerActualizado } from './correo.mjs';
 import { conFranja, queHacer, soloRevisadas } from './revision.mjs';
 const P = (x = {}) => ({ regiones: [], paises: [], modalidades: [], temas: [], frecuencia: 'semanal', ...x });
@@ -56,19 +56,56 @@ test('el semanal sale el lunes y, si no se completó, sigue tocando', () => {
 });
 test('sin vacantes no hay correo', () => assert.equal(armar(P(), { pronto: [], nuevas: [] }, '2026-12-14', N), null));
 test('el correo', () => {
-  const c = armar(P({ regiones: ['Centroamérica'] }), { pronto: [V({ t: '<b>X</b> – Y' })], nuevas: Array.from({ length: 20 }, () => V()) }, '2026-12-14', N);
+  const c = armar(P({ regiones: ['Centroamérica'] }), { pronto: [V({ t: '<b>X</b> – Y' })], nuevas: Array.from({ length: 20 }, () => V()), abiertas: 30 }, '2026-12-14', N);
   assert.equal(c.asunto, '21 vacantes en Centroamérica y remotas');
   assert.ok(c.html.includes('Lunes 14 de diciembre de 2026') && c.html.includes('&lt;b&gt;X&lt;/b&gt; - Y') && c.html.includes('Y 5 más en el sitio'));
   assert.ok(!/[–—]/.test(c.html));
 });
-test('el enlace al sitio trae las mismas vacantes que el correo', () => {
+test('el enlace de la suscripción se lee igual en el sitio', () => {
   const p = P({ regiones: ['Centroamérica'], paises: ['Chile'], modalidades: ['Remoto'], temas: ['Clima', 'Naturaleza'] });
-  const q = paramsSuscripcion(p);
-  assert.deepEqual(leerSuscripcion(new URLSearchParams(q.toString())), p);
+  assert.deepEqual(leerSuscripcion(new URLSearchParams(paramsSuscripcion(p).toString())), p);
   assert.equal(leerSuscripcion(new URLSearchParams('region=Caribe')), null);
   assert.deepEqual(leerSuscripcion(new URLSearchParams('suscripcion=1&sr=<b>&st=Clima')).temas, ['Clima']);
-  const html = armar(p, { pronto: [], nuevas: [V({ m: 'Remoto' })] }, '2026-12-14', N).html;
-  assert.ok(html.includes('https://empleosconimpacto.com/?' + q.toString().replace(/&/g, '&amp;') + '#vacantes'));
+});
+test('el código de una vacante: corto, fijo y distinto para cada link', () => {
+  const us = Array.from({ length: 2000 }, (_, i) => 'https://jobs.undp.org/cj_view_job.cfm?cur_job_id=' + (90000 + i));
+  const cs = us.map(codigo);
+  assert.equal(new Set(cs).size, us.length);
+  assert.ok(cs.every(c => /^[0-9a-z]{1,7}$/.test(c)));
+  assert.equal(codigo('https://x.org/á'), codigo('https://x.org/á'));
+});
+test('el botón de arriba lleva exactamente las vacantes del correo; el de abajo, todas las abiertas', () => {
+  const p = P({ paises: ['Chile'], frecuencia: 'diaria' }), estado = { vistas: { 'https://x.org/vieja': '2026-12-15' }, ultimoLunes: '2026-12-14' };
+  const l = [V({ u: 'https://x.org/vieja' }), ...Array.from({ length: 21 }, (_, i) => V({ u: 'https://x.org/n' + i, o: 'O' + i })), V({ u: 'https://x.org/peru', p: ['Perú'] })];
+  const b = elegir(l, p, estado, '2026-12-16', '2026-12-15');
+  assert.equal(b.nuevas.length, 21); assert.equal(b.abiertas, 22);
+  const html = armar(p, b, '2026-12-16', N).html.replace(/&amp;/g, '&');
+  assert.ok(html.includes('Ver mis vacantes nuevas (21)') && html.includes('Ver todas mis vacantes abiertas (22)') && html.includes('Y 6 más en el sitio'));
+  const enlaces = [...html.matchAll(/href="(https:\/\/empleosconimpacto\.com\/\?[^"]+)"/g)].map(m => new URL(m[1]));
+  const arriba = enlaces[0].searchParams, abajo = enlaces.at(-1).searchParams;
+  const c = leerCorreo(arriba);
+  assert.equal(c.dia, '2026-12-16');
+  assert.deepEqual(new Set(c.nuevas), new Set(b.nuevas.map(v => codigo(v.u)))); // las 21, también las que no caben en el correo
+  assert.deepEqual(leerSuscripcion(arriba).paises, ['Chile']);
+  assert.equal(arriba.get('utm_source'), 'boletin'); assert.equal(arriba.get('utm_campaign'), 'diario-26-12-16');
+  assert.equal(leerCorreo(abajo), null); assert.deepEqual(leerSuscripcion(abajo).paises, ['Chile']);
+  // "Y 6 más" lleva a las mismas del correo
+  assert.ok(enlaces.filter(u => leerCorreo(u.searchParams)).length >= 2);
+});
+test('semanal: el botón dice cuántas trae el correo y separa cierran pronto de nuevas', () => {
+  const b = { pronto: [V({ u: 'https://x.org/p', dl: '2026-12-16' })], nuevas: [V({ u: 'https://x.org/n' })], abiertas: 9 };
+  const html = armar(P(), b, '2026-12-14', N).html.replace(/&amp;/g, '&');
+  assert.ok(html.includes('Ver las 2 vacantes de este correo') && html.includes('Ver todas mis vacantes abiertas (9)'));
+  const c = leerCorreo(new URL(html.match(/href="(https:\/\/empleosconimpacto\.com\/\?[^"]+)"/)[1]).searchParams);
+  assert.deepEqual(c, { dia: '2026-12-14', nuevas: [codigo('https://x.org/n')], pronto: [codigo('https://x.org/p')] });
+  assert.ok(html.includes('utm_campaign=semanal-26-12-14'));
+});
+test('el sitio no acepta cualquier cosa como vacantes del correo', () => {
+  assert.equal(leerCorreo(new URLSearchParams('correo=2026-12-16')), null);
+  assert.equal(leerCorreo(new URLSearchParams('cv=abc')), null);
+  assert.deepEqual(leerCorreo(new URLSearchParams('correo=2026-12-16&cv=abc.<b>.zz')).nuevas, ['abc', 'zz']);
+  const c = delCorreo('2026-12-16', { nuevas: [V({ u: 'a' })] });
+  assert.deepEqual(leerCorreo(ponerCorreo(new URLSearchParams(), c)), c);
 });
 test('bienvenida: hasta 10, primero las que cierran pronto, y el mismo total que el sitio', () => {
   const pronto = Array.from({ length: 3 }, (_, i) => V({ u: 'p' + i, dl: '2026-12-1' + (6 + i), o: 'O' + i }));
@@ -80,7 +117,7 @@ test('bienvenida: hasta 10, primero las que cierran pronto, y el mismo total que
   const c = armarBienvenida(P({ paises: ['Chile'] }), b, '2026-12-14', N);
   assert.equal(c.asunto, 'Te damos la bienvenida a Empleos con Impacto LATAM');
   assert.ok(c.html.includes('Hoy hay 15 vacantes abiertas para ti') && c.html.includes('Ver las 15 en el sitio') && c.html.includes('Más vacantes para ti'));
-  assert.ok(c.html.includes('Tu primer boletín llega el lunes 21 de diciembre') && c.html.includes('?suscripcion=1&amp;sp=Chile'));
+  assert.ok(c.html.includes('Tu primer boletín llega el lunes 21 de diciembre') && c.html.includes('?suscripcion=1&amp;sp=Chile&amp;utm_source=boletin&amp;utm_campaign=bienvenida#vacantes'));
   assert.ok(!/[–—]/.test(c.html));
 });
 test('bienvenida sin vacantes y cuándo llega el primer diario', () => {

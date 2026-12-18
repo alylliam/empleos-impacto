@@ -1,5 +1,5 @@
 // Arma el correo de una persona: { asunto, html }, o null si no hay nada que mandarle.
-import { cierraPronto, dias, paramsSuscripcion, restar } from './calce.mjs';
+import { cierraPronto, delCorreo, dias, paramsSuscripcion, ponerCorreo, restar } from './calce.mjs';
 const COL = { 'Desarrollo Social': '#FFB39B', Naturaleza: '#B9E68A', Agro: '#F5C451', Clima: '#8FD3F4', Finanzas: '#CBBEFF' };
 const SERIF = "'IBM Plex Serif',Georgia,'Times New Roman',serif", SANS = "'Familjen Grotesk','Helvetica Neue',Arial,sans-serif";
 const NAVY = '#1B2A41', VERDE = '#0E6655', SUAVE = '#4A5263', FINA = '#CDBFA3', PAPEL = '#F3ECDD', ROJO = '#9B1C10';
@@ -34,8 +34,15 @@ function seccion(titulo, color, l, tope, hoy, sitio) {
 }
 const L = (u, x) => `<a href="${u}" style="color:${NAVY}">${x}</a>`;
 const boton = (sitio, texto) => `<a href="${sitio}" target="_blank" style="display:inline-block;background:${NAVY};color:#FFFDF8;font-family:${SANS};font-size:16px;font-weight:600;text-decoration:none;padding:13px 20px;border-radius:3px">${texto}</a>`;
-// El sitio muestra las mismas vacantes que el correo: usa la misma regla (calza).
-const enlaceSitio = p => 'https://empleosconimpacto.com/?' + e(paramsSuscripcion(p).toString()) + '#vacantes';
+// Enlaces al sitio. Sin `correo`: todas las abiertas que calzan con la suscripción (misma regla, calza).
+// Con `correo` (delCorreo): solo las vacantes de ese correo, las mismas y en el mismo número.
+// utm_campaign dice de qué correo vino el clic: diario-26-12-16, semanal-26-12-14 o bienvenida.
+const enlaceSitio = (p, campana, correo) => {
+  const q = paramsSuscripcion(p);
+  if (correo) ponerCorreo(q, correo);
+  q.set('utm_source', 'boletin'); q.set('utm_campaign', campana);
+  return 'https://empleosconimpacto.com/?' + e(q.toString()) + '#vacantes';
+};
 const perfil = p => [[...p.regiones, ...p.paises].join(', ') || 'Toda LATAM', p.modalidades.join(', ') || 'Todas las modalidades', p.temas.join(', ') || 'Todos los temas'].join(' · ');
 const fechaLarga = hoy => { const [a, m, d] = hoy.split('-').map(Number); return `${DIA[new Date(hoy + 'T12:00:00Z').getUTCDay()]} ${d} de ${MES[m - 1]} de ${a}`; };
 const cambiar = (p, enlaces, extra = '') => `<tr><td style="padding:0 0 ${extra ? 22 : 18}px;font-family:${SANS};font-size:15px;line-height:1.55;color:${SUAVE}">Pediste: <b style="color:${NAVY}">${e(perfil(p))}${extra}</b><br><a href="${enlaces.cambiar}" style="color:${VERDE};font-weight:600">Cambiar lo que recibo</a></td></tr>`;
@@ -52,7 +59,8 @@ ${cuerpo}<tr><td style="padding:22px 0 0"><div style="border-top:3px solid ${NAV
 </table></td></tr></table></body></html>`;
 
 // completo = sin tope de vacantes (para la muestra que revisa Lily).
-export function armar(p, { pronto, nuevas }, hoy, enlaces, completo = false) {
+// abiertas = todas las abiertas que calzan con la persona (elegir).
+export function armar(p, { pronto, nuevas, abiertas }, hoy, enlaces, completo = false) {
   const total = pronto.length + nuevas.length, lunes = p.frecuencia !== 'diaria';
   if (!total) return null;
   const lugares = [...p.regiones.map(x => x === 'Caribe' ? 'el Caribe' : x), ...p.paises], t = p.temas;
@@ -60,11 +68,14 @@ export function armar(p, { pronto, nuevas }, hoy, enlaces, completo = false) {
   if (!lugares.length && !t.length) titulo += ' en toda la región';
   else if (lugares.length > 2 || t.length > 2) titulo += ' para ti';
   else titulo += (t.length ? ' de ' + y(t) : '') + (lugares.length ? ' en ' + y(lugares) : '') + (lugares.length && (!p.modalidades.length || p.modalidades.includes('Remoto')) ? ' y remotas' : '');
-  const sitio = enlaceSitio(p), b = boton(sitio, 'Ver mis vacantes en el sitio'), primera = pronto[0] || nuevas[0];
+  const campana = (lunes ? 'semanal-' : 'diario-') + hoy.slice(2);
+  const sitio = enlaceSitio(p, campana, delCorreo(hoy, { pronto, nuevas })), primera = pronto[0] || nuevas[0];
+  const arriba = boton(sitio, lunes ? (total === 1 ? 'Ver la vacante de este correo' : `Ver las ${total} vacantes de este correo`) : `Ver mis vacantes nuevas (${total})`);
+  const abajo = boton(enlaceSitio(p, campana), `Ver todas mis vacantes abiertas (${abiertas})`);
   const html = pagina({ titulo, previa: `${e(primera.t)}, ${e(primera.o)}`, fecha: fechaLarga(hoy),
     cuerpo: `${cambiar(p, enlaces)}
-<tr><td style="padding:0 0 30px">${b}</td></tr>
-${seccion('Cierran pronto', ROJO, pronto, completo ? Infinity : TOPE_PRONTO, hoy, sitio)}${seccion(lunes ? 'Nuevas desde el lunes pasado' : '', VERDE, nuevas, completo ? Infinity : TOPE_NUEVAS, hoy, sitio)}<tr><td style="padding:6px 0 10px">${b}</td></tr>\n`,
+<tr><td style="padding:0 0 30px">${arriba}</td></tr>
+${seccion('Cierran pronto', ROJO, pronto, completo ? Infinity : TOPE_PRONTO, hoy, sitio)}${seccion(lunes ? 'Nuevas desde el lunes pasado' : '', VERDE, nuevas, completo ? Infinity : TOPE_NUEVAS, hoy, sitio)}<tr><td style="padding:6px 0 10px">${abajo}</td></tr>\n`,
     pie: `Recibes este correo ${lunes ? 'cada lunes' : 'a diario'} porque te suscribiste en ${L('https://empleosconimpacto.com', 'empleosconimpacto.com')}.<br><br>¿Encontraste trabajo? ${L(enlaces.baja, 'Cuéntanos y date de baja')}<br>${L(enlaces.baja, 'Darme de baja')} &nbsp;·&nbsp; ${L('https://empleosconimpacto.com/privacidad.html', 'Política de privacidad')}` });
   return { asunto: titulo, html };
 }
@@ -78,7 +89,7 @@ function primerBoletin(p, hoy) {
 }
 // Correo de bienvenida, apenas la persona confirma. b = paraBienvenida(...). Siempre sale, aunque hoy no haya vacantes.
 export function armarBienvenida(p, b, hoy, enlaces) {
-  const sitio = enlaceSitio(p), ver = boton(sitio, `Ver las ${b.total} en el sitio`);
+  const sitio = enlaceSitio(p, 'bienvenida'), ver = boton(sitio, `Ver las ${b.total} en el sitio`);
   const punto = t => `<tr><td style="padding:0 0 12px;font-family:${SANS};font-size:15px;line-height:1.5;color:${SUAVE}">${t}</td></tr>`;
   const vacantes = b.total
     ? `<tr><td style="padding:0 0 14px;font-family:${SERIF};font-size:24px;line-height:1.2;font-weight:600;color:${NAVY}">Hoy hay ${n(b.total, 'vacante abierta', 'vacantes abiertas')} para ti</td></tr>

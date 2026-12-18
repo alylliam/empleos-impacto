@@ -493,7 +493,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     const fd = v.fd || v.dl, nueva = reglas.esNueva(fd, HOY), pronto = reglas.cierraPronto(v.dl, HOY);
     const antig = dif(HOY, fd), quedan = v.dl ? dif(v.dl, HOY) : null;
     return { ...v, fd, p: v.p || [], v: v.v || [], i: v.i || [], to: v.to || 'Sin dato', m: (v.m || '').startsWith('Remoto') ? 'Remoto' : v.m || 'No indicada',
-      quedan, nueva, pronto,
+      quedan, nueva, pronto, cod: reglas.codigo(v.u),
       pub: nueva ? 'Nueva' : antig <= 7 ? 'Esta semana' : 'Más antigua',
       cierre: quedan === null ? 'Sin información' : pronto ? 'Esta semana' : quedan <= 31 ? 'Este mes' : 'Más adelante' };
   });
@@ -516,6 +516,9 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   const sel = Object.fromEntries(GRUPOS.map(g => [g.k, new Set()]));
   // Enlace "Ver mis vacantes" de los correos: las mismas vacantes que recibe esa persona (null = no viene de un correo).
   let sus = null;
+  // Botón de arriba del correo: solo las vacantes de ese correo, reconocidas por su código (null = no viene de ese botón).
+  let correo = null;
+  const delCorreo = j => correo && (correo.nuevas.includes(j.cod) || correo.pronto.includes(j.cod));
   const abiertos = new Set();
   const vals = (j, k) => Array.isArray(j[k]) ? j[k] : [j[k]];
   const nombre = (g, x) => guion(x);
@@ -526,10 +529,11 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     const t = texto();
     if (t && !sinTilde(j.t).includes(t) && !j.busca.includes(t)) return false;
     if (sus && !reglas.calza(j, sus)) return false;
+    if (correo && !delCorreo(j)) return false;
     return GRUPOS.every(g => g.k === salvo || !sel[g.k].size ||
       (g.k === 'r' ? [...sel.r].some(x => enRegion(j.r, x)) : vals(j, g.k).some(x => sel[g.k].has(x))));
   }
-  const nFiltros = () => GRUPOS.reduce((n, g) => n + sel[g.k].size, sus ? 1 : 0);
+  const nFiltros = () => GRUPOS.reduce((n, g) => n + sel[g.k].size, (sus ? 1 : 0) + (correo ? 1 : 0));
   const porRecientes = (a, b) => b.fd.localeCompare(a.fd);
   const porCierre = (a, b) => (a.dl || '9999').localeCompare(b.dl || '9999');
 
@@ -566,7 +570,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
       : pronto ? `<b>${j.quedan === 0 ? 'Hoy' : j.quedan + (j.quedan === 1 ? ' día' : ' días')}</b>para postular`
       : `<b>${corta(j.dl)}</b>fecha de cierre`;
     return `<a class="vac" href="${esc(j.u)}" target="_blank" rel="noopener">
-      <span class="pills">${j.nueva ? '<span class="pill nueva">Nueva</span>' : ''}${temas.map(t => `<span class="pill" style="background:${t.color}">${esc(t.id)}</span>`).join('')}<span class="pill lin">${esc(lugar)}</span><span class="pill lin">${j.m === 'No indicada' ? 'Modalidad no indicada' : esc(guion(j.m))}</span></span>
+      <span class="pills">${correo ? (correo.nuevas.includes(j.cod) ? '<span class="pill nueva">Nueva para ti</span>' : '') : j.nueva ? '<span class="pill nueva">Nueva</span>' : ''}${temas.map(t => `<span class="pill" style="background:${t.color}">${esc(t.id)}</span>`).join('')}<span class="pill lin">${esc(lugar)}</span><span class="pill lin">${j.m === 'No indicada' ? 'Modalidad no indicada' : esc(guion(j.m))}</span></span>
       <h3>${esc(j.t)}</h3>
       <span class="org">${esc(j.o)} · publicada el ${corta(j.fd)}</span>
       <span class="cierre ${pronto ? 'pronto' : ''}">${cierre}</span>
@@ -620,7 +624,16 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     const nums = [...new Set([1, pagina - 1, pagina, pagina + 1, paginas])].filter(p => p >= 1 && p <= paginas).sort((a, b) => a - b);
     let bot = '', prev = 0;
     nums.forEach(p => { if (p - prev > 1) bot += '<span aria-hidden="true">…</span>'; bot += `<button type="button" class="pg${p === pagina ? ' on' : ''}" data-p="${p}" aria-label="Página ${p}"${p === pagina ? ' aria-current="page"' : ''}>${p}</button>`; prev = p; });
-    return `<div class="bhead"><div><h2>${l.length === 1 ? '1 vacante' : l.length + ' vacantes'}${sus ? ' según tu suscripción' : ''}</h2></div>${volver}</div>
+    const titulo = correo ? `${l.length === 1 ? '1 vacante' : l.length + ' vacantes'}${correo.pronto.length ? '' : l.length === 1 ? ' nueva' : ' nuevas'} de tu correo del ${corta(correo.dia)}`
+      : `${l.length === 1 ? '1 vacante' : l.length + ' vacantes'}${sus ? ' según tu suscripción' : ''}`;
+    // Del correo: si alguna ya cerró, se dice; y un enlace a todas las abiertas que calzan con la suscripción.
+    let nota = '';
+    if (correo) {
+      const pedidas = new Set([...correo.nuevas, ...correo.pronto]).size, cerradas = pedidas - jobs.filter(delCorreo).length;
+      const mias = jobs.filter(j => !sus || reglas.calza(j, sus)).length;
+      nota = `<p>${cerradas ? `${cerradas === 1 ? '1 ya cerró' : cerradas + ' ya cerraron'} desde que te escribimos. ` : ''}<button class="lnk" type="button" data-mias>Ver todas mis vacantes abiertas (${mias})</button></p>`;
+    }
+    return `<div class="bhead"><div><h2>${titulo}</h2>${nota}</div>${volver}</div>
       ${l.length ? l.slice(ini, ini + porPagina).map(fila).join('') : '<p class="vacio">No encontramos vacantes con estos filtros. Prueba quitando alguno.</p>'}
       ${l.length ? `<nav class="pager" aria-label="Paginación">
         <span class="ptam"><label for="porPagina">Vacantes por página</label><select id="porPagina">${TAMANOS.map(n => `<option${n === porPagina ? ' selected' : ''}>${n}</option>`).join('')}</select>
@@ -651,7 +664,8 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     const n = nFiltros();
     $('nf').hidden = !n; $('nf').textContent = n;
     const t = $('q').value.trim();
-    $('chips').innerHTML = (sus ? '<button type="button" data-sus aria-label="Quitar: según tu suscripción">Según tu suscripción ✕</button>' : '') + (t ? `<button type="button" data-qx>“${esc(t)}” ✕</button>` : '') +
+    $('chips').innerHTML = (correo ? `<button type="button" data-correo aria-label="Quitar: de tu correo">De tu correo del ${corta(correo.dia)} ✕</button>` : '') +
+      (sus ? '<button type="button" data-sus aria-label="Quitar: según tu suscripción">Según tu suscripción ✕</button>' : '') + (t ? `<button type="button" data-qx>“${esc(t)}” ✕</button>` : '') +
       GRUPOS.flatMap(g => [...sel[g.k]].map(x => `<button type="button" data-g="${g.k}" data-v="${esc(x)}" aria-label="Quitar ${esc(nombre(g, x))}">${esc(nombre(g, x))} ✕</button>`)).join('');
   }
 
@@ -673,6 +687,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     if (ps.get('utm_source')) llegoDesde = [ps.get('utm_source'), ps.get('utm_campaign')].filter(Boolean).join('/');
     GRUPOS.forEach(g => ps.getAll(g.param).forEach(x => x && sel[g.k].add(x)));
     sus = reglas ? reglas.leerSuscripcion(ps) : null;
+    correo = reglas ? reglas.leerCorreo(ps) : null;
     if (ps.get('q')) $('q').value = ps.get('q');
     if (ps.get('orden') === 'cierre') $('orden').value = 'cierre';
     if (ps.get('ver') === 'todas') modo = 'lista';
@@ -682,6 +697,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   }
   function urlActual() {
     const ps = sus ? reglas.paramsSuscripcion(sus) : new URLSearchParams();
+    if (correo) reglas.ponerCorreo(ps, correo);
     if ($('q').value.trim()) ps.set('q', $('q').value.trim());
     GRUPOS.forEach(g => [...sel[g.k]].forEach(x => ps.append(g.param, x)));
     if ($('orden').value === 'cierre') ps.set('orden', 'cierre');
@@ -736,13 +752,14 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     }
     if (b.dataset.g) { sel[b.dataset.g].add(b.dataset.v); if (b.dataset.g === 'cierre') $('orden').value = 'cierre'; pagina = 1; modo = 'lista'; pintar(); irVacantes(); }
     else if ('todas' in b.dataset) { modo = 'lista'; pagina = 1; pintar(); irVacantes(); }
-    else if ('inicio' in b.dataset) { GRUPOS.forEach(g => sel[g.k].clear()); sus = null; $('q').value = ''; $('orden').value = 'recientes'; modo = 'portada'; pintar(); irVacantes(); }
+    else if ('mias' in b.dataset) { correo = null; modo = 'lista'; pagina = 1; pintar(); irVacantes(); }
+    else if ('inicio' in b.dataset) { GRUPOS.forEach(g => sel[g.k].clear()); sus = null; correo = null; $('q').value = ''; $('orden').value = 'recientes'; modo = 'portada'; pintar(); irVacantes(); }
     else if (b.dataset.p) { pagina = +b.dataset.p; pintar(); irVacantes(); }
   });
   $('contenido').addEventListener('change', e => { if (e.target.id === 'porPagina') { porPagina = +e.target.value; pagina = 1; pintar(); } });
   $('chips').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
-    if ('qx' in b.dataset) $('q').value = ''; else if ('sus' in b.dataset) sus = null; else sel[b.dataset.g].delete(b.dataset.v);
+    if ('qx' in b.dataset) $('q').value = ''; else if ('sus' in b.dataset) sus = null; else if ('correo' in b.dataset) correo = null; else sel[b.dataset.g].delete(b.dataset.v);
     pagina = 1; pintar();
   });
   $('orden').addEventListener('change', () => { pagina = 1; pintar(); });
@@ -760,7 +777,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     pagina = 1; modo = 'lista'; pintar(); filtros();
   });
   $('grupos').addEventListener('click', e => { const b = e.target.closest('[data-mas]'); if (b) { const k = b.dataset.mas; abiertos.has(k) ? abiertos.delete(k) : abiertos.add(k); filtros(); } });
-  $('limpiar').addEventListener('click', () => { GRUPOS.forEach(g => sel[g.k].clear()); sus = null; pagina = 1; pintar(); filtros(); });
+  $('limpiar').addEventListener('click', () => { GRUPOS.forEach(g => sel[g.k].clear()); sus = null; correo = null; pagina = 1; pintar(); filtros(); });
 
   // Suscripción
   const SUS_REG = reglas?.REGIONES || {};

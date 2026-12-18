@@ -30,3 +30,9 @@ test('los plazos (15 días abierta, Nueva, cierra pronto) viven solo en boletin/
   assert.match(sitio, /reglas\.esNueva\(/); assert.match(sitio, /reglas\.cierraPronto\(/);
   assert.match(actualizar, /estadoEl\(/);
 });
+test('"Ver mis vacantes nuevas" del correo: el sitio usa el mismo código de vacante y la misma lectura del enlace', () => {
+  assert.match(sitio, /reglas\.codigo\(v\.u\)/);
+  assert.match(sitio, /reglas\.leerCorreo\(ps\)/);
+  assert.match(sitio, /reglas\.ponerCorreo\(ps, correo\)/);
+  assert.equal(/0x811c9dc5|0x01000193/.test(sitio), false, 'el sitio tiene su propia copia del código de vacante');
+});

@@ -492,7 +492,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   const jobs = (data.vacantes || []).filter(v => reglas.abiertaEl(v, HOY)).map(v => {
     const fd = v.fd || v.dl, nueva = reglas.esNueva(fd, HOY), pronto = reglas.cierraPronto(v.dl, HOY);
     const antig = dif(HOY, fd), quedan = v.dl ? dif(v.dl, HOY) : null;
-    return { ...v, fd, p: v.p || [], v: v.v || [], i: v.i || [], to: v.to || 'Sin dato', m: v.m || 'No indicada',
+    return { ...v, fd, p: v.p || [], v: v.v || [], i: v.i || [], to: v.to || 'Sin dato', m: (v.m || '').startsWith('Remoto') ? 'Remoto' : v.m || 'No indicada',
       quedan, nueva, pronto,
       pub: nueva ? 'Nueva' : antig <= 7 ? 'Esta semana' : 'Más antigua',
       cierre: quedan === null ? 'Sin información' : pronto ? 'Esta semana' : quedan <= 31 ? 'Este mes' : 'Más adelante' };
@@ -507,7 +507,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     { k: 'cierre', param: 'cierre', label: 'Fecha de cierre', order: ['Esta semana', 'Este mes', 'Más adelante', 'Sin información'] },
     { k: 'r', param: 'region', label: 'Región', order: ['Sudamérica', 'Centroamérica', 'México', 'Caribe', 'LATAM', 'Américas', 'Global'] },
     { k: 'p', param: 'pais', label: 'País' },
-    { k: 'm', param: 'modalidad', label: 'Modalidad', order: ['Presencial', 'Híbrido', 'Remoto', 'Remoto – LATAM', 'Remoto – Américas', 'Remoto – global', 'No indicada'] },
+    { k: 'm', param: 'modalidad', label: 'Modalidad', order: ['Presencial', 'Híbrido', 'Remoto', 'No indicada'] },
     { k: 'v', param: 'vertical', label: 'Tema' },
     { k: 'to', param: 'tipo', label: 'Tipo de organización', order: ['ONU', 'Multilateral / Banco de Desarrollo', 'ONG / sin fines de lucro', 'Fundación / fondo filantrópico', 'Empresa de impacto (B / social / cooperativa)', 'Empresa', 'Investigación / universidad', 'Sin dato'] },
     { k: 'o', param: 'organizacion', label: 'Organización' },

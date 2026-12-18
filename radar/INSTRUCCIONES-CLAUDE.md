@@ -58,17 +58,17 @@ Para cada candidata, una de tres:
 
 ### Vacantes sin país
 
-Una vacante remota sin país es **Remoto – LATAM**, **Remoto – Américas** o **Remoto – global**. Decide quién puede postular según la descripción, en este orden (el primer caso que calce):
+Una vacante remota sin país lleva Modalidad **Remoto** y la **Región** dice desde dónde se puede postular: **LATAM**, **Américas** o **Global** (decisión de Lily, 17/12/2026: la Modalidad solo tiene Presencial, Híbrido, Remoto o vacía). Decide la Región según quién puede postular, en este orden (el primer caso que calce):
 
 | El aviso dice | Modalidad | Región |
 |---|---|---|
 | Solo pueden postular desde otra región o país fuera de LATAM (Africa, Asia, Europe, MENA, "US only"...) | No se carga: Descartadas, "Fuera de LATAM" | |
-| Solo desde LATAM o el Caribe | Remoto – LATAM | LATAM |
-| Solo desde las Américas, o LATAM + EE. UU./Canadá | Remoto – Américas | Américas |
-| Desde cualquier lugar ("any location", "anywhere", "worldwide"), aunque prefiera candidatos de LATAM o el trabajo trate sobre LATAM | Remoto – global | Global |
-| No dice quién puede postular, y el cargo se centra en LATAM ("Latin America", "LAC" en el título o las funciones) | Remoto – LATAM (en Notas: "Elegibilidad no explícita") | LATAM |
+| Solo desde LATAM o el Caribe | Remoto | LATAM |
+| Solo desde las Américas, o LATAM + EE. UU./Canadá | Remoto | Américas |
+| Desde cualquier lugar ("any location", "anywhere", "worldwide"), aunque prefiera candidatos de LATAM o el trabajo trate sobre LATAM | Remoto | Global |
+| No dice quién puede postular, y el cargo se centra en LATAM ("Latin America", "LAC" en el título o las funciones) | Remoto (en Notas: "Elegibilidad no explícita") | LATAM |
 | No dice quién puede postular, y el cargo se centra en otra región (por ejemplo "(Africa)" en el título) | No se carga: Descartadas, "Fuera de LATAM" | |
-| No dice quién puede postular ni nombra ninguna región ("Remote", "Home-based", "Global") | Remoto – global | Global |
+| No dice quién puede postular ni nombra ninguna región ("Remote", "Home-based", "Global") | Remoto | Global |
 
 En estos casos País queda vacío (no uses "Remoto sin país específico"). Si la vacante **no es remota** y no trae país, no la marques como remota: busca las ciudades en la descripción y carga esos países; si no se pueden saber, va como Por revisar (caso C).
 
@@ -86,13 +86,13 @@ Es la única regla de modalidad. La usan también la Bandeja y `/agregar-vacante
 
 Qué haces tú:
 - Si `modalidad_sugerida` trae un valor, úsalo. Cámbialo solo si al leer la `descripcion` ves que el aviso dice otra cosa.
-- Si es "Remoto" y no tiene país, decide si es Remoto – LATAM, Remoto – Américas o Remoto – global con la tabla de "Vacantes sin país". Si tiene país, queda "Remoto".
+- Si es "Remoto" y no tiene país, queda "Remoto" y decides la Región (LATAM, Américas o Global) con la tabla de "Vacantes sin país". Si tiene país, queda "Remoto" con la Región del país.
 - Si viene vacía, lee el aviso y decide tú con los mismos tres pasos:
   - **Consultorías:** si los entregables piden ir a un lugar (terreno, visitas, atención a personas, talleres presenciales, oficina), es Presencial. Si solo son documentos o productos y no piden estar en un lugar, es Remoto.
   - **Si el aviso habla de remoto y de presencial a la vez:** si dice días en oficina, es Híbrido; si no, manda la frase más concreta sobre este cargo.
   - **Si con todo eso no se puede saber:** déjala vacía y escribe en Notas "Modalidad no indicada en el aviso". **No es una duda:** se carga como Nueva y se publica.
 
-Valores: Presencial / Híbrido / Remoto / Remoto – LATAM / Remoto – Américas / Remoto – global ("Remoto" = remoto desde un solo país; antes se llamaba "Remoto – solo un país". "Remoto – Américas" = todo el continente, o LATAM + EE. UU./Canadá; su Región es Américas). No existe "Remoto Sudamérica": lo regional va en Región.
+Valores: Presencial / Híbrido / Remoto, o vacía (la web la muestra como "No indicada"). Desde dónde se puede postular una remota lo dice la Región (LATAM, Américas, Global), no la Modalidad. Las opciones viejas "Remoto – LATAM", "Remoto – Américas" y "Remoto – global" quedan solo en vacantes cerradas (historial): no las uses.
 
 ### Páginas vigiladas (`paginas_con_cambios`)
 

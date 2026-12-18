@@ -414,7 +414,7 @@ def _tipos_en(texto):
 
 def modalidad_sugerida(titulo, ubicacion, descripcion, remoto=False, paises=None):
     """(modalidad o None, razón). En orden: lo que marca el portal, lo que dice el aviso, y el lugar de trabajo.
-    "Remoto" sin más: si no tiene país, Claude decide si es Remoto – LATAM, Américas o global con la tabla de elegibilidad."""
+    "Remoto" sin más: si no tiene país, Claude decide la Región (LATAM, Américas o Global) con la tabla de elegibilidad."""
     ubic = ubicacion or ""
     if remoto or re.search(r"\((?:remote|fully remote)\)", ubic, re.I):
         return "Remoto", "el portal la marca como remota"

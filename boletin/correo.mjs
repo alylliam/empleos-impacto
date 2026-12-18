@@ -5,7 +5,8 @@ const SERIF = "'IBM Plex Serif',Georgia,'Times New Roman',serif", SANS = "'Famil
 const NAVY = '#1B2A41', VERDE = '#0E6655', SUAVE = '#4A5263', FINA = '#CDBFA3', PAPEL = '#F3ECDD', ROJO = '#9B1C10';
 const MES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' ');
 const DIA = 'Domingo Lunes Martes Miércoles Jueves Viernes Sábado'.split(' ');
-const MOD = { 'Remoto global': 'Remoto, desde cualquier país', 'Remoto LATAM': 'Remoto, desde América Latina', 'Remoto Américas': 'Remoto, desde América' };
+// Remota sin país: la Región dice desde dónde se puede postular.
+const DESDE = { Global: 'Remoto, desde cualquier país', LATAM: 'Remoto, desde América Latina', 'Américas': 'Remoto, desde América' };
 const TOPE_PRONTO = 10, TOPE_NUEVAS = 15;
 const e = s => String(s ?? '').replace(/\s*[–—]\s*/g, ' - ').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const y = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' y ' + l.at(-1);
@@ -15,7 +16,7 @@ function fila(v, hoy) {
   const temas = (v.v || []).filter(x => COL[x]).map(x => `<span style="white-space:nowrap;margin-right:12px"><span style="display:inline-block;width:10px;height:10px;background:${COL[x]};margin-right:6px"></span>${x}</span>`).join('');
   const ps = (v.p || []).filter(x => !['Remoto', 'Otro', 'Remoto sin país específico'].includes(x));
   const lugar = ps.length > 2 ? `${ps[0]}, ${ps[1]} y ${ps.length - 2} más` : y(ps);
-  const m = (v.m || '').replace(/ [–-] /, ' '), mod = MOD[m] || m;
+  const m = (v.m || '').startsWith('Remoto') ? 'Remoto' : v.m || '', mod = (m === 'Remoto' && !ps.length && DESDE[v.r]) || m;
   let f = '<div style="font-size:13px;line-height:1.35;padding-top:2px">Sin fecha<br>de cierre</div>';
   if (v.dl) {
     const [, me, d] = v.dl.split('-').map(Number), q = dias(v.dl, hoy);

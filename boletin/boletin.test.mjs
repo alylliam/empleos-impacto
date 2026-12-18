@@ -11,7 +11,8 @@ test('calce por lugar, modalidad y tema', () => {
   assert.ok(calza(V(), P({ paises: ['Chile'] })));
   assert.ok(!calza(V(), P({ paises: ['Perú'] })));
   assert.ok(calza(V({ p: ['Panamá', 'Perú'], r: 'LATAM' }), P({ regiones: ['Centroamérica'] })));
-  assert.ok(calza(V({ p: [], r: 'Global', m: 'Remoto – global' }), P({ paises: ['Perú'] })));
+  assert.ok(calza(V({ p: [], r: 'Global', m: 'Remoto' }), P({ paises: ['Perú'] })));
+  assert.ok(calza(V({ p: [], r: 'LATAM', m: 'Remoto' }), P({ regiones: ['Caribe'] })));
   assert.ok(!calza(V({ m: 'Remoto' }), P({ paises: ['Perú'] })));
   assert.ok(!calza(V(), P({ modalidades: ['Remoto'] })));
   assert.ok(!calza(V(), P({ temas: ['Agro'] })));

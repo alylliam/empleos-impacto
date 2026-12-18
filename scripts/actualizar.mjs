@@ -101,7 +101,7 @@ for (const pg of filas) {
     publicables.push({
       t: txt(P['Vacante']), o: txt(P['Empresa/Organización']), to: sel(P['Tipo de organización']),
       u: P['Fuente']?.url || null, fd, dl,
-      p: multi(P['País']), r: sel(P['Región']), m: sel(P['Modalidad']),
+      p: multi(P['País']), r: sel(P['Región']), m: (sel(P['Modalidad']) || '').startsWith('Remoto') ? 'Remoto' : sel(P['Modalidad']), // las opciones viejas "Remoto – …" valen como Remoto
       v: multi(P['Vertical']), i: multi(P['Idioma']), s: txt(P['Salario']) || null,
     });
   }

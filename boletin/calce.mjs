@@ -25,7 +25,8 @@ export function calza(v, p) {
   if (p.modalidades.length && !p.modalidades.some(x => m.startsWith(x))) return false;
   if (p.temas.length && !(v.v || []).some(x => p.temas.includes(x))) return false;
   if (!p.regiones.length && !p.paises.length) return true;
-  if (/^Remoto .*(LATAM|Américas|global)/.test(m) || p.regiones.includes(v.r)) return true;
+  // Remota sin país: abierta a toda la Región (LATAM, Américas o Global), le sirve a cualquier lugar.
+  if ((m.startsWith('Remoto') && !paises.length) || p.regiones.includes(v.r)) return true;
   const mios = [...p.paises, ...p.regiones.flatMap(r => REGIONES[r] || [])];
   return paises.some(x => mios.includes(x)) || (p.paises.includes('México') && v.r === 'México');
 }

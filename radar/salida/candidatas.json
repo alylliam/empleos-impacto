@@ -1,34 +1,36 @@
 {
  "resumen": {
-  "fecha": "2026-12-18 10:08",
-  "bloque_onu": "omitido (mañana)",
-  "fuentes_revisadas": 105,
-  "fuentes_caidas": 4,
-  "conocidas_en_notion": 1980,
-  "candidatas": 13,
+  "fecha": "2026-12-18 16:08",
+  "bloque_onu": "procesado",
+  "fuentes_revisadas": 115,
+  "fuentes_caidas": 9,
+  "conocidas_en_notion": 1998,
+  "candidatas": 32,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
-  "paginas_con_cambios": 1
+  "paginas_con_cambios": 3
  },
  "candidatas": [
   {
-   "id_unica": "enveritas:5512281008",
-   "fuente": "Enveritas",
-   "vacante": "Product Manager, Data Platform",
-   "empresa": "Enveritas",
+   "id_unica": "tnc:jr104602",
+   "fuente": "The Nature Conservancy",
+   "vacante": "Aprendiz",
+   "empresa": "The Nature Conservancy",
    "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
-    "Agro"
+    "Naturaleza"
    ],
-   "link": "https://job-boards.greenhouse.io/enveritas/jobs/5512281008",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Global - Remote Work",
-   "motivo_ubicacion": "remoto",
-   "publicacion": "2026-12-17",
+   "link": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remote-Brazil/Aprendiz_JR104602",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Remote, Brazil / Brazil (Remote)",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
    "publicacion_aproximada": false,
-   "deadline": null,
+   "deadline": "2027-01-01",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
@@ -36,31 +38,32 @@
    "nota_radar": null,
    "extra": null,
    "modalidad_sugerida": "Remoto",
-   "modalidad_razon": "el aviso dice remoto",
+   "modalidad_razon": "el portal la marca como remota",
    "pistas_modalidad": [
-    "Global - Remote Work"
+    "Remote, Brazil / Brazil (Remote)",
+    "Local: Belém, Brasil Modalidade: Teletrabalho Carga horária: 4 horas por dia, durante 18 meses Um Resumo do que buscamos Buscamos uma pessoa em i"
    ],
-   "descripcion": "<h2 id=\"about-the-role\" data-lfile-copied-in=\"b6bfee54\" data-lfile-drawn-in=\"b6bfee54\" data-pm-slice=\"1 1 []\">About the role</h2>\n<p>Do you want to work for a mission-driven non-profit, building data products that improve the livelihoods of smallholder coffee farmers? Enveritas is a 501(c)(3) non-profit and Y Combinator-backed organization hiring a Data Platform Product Manager.</p>\n<p>Enveritas is a global non-profit of approximately 180 team members, with field operations across approximately 34 countries. You'll join a product management team of four, embedded within an engineering and data team of about 35.</p>\n<h2 id=\"what-youll-be-doing\">What you'll be doing</h2>\n<ul>\n<li>Owning the product roadmap for the Data Platform team, shaped with Ops, Impact, fellow PMs and the Data team.</li>\n<li>Putting forward big-swing proposals for how Enveritas' data can be used and visualized for internal and external stakeholders.</li>\n<li>Crisply articulating problems and business value as ShapeUp pitches for what will often be quite technical features, then shaping solutions with engineers and data professionals.</li>\n<li>Weighing the Data team's internal needs against the organization's business needs, and deciding how much to invest in tooling versus delivery case by case.</li>\n<li>Working closely with the Data Collection PM to create a seamless data collection and processing experience for internal and external stakeholders.</li>\n<li>Using AI tools as part of your everyday discovery, shaping and prototyping work.</li>\n</ul>\n<h2 id=\"qualifications\">Qualifications</h2>\n<ul>\n<li>At least 4 years of professional product management experience in relevant, data-heavy environments.</li>\n<li>A background in data engineering, data science or analytics.</li>\n<li>Comfortable prototyping hands-on with data tools (Snowflake, Hex, Looker or similar).</li>\n<li>Able to turn ambiguous, fragmented information into clear and concise product specs.</li>\n<li>Good judgment about what is good enough for a given situation, balancing urgency, stakeholder needs and engineering capacity.</li>\n<li>Strong communication skills and the ability to build support for initiatives across teams.</li>\n<li>Experience working with very international colleagues across backgrounds, languages, working styles, and time zones.</li>\n<li>Comfortable with tools for visualizing information (Figma or similar) and for managing a roadmap and backlog (Notion, Jira, Asana or similar).</li>\n</ul>\n<h2 id=\"nice-to-have"
+   "descripcion": "Local: Belém, Brasil\n Modalidade: Teletrabalho\n Carga horária: 4 horas por dia, durante 18 meses\n Um Resumo do que buscamos \n Buscamos uma pessoa em início de trajetória profissional, com interesse em aprender, desenvolver habilidades administrativas básicas e contribuir para as atividades do dia a dia da TNC, em um ambiente orientado ao aprendizado, à inclusão e ao desenvolvimento.\n Descrição de Cargo \n O/A Aprendiz de Operações atua em atividades administrativas e operacionais de baixa complexidade, com escopo restrito e caráter formativo, sempre sob orientação e supervisão direta da liderança ou de um tutor designado.\n O foco principal do cargo é o aprendizado prático, a familiarização com rotinas administrativas e a aquisição de competências básicas de organização, comunicação e trabalho em equipe. Não há responsabilidade por decisões técnicas ou operacionais críticas, tampouco autonomia sobre processos. O impacto do cargo está limitado ao apoio operacional e ao desenvolvimento do próprio aprendiz.\n Responsabilidades e Escopo \n Gerais \n • Apoiar atividades administrativas básicas da área ou projeto, sempre sob supervisão.\n • Organizar, arquivar, digitalizar e registrar documentos físicos e digitais.\n • Auxiliar no preenchimento de formulários, atualização de planilhas e bases de dados.\n • Apoiar na coleta de informações e pesquisas simples para relatórios.\n • Distribuir documentos, correspondências e apoiar controles internos básicos.\n • Realizar atendimento telefônico simples, registrar recados e encaminhar solicitações.\n • Apoiar a organização de reuniões, agendas e eventos internos.\n • Conferir documentos administrativos simples (ex.: notas fiscais, faturas), sem responsabilidade de validação final. \n • Seguir o Código de Conduta e os procedimentos internos da TNC, assegurando conformidade com valores institucionais, políticas internas, requisitos legais, segurança, uso de recursos e prestação de contas.\n • Garantir a integridade, organização e confidencialidade de informações, assegurando precisão e rastreabilidade dos dados gerados no contexto dos projetos.\n Qualificações mínima s \n Idade conforme legislação de aprendizagem (14 a 24 anos, exceto pessoas com deficiência).\n Organização, responsabilidade e interesse em aprender.\n Disponibilidade para cumprir a carga horária de aprendizagem e atividades formativas.\n Escolaridade mínima: Ensino médio cursando ou concluído.\n Qualificações desejadas \n “Buscamos pessoas candidatas que atendam a todas ou a"
   },
   {
-   "id_unica": "wwf-smart:r4822",
-   "fuente": "WWF (SmartRecruiters)",
-   "vacante": "Oficial Asociado de la Estrategia de Comunidades Empoderadas",
-   "empresa": "WWF",
-   "tipo_organizacion": "ONG / sin fines de lucro",
+   "id_unica": "gggi:4010638201",
+   "fuente": "GGGI – Global Green Growth Institute",
+   "vacante": "Public and Private Stakeholder Engagement Consultant",
+   "empresa": "GGGI",
+   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
    "vertical_sugerida": [
-    "Naturaleza"
+    "Clima"
    ],
-   "link": "https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000167755310",
+   "link": "https://job-boards.anz.greenhouse.io/globalgreengrowthinstitute/jobs/4010638201",
    "paises": [
-    "Perú"
+    "Colombia"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Piura, Piura, PE",
+   "ubicacion_original": "Colombia",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-17",
+   "publicacion": "2026-12-18",
    "publicacion_aproximada": false,
-   "deadline": null,
+   "deadline": "2026-12-26",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
@@ -70,301 +73,27 @@
    "modalidad_sugerida": "Presencial",
    "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
    "pistas_modalidad": [],
-   "descripcion": "Función Principal \n Ejecutar y coordinar la implementación de las actividades del proyecto \"Olas de Cambio\" vinculadas al Resultado 2 (medios de vida inclusivos, sostenibles y resilientes al clima) y a componentes seleccionados del Resultado 1 (gestión efectiva), con presencia permanente en campo en las regiones de Piura y Tumbes y un relacionamiento cercano con las comunidades, organizaciones de pescadores artesanales y operadores turísticos de la zona. \n Principales Responsabilidades \n Brindar soporte en la implementación y el monitoreo de los Acuerdos de Conservación suscritos entre la jefatura de la Reserva Nacional Mar Tropical de Grau (RNMTG) y las organizaciones de pescadores artesanales y operadores turísticos, particularmente en el desarrollo de actividades de monitoreo participativo (Output 2.2). \n Participar en la aplicación del Índice de Madurez Organizacional (Outcome 2) y brindar soporte al programa de fortalecimiento de capacidades de organizaciones sociales de pescadores artesanales (OSPA) y operadores turísticos. \n Participar en la implementación del programa de fortalecimiento de capacidades de las organizaciones de pescadores artesanales, basado en el Índice de Madurez Organizacional (IMO), y contribuir a los procesos de formalización de pescadores artesanales, tanto no embarcados como buzos (Output 2.2). \n Contribuir a la sistematización y validación de la información obtenida a través de los programas de monitoreo participativo con organizaciones de pescadores artesanales (Output 2.2). \n Contribuir al fortalecimiento de la gobernanza y gestión del turismo en el área protegida, incluyendo el trabajo con proveedores de servicios de observación de fauna silvestre y autoridades competentes (Output 2.2). \n Coordinar espacios y plataformas de articulación multisectorial entre pescadores, operadores turísticos y autoridades locales, apoyando el diálogo y la colaboración entre los actores de la zona (Output 2.2). \n Realizar el seguimiento operativo, en coordinación con CARE Perú, a la implementación del fondo de capital semilla para los emprendimientos pesqueros, turísticos y comunitarios (Output 2.3). \n Apoyar a los emprendimientos beneficiarios en el acceso a financiamiento y en el fortalecimiento de sus capacidades de gestión, en coordinación con CARE Perú (Output 2.3). \n Contribuir al desarrollo e implementación de medidas para reducir las perturbaciones del turismo de observación de fauna marina silvestre, en coordinación con MINCETUR y D"
+   "descripcion": "<div class=\"content-intro\"><h1>INTRODUCTION TO GGGI</h1>\n<p>The Global Green Growth Institute (GGGI) is a treaty-based international, inter-governmental organization dedicated to supporting and promoting strong, inclusive and sustainable economic growth in developing countries and emerging economies. To learn more please visit <a href=\"https://gggi.org/about/\" target=\"_blank\">about GGGI</a> web page. </p>\n<p> </p>\n<p><em><strong>Application Deadline: </strong>Shown in the bottom of the page. All applications must be submitted by 10:00 PM (KST) on the closing date.</em></p>\n<p> </p></div><p style=\"text-align: justify;\"> </p>\n<p style=\"text-align: justify;\"><strong>Consultancy Level: </strong><span style=\"color: rgb(22, 145, 121);\">3</span></p>\n<p style=\"text-align: justify;\"><strong>Consultancy Type:</strong> <span style=\"color: rgb(22, 145, 121);\">Deliverable</span></p>\n<p style=\"text-align: justify;\"><strong><span data-teams=\"true\">Contract Value</span>:</strong> <span style=\"color: rgb(22, 145, 121);\">USD 32.000 </span></p>\n<p style=\"text-align: justify;\"><strong><span data-teams=\"true\">Contract Duration: </span></strong><span data-teams=\"true\"><span style=\"color: rgb(22, 145, 121);\">18/01/2027~ 31/08/2027</span></span></p>\n<p style=\"text-align: justify;\"> </p>\n<p style=\"text-align: justify;\"><strong>Project Background</strong></p>\n<p style=\"text-align: justify;\">GGGI has been working with the Government of Colombia to advance green growth policies and green investments through strategic partnerships with key ministries and public and private institutions, including the Ministry of Mines and Energy (MinEnergia), the Ministry of Environment and Sustainable Development, and the National Planning Department (DNP), among others. Since 2014, GGGI has supported the DNP in its goal to advance a green growth vision and transition plan for Colombia that can support the achievement of climate goals and the Sustainable Development Goals (SDGs). GGGI has been instrumental in the development of several energy sector initiatives aimed at promoting renewable energy and energy access.</p>\n<p style=\"text-align: justify;\">One of the key aspects of GGGI's green growth policy in the energy sector is the development of a sustainable energy policy framework and the promotion of renewable energy projects. Since 2020, GGGI has supported MinEnergia, the Institute for Planning and Promotion of Energy Solutions for Non-Interconnected Areas (IPSE) and selected private sector develo"
   },
   {
-   "id_unica": "wwf-smart:r4821",
-   "fuente": "WWF (SmartRecruiters)",
-   "vacante": "Oficial Asociado para la Conservación Basada en Áreas",
-   "empresa": "WWF",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Naturaleza"
-   ],
-   "link": "https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000167749119",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Piura, Piura, PE",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-17",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice presencial",
-   "pistas_modalidad": [
-    "ementador y a SERNANP, según corresponda. Coordinar la comunicación constante y presencial con la Jefatura de la RNMTG, autoridades locales y actores clave de la zona (asociaciones de pescad"
-   ],
-   "descripcion": "Función Principal \n Ejecutar y coordinar la implementación de las actividades del proyecto \"Olas de Cambio\" vinculadas a los resultados 1, 3 y 4, con particular énfasis en el fortalecimiento de la gestión de la Reserva Nacional Mar Tropical de Grau (RNMTG), la conectividad ecológica y los mecanismos de conservación basados en áreas, así como contribuir a las actividades de monitoreo participativo con pescadores del resultado 2, con presencia permanente en campo en las regiones de Piura y Tumbes , y una articulación fluida con la Jefatura de SERNANP y los actores clave de la zona. \n Principales Responsabilidades \n Brindar soporte en la implementación de los Planes Operativos semestrales del Proyecto Olas de Cambio (Outcome 1). \n Participar en el levantamiento de líneas base ecológicas y de hábitat, y en el diseño de protocolos de monitoreo para especies prioritarias: ballenas, tortugas marinas, peces (Outcome 1). \n Realizar el seguimiento a la implementación del Plan de Vigilancia y Control de la RNMTG y al desarrollo de los mecanismos de alerta temprana ante derrames de hidrocarburos, en articulación con SERNANP (Outcome 1). \n Contribuir al fortalecimiento de las plataformas de gobernanza participativa (comité de gestión, espacios de diálogo) y al seguimiento de los Acuerdos de Conservación vigentes (Outcome 1). \n Realizar el seguimiento técnico y operativo a los consultores y subcontratistas del proyecto que desarrollen actividades en campo, incluyendo el apoyo a los procesos de contratación, el acompañamiento en campo cuando corresponda y la revisión de entregables y cronogramas (Outcomes 1 y 3). \n Coordinar con autoridades nacionales y locales para avanzar en el reconocimiento oficial de las áreas de anidación como hábitats críticos (Outcome 3). \n Contribuir a la implementación de los programas participativos de mitigación de captura incidental de tortugas marinas y de respuesta ante enredo de ballenas (Outcome 3). \n Elaborar materiales de sistematización de información técnica y buenas prácticas generadas por el proyecto, y participar en la implementación de la estrategia de comunicaciones en coordinación con la Jefatura de la Reserva (Outcome 4). \n Brindar soporte a la implementación del programa de monitoreo participativo con organizaciones de pescadores artesanales, vinculado a los Acuerdos de Conservación (Outcome 2). \n Brindar apoyo en el análisis y la validación de datos del monitoreo pesquero participativo con organizaciones de pescadores artesa"
-  },
-  {
-   "id_unica": "hi:979f9cecfc",
+   "id_unica": "hi:f7aef1edd3",
    "fuente": "Humanity & Inclusion",
-   "vacante": "Conductor",
+   "vacante": "Oficial Contable",
    "empresa": "Humanity & Inclusion",
    "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
     "Desarrollo Social"
    ],
-   "link": "https://apply.workable.com/j/979F9CECFC",
-   "paises": [
-    "Honduras"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Tegucigalpa Honduras",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-17",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-19",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Quiénes somos \n Humanity & Inclusion (en adelante HI) es una organización no gubernamental reconocida en más de 60 países por su trayectoria en la prevención de la discapacidad y en proporcionar apoyo y respaldo a las personas que se encuentran en dicha condición. \n HI vela por la autonomía y la integración de las personas con discapacidad promoviendo el mejoramiento de sus condiciones de vida, el respeto por su dignidad, sus derechos fundamentales y su independencia. \n Conjuntamente a la amplia experiencia técnica de más de 30 años adquirida en el desminado humanitario y la rehabilitación de víctimas de accidentes de minas antipersonal, HI posee una valiosa práctica y conocimiento en la rehabilitación física, la inserción social de las personas con discapacidad, la prevención de accidentes de tránsito, la defensa y protección de Derechos Humanos y la atención a personas afectadas por desastres naturales. \n HI tiene presencia en Colombia desde 1998 y su trabajo se basa actualmente en tres pilares estratégicos: \n 1) Mejorar el acceso a servicios de salud y rehabilitación; 2) Crear capacidad de resiliencia y entornos protectores; 3) Promover medios de vida sostenibles. Nuestras acciones incluyen: A) procesos de incidencia y participación de víctimas y personas con discapacidad en donde se desarrolla actividades de salud mental, rehabilitación e inclusión socio-económica (proyectos productivos); B) una acción integral contra las minas, incluida la asistencia a las víctimas, la liberación de tierras de artefactos explosivos por medio de desminado humanitario y la educación al riesgo de minas; C) Protección de personas vulnerables en zonas afectadas por el conflicto, especialmente mujeres y niñas; 4) Servicios de salud (salud mental y de rehabilitación) para personas migrantes venezolanas y colombianos retornados, excluidos del sistema de salud. 5. Apoyo a la gestión inclusiva de riesgos de desastres naturales. Todo esto, desde un enfoque de acción humanitaria inclusiva y de reducción de la violencia armada. \n HI interviene de manera directa e indirecta en nueve departamentos (Antioquia, Atlántico, Cauca, Chocó, Caquetá, La Guajira, Meta, Nariño y Tolima) y en el Distrito Capital de Bogotá. \n En el continente, HI está presente en Bolivia, Colombia, Cuba, Ecuador, Haití, Perú y Venezuela implementado proyectos a nivel nacional y regional. Como parte de nuestra estrategia estamos analizando realizar operaciones también en Centro América (Costa Rica, El Salvador, "
-  },
-  {
-   "id_unica": "hi:36d5fd9298",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "Oficial de Proyecto WASH/NFI Base de Caracas",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/36D5FD9298",
+   "link": "https://apply.workable.com/j/F7AEF1EDD3",
    "paises": [
     "Venezuela"
    ],
    "region_sugerida": "Sudamérica",
    "ubicacion_original": "Caracas Venezuela, Bolivarian Republic of",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-17",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-18",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Quiénes somos\n Humanity & Inclusion (HI) / Federation Handicap International, es una organización de ayuda y desarrollo, independiente e imparcial, sin afiliaciones religiosas ni políticas, que opera en situaciones de pobreza y exclusión, conflictos y desastres. Trabajamos junto a las personas con discapacidad para ayudar a satisfacer sus necesidades esenciales, mejorar sus condiciones de vida y promover el respeto de su dignidad y sus derechos fundamentales. Indignados por la injusticia a la que se enfrentan las personas con discapacidad, aspiramos a un mundo de solidaridad e inclusión, enriquecido por nuestras diferencias, donde todos podamos vivir con dignidad. Desde su creación en 1982, HI ha puesto en marcha programas de desarrollo en más de 59 países e interviene en numerosas situaciones de emergencia.\n HI vela por la autonomía y la integración de las personas con discapacidad, las mujeres, niños niñas adolescentes y jóvenes (NNAJ), personas con pertenencia étnica indígena, afrodescendiente, raizal o ROM, y personas con identidades LGBTIQIA2+, promoviendo el mejoramiento de sus condiciones de vida, el respeto por su dignidad, sus derechos fundamentales y su independencia.\n En el continente, HI está presente en Honduras, Colombia, Cuba, Ecuador, Haití, Perú y Venezuela implementado proyectos a nivel nacional y regional. Los proyectos implementados por HI o a través de sus socios en América Latina se organizan en tres ejes: \n (i) salud (salud mental y apoyo psico social, rehabilitación, salud y derechos sexuales y reproductivos), \n (ii) protección (protección contra las violencias, gestión inclusiva de riesgos, asistencia a víctimas, transformación de conflicto); \n (iii) educación inclusiva y medios de vidas sustentables (educación inclusiva, inclusión económica y financiera).\n HI está presente en Venezuela implementando proyectos en diferentes sectores como el de SMAPS; rehabilitación física y funcional y de protección en escuelas y comunidades educativas.\n Misiones / Responsabilidades \n Objetivo general de la función:\n Bajo la supervisión del/de la Jefe/a de Proyecto, el/la Oficial de Proyecto WASH/NFI a implementación y seguimiento de las actividades del proyecto relacionadas con la asistencia mediante artículos no alimentarios (NFI), incluyendo kits de higiene y kits de educación inclusiva.\n El/la Oficial será responsable del seguimiento operativo de las actividades en terreno, el análisis de necesidades y capacidades, la coordinación comunitaria y"
-  },
-  {
-   "id_unica": "pegas:762017",
-   "fuente": "Pegas con Sentido",
-   "vacante": "Head of Service",
-   "empresa": "The Grange School",
-   "tipo_organizacion": null,
-   "vertical_sugerida": [],
-   "link": "https://www.pegasconsentido.cl/ofertas-laborales/762017-head-of-service",
-   "paises": [
-    "Chile"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Chile",
-   "motivo_ubicacion": "latam",
    "publicacion": "2026-12-18",
    "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": true,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice presencial",
-   "pistas_modalidad": [
-    "ng the spirit of service, pupil leadership and meaningful community engagement. presencial"
-   ],
-   "descripcion": "head of service the grange school the grange school is seeking a head of service to lead and strengthen its whole-school service programme, promoting the spirit of service, pupil leadership and meaningful community engagement.   presencial"
-  },
-  {
-   "id_unica": "pegas:761670",
-   "fuente": "Pegas con Sentido",
-   "vacante": "Analista Contable Administrativo",
-   "empresa": "uPlanner",
-   "tipo_organizacion": null,
-   "vertical_sugerida": [],
-   "link": "https://www.pegasconsentido.cl/ofertas-laborales/761670-analista-contable-administrativo",
-   "paises": [
-    "Chile"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Chile",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-17",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": true,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Remoto",
-   "modalidad_razon": "el aviso dice remoto",
-   "pistas_modalidad": [
-    "ecnologia y conocimiento para que tomen mejores decisiones academicas. contrato remoto"
-   ],
-   "descripcion": "analista contable administrativo uplanner en uplanner somos partners estrategicos de universidades en latinoamerica: las acompanamos con tecnologia y conocimiento para que tomen mejores decisiones academicas.  contrato remoto"
-  },
-  {
-   "id_unica": "cip:268451000033643018",
-   "fuente": "CIP – Centro Internacional de la Papa (CGIAR)",
-   "vacante": "Consultoria Nacional - Linea de base indicadores FABRIKs (C-26-28)",
-   "empresa": "CIP (CGIAR)",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Agro"
-   ],
-   "link": "https://cgiar.zohorecruit.com/jobs/CIP-Jobs/268451000033643018",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima, Lima, Peru",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-18",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Full time",
-   "modalidad_sugerida": null,
-   "modalidad_razon": "el aviso habla de remoto y de presencial: leerlo",
-   "pistas_modalidad": [
-    "nowledge Systems in the Peruvian Amazon (GCBC R03-012249) Modalidad de trabajo: Remoto con entrevistas virtuales o presenciales en Lima cuando la coordinación de la consultoría lo requie"
-   ],
-   "descripcion": "Landscape Alliance, a través del Centro Internacional de la Papa (CIP), invita a postular a la consultoría que permitirá establecer la línea de base de los indicadores de FABRIKs —en particular del KPI 15, indicador de impacto del proyecto— y dejar instalada una herramienta sencilla de seguimiento de la evidencia, compatible con los requisitos del GCBC y útil para el aprendizaje del proyecto (metodología del KPI 15 de International Climate Finance: grado en que la intervención ICF probablemente conduzca a un cambio transformacional). Proyecto: FABRIKs - Fallow Agroecology, Biodiversity and Resilience through Integrating Knowledge Systems in the Peruvian Amazon (GCBC R03-012249) Modalidad de trabajo: Remoto con entrevistas virtuales o presenciales en Lima cuando la coordinación de la consultoría lo requiera. Objetivo General: La presente consultoría establecerá y documentará la línea de base (Año 0) de todos los indicadores del marco lógico de FABRIKs, con énfasis en el KPI 15, y aportará al sistema de seguimiento MEL del proyecto una herramienta sencilla para registrar avances y evidencias, de acuerdo con el siguiente detalle: Revisión del marco de evaluación y línea de base del KPI 15 basada en entrevistas a expertos Elaboración del informe de línea de base de todos los indicadores del marco lógico y diseño de la herramienta de seguimiento de evidencias (tracker), con una guía breve para los socios. Participación en las reuniones de coordinación y de presentación de avances con la investigadora principal y el punto focal del equipo. Entregables / Reportes / Productos de la consultoría: Entregable Contenido Entregable 1: Nota de inicio y línea de base a) Nota de inicio: revisión de los seis criterios del KPI 15, sus ponderaciones y la vía de cambio, con los ajustes propuestos; protocolo de búsqueda, lista de instrumentos, lista de expertos, guía de entrevistas por criterio y plan de trabajo. b) Línea de base del KPI 15 basada en entrevistas a expertos: para cada criterio, situación de partida, oportunidades y barreras, evidencia disponible y puntuación inicial justificada (etapa, puntuación, nivel de confianza), señalando dónde la evidencia es insuficiente; notas de entrevistas desagregadas, lista de entrevistados (institución, tipo, sexo). Entregable 2: Informe de línea de base de los indicadores del marco lógico a) Revisión de literatura con registro de búsqueda; matriz de instrumentos de política, programas y financiamiento; notas de las entrevistas com"
-  },
-  {
-   "id_unica": "wwf-pe:402853",
-   "fuente": "WWF Perú",
-   "vacante": "Consultoría: “Actualización del Marco de Restricciones de Acceso para el Proyecto Olas de Cambio”",
-   "empresa": "WWF Perú",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Naturaleza"
-   ],
-   "link": "https://www.wwf.org.pe/?402853/Consultoria-Actualizacion-del-Marco-de-Restricciones-de-Acceso-para-el-Proyecto-Olas-de-Cambio",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Perú",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-17",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": null,
-   "modalidad_razon": "consultoría y el aviso no dice dónde se trabaja: decidir por los entregables",
-   "pistas_modalidad": [],
-   "descripcion": "Consultoría: “Actualización del Marco de Restricciones de Acceso para el Proyecto Olas de Cambio” | WWF \n English\n Spanish\n What would you like to search for?\n BUSCAR \n The WWF is run at a local level by the following offices...\n WWF Global \n Adria \n Argentina \n Armenia \n AsiaPacific \n Australia \n Austria \n Azerbaijan \n Belgium \n Bhutan \n Bolivia \n Borneo \n Brazil \n Bulgaria \n Cambodia \n Cameroon \n Canada \n Caucasus \n Central African Republic \n Central America \n Central Asia \n Chile \n China \n Colombia \n Croatia \n Democratic Republic of the Congo \n Denmark \n Ecuador \n European Policy Office \n Finland \n France \n Gabon \n Germany \n Greater Mekong \n Greece \n Guianas \n Hong Kong SAR \n Hungary \n India \n Indonesia \n Italy \n Japan \n Kenya \n Korea \n Laos \n Latvia \n Madagascar \n Malaysia \n Mediterranean \n Mexico \n Mongolia \n Mozambique \n Myanmar \n Namibia \n Nepal \n Netherlands \n New Zealand \n North Africa \n Norway \n Pakistan \n Papua New Guinea \n Paraguay \n Peru \n Philippines \n Poland \n Portugal \n Regional Office Africa \n Romania \n Senegal \n Serbia \n Singapore \n Slovakia \n Slovenia \n South Africa \n South Pacific \n Spain \n Suriname \n Sweden \n Switzerland \n Tanzania \n Thailand \n Turkey \n Uganda \n Ukraine \n United Arab Emirates \n United Kingdom \n United States \n Vietnam \n Zambia \n Zimbabwe \n Our News \n Consultoría: “Actualización del Marco de Restricciones de Acceso para el Proyecto Olas de Cambio”\n Posted on 17 diciembre 2026 \n Objetivo de la consultoría \n Actualizar la información del Marco de Restricciones de Acceso (MRA) del proyecto “Olas de Cambio”, conforme a los requisitos de la Guía de Blue Action Fund para la gestión de restricciones de acceso en Áreas Marinas Protegidas (Access Restriction Guidance Note), en coordinación con WWF Perú, CARE y el SERNANP (a través de la Jefatura de la RNMTG y las direcciones de línea competentes), y formular recomendaciones para los siguientes pasos de su implementación. Esta actualización responde a la necesidad de adecuar la versión preliminar del MRA, elaborada durante la formulación del Proyecto, a los requisitos del Principio 5 (Restricciones de acceso y medios de vida) del Sistema de Gestión Ambiental y Social (SGAS) del BAF y alineado al Marco de Gestión Ambiental, Social y de Pueblos Indígenas del SINANPE (MGASSINANPE).\n Perfil del consultor \n Formación Académica:\n Título profesional en ciencias sociales, antropología, sociología, economía, ingeniería ambiental, biología o carreras afines\n Experiencia laboral:\n Experienc"
-  },
-  {
-   "id_unica": "wwf-pe:402852",
-   "fuente": "WWF Perú",
-   "vacante": "Consultoría: “Aplicación del IMO y desarrollo de plan de acción organizacional en 5 OSPAS de RNMTG”",
-   "empresa": "WWF Perú",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Naturaleza"
-   ],
-   "link": "https://www.wwf.org.pe/?402852/Consultoria-Aplicacion-del-IMO-y-desarrollo-de-plan-de-accion-organizacional-en-5-OSPAS-de-RNMTG",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Perú",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-17",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": null,
-   "modalidad_razon": "consultoría y el aviso no dice dónde se trabaja: decidir por los entregables",
-   "pistas_modalidad": [],
-   "descripcion": "Consultoría: “Aplicación del IMO y desarrollo de plan de acción organizacional en 5 OSPAS de RNMTG” | WWF \n English\n Spanish\n What would you like to search for?\n BUSCAR \n The WWF is run at a local level by the following offices...\n WWF Global \n Adria \n Argentina \n Armenia \n AsiaPacific \n Australia \n Austria \n Azerbaijan \n Belgium \n Bhutan \n Bolivia \n Borneo \n Brazil \n Bulgaria \n Cambodia \n Cameroon \n Canada \n Caucasus \n Central African Republic \n Central America \n Central Asia \n Chile \n China \n Colombia \n Croatia \n Democratic Republic of the Congo \n Denmark \n Ecuador \n European Policy Office \n Finland \n France \n Gabon \n Germany \n Greater Mekong \n Greece \n Guianas \n Hong Kong SAR \n Hungary \n India \n Indonesia \n Italy \n Japan \n Kenya \n Korea \n Laos \n Latvia \n Madagascar \n Malaysia \n Mediterranean \n Mexico \n Mongolia \n Mozambique \n Myanmar \n Namibia \n Nepal \n Netherlands \n New Zealand \n North Africa \n Norway \n Pakistan \n Papua New Guinea \n Paraguay \n Peru \n Philippines \n Poland \n Portugal \n Regional Office Africa \n Romania \n Senegal \n Serbia \n Singapore \n Slovakia \n Slovenia \n South Africa \n South Pacific \n Spain \n Suriname \n Sweden \n Switzerland \n Tanzania \n Thailand \n Turkey \n Uganda \n Ukraine \n United Arab Emirates \n United Kingdom \n United States \n Vietnam \n Zambia \n Zimbabwe \n Our News \n Consultoría: “Aplicación del IMO y desarrollo de plan de acción organizacional en 5 OSPAS de RNMTG”\n Posted on 17 diciembre 2026 \n Objetivo de la consultoría \n Brindar asistencia técnica para el proceso de adaptación y aplicación del Índice de Madurez Organizacional (IMO) y la elaboración de cinco (05) Planes de Acción Organizacional a 3 años (PAO3), uno por cada una de las (05) OSPAs vinculadas a la Reserva Nacional Mar Tropical de Grau, en las regiones de Piura y Tumbes.\n Perfil del/la consultor (a) \n El/la consultor(a) o equipo de consultores deberá/n ser profesional/es de biología, ingeniería pesquera, derecho, sociología o carreras afines\n Formación o estudios complementarios en gobernanza, gestión de áreas naturales protegidas, desarrollo organizacional o enfoque de género.\n Experiencia laboral mínima de tres (03) años en el sector pesquero (entidades públicas, privadas u organizaciones no gubernamentales).\n Experiencia mínima de un (1) año en trabajo con comunidades u organizaciones de pesca artesanal.\n Experiencia mínima de un (1) año en diagnósticos organizacionales o líneas base con instrumentos como entrevistas, encuestas semiestructuradas y análisis de brecha"
-  },
-  {
-   "id_unica": "wwf-pe:402850",
-   "fuente": "WWF Perú",
-   "vacante": "Consultoría: “Evaluación de modalidades de conservación para áreas de anidación”",
-   "empresa": "WWF Perú",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Naturaleza"
-   ],
-   "link": "https://www.wwf.org.pe/?402850/Consultoria-Evaluacion-de-modalidades-de-conservacion-para-areas-de-anidacion",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Perú",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-17",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Consultoría: “Evaluación de modalidades de conservación para áreas de anidación” | WWF \n English\n Spanish\n What would you like to search for?\n BUSCAR \n The WWF is run at a local level by the following offices...\n WWF Global \n Adria \n Argentina \n Armenia \n AsiaPacific \n Australia \n Austria \n Azerbaijan \n Belgium \n Bhutan \n Bolivia \n Borneo \n Brazil \n Bulgaria \n Cambodia \n Cameroon \n Canada \n Caucasus \n Central African Republic \n Central America \n Central Asia \n Chile \n China \n Colombia \n Croatia \n Democratic Republic of the Congo \n Denmark \n Ecuador \n European Policy Office \n Finland \n France \n Gabon \n Germany \n Greater Mekong \n Greece \n Guianas \n Hong Kong SAR \n Hungary \n India \n Indonesia \n Italy \n Japan \n Kenya \n Korea \n Laos \n Latvia \n Madagascar \n Malaysia \n Mediterranean \n Mexico \n Mongolia \n Mozambique \n Myanmar \n Namibia \n Nepal \n Netherlands \n New Zealand \n North Africa \n Norway \n Pakistan \n Papua New Guinea \n Paraguay \n Peru \n Philippines \n Poland \n Portugal \n Regional Office Africa \n Romania \n Senegal \n Serbia \n Singapore \n Slovakia \n Slovenia \n South Africa \n South Pacific \n Spain \n Suriname \n Sweden \n Switzerland \n Tanzania \n Thailand \n Turkey \n Uganda \n Ukraine \n United Arab Emirates \n United Kingdom \n United States \n Vietnam \n Zambia \n Zimbabwe \n Our News \n Consultoría: “Evaluación de modalidades de conservación para áreas de anidación”\n Posted on 17 diciembre 2026 \n Objetivo de la consultoría \n Generar y recopilar información técnica y legal que permita evaluar las modalidades de conservación viables para la protección de las áreas de anidación de tortugas marinas y los hábitats costeros críticos asociados, adyacentes a la RNMTG, identificando las vías más apropiadas para su reconocimiento como Área de Conservación Ambiental (ACA) u otra modalidad basada en áreas alineada con los criterios OMEC, y su potencial contribución a la Meta 3 del Marco Mundial de Biodiversidad Kunming-Montreal (30x30).\n Perfil del/la consultor (a) \n Formación académica \n Título profesional en derecho o derecho ambiental, ciencias ambientales, biología, gestión de recursos naturales, políticas públicas o disciplinas afines.\n Experiencia general \n Experiencia mínima de cinco (5) años en temas vinculados a conservación de biodiversidad, derecho ambiental, gestión de áreas naturales protegidas o modalidades de conservación basadas en áreas, contados desde la obtención del título profesional.\n Experiencia en gobernanza local y conocimiento de su base normativa y de compe"
-  },
-  {
-   "id_unica": "eeas:secretary-political-press-and-information-section",
-   "fuente": "EEAS – Delegaciones de la Unión Europea en LATAM",
-   "vacante": "Secretary in the Political, Press and Information Section",
-   "empresa": "Delegación de la Unión Europea en Paraguay",
-   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://www.eeas.europa.eu/delegations/paraguay/secretary-political-press-and-information-section_en",
-   "paises": [
-    "Paraguay"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Paraguay",
-   "motivo_ubicacion": "latam",
-   "publicacion": null,
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-08",
+   "deadline": "2026-12-22",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
@@ -374,25 +103,731 @@
    "modalidad_sugerida": "Presencial",
    "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
    "pistas_modalidad": [],
-   "descripcion": "Secretary in the Political, Press and Information Section | EEAS \n Sorry, you need to enable JavaScript to visit this website.\n Skip to main content\n PRINT \n Secretary in the Political, Press and Information Section\n 17.12.2026\n New opportunity\n Text \n We are \n The European Union (EU) is an economic and political partnership between 27 European countries. It plays an important role in international affairs through diplomacy, trade, development aid and working with global organizations. Abroad, the EU is represented through more than 140 diplomatic representations, known also as EU Delegations, which have a similar function to those of an embassy. \n The EU Delegation to Paraguay in Asunción works in close coordination with the Embassies and Consulates of the 27 EU Member States. We are a fully-fledged diplomatic mission and represent the European Union in dealings with the Paraguayan government in areas that are part of the EU’s remit.\n We offer \n The post of Secretary (Local Agent Job Profile of Secretary, Group III ) in the Delegation’s Political, Press and Information Section under an indefinite term contract. The team consists of three people and there are occasional atypical working hours.\n Under this post, the recruited person will be attributed functions depending on the needs of the Delegation, and on the changes of these needs. The successful candidate will serve under the supervision and responsibility of the Head of Political, Press and Information Section, providing support, expertise and assistance in day by day secretarial and administrative support.\n Following main tasks and duties are currently required:\n Provide day-to-day secretarial and administrative support to the PPI Section, including correspondence, agenda management, telephone calls, information research, document management and filing. \n Draft, format, edit and proofread correspondence, meeting minutes, reports and other documents, including translation support where required. \n Maintain the Section's paper and electronic files, including the registration, classification and archiving of correspondence and documents. \n Organise meetings, missions and official visits, including programme preparation, protocol arrangements and logistical support \n Support the organisation of EU events and public diplomacy activities in Paraguay. \n Liaise with external stakeholders on events and public affairs, and facilitate contacts with Paraguayan ministries, international organisations, EU Member "
+   "descripcion": "Humanity & Inclusion (HI) / Federation Handicap International, es una organización de ayuda y desarrollo independiente e imparcial, sin afiliaciones religiosas ni políticas, que opera en situaciones de pobreza y exclusión, conflictos y desastres. Trabajamos junto a las personas con discapacidad para ayudar a satisfacer sus necesidades esenciales, mejorar sus condiciones de vida y promover el respeto de su dignidad y sus derechos fundamentales. Indignados por la injusticia a la que se enfrentan las personas con discapacidad y las poblaciones vulnerables, aspiramos a un mundo de solidaridad e inclusión, enriquecido por nuestras diferencias, donde todos podamos vivir con dignidad. Desde su creación en 1982, HI ha puesto en marcha programas de desarrollo en más de 59 países e interviene en numerosas situaciones de emergencia.\n En el continente, HI está presente en Honduras, Colombia, Cuba, Ecuador, Haití, Perú y Venezuela implementado proyectos a nivel nacional y regional. Los proyectos implementados por HI o a través de sus socios en América Latina se organizan en tres ejes: (i) salud (salud mental y apoyo psico social, rehabilitación, salud y derechos sexuales y reproductivos, protección contra la violencia de género), (ii) protección (protección contra las violencias, gestión inclusiva de riesgos, desminado humanitario y acción integral contra las minas, educación al riesgo de minas, asistencia a víctimas, transformación de conflicto); (iii) educación inclusiva y medios de vidas sustentables (educación inclusiva, inclusión económica y financiera).\n HI está presente en Venezuela en varios estados del país (Amazonas, Miranda y La Guaira). Implementa proyectos en diferentes sectores como el de Salud Mental y Apoyo Psicosocial (SMAPS); Acceso a Salud, Rehabilitación física y funcional y Protección en escuelas y comunidades educativas. Hemos trabajado en inclusión económica y preparación al riesgo de desastre inclusiva. HI está activamente respondiendo a los terremotos, de forma coordinada bajo el liderazgo de OCHA y el Foro de ONGs.\n Misiones / Responsabilidades\n OBJETIVO GENERAL DE LA FUNCIÓN: \n El contador de campo es responsable de llevar las cuentas de manera regular, cerrar las cuentas, identificar los activos fijos, archivar los documentos de respaldo, llevar el registro contable periódico de una o más cajas, llevar el libro mayor de anticipos, verificar los documentos de respaldo, preparar los pagos y garantizar el cumplimiento de las normas de la organi"
   },
   {
-   "id_unica": "fhi360:security-and-fleet-manager_requisition-2026201806",
-   "fuente": "FHI 360",
-   "vacante": "Security and Fleet Manager",
-   "empresa": "FHI 360",
+   "id_unica": "wikimedia:8357083",
+   "fuente": "Wikimedia Foundation",
+   "vacante": "Election Liaison (Contract)",
+   "empresa": "Wikimedia Foundation",
    "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
     "Desarrollo Social"
    ],
-   "link": "https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Petion-Ville-Haiti/Security-and-Fleet-Manager_Requisition-2026201806",
+   "link": "https://job-boards.greenhouse.io/wikimedia/jobs/8357083",
+   "paises": [],
+   "region_sugerida": null,
+   "ubicacion_original": "Remote",
+   "motivo_ubicacion": "remoto",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice remoto",
+   "pistas_modalidad": [
+    "Remote",
+    "the wikis.<br><br><em>Note: This is a one-year, full-time (40 hours per week), remote contract position. We are primarily targeting candidates based in time zones between UTC−8 and UTC+",
+    "y protected characteristics.</strong></em></p> <p>The Wikimedia Foundation is a remote-first organization with staff members including contractors based 40+ countries<strong>*</strong>."
+   ],
+   "descripcion": "<h2><strong>Summary</strong></h2>\n<p>The Wikimedia Foundation is looking for an Election Specialist. In this role, you will support the Election Working Group and help run several of the team's programs, from keeping the Elections Committee organised to supporting each stage of the elections cycle.</p>\n<p>This role is a good fit for someone who enjoys keeping many moving parts on track, communicates clearly, and is comfortable working in the open with volunteers and community members on the wikis.<br><br><em>Note: This is a one-year, full-time (40 hours per week), remote contract position. We are primarily targeting candidates based in time zones between UTC−8 and UTC+3, with a minimum of three hours of overlap with US Eastern Time (ET) business hours, ideally four hours.</em></p>\n<h2><strong>Your Responsibilities</strong></h2>\n<h3><strong>Elections support</strong></h3>\n<ul>\n<li>Provide project support for the elections cycle, including scheduling and monitoring email and on-wiki communications to track responses.</li>\n<li>Post on-wiki when needed.</li>\n<li>Track tasks and follow up as needed.</li>\n<li>Coordinate the work of the Elections Committee and other volunteer bodies, including triaging email, scheduling calls, and providing other administrative support.</li>\n<li>Track committee tasks and follow up when needed.</li>\n<li>Support the set-up and maintenance of volunteer committee processes by tracking on-wiki responses and handling other administrative responsibilities.</li>\n<li>Assist with scheduling and documentation, including meeting note-taking </li>\n</ul>\n<h3><strong>Across all areas</strong></h3>\n<ul>\n<li>Provide general administrative support to the team lead, such as scheduling, task tracking and monitoring, and posting on-wiki.</li>\n<li>Help draft messages for the committees, the community and other stakeholders.</li>\n<li>Support the development and implementation of election communications plans, including publishing updates and edits on Meta-Wiki, following up on communications tasks, and drafting emails and meeting notes.</li>\n</ul>\n<h2><strong>Skills and experience</strong></h2>\n<ul>\n<li>Experience in administrative, coordination, or project support, including scheduling and tracking tasks.</li>\n<li>Clear writing and the ability to draft messages for different audiences.</li>\n<li>Strong organisation and attention to detail, with a habit of following up until things are done.</li>\n<li>Comfort with email and calendar tools, and with worki"
+  },
+  {
+   "id_unica": "isa:tdr-consultoria-para-suporte-ao-usuario-do-sistemas-digital-do-redario-prazo",
+   "fuente": "ISA – Instituto Socioambiental",
+   "vacante": "TDR- CONSULTORIA - Para suporte ao usuário do sistemas digital do Redário - Prazo 14/01/2027",
+   "empresa": "Instituto Socioambiental (ISA)",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Naturaleza",
+    "Desarrollo Social"
+   ],
+   "link": "https://www.socioambiental.org/o-isa/vagas-editais/tdr-consultoria-para-suporte-ao-usuario-do-sistemas-digital-do-redario-prazo",
    "paises": [
-    "Haití"
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Brasil",
+   "motivo_ubicacion": "latam",
+   "publicacion": null,
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-14",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": null,
+   "modalidad_razon": "consultoría y el aviso no dice dónde se trabaja: decidir por los entregables",
+   "pistas_modalidad": [],
+   "descripcion": ""
+  },
+  {
+   "id_unica": "onu:290750",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "SENIOR HUMAN RIGHTS OFFICER (REGIONAL REPRESENTATIVE) TJO, P5",
+   "empresa": "Office of the High Commissioner for Human Rights",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290750?language=en",
+   "paises": [
+    "Bahamas"
    ],
    "region_sugerida": "Caribe",
-   "ubicacion_original": "Petion-Ville, Haiti / Haiti",
+   "ubicacion_original": "NASSAU",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-14",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-24",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Professional and Higher Categories · P-5",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting This position is located in the Office of the High Commissioner for Human Rights (OHCHR) Regional Office for the Caribbean Community (CARICOM) in Nassau, the Bahamas. The incumbent represents the Office of the High Commissioner for Human Rights and reports to the Director of the Americas Region, Global Operations Division in coordination with the Chief of the Regional Liaison Team for the Americas. \n Responsibilities Within delegated authority, the Senior Human Rights Officer (Regional Representative) will be responsible for the following: - Represent the human rights function at the highest levels in senior-management and other UN coordination fora, integrated analysis and planning processes and/or joint funding opportunities, ensuring coherent information flow and timely integration of human rights analysis into UN decision-making and programmatic responses. - Provide strategic oversight for the monitoring of the implementation of human rights and international humanitarian law and ensure follow-up on recommendations from human rights mechanisms, including treaty bodies, the Universal Periodic Review and special procedures, as well as investigative findings, to ensure compliance with human rights and advance accountability. - Provide strategic direction and exercise institutional accountability for the collection, documentation and management of evidence-based information on civil, cultural, economic, social and/or political rights, including the right to development, enabling thorough analysis, early warning and response, and informed decision-making, ensuring data is discoverable, interoperable and shared appropriately from gender and leave-no-one-behind perspectives. - Provide strategic oversight and final clearance for the drafting and dissemination of human rights reports, briefings and other communications, with legal analysis as appropriate, and ensure the preparation of analytical papers to inform strategies, policies, programmes, crisis management, guidance and strategic decision-making processes, with attention to gender integration and leave-no-one-behind perspectives. - Provide senior-level guidance to national and/or regional counterparts to strengthen their human rights systems, institutions and frameworks, including complaints mechanisms, victim and witness support services, and engagement with human rights mechanisms, including reporting and implementation of recommendations. - Provide strategic direction and ex"
+  },
+  {
+   "id_unica": "onu:290719",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "SENIOR RESEARCH ASSISTANT, SOCIAL AFFAIRS, G7",
+   "empresa": "Economic Commission for Latin America and the Caribbean",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290719?language=en",
+   "paises": [
+    "Chile"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "SANTIAGO",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-24",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "General Service and Related Categories · G-7",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [
+    "rking hours, compressed work week, scheduled breaks for learning activities and telecommuting (maximum 80.5 Km from the duty station). Please wait until the final stage of the offer to ask more"
+   ],
+   "descripcion": "Org. Setting and Reporting These position is located in the Latin America and the Caribbean Institute for Economic and Social Planning (ILPES), of the Economic Commission for Latin America and the Caribbean. The senior research assistant reports to the Chief of the Governance and Planning for Development Unit. The Economic Commission for Latin America and the Caribbean is one of the five regional Commissions of the United Nations. It was founded in 1948 with the purpose of contributing to the region's economic and social development. Its mission includes the design, monitoring and evaluation of public policies and the provision of advisory services, expertise and training to Governments, as well as support for regional and international cooperation and coordination activities. Please visit our website at www.eclac.org for further information. \n Responsibilities Within delegated authority, the Senior Research Assistant will be responsible for the following duties: • Independently identifies and monitors substantive aspects of the work of the Unit in various regions/countries. • Selects and evaluates a variety of documents, summarizes pertinent material, collects and analyses data and prepares background materials for assessment papers, studies, briefs and reports related to foresight and anticipatory governance. • Systematically follows through and retrieves, highlights and compiles information from a wide variety of information sources; prepares input for the electronic database and the internet and co-operates with research institutes and organizations in the collection of data related to foresight and anticipatory governance. • Prepares charts, graphs and other outputs for reporting and presentation of various data. • Assists in formulating project proposals and co-ordinates day-to-day monitoring and implementation of these projects. • Produces analytical, quantitative and qualitative elements required for the elaboration of documents and reports contained in the regular work programme and extraordinary work assigned to the Unit. • Builds special data sets for specific research needs or for reports. • Designs and updates databases and complete programme regarding procedures, sources and final presentations. • Carries out preparatory work for and assists in organizing Committee/Task Force meetings and workshops. Drafts agenda and procedural notes for meetings of various committees. • Establishes internal databases; sets up, files, stores and manages data "
+  },
+  {
+   "id_unica": "onu:289778",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "ENGINEER, NOC",
+   "empresa": "Engineering Unit",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/289778?language=en",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "BOGOTA",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-16",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "National Professional Officers · NO-C",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting This position is located in the Engineering Unit within the Service Delivery Section of the United Nations Verification Mission in Colombia (UNVMC) in Bogota. The Engineer reports to the Chief of Unit, Engineering. The Engineer is responsible for applying standard engineering practices and precedents in the design, construction, maintenance, repair and liquidation of structures, facilities and systems required for peace-keeping and other United Nations field missions. Engineers at this level normally carry out portions of more complex projects assigned to a Senior Engineer. \n Responsibilities Within delegated authority, the Engineer will apply professional engineering knowledge and expertise in performance of the following duties and responsibilities: 1. Administration • Applies commonly used engineering calculations, practices and precedents in completing portions of larger projects related to the design, construction, or supervision of repair of buildings including maintenance, roads, bridges, airfields, helipads, docks, waste disposal systems, flood control systems, water treatment facilities, electrical power generation and distribution systems, environmental control systems, field defense, mine detection and clearance, and other related structures and activities in the field. • Prepares reports and other associated engineering related information, for progress reporting, and special reports for quality, cost or schedule variances, presentation of data and situational analysis on engineering tasks and activities etc. • Drafts responses to both internal and external audit observations on engineering tasks and activities in the mission. • Contracts and project management of contractors and works carried out in field offices. 2. Planning • Contributes to the development of annual engineering budgets and associated work schedules, based on engineering resource planning, taking into account all required engineering material needs, asset management and associated UMOJA processes, and selected enabling capacities (e.g. military engineering units, commercial contractors, mission support teams, or mission engineering staffing) for the most effective and efficient execution of the engineering workplans. Monitor actual costs and schedule performance against the approved budget and baseline schedules. • Conducts preliminary site investigations to obtain field data such as soil characteristics, drainage and other data required for buildin"
+  },
+  {
+   "id_unica": "onu:290308",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Project Support",
+   "empresa": "United Nations Conference on Trade and Development",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290308?language=en",
+   "paises": [
+    "Venezuela"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "CARACAS",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-25",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice que se trabaja desde casa",
+   "pistas_modalidad": [
+    "on enhancing process efficiency and boosting revenue generation. Work Location Home Based Expected duration 16.01.27 to 16.07.27 Duties and Responsibilities Under the general supervision of"
+   ],
+   "descripcion": "Result of Service The consultant will successfully implement the VUCE project focusing on enhancing process efficiency and boosting revenue generation. \n Work Location Home Based \n Expected duration 16.01.27 to 16.07.27 \n Duties and Responsibilities Under the general supervision of the Regional Coordinator for SIDUNEA in Latin America, the consultant will be in charge of: - SENIAT (National Integrated Service for the Administration of Customs Duties and Taxes) - UNCTAD: Support for the ASYCUDAWorld Platform/System - MPPT (Ministry of People's Power for Transportation) - UNCTAD: Supporting the Single Window-ASYHUB and its affiliated entities: National Institute of Aquatic Spaces (INEA); Ports Authoriry Bolivarian Ports, S.A. (Bolipuertos); National Institute of Civil Aviation (INAC) - MPPCE - UNCTAD - VUCE Project: (Ministry of People's Power for Foreign Trade) - (Single Window for Foreign Trade) - Assist the SIDUNEA (Spanish translation for ASYCUDA system) support project and the Single Window project with Ministry of People's Power for Foreign Affairs (Chancellery) and its affiliated Ministry, the Ministry of People's Power for Foreign Trade. - Contribute to support the National Single Window project of the Bolivarian Republic of Venezuela (VUCE). \n Qualifications/special skills A first university degree, Bachelor, in public accounting, training in information technology. At least 10 years of experience in the administration or management of projects is required At least 10 years of experience in the field of administration or management of projects is required. \n Languages Fluency in oral and written in Spanish is required. Knowledge of English desirable. \n Additional Information Not available. \n No Fee THE UNITED NATIONS DOES NOT CHARGE A FEE AT ANY STAGE OF THE RECRUITMENT PROCESS (APPLICATION, INTERVIEW MEETING, PROCESSING, OR TRAINING). THE UNITED NATIONS DOES NOT CONCERN ITSELF WITH INFORMATION ON APPLICANTS’ BANK ACCOUNTS."
+  },
+  {
+   "id_unica": "onu:290770",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "ASSISTANT DATA ANALYST (MONITORING INFORMATION SYSTEMS) TJO, NOA",
+   "empresa": "Office of the High Commissioner for Human Rights",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290770?language=en",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "BOGOTA",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-31",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "National Professional Officers · NO-A",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting This position is located in the Office of the High Commissioner for Human Rights (OHCHR) in Bogota, Colombia. The incumbent reports to the Coordinator International Mechanism on the monitoring and restorative sanctions and Ethnic Chapter. \n Responsibilities Within delegated authority, the Assistant Data Analyst (Monitoring Information Systems) will be responsible for the following duties: Supports the implementation of project objectives by providing the team members with complete, valid, timely, consistent and accurate data coming from primary or secondary sources, and maintaining databases/data systems related to the monitoring of the implementation of the JEP restorative sanctions and the Ethnic Chapter of the Final Peace Agreement by: • Creating simple data visualizations infographics and maps from OHCHR and other relevant data sources, for internal or external use independently. • Creating reports and responds to ad-hoc queries. Contributes to the systematization, analysis and management of information related to the monitoring of the implementation of the JEP restorative sanctions and the Ethnic Chapter of the Final Peace Agreement, using approaches and methods that lead to innovative data products and services by: • Performing ongoing monitoring and refinement of reports based on the relational analysis of cross-sources for the processing and management of geographic and social information. • Providing technical support for existing reports, dashboards, or other tools contributing to the implementation of restorative sanctions and Ethnic Chapter. • Providing advice on how data can be utilized to improve decision making within the knowledge domain. • Identifying and analyzing errors and inconsistencies in data and providing timely resolutions to support the monitoring of the implementation of restorative sanctions and Ethnic Chapter. • Translating data results into written reports, or presentations to convey information to different audiences (including the management team). Participates in the facilitating of knowledge building and management by: • Documenting requirements, background information and methodology used for data analysis, acting as a focal point for the collection, analysis and protection of information of the implementation of restorative sanctions and Ethnic Chapter. • Contributing to the facilitation of knowledge building and management by developing training materials and user manuals and perform other re"
+  },
+  {
+   "id_unica": "onu:290649",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "IC – Apoyo administrativo y logístico para la coordinación del viaje de estudio en Guatemala de actores de la cadena de valor apícola de Bogotá, Colombia",
+   "empresa": "Economic Commission for Latin America and the Caribbean",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290649?language=en",
+   "paises": [
+    "México",
+    "Guatemala",
+    "Colombia"
+   ],
+   "region_sugerida": "LATAM",
+   "ubicacion_original": "MEXICO CITY",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-31",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Result of Service Contribuir a la adecuada organización y ejecución del viaje de estudio en Guatemala de actores de la cadena de valor apícola de Bogotá y zonas aledañas de Cundinamarca, Colombia, mediante el apoyo administrativo y logístico, en cumplimiento del producto OP3.6. para la transferencia de conocimientos y el fortalecimiento de capacidades en prácticas climáticamente inteligentes. \n Work Location Guatemala \n Expected duration 16.02.27 al 15.03.27 \n Duties and Responsibilities En el marco del proyecto “Cadenas de valor agrícolas rurales y políticas de tecnología climáticamente inteligente a nivel subnacional en América Latina y el Caribe”, implementado por la Comisión Económica para América Latina y el Caribe (CEPAL) en el período 2025–2028, se busca fortalecer las capacidades técnicas e institucionales a nivel nacional y subnacional para fomentar una agricultura más productiva, inclusiva y resiliente al cambio climático. Este proyecto es financiado a través del 17o Tramo de la Cuenta de las Naciones Unidas para el Desarrollo (Development Account) y se implementa en cuatro países piloto: Colombia, Cuba, Chile y Haití. El componente 3 del proyecto, liderado por la Oficina Subregional de la CEPAL en México, tiene como objetivo promover mejoras económicas y sociales en cadenas de valor rurales seleccionadas, mediante un enfoque participativo y territorial. Entre sus actividades clave se encuentran el desarrollo de diagnósticos técnicos, mesas de diálogo, planes de acción, talleres de capacitación y materiales de aprendizaje en línea. Estas acciones se centran en identificar cuellos de botella productivos, tecnológicos, económicos e institucionales, así como en proponer estrategias para el fortalecimiento de las cadenas, con énfasis en la adaptación al cambio climático y la inclusión de mujeres y jóvenes. En el caso de Colombia, la entidad contraparte del proyecto es la Secretaría Distrital de Desarrollo Económico de Bogotá, la cual identificó y seleccionó la cadena de valor de la miel de abeja como prioridad de intervención. Como parte de las actividades para el fortalecimiento de esta cadena, se contempla la realización de un viaje de estudio a Guatemala con actores de la cadena de valor apícola de Bogotá y zonas aledañas de Cundinamarca, con el objetivo de facilitar el intercambio de experiencias y conocimientos, conocer buenas prácticas y promover el aprendizaje entre actores de ambos países. Por lo que la CEPAL considera pertinente la contratac"
+  },
+  {
+   "id_unica": "onu:290653",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "ASSISTANT HUMAN RIGHTS OFFICER (ETHNIC APPROACH) TJO, NOA",
+   "empresa": "Office of the High Commissioner for Human Rights",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290653?language=en",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "BOGOTA",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-17",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-31",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "National Professional Officers · NO-A",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting This position is located in the Office of the High Commissioner for Human Rights (OHCHR) based in Bogotá, Colombia. The incumbent reports to the Coordinator International Mechanism on the monitoring and restorative sanctions and Ethnic Chapter. \n Responsibilities Within delegated authority, the Assistant Human Rights Officer (Ethnic Approach) will be responsible for the following duties: - Assists in researching, collecting, verifying, analyzing and synthesizing significant amounts of information, including from open sources, of relevance to human rights situation in Colombia, including information related to the rights of Indigenous Peoples and Afro-descendant communities, the monitoring of ethnic safeguards and the implementation of the Ethnic Chapter of the Final Peace Agreement; - In consultation with the Human Rights Officers, assists in liaising with appropriate local and national authorities, civil society, Indigenous Peoples' and Afro-descendant authorities and representative organizations, UN Agencies, Funds and Programmes with complementary mandates, and other relevant partners to monitor developments in the human rights situation; support dialogue processes, and contribute to the mainstreaming of ethnic and gender approaches through an intersectional perspective; - Provides inputs to a variety of reports, briefings and other types of communications relating to human rights matters in compliance with established standards; - Assists in supporting human rights capacity building efforts for civil society and state authorities, including for aligning legislative and rule of law reforms with international human rights norms and for the State to meet international human rights law obligations; - Assists in the design, delivery and evaluation of human rights training programmes for national officials, civil society representatives, human rights non-governmental organizations (NGOs) and other national stakeholders in order to build national capacities; - Participates in hearings and consultations; prepares summaries of results; - Maintains awareness of current human rights issues, to include relevant political and legal developments in the countries concerned; - Performs other related duties as required. \n Competencies PROFESSIONALISM: Knowledge of human rights issues and ability to identify related problems in their political, ethnic, racial, gender equality and socio-economic dimensions. Knowledge of institutional mandates o"
+  },
+  {
+   "id_unica": "onu:290537",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Consultant Climate Adaptation Finance Specialist",
+   "empresa": "United Nations Environment Programme",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290537?language=en",
+   "paises": [
+    "Panamá"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "PANAMA CITY",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-17",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-30",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice que se trabaja desde casa",
+   "pistas_modalidad": [
+    "alizing an action plan with timeline, responsibilities and costs. Work Location Home-based Expected duration 4 MONTHS AND 21 DAYS Duties and Responsibilities The United Nations Environment P"
+   ],
+   "descripcion": "Result of Service The main objective of the position of Consultant Specialist in Climate Finance is to contribute with the Ministry of the Environment and UNEP in the coordination and implementation of the Green Climate Fund funded project as set in the funding proposal document. The ultimate result of the consultant is to develop a Climate Change Adaptation Financing Strategy for Panama that identifies financing needs, sources, instruments and mechanisms to support the implementation of the National Adaptation Plan and Thematic Adaptation Plans. The strategy shall establish an actionable roadmap for mobilizing public, private and international financial resources, strengthening existing financing mechanisms and addressing barriers to adaptation investment. The Consultant Climate Adaptation Finance Specialist will contribute to the effective implementation of the project by conducting the following deliverables: Output 3.4.3. A Climate Change Adaptation Financing Strategy Deliverables: Product 1: Inception report that includes Methodological Framework and Analytical Approach for the Development of the Climate Change Adaptation Financing Strategy The document will include, as a minimum: • National context overview, including a preliminary assessment of Panama's climate adaptation policy landscape, existing financial mechanisms, public budget allocation trends for adaptation, and the institutional framework governing climate finance. • Analytical and methodological framework for the development of the Financing Strategy, detailing the approaches for: o Assessment of adaptation financing needs and gaps across priority sectors. o Mapping and analysis of existing and potential financing instruments (public, private, blended, international cooperation). o Institutional and governance analysis of climate adaptation finance flows and decision-making processes. • Data collection and information-gathering strategy, including: o Identification of primary and secondary data sources (financial, budgetary, and policy information). o Data access protocols, quality assurance/quality control (QA/QC) procedures, and strategies to address potential data gaps. • Consultation and validation approach, including technical workshops, bilateral meetings, and validation sessions with key stakeholders to ensure ownership and robustness of the Strategy's foundations. • Risk identification and mitigation measures, addressing key risks related to institutional coordination, data availa"
+  },
+  {
+   "id_unica": "onu:290594",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Senior Technical Consultant for the Brazilian Emissions Trading System (SBCE): Sectoral Baseline Study for the Chemicals Sector",
+   "empresa": "United Nations Environment Programme",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290594?language=en",
+   "paises": [
+    "Panamá"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "PANAMA CITY",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-17",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-28",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice que se trabaja desde casa",
+   "pistas_modalidad": [
+    "e included in the document prior to final acceptance and payment. Work Location Home-based Expected duration 9 Months Duties and Responsibilities The United Nations Environment Programme (UN",
+    "close coordination with the Global Policy Lead at UNEP FI. The consultant will work from home. Qualifications/special skills ACADEMIC: • Bachelor´s Degree in Chemical Engineering, Industrial En"
+   ],
+   "descripcion": "Result of Service UNEP requires the Senior Technical Consultant for the Chemicals Sector Baseline Study to develop the technical development of a Sectoral Baseline Study for the chemicals sector (organic and inorganic, sections C5 and C6 of CNAE C) as a direct technical input to the Ministry of Finance of Brazil for the design of the sectoral regulations of the Secretaria Extraordinária do Mercado de Carbono - SBCE. The consultant will work in coordination with the Ministry of Finance of Brazil, the SBCE Permanent Technical Advisory Committee, the Working Groups in charge of providing technical guidance to the SBCE implementation process, UNEP FI LAC Policy team and, where relevant, with the Senior Technical Consultants in charge of the parallel sectoral baseline studies, to ensure methodological consistency across UNEP FI's contributions to the SBCE. Institutional context — interlinkage between the SBCE and the Brazilian Sustainable Taxonomy (TSB) The Ministry of Finance of Brazil has requested UNEP FI's support not only in developing the Sectoral Baseline Studies for the SBCE, but also in articulating a concrete technical link between the SBCE and the Brazilian Sustainable Taxonomy (TSB). The Sectoral Baseline Studies developed under this consultancy are the methodological bridge between the two instruments. Accordingly, the methodology adopted under this consultancy must (i) take into account the decarbonization pathways and the technical screening criteria already developed for the chemicals sector and its constituent activities under the TSB, and (ii) be designed so that the resulting baselines can also serve as reference benchmarks under the TSB. This principle of methodological consistency applies symmetrically across UNEP FI's broader engagement with Brazil: the Sectoral Baseline Studies for all SBCE-priority sectors (chemicals, glass and ceramics, and any others developed by UNEP FI or by other institutions in coordination with the Ministry of Finance) must consider the baselines and decarbonization pathways developed for the corresponding sectors under the TSB; and the TSB technical criteria for those sectors will, in turn, incorporate the benchmarks produced under the SBCE Sectoral Baseline Studies. Two-phase structure of the assignment Phase I — Sectoral Delimitation, Preliminary Baseline and Threshold Identification for the Chemicals Sector. Mapping of the chemicals sector, identification of facilities potentially exceeding the 10,000 and 25,0"
+  },
+  {
+   "id_unica": "onu:289540",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "ECONOMIC AFFAIRS OFFICER, P4",
+   "empresa": "Economic Commission for Latin America and the Caribbean",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/289540?language=en",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "BRASILIA",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-17",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-30",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Professional and Higher Categories · P-4",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [
+    "rking hours, compressed work week, scheduled breaks for learning activities and telecommuting (maximum 80.5 Km from the duty station). Please wait until the final stage of the offer to ask more"
+   ],
+   "descripcion": "Org. Setting and Reporting This position is located in the ECLAC Brasilia Office. The Economic Affairs Officer reports to the Chief of Office. The Economic Commission for Latin America and the Caribbean is one of the five regional Commissions of the United Nations. It was founded in 1948 with the purpose of contributing to the region's economic and social development. Its mission includes the design, monitoring and evaluation of public policies and the provision of advisory services, expertise and training to Governments, as well as support for regional and international cooperation and coordination activities. Please visit our website at www.eclac.org for further information. \n Responsibilities Under the direct supervision of the Chief of the Brasilia Office, the incumbent is responsible for the following duties: Economic or sector analysis: • Monitors economic developments in a defined area and identifies recurrent and emerging issues of concern to the United Nations. • Designs and conducts studies of selected issues in economics of sustainable development and draft resulting reports. • Interprets and applies results of econometric modelling to analysis of economic prospects and policies. • Develops draft policy recommendations pertaining to area of work. • Formulates proposals for development strategies, policies and measures for presentation to governmental and intergovernmental bodies and others. • Attends international, regional, and national meetings to hold discussions with representatives of other institutions. • Organizes expert group meetings, seminars, etc. on development issues. • Prepares speeches and other inputs for presentations by senior staff. Intergovernmental support • Provides substantive support on economic issues to intergovernmental bodies. • Represents organizational unit at international, regional and national meetings. Technical cooperation: • Designs and monitors technical cooperation projects. • Undertakes missions to member states, either alone or as a participant in a diverse team, as part of the Organization’s technical cooperation activities. • Prepares global, regional, national or sector analyses that provide a basis for advising national governments on economic development issues. • Conducts training seminars, workshops and events for government officials and others. • Formulates technical modalities for the evaluation of individual technical cooperation projects. General • Supports junior staff, reviewing their work an"
+  },
+  {
+   "id_unica": "onu:290657",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "ASSISTANT HUMAN RIGHTS OFFICER (LEGAL AFFAIRS) TJO, NOA",
+   "empresa": "Office of the High Commissioner for Human Rights",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290657?language=en",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "BOGOTA",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-17",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-31",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "National Professional Officers · NO-A",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting This position is located in the Office of the High Commissioner for Human Rights (OHCHR) based in Bogota, Colombia. The incumbent reports to the Coordinator International Mechanism on the monitoring and restorative sanctions and Ethnic Chapter. \n Responsibilities Within delegated authority, the Assistant Human Rights Officer (Legal Affairs) will be responsible for the following duties: - Assists in researching, collecting, verifying, analyzing and synthesizing significant amounts of information, including from open sources, of relevance to human rights situation in Colombia, including legal analysis of judicial decisions, restorative sanctions, and applicable national and international legal frameworks related to human rights, transitional justice, Ethnic chapter of the Final Peace Agreement; - In consultation with the Human Rights Officers, assists in liaising with appropriate local and national authorities, civil society, UN Agencies, Funds and Programmes with complementary mandates, and other relevant partners to monitor developments in the human rights situation, including judicial developments related to the imposition of restorative sanctions, Ethnic chapter, and applicable normative frameworks; - Provides inputs and draft a variety of reports, briefings and other types of communications relating to human rights matters in compliance with established standards; - Assists in supporting human rights capacity building efforts for civil society and state authorities, including for aligning legislative and rule of law reforms with international human rights norms and for the State to meet international human rights law obligations; - Assists in the design, delivery and evaluation of human rights training programs for national officials, civil society representatives, human rights non-governmental organizations (NGOs) and other national stakeholders in order to build national capacities; - Participates in hearings and consultations; prepares summaries of results; - Maintains awareness of current human rights issues, to include relevant political and legal developments in the countries concerned; - Performs other related duties as required. \n Competencies PROFESSIONALISM: Knowledge of human rights issues and ability to identify related problems in their political, ethnic, racial, gender equality and socio-economic dimensions. Knowledge of institutional mandates of human rights organizations, prevailing policies and procedures. Res"
+  },
+  {
+   "id_unica": "onu:290662",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "ADMINISTRATIVE ASSISTANT (TJO), G5",
+   "empresa": "Office of the High Commissioner for Human Rights",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290662?language=en",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "BOGOTA",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-17",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-31",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "General Service and Related Categories · G-5",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting This position is located in the Office of the High Commissioner for Human Rights in Bogotá, Colombia. The Administrative Assistant reports to the Operations Officer with the overall guidance of the Programme Management Officer. \n Responsibilities Within delegated authority, the Administrative Assistant will be responsible for the following duties: • Provides direct assistance to the Regional Representative and the Deputy Regional Representative Human Resources Management. • Initiates, processes, monitors, reviews and follows-up on actions related to the administration of the unit’s human resource activities, e.g., recruitment, placement, relocation, promotion, performance appraisal, job classification reviews, separation, training etc., ensuring consistency in the application of regulations and procedures. • Enters, maintains and certifies administrative data and records for time and attendance, performance appraisal, etc. in electronic information systems. • Reviews entitlements-related claims and reports. • Provides advice and guidance to staff with respect to administrative procedures, processes and practices, liaising with central administrative services as necessary. • Maintains and reviews organizational staffing tables. Budget and Finance • Monitors processes and schedules related to the Unit’s outputs, products and tasks • Consolidates data received and provides support to higher-level staff with respect to budget reviews of relevant intergovernmental and expert bodies. • Reviews status of relevant expenditures and compares with approved budget. • Reviews requisitions for goods and services to ensure (a) correct objects of expenditure have been charged and (b) availability of funds. • Assists in the preparation of budget performance submissions. • Prepares statistical tables and standard financial reports. General Administration • Prepares, processes and follows-up on administrative, logistical and operational arrangements related to official travel field missions, consultations, workshops, meetings and other activities supporting the implementation of the Independent International Mechanism for Monitoring the Restorative Sanctions of the JEP and the Ethnic Chapter of the Final Peace Agreement. • Drafts routine correspondence. • Maintains files of rules, regulations, administrative instructions and other related documentation. • Maintains up-to-date work unit files (both paper and electronic). • Coordinates extensively wi"
+  },
+  {
+   "id_unica": "onu:290660",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "ASSISTANT HUMAN RIGHTS OFFICER (PUBLIC POLICY) TJO, NOA",
+   "empresa": "Office of the High Commissioner for Human Rights",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290660?language=en",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "BOGOTA",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-17",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-31",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "National Professional Officers · NO-A",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting This position is located in the Office of the High Commissioner for Human Rights (OHCHR) based in Bogota, Colombia. The incumbent reports to the Coordinator International Mechanism on the monitoring and restorative sanctions and Ethnic Chapter. \n Responsibilities Within delegated authority, the Assistant Human Rights Officer (Public Policy) will be responsible for the following duties: - Assists in researching, collecting, verifying, analyzing and synthesizing significant amounts of information, including from open sources, of relevance to human rights situation in Colombia, including public policies and budget, institutional capacities and implementation conditions related restorative sanctions and the Ethnic Chapter of the Final Peace Agreement; - In consultation with the Human Rights Officers, assists in liaising with appropriate local and national authorities, civil society, UN Agencies, Funds and Programmes with complementary mandates, and other relevant partners to monitor developments in the human rights situation, including institutional and public policy measures and budgets relevant to the implementation of restorative sanctions and the Ethnic Chapter, and the follow-up of related recommendations; - Provides inputs to a variety of reports, briefings and other types of communications relating to human rights matters in compliance with established standards; - Assists in supporting human rights capacity building efforts for civil society and state authorities, including for aligning legislative and rule of law reforms with international human rights norms and for the State to meet international human rights law obligations; - Assists in the design, delivery and evaluation of human rights training programmes for national officials, civil society representatives, human rights non-governmental organizations (NGOs) and other national stakeholders in order to build national capacities; - Participates in hearings and consultations; prepares summaries of results; - Maintains awareness of current human rights issues, to include relevant political and legal developments in the countries concerned; - Performs other related duties as required. \n Competencies PROFESSIONALISM: Knowledge of human rights issues and ability to identify related problems in their political, ethnic, racial, gender equality and socio-economic dimensions. Knowledge of institutional mandates of human rights organizations, prevailing policies and procedures. Re"
+  },
+  {
+   "id_unica": "unicef:00139977",
+   "fuente": "UNICEF",
+   "vacante": "Programme Associate WASH (G-6), TA (364 days), #00139977, Quito – Ecuador, LACR",
+   "empresa": "UNICEF",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://jobs.unicef.org/jobs/programme-associate-wash-g-6-ta-364-days-00139977-quito-ecuador-lacr-ecuador",
+   "paises": [
+    "Ecuador"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "programme associate wash g 6 ta 364 days 00139977 quito ecuador lacr ecuador · Ecuador, EC",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to Access \n The WASH Associate (G-6) is embedded within the WASH programme of the Programme Section of UNICEF Ecuador and reports to the WASH Specialist or WASH Officer. The role bridges technical and operational delivery of the WASH programme, liaising regularly with Programme, Operations, Finance and Supply, with field teams in Esmeraldas and Guayaquil, and with external partners (national and local governments, water and sanitation service providers, NGOs, UN agencies and donors). The incumbent supports WASH programming across development, humanitarian and early recovery contexts, contributing to equitable, sustainable and climate-resilient water, sanitation and hygiene services in vulnerable communities, educational institutions, healthcare facilities and emergency settings, including temporary shelters.\n How can you make a difference? \n Under the supervision and guidance of the supervisor, the WASH Associate provides specialized technical, programme and administrative support to the development, implementation and monitoring of UNICEF's WASH programme. The role applies practical knowledge of water supply, sanitation and hygiene to field monitoring, quality assurance of WASH supplies and works, partner follow-up, data analysis, budget tracking and reporting. The incumbent exercises judgment, anticipates needs and recommends actions to the supervisor, ensuring effective delivery and compliance with organizational rules and WASH standards.\n WASH Programme Planning and Implementing Partnership Coordination \n Technical Support to WASH Implementation and Field Monitoring \n Data Management, Analysis & Reporting \n Grant Management, Budget Monitoring and Rep"
+  },
+  {
+   "id_unica": "unicef:00102985",
+   "fuente": "UNICEF",
+   "vacante": "Executive Assistant (G-5), FT, #00102985, San Jose - Costa Rica, LACR",
+   "empresa": "UNICEF",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://jobs.unicef.org/jobs/executive-assistant-g-5-ft-00102985-san-jose-costa-rica-lacr-costa-rica",
+   "paises": [
+    "Costa Rica"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "executive assistant g 5 ft 00102985 san jose costa rica lacr costa rica · Costa Rica, CR",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to Inspiration \n UNICEF has been working in Costa Rica since 1950 to overcome the barriers and forms of exclusion that affect children and adolescents, particularly those belonging to vulnerable communities and minority groups.\n We achieve this through collaboration with the government, the private sector, civil society organizations, and the active participation of children and adolescents.\n To learn more about UNICEF`s work in Costa Rica, please visit: https://www.unicef.org/costarica/que-hacemos \n How can you make a difference? \n As an Executive Assistant, you will enable effective leadership by ensuring seamless coordination, communication, and administrative support. Through initiative, discretion, and strong organizational skills, you will enhance operational efficiency, facilitate collaboration, and support timely decision-making, contributing to UNICEF's mission of delivering results for every child.\n Key functions/responsibilities include: \n Executive Support: Manage calendars, meetings, travel arrangements, and correspondence.\n Communication: Coordinate internal and external communications, including sensitive inquiries.\n Documentation: Prepare briefing materials and review documents for accuracy and compliance.\n Planning and Coordination: Monitor deadlines, track deliverables, and ensure timely follow-up.\n Operational Support: Coordinate logistics for conferences, events, and capacity-building activities.\n Administrative Management: Maintain staff absence records, office supplies, equipment, and inventories.\n Stakeholder Engagement: Facilitate effective collaboration with colleagues and external partners.\n Confidentiality and Compliance: Safeg"
+  },
+  {
+   "id_unica": "unicef:00139975",
+   "fuente": "UNICEF",
+   "vacante": "Emergency Officer (P-2), TA (5 months), #00139975, Tegucigalpa- Honduras, LACR",
+   "empresa": "UNICEF",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://jobs.unicef.org/jobs/emergency-officer-p-2-ta-5-months-00139975-tegucigalpa-honduras-lacr-honduras",
+   "paises": [
+    "Honduras"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "emergency officer p 2 ta 5 months 00139975 tegucigalpa honduras lacr honduras · Honduras, HN",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to a Chance \n In Honduras, UNICEF supports the creation and development of national programs and policies for children. The promotion and fulfillment of these rights are closely linked to women’s rights. Therefore, UNICEF also works to promote gender equality and ensure that women are free from all forms of discrimination.\n How can you make a difference? \n UNICEF Honduras is looking for Emergency Officer to support regional humanitarian pooled fund in Honduras, implement emergency preparedness and response, and programme management. \n Under the supervision of the Emergency Specialist, and in regular consultation with the supervisor, the Emergency Officer is responsible for implementing country office emergency preparedness and response, provide technical contribution to the development, planning, implementation, monitoring and evaluation of the emergency interventions to advance the survival and well-being of children and mothers and affected communities in an emergency situation.\n Summary of key functions/accountabilities :\n Emergency preparedness \n Emergency response \n Emergency project \n If you would like to know more about this position, please review the complete Job Description here: Job Description Emergency Officer Level 2.docx \n To qualify as a champion for every child you will have… \n Minimum requirements: \n Education : A completed first level university (Bachelor’s Degree) in one of the following fields is required: social sciences, public administration, law, public health, nutrition, international relations, business administration or other related disciplines.\n Work Experience : A minimum two (2) years of relevant professional work experien"
+  },
+  {
+   "id_unica": "unicef:00139907",
+   "fuente": "UNICEF",
+   "vacante": "Programme Assistant (G-5), Temporary (5 months), #00139907, Tegucigalpa - Honduras, LACR",
+   "empresa": "UNICEF",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://jobs.unicef.org/jobs/programme-assistant-g-5-temporary-5-months-00139907-tegucigalpa-honduras-lacr-honduras",
+   "paises": [
+    "Honduras"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "programme assistant g 5 temporary 5 months 00139907 tegucigalpa honduras lacr honduras · Honduras, HN",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to a Chance \n UNICEF Honduras supports the development and implementation of national and municipal plans that prioritize social investment and children's well-being. Working closely with NGOs, faith-based organizations, women's groups, and community partners, UNICEF promotes and protects children's rights through four key areas: early childhood development, quality education, protection from violence, and social inclusion. Through these initiatives, UNICEF Honduras strives to ensure that every child grows up in a safe, inclusive, and supportive environment, with equal opportunities to thrive.\n How can you make a difference? \n Under the close supervision and guidance of the Emergency Specialist, the Programme Assistant facilitates timely implementation, monitoring and delivery of RHPF-funded programme results. The incumbent supports transactions, financial tracking, reporting, logistics, documentation and administrative processes across programme areas, in accordance with UNICEF rules and regulations. \n The position provides cross-sectoral administrative, financial, operational, and procedural support to programme teams involved in the implementation of activities funded by the Regional Humanitarian Pooled Fund (RHPF). The incumbent works closely with programme and operations colleagues and supports coordination with implementing partners and service providers. \n Key functions and/or accountabilities include: \n Programme and project support \n Administrative and financial support \n Operations and travel support \n Administrative and logistics support and event coordination \n Knowledge management and communication \n Digital dexterity \n Emergency support and"
+  },
+  {
+   "id_unica": "unicef:wash-officer-no-1-temporary-364-days-140006-tuxtla-chiapas-mexico-lacr-mexico",
+   "fuente": "UNICEF",
+   "vacante": "WASH Officer, (NO-1), Temporary, 364 days, #140006, Tuxtla, Chiapas – Mexico, LACR",
+   "empresa": "UNICEF",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://jobs.unicef.org/jobs/wash-officer-no-1-temporary-364-days-140006-tuxtla-chiapas-mexico-lacr-mexico",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "wash officer no 1 temporary 364 days 140006 tuxtla chiapas mexico lacr mexico · Mexico, MX",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-17",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to Health \n Children and adolescents in Chiapas face overlapping deprivations in poverty, health, nutrition and access to safe water and sanitation, particularly in rural and indigenous communities. With over 75% living in multidimensional poverty and 30.3% of children under five affected by stunting, integrated, multisectoral interventions and stronger local systems are essential to address persistent inequalities and improve child survival and development.\n In this context, UNICEF Mexico’s Southern Region Zonal Office supports the decentralized implementation of the Country Programme, prioritizing the most vulnerable children and communities. Working with government authorities and partners, UNICEF strengthens local capacities, promotes cross-sectoral coordination and delivers integrated interventions across health, nutrition, WASH, education and child protection, while generating evidence to inform programme improvements and broader results.\n For more information related to the work of our office in Mexico, please visit our website: UNICEF Mexico, our commitments for a six‑year term for children: A good six-year term for children: Un buen sexenio para la niñez or read our Annual Report 2025 - UNICEF México. \n To learn more about UNICEF Mexico’s Health, Nutrition & WASH Programme and its strategic priorities, explore our Health & Nutrition Programme Brief CPD 2026-2031.pdf \n How can you make a difference? \n Under the guidance of the Chief of Health and Nutrition (P-4) and in coordination with the Chief of Field Office (NO-3) in Chiapas, the WASH Officer (NO-1), based in Tuxtla Gutiérrez, supports the planning, implementation, monitoring and reporting o"
+  },
+  {
+   "id_unica": "unicef:health-nutrition-officer-no-1-ta-364-days-140005-tuxla-chiapas-mexico-lacr-mexico",
+   "fuente": "UNICEF",
+   "vacante": "Health & Nutrition Officer (NO-1), TA (364 days), #140005, Tuxla, Chiapas – Mexico, LACR",
+   "empresa": "UNICEF",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://jobs.unicef.org/jobs/health-nutrition-officer-no-1-ta-364-days-140005-tuxla-chiapas-mexico-lacr-mexico",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "health nutrition officer no 1 ta 364 days 140005 tuxla chiapas mexico lacr mexico · Mexico, MX",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-17",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to health \n Children and adolescents in Chiapas face overlapping challenges of poverty, malnutrition, and limited access to essential health, water, and sanitation services, particularly in rural and Indigenous communities. With over three-quarters living in multidimensional poverty and 30.3% of children under five affected by stunting, these interconnected deprivations highlight the urgent need for integrated, equitable, and community-based interventions that strengthen essential services and address persistent inequalities.\n In response, UNICEF Mexico's Southern Region Zonal Office supports the decentralized implementation of the Country Programme, working with state and municipal authorities and partners to strengthen local systems, institutional capacities, and multisectoral coordination. Through integrated, evidence-based approaches across Health, Nutrition, WASH and other programme areas, UNICEF aims to improve access to essential services, address the needs of the most vulnerable children and families, and generate sustainable results that contribute to broader Country Programme objectives.\n For more information related to the work of our office in Mexico, please visit our website:  UNICEF Mexico,  our commitments for a six-year term for children:  A good six-year term for children: Un buen sexenio para la niñez  or read our  Annual Report 2025 - UNICEF México.   \n To learn more about UNICEF Mexico’s Health, Nutrition & WASH Programme and its strategic priorities, explore our  Health & Nutrition Programme Brief CPD 2026-2031.pdf \n How can you make a difference? \n Under the guidance of the Chief of Health and Nutrition (P-4) and in coordination wit"
+  },
+  {
+   "id_unica": "unwomen:38694",
+   "fuente": "UN Women",
+   "vacante": "ONUMUJERES Partnerships & Resource Mobilization Analyst, NPPSA 8, Quito - Ecuador (12 months with possible extension)",
+   "empresa": "ONU Mujeres",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38694",
+   "paises": [
+    "Ecuador"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Quito, Ecuador (EC) · National PSA- Regular · Full time · Quito, Ecuador",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-29",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "I. Position Information \n Job Title: Partnerships & Resource Mobilization Analyst\n UN Entity: UN Women \n Unit/Office/Project: Ecuador CO\n Duty Station: Quito\n Level: N-PPSA 8\n Type: Regular Location: Office\n Position Number: \n Expected Duration: 12 months\n II. Organizational Context \n UN Women, grounded in the vision of equality enshrined in the Charter of the United Nations, works for the elimination of discrimination against women and girls; the empowerment of women; and the achievement of equality between women and men as partners and beneficiaries of development, human rights, humanitarian action and peace and security. \n The Ecuador Country Office advances strategic partnerships and resource mobilization efforts to expand funding and strengthen collaboration with government institutions, bilateral and multilateral donors, UN entities, civil society and the private sector.\n Reporting to the Representative or designated supervisor, the Partnerships & Resource Mobilization Analyst provides technical and operational support to partnership development, donor engagement, resource mobilization, donor reporting and knowledge management.\n III. Scope of Work \n 1. Support the development and maintenance of strategic partnerships and resource mobilization initiatives \n Support the development and maintenance of partnerships with government institutions, development partners, UN entities, civil society organizations, academia and private sector stakeholders.\n Contribute to the implementation and monitoring of partnership engagement plans and annual resource mobilization priorities.\n Research and analyze donor priorities, funding trends and partnership opportunities to support resource mobilization efforts.\n Maintain updated information on donor profiles, stakeholder mapping and partnership databases.\n Support engagement with the Civil Society Advisory Group (CSAG) and other strategic stakeholders, as required.\n Contribute to advocacy and partnership initiatives aimed at strengthening UN Women’s positioning with donors and partners.\n 2. Support the implementation of resource mobilization strategies and initiatives \n Contribute to the implementation of resource mobilization strategies, fundraising initiatives and donor outreach activities.\n Support the preparation of resource mobilization products, donor briefs, presentations and other fundraising materials.\n Coordinate the collection and analysis of information on programme pipelines and funding gaps.\n Provide tech"
+  },
+  {
+   "id_unica": "pnud:38683",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Green Energy Support Internship",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38683",
+   "paises": [],
+   "region_sugerida": null,
+   "ubicacion_original": "Home Based (U2) · Internship · Full time · Home Based",
+   "motivo_ubicacion": "remoto",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-05",
+   "posible_no_empleo": "internship",
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el portal la marca como remota",
+   "pistas_modalidad": [
+    "Home Based (U2) · Internship · Full time · Home Based"
+   ],
+   "descripcion": "Background \n Diversity, Equity and Inclusion are core principles at UNDP: we value diversity as an expression of the multiplicity of nations and cultures where we operate, we foster inclusion as a way of ensuring all personnel are empowered to contribute to our mission, and we ensure equity and fairness in all our actions. Taking a ‘leave no one behind’ approach to our diversity efforts means increasing representation of underserved populations. People who identify as belonging to marginalized or excluded populations are strongly encouraged to apply. Learn more about working at UNDP including our values and inspiring stories. \n UNDP does not tolerate sexual exploitation and abuse, any kind of harassment, including sexual harassment, and discrimination. All selected candidates will, therefore, undergo rigorous reference and background checks. \n The United Nations Development Programme (UNDP) Unit of Information Technology and Management (ITM) in Copenhagen supports UNDP Country Offices worldwide with ICT and Green Energy solutions. Our Unit offers a versatile internship in an international environment, connecting you with diverse partners across more than 170 countries. \n Working within a dynamic team, you will be treated as a vital contributor from day one. As an intern, you will gain hands-on experience in the daily operations and maintenance (O&M) of installed solar PV systems, performance monitoring, and data analysis to minimize downtime and maximize sustainability. Beyond solar PV, you may also support broader green energy initiatives, including energy storage, energy efficiency, and e-Mobility—through vendor coordination, technical documentation, and business case development. The UNDP/ITM Green Energy Support internship programme bridges academic learning with practical execution, empowering passionate students to become innovative, environmentally conscious leaders while learning to navigate real-world local contexts. \n Duties and Responsibilities \n Support daily operations and maintenance (O&M) of installed solar PV systems across the organization. \n Become familiar with solar monitoring solutions, troubleshooting process, system performance KPIs, etc. \n Identify solar PV system faults, outages, and participate in data and information collection related to green energy solutions.\n Interact with solar PV system end-users and vendors to minimize solar PV system downtime. \n Play the role of rapporteur in both internal and external meetings, as may be"
+  },
+  {
+   "id_unica": "pnud:38710",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Analista de Relaciones Institucionales, Protocolo y Cooperación Internacional",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38710",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "Mexico (MX) · National PSA- Regular · Full time · Mexico",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
    "publicacion_aproximada": false,
    "deadline": "2026-12-25",
    "posible_no_empleo": null,
@@ -404,24 +839,214 @@
    "modalidad_sugerida": "Presencial",
    "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
    "pistas_modalidad": [],
-   "descripcion": "FHI 360 is an international non-profit organization working to sustainably improve the living conditions of populations in several countries, including Haiti.\n In Haiti, FHI 360 provides technical and operational support to the Ministry of Public Health and Population (MSPP) through three projects funded by the United States Department of State (DoS): EpiC, STIDES, and AFGHS. These projects cover priority areas of public health, including the fight against HIV/AIDS, maternal, neonatal, and child health and nutrition (MNCH-N), epidemiological surveillance, HIV prevention among pregnant women, and strengthening health systems.\n Job summary: \n Under the supervision of Country Representative, the Security and Fleet Manager serves as the primary security advisor to the Country Representative and project leadership on all safety and security matters and maintains close coordination with the Regional Security Manager to ensure alignment with FHI 360 global safety and security standards and risk management requirements.\n This role is responsible for leading the development and implementation of country-level safety and security strategy and priorities in coordination with the Country Representative and Regional Security Manager.\n He/she ensures the operational implementation of FHI 360's security policies and plans in Haiti, as well as the management of closely related logistical functions: personnel movements, fleet management, transport of goods, security and communication equipment, emergency facilities and stocks.\n He/she ensures that all logistical operations are planned and executed safely, efficiently, and in accordance with the organization's and donors' procedures, to guarantee the continuity of project activities in a context marked by crime, gang activity, civil unrest, and natural disasters.\n Responsibilities: \n Risk analysis and safety management \n Conduct threat and risk assessments in zones of intervention and formulate mitigation recommendations adapted to the context.\n Lead the implementation and maintenance of the Country Security Plan (CSP), standard operating procedures (SOPs), and contingency plans, ensuring compliance with FHI 360 global safety and security standards and risk management requirements, under the direction of the Country Representative.\n Monitor implementation of security policies, procedures, and mitigation measures and recommend corrective actions where necessary.\n Conduct security assessments for new intervention areas and ne"
+   "descripcion": "Descripción de Proyecto: \n Vigente desde el año 2013, la historia del Programa de Cooperación AMEXCID-PNUD (PROCAP) está ligada al establecimiento del Sistema Mexicano de Cooperación Internacional para el Desarrollo, contribuyendo a la implementación del Objetivo de Desarrollo Sostenible 17 “Revitalizar la alianza mundial para el Desarrollo Sostenible”, con el propósito de apoyar los esfuerzos de la AMEXCID para transitar hacia un modelo eficaz, que refleje las particularidades de un Cooperante Dual, oferente y receptor de cooperación en sus diversas modalidades, y País de Renta Media Alta, de acuerdo con sus propias prioridades y visión, en el marco de la Agenda 2030 para el Desarrollo Sostenible.\n En su Tercera Etapa (2019-2025), el Programa de Cooperación promueve que la Cooperación Internacional para el Desarrollo (CID) sea un instrumento para alcanzar las prioridades de desarrollo incluidas en el Plan Nacional de Desarrollo 2019-2024, alineado particularmente al compromiso de “Conducir la política exterior en apego a los principios constitucionales y articulada con las prioridades de la política interna”, siendo la CID uno de los siete principios de la política exterior de México.\n Específicamente, se apoyarán los esfuerzos que realiza la AMEXCID para consolidarse institucionalmente, encaminados a desarrollar sus capacidades nacionales, fortalecer su política de CID, en sus modalidades de recepción y oferta, así como establecer alianzas estratégicas con otros actores relevantes (como el sector privado, la academia y las organizaciones de la sociedad civil, otras agencias de cooperación multilaterales y bilaterales presentes en México que realizan esfuerzos de naturaleza complementaria), por medio de esquemas innovadores de cooperación al desarrollo. Además, se apoyará la contribución de la Agencia a la implementación del Plan de Desarrollo Integral.\n Lo anterior está orientado a potenciar los 6 ejes de acción de la AMEXCID (diplomacia deportiva; diplomacia en ciudadanía, diplomacia científica y tecnológica; diplomacia económica empresarial; diplomacia educativa; y diplomacia humanitaria), su nueva estructura (coordinación de la política de cooperación internacional; análisis y evaluación de proyectos; implementación de proyectos), así como las prioridades de México como país receptor y país oferente de CID.\n El objetivo general del Programa de Cooperación AMEXCID-PNUD (PROCAP) es la consolidación institucional de la AMEXCID para fortalecer la Cooperac"
+  },
+  {
+   "id_unica": "pnud:38708",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Analista Tecnico(a) en Proyecto (En Oficina) (Abierto a candidatos(as) internos y externos)",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38708",
+   "paises": [
+    "Chile"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Santiago, Chile (CL) · National PSA- Regular · Full time · Santiago, Chile",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-26",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": null,
+   "modalidad_razon": "el aviso habla de remoto y de presencial: leerlo",
+   "pistas_modalidad": [
+    "el adecuado cumplimiento de sus funciones, desarrollará su trabajo en modalidad presencial, en dependencias del Servicio de Biodiversidad y Áreas Protegidas de Chile, asistiendo PNUD cuando",
+    "(Excel, Word y PowerPoint). Experiencia en el manejo de herramientas de trabajo remoto tales como Microsoft Teams o Zoom, nubes de almacenamiento y herramientas de trabajo colaborativo."
+   ],
+   "descripcion": "Oficina/Unidad/Descripción del Proyecto \n El reciente “Pequeño Libro sobre la Inversión en la Naturaleza” estima que la brecha mundial anual de financiamiento para la biodiversidad asciende a 700.000 millones de dólares estadounidenses. El Panel de Expertos sobre Movilización de Recursos del Convenio sobre la Diversidad Biológica (CDB) destacó que la implementación de las nuevas metas de biodiversidad del Marco Mundial de Biodiversidad (MMB/GBF) requerirá recursos financieros adicionales, una mayor eficiencia en el uso de los recursos y una reducción de los flujos financieros perjudiciales para la biodiversidad. La reducción de la brecha de financiamiento para la biodiversidad solo puede lograrse mediante cambios transformadores en las economías y en la sociedad.\n Para desarrollar una visión clara de cómo alcanzar las metas del MMB del CDB, se requiere una evaluación detallada del contexto nacional de políticas e instituciones, una revs gastos en biodiversidad y de las necesidades de financiamiento, así como el desarrollo e implementación de planes financieros. Las Partes del CDB enfrentan las siguientes barreras clave para el financiamiento sostenible de políticas y prácticas favorables a la naturaleza:\n conciencia, coordinación y capacidades limitadas entre los actores nacionales para abordar las brechas de financiamiento de la biodiversidad; \n conocimiento insuficiente y documentación sistemática limitada de los datos de gasto relevantes para la biodiversidad;\n falta de medición y reporte sistemáticos de los impactos negativos de los flujos financieros que contribuyen a la pérdida de biodiversidad;\n necesidades de financiamiento para la biodiversidad definidas de manera imprecisa y poco comprendidas; \n conocimiento limitado, uso insuficiente e integración restringida de soluciones de financiamiento para la biodiversidad adaptadas a cada país; y\n escaso intercambio y adopción de buenas prácticas globales en el financiamiento sostenible de la biodiversidad.\n Dada la necesidad de un enfoque estratégico integral y de múltiples actores para la movilización de recursos, la Meta 19 alude a aumentar el nivel de recursos financieros procedentes de todo tipo de fuentes nacionales e internacionales, públicas y privadas, a fin de ejecutar las estrategias y planes de acción nacionales en torno a la diversidad biológica. En ese contexto, el desarrollo de Planes Nacionales de Financiamiento para la Biodiversidad (Biodiversity Finance Plans, BFPs) son una herramienta n"
+  },
+  {
+   "id_unica": "unesco:1380619157",
+   "fuente": "UNESCO",
+   "vacante": "Publication Officer (UCIP)",
+   "empresa": "UNESCO",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.unesco.org/job/Brasilia-Publication-Officer-%28UCIP%29/1380619157/",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Brasilia  · Brasilia Publication Officer (UCIP)",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-06",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "OVERVIEW OF THE FUNCTIONS OF THE POST \n Under the authority of the Director and Representative of UNESCO in Brazil and the direct supervision of the Communication, Public Information and Publication Coordinator, the incumbent will be responsible to ensure the efficient management of Brasilia Office’s Publication unit, strengthening the capacity of the Brasilia Office to develop and disseminate high-quality publications and knowledge products, guaranteeing that publications are developed in accordance with UNESCO’s editorial standards, institutional guidelines and strategic priorities, while contributing to the effective communication and dissemination of the Organization’s work and achievements in Brazil. In particular, the incumbent will provide technical and editorial support for the planning, development, coordination, production and dissemination of publications and knowledge products across UNESCO’s programme areas.\n MAIN TASKS AND SERVICES \n Publication Planning and Coordination \n Develop and maintain an annual publication plan in consultation with programme teams, ensuring alignment with UNESCO’s strategic objectives and the Office’s programme priorities.\n Coordinate the preparation, review and implementation of publication proposals, identifying objectives, target audiences, expected outputs, timelines and required resources.\n Establish and monitor publication schedules, ensuring timely delivery and coordination among authors, technical experts, editors, translators, designers and other stakeholders.\n Provide guidance to programme teams on publication concepts, formats, editorial approaches and dissemination strategies.\n Maintain an updated inventory and database of ongoing, completed and planned publications.\n Editorial Preparation and Review \n Coordinate the preparation and development of publications, including books, reports, policy briefs, research papers, technical studies, manuals, guidelines, educational materials and other knowledge products.\n Provide editorial review, copy-editing and proofreading services for manuscripts, reports, books, policy briefs, technical studies, research papers, manuals, guidelines and other institutional and programmatic documents.\n Review and edit manuscripts to ensure clarity, coherence, accuracy, consistency and compliance with UNESCO’s editorial and institutional standards.\n Ensure the appropriate use of UNESCO terminology, institutional references, visual identity and editorial guidelines.\n Ensure the accu"
+  },
+  {
+   "id_unica": "unesco:1380618757",
+   "fuente": "UNESCO",
+   "vacante": "Programme Coordinator (CLT)",
+   "empresa": "UNESCO",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.unesco.org/job/Brasilia-Programme-Coordinator-%28CLT%29/1380618757/",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Brasilia  · Brasilia Programme Coordinator (CLT)",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-06",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "OVERVIEW OF THE FUNCTIONS OF THE POST \n Under the overall authority and supervision of the Director of the UNESCO Office in Brasilia and in close cooperation and coordination with the relevant entities of the Culture Sector at Headquarters and the LAC region, the incumbent shall contribute to the design, implementation, development and coordination of activities carried out under Major Programme IV – Culture, in Brazil in the context of internationally agreed development goals, including the 2030 Agenda for Sustainable Development. The incumbent shall contribute to the preparation of the inputs for the UNESCO Medium-Term Strategy (C/4), the Programme and Budget (C/5) and related work plans from a national perspective as well as contribute to the UNESCO 80 exercise in the field of culture, as well as coordinate the implementation of complex projects for the development and construction of museums and other cultural facilities. The incumbent also contributes to the implementation of initiatives related to UNESCO's Global priorities (Africa and Gender Equality), priority groups and transversal thematic areas, such as Culture and Education, Culture and Climate Change, Indigenous Peoples, and Youth . \n MAIN TASKS AND SERVICES \n Programme delivery: \n Contribute to identifying, designing and implementing activities in the field of culture in Brazil in line with the strategies and priorities of the Culture Sector in the framework of the Medium-Term Strategy (C/4) and Programme and Budget (C/5), in particular for the promotion, preservation and safeguarding of tangible and intangible heritage, the promotion of creative industries, and the advancement of the linkages between culture and development, as well as peace and security.\n Contribute to the implementation of all UNESCO Culture Conventions and their associated protocols in the countries.\n In close cooperation with Headquarters, contribute to the overall delivery of the Office's programme objectives and intersectoral working modalities.\n Technical Assistance and Capacity Building: \n Contribute to the development, implementation, and monitoring of Regular Programme activities and projects funded by voluntary contribution in the countries covered by the Office;\n Provide professional expertise and technical advice and assistance in line with the Office's strategy and countries’ needs to the local authorities including the Ministry of Culture and other national cultural institutions;\n Develop, plan and implement r"
+  },
+  {
+   "id_unica": "wmo:38699",
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "vacante": "CONSULTANCY: CONOPS and SOPs for Early Warning Services in  Niger - SSA-2026-PDMU-DPPD-22",
+   "empresa": "OMM (WMO)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Clima"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/38699",
+   "paises": [],
+   "region_sugerida": null,
+   "ubicacion_original": "Home Based (U2) · International Consultancy (IC/SSA) · Home Based",
+   "motivo_ubicacion": "remoto",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-28",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el portal la marca como remota",
+   "pistas_modalidad": [
+    "Home Based (U2) · International Consultancy (IC/SSA) · Home Based"
+   ],
+   "descripcion": "Background \n The four-year project “Denmark’s -support to Early Warnings for All (EW4All)” aims to strengthen climate resilience and multi-hazard early warning systems in five African Least Developed Countries: Niger, Somalia, South Sudan, Uganda, and the United Republic of Tanzania. It supports priority actions across the four EW4All pillars to advance integrated, people-centred multi-hazard early warning systems.\n Under Output 1.2, WMO will work with National Meteorological and Hydrological Services (NMHSs) to strengthen the monitoring, detection, analysis, and forecasting of priority hazards, and the production of timely, accessible, and actionable alerts. \n To achieve this, the project will engage a consultant for each of the countries to support the development or strengthening of Concepts of Operations (CONOPS) and Standard Operating Procedures (SOPs) in the target countries. These will clarify roles, responsibilities, decision-making processes and information flows within NMHSs and across the broader early warning value chain, including disaster management authorities, sectoral agencies, humanitarian actors, media, communication providers and other warning producers and users. \n The resulting arrangements will support coordinated and timely action from hazard detection and forecasting through warning dissemination and preparedness and response.\n Duties and Responsibilities \n Working closely with the Project Manager, Technical Coordinator, WMO Regional Representative, and relevant regional project colleagues, the consultant will engage NMHSs and key external stakeholders to define their respective roles, responsibilities, coordination mechanisms, information flows, and operational procedures for early warning services.\n Key responsibilities will include: \n 1. Development of Concept of Operations (CONOPS) \n a. Support the target country in identifying the priority hazard(s) and operational area(s) to be addressed and, on that basis, develop or strengthen a CONOPS defining the mandates, roles, coordination mechanisms, information flows and decision-making processes of the NMHS and other stakeholders across the early warning value cycle.\n 2. Development of Standard Operating Procedures (SOPs) \n a. Lead the development of SOPs in close collaboration with the NMHS, covering hazard monitoring, forecasting, alert dissemination, while ensuring effective linkages with relevant institutions responsible for preparedness and response. \n 3. Organization of nation"
+  },
+  {
+   "id_unica": "fao:2602555",
+   "fuente": "FAO",
+   "vacante": "Value Chain Development Specialist",
+   "empresa": "FAO",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Agro"
+   ],
+   "link": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?lang=en&job=2602555",
+   "paises": [
+    "Barbados",
+    "Antigua y Barbuda",
+    "Bahamas",
+    "Belice",
+    "Dominica",
+    "Granada",
+    "Guyana",
+    "Jamaica",
+    "Suriname",
+    "San Cristóbal y Nieves"
+   ],
+   "region_sugerida": "LATAM",
+   "ubicacion_original": "Home-Based · SLC - Subregional Office for the Caribbean",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-30",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Non-staff opportunities · Consultant / PSA (Personal Services Agreement)",
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el portal la marca como remota",
+   "pistas_modalidad": [
+    "Home-Based · SLC - Subregional Office for the Caribbean"
+   ],
+   "descripcion": "CALL FOR EXPRESSIONS OF INTEREST - VACANCY ANNOUNCEMENT : IMPORTANT NOTICE: Please note that Closure Date and Time displayed above are based on date and time settings of your personal device \n FAO is committed to achieving workforce diversity in terms of gender, nationality, background and culture. \n Qualified female applicants, qualified nationals of non-and under-represented Members and person with disabilities are encouraged to apply; \n Everyone who works for FAO is required to adhere to the highest standards of integrity and professional conduct, and to uphold FAO's values \n FAO, as a Specialized Agency of the United Nations, has a zero-tolerance policy for conduct that is incompatible with its status, objectives and mandate, including sexual exploitation and abuse, sexual harassment, abuse of authority and discrimination　　 \n All selected candidates will undergo rigorous reference and background checks \n All applications will be treated with the strictest confidentiality \n FAO’s commitment to environmental sustainability is integral to our strategic objectives and operations. \n Organizational Setting \n The FAO Sub-Regional Office for the Caribbean (SLC) was established in 1996 and is based in Barbados. It is headed by a Sub-Regional Representative/Coordinator and is staffed by a Multidisciplinary Team and an Administrative Unit. \n SLC supports 13 member countries; Antigua and Barbuda, Barbados, The Bahamas, Belize, Dominica, Grenada, Guyana, Jamaica, Suriname, St. Kitts and Nevis, St. Vincent and the Grenadines, St. Lucia, and Trinidad and Tobago. \n Moreover, FAO Representations are present in Trinidad and Tobago and Suriname; Jamaica, Belize and the Bahamas; and Guyana. \n FAO SLC will implement several national technical cooperation programmes with countries across the OECS region in the area of competitive and resilient value chain development. These projects aim to strengthen and build high potential agricultural value chains at the national and regional level to improve farmer livelihoods, increase food security, and contribute to the reduction in national food import bills. \n Reporting Lines \n Under the overall guidance of the FAO Sub-Regional Office for the Caribbean, and the technical supervision of the FAO SLC Trade and Markets Officer, the incumbent will provide administrative and technical support to FAO’s Value Chain Development and Agribusiness projects and support the regional implementation of the applied Value Chain (VC) methodology to p"
   }
  ],
  "paginas_con_cambios": [
   {
-   "fuente": "Wetlands International LAC",
-   "prefijo": "wetlands-lac",
-   "pagina": "https://lac.wetlands.org/?s=convocatoria",
-   "tipo_organizacion": "ONG / sin fines de lucro",
+   "fuente": "OTS – Organization for Tropical Studies",
+   "prefijo": "ots",
+   "pagina": "https://tropicalstudies.org/wp_off/careers.php",
+   "tipo_organizacion": "Investigación / universidad",
    "vertical_sugerida": [
-    "Clima",
     "Naturaleza"
    ],
-   "pais_sugerido": "Panamá",
+   "pais_sugerido": "Costa Rica",
    "lineas_nuevas": [
-    "76 resultados encontrados para 'convocatoria'",
-    "Convocatoria de Contratación Consultor/a Senior de Mitigación, Mercados de Carbono y Artículo 6",
-    "Convocatoria de Contratación Consultor/a Senior de Mitigación, Mercados de Carbono y Artículo 6 -> https://lac.wetlands.org/blog/convocatoria-de-contratacion-consultor-a-senior-de-mitigacion-mercados-de-carbono-y-articulo-6/"
+    "Telegram2 -> http://t.me/OET_Oportunidades"
+   ]
+  },
+  {
+   "fuente": "Conservación Internacional Costa Rica",
+   "prefijo": "ci-cr",
+   "pagina": "https://costa-rica.conservation.org/oportunidades",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Naturaleza",
+    "Clima"
+   ],
+   "pais_sugerido": "Costa Rica",
+   "lineas_nuevas": [
+    "Cierre: 17 de enero, 2027",
+    "Descargar la Solicitud de propuestas -> https://cdn.sanity.io/media-libraries/mlmEWUxEY7eQ/files/containers/3NesASCySN1kOEf7JZYRtnBiuNd/sdp-tif-cicr-01-26-apoyo-implementacion-ecogourmet.pdf"
+   ]
+  },
+  {
+   "fuente": "UICN – Unión Internacional para la Conservación de la Naturaleza",
+   "prefijo": "uicn",
+   "pagina": "https://www.iucn.org/involved/jobs/",
+   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
+   "vertical_sugerida": [
+    "Naturaleza"
+   ],
+   "pais_sugerido": null,
+   "lineas_nuevas": [
+    "Basin Coordinator, CREATES,Kakamega,Kenya",
+    "Basin Coordinator, CREATES,Kakamega,Kenya -> /iresy/index.cfm?event=vac.show&vacId=11866&lang=en"
    ]
   }
  ],
@@ -433,8 +1058,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 3,
-   "duplicadas": 1,
-   "candidatas": 1,
+   "duplicadas": 2,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -528,9 +1153,9 @@
   {
    "fuente": "EcoVadis",
    "prefijo": "ecovadis",
-   "total": 31,
+   "total": 35,
    "error": null,
-   "fuera": 31,
+   "fuera": 35,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -572,12 +1197,12 @@
   {
    "fuente": "The Nature Conservancy",
    "prefijo": "tnc",
-   "total": 77,
+   "total": 82,
    "error": null,
-   "fuera": 68,
+   "fuera": 72,
    "antiguas": 3,
    "duplicadas": 6,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -594,12 +1219,12 @@
   {
    "fuente": "GGGI – Global Green Growth Institute",
    "prefijo": "gggi",
-   "total": 20,
+   "total": 21,
    "error": null,
    "fuera": 17,
    "antiguas": 0,
    "duplicadas": 3,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -607,9 +1232,9 @@
    "prefijo": "ci",
    "total": 17,
    "error": null,
-   "fuera": 10,
+   "fuera": 11,
    "antiguas": 1,
-   "duplicadas": 6,
+   "duplicadas": 5,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -649,9 +1274,9 @@
   {
    "fuente": "WRI – World Resources Institute",
    "prefijo": "wri",
-   "total": 18,
+   "total": 20,
    "error": null,
-   "fuera": 14,
+   "fuera": 16,
    "antiguas": 2,
    "duplicadas": 2,
    "candidatas": 0,
@@ -774,8 +1399,8 @@
    "error": null,
    "fuera": 27,
    "antiguas": 15,
-   "duplicadas": 5,
-   "candidatas": 2,
+   "duplicadas": 7,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -792,20 +1417,20 @@
   {
    "fuente": "Humanity & Inclusion",
    "prefijo": "hi",
-   "total": 76,
+   "total": 77,
    "error": null,
    "fuera": 33,
    "antiguas": 32,
-   "duplicadas": 9,
-   "candidatas": 2,
+   "duplicadas": 11,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
    "fuente": "Equality Now",
    "prefijo": "equalitynow",
-   "total": 2,
+   "total": 3,
    "error": null,
-   "fuera": 2,
+   "fuera": 3,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -839,9 +1464,9 @@
    "total": 14,
    "error": null,
    "fuera": 1,
-   "antiguas": 10,
+   "antiguas": 9,
    "duplicadas": 3,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -858,9 +1483,9 @@
   {
    "fuente": "CPI – Climate Policy Initiative",
    "prefijo": "cpi",
-   "total": 5,
+   "total": 6,
    "error": null,
-   "fuera": 4,
+   "fuera": 5,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -924,9 +1549,9 @@
   {
    "fuente": "DT Global",
    "prefijo": "dtglobal",
-   "total": 73,
+   "total": 71,
    "error": null,
-   "fuera": 72,
+   "fuera": 70,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -935,9 +1560,9 @@
   {
    "fuente": "Instiglio",
    "prefijo": "instiglio",
-   "total": 1,
+   "total": 2,
    "error": null,
-   "fuera": 0,
+   "fuera": 1,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -979,20 +1604,20 @@
   {
    "fuente": "Open Society Foundations",
    "prefijo": "osf",
-   "total": 3,
-   "error": null,
-   "fuera": 1,
+   "total": 0,
+   "error": "HTTP 429 (https://osfglobal.wd5.myworkdayjobs.com/wday/cxs/osfglobal/OSF/jobs)",
+   "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 2,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Ford Foundation",
    "prefijo": "ford",
-   "total": 4,
-   "error": null,
-   "fuera": 4,
+   "total": 0,
+   "error": "HTTP 429 (https://fordfoundation.wd1.myworkdayjobs.com/wday/cxs/fordfoundation/FordFoundationCareerP)",
+   "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1122,11 +1747,11 @@
   {
    "fuente": "FAS – Fundação Amazônia Sustentável",
    "prefijo": "fas",
-   "total": 6,
+   "total": 3,
    "error": null,
    "fuera": 0,
-   "antiguas": 4,
-   "duplicadas": 2,
+   "antiguas": 2,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1144,12 +1769,12 @@
   {
    "fuente": "ISA – Instituto Socioambiental",
    "prefijo": "isa",
-   "total": 0,
+   "total": 5,
    "error": null,
-   "fuera": 0,
+   "fuera": 1,
    "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 0,
+   "duplicadas": 3,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -1291,8 +1916,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 14,
-   "duplicadas": 1,
-   "candidatas": 2,
+   "duplicadas": 3,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1309,9 +1934,9 @@
   {
    "fuente": "BID (IDB)",
    "prefijo": "bid",
-   "total": 23,
+   "total": 24,
    "error": null,
-   "fuera": 12,
+   "fuera": 13,
    "antiguas": 0,
    "duplicadas": 11,
    "candidatas": 0,
@@ -1324,8 +1949,8 @@
    "error": null,
    "fuera": 3,
    "antiguas": 3,
-   "duplicadas": 8,
-   "candidatas": 1,
+   "duplicadas": 9,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1342,9 +1967,9 @@
   {
    "fuente": "IPA (Innovations for Poverty Action)",
    "prefijo": "ipa",
-   "total": 23,
+   "total": 24,
    "error": null,
-   "fuera": 21,
+   "fuera": 22,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -1445,8 +2070,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 3,
+   "duplicadas": 3,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1485,9 +2110,9 @@
   {
    "fuente": "J-PAL LAC",
    "prefijo": "jpal",
-   "total": 54,
+   "total": 55,
    "error": null,
-   "fuera": 53,
+   "fuera": 54,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -1500,8 +2125,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 1,
-   "candidatas": 1,
+   "duplicadas": 2,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1529,21 +2154,21 @@
   {
    "fuente": "FHI 360",
    "prefijo": "fhi360",
-   "total": 37,
-   "error": null,
-   "fuera": 31,
-   "antiguas": 3,
-   "duplicadas": 2,
-   "candidatas": 1,
+   "total": 0,
+   "error": "HTTP 429 (https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Ipas",
    "prefijo": "ipas",
-   "total": 8,
-   "error": null,
-   "fuera": 7,
-   "antiguas": 1,
+   "total": 0,
+   "error": "HTTP 429 (https://ipas.wd5.myworkdayjobs.com/wday/cxs/ipas/Ipas/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1578,6 +2203,116 @@
    "fuera": 4,
    "antiguas": 0,
    "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "ONU (careers.un.org)",
+   "prefijo": "onu",
+   "total": 482,
+   "error": null,
+   "fuera": 439,
+   "antiguas": 5,
+   "duplicadas": 25,
+   "candidatas": 13,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNICEF",
+   "prefijo": "unicef",
+   "total": 13,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 7,
+   "candidatas": 6,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UN Women",
+   "prefijo": "unwomen",
+   "total": 34,
+   "error": null,
+   "fuera": 29,
+   "antiguas": 0,
+   "duplicadas": 4,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PNUD (UNDP)",
+   "prefijo": "pnud",
+   "total": 120,
+   "error": null,
+   "fuera": 93,
+   "antiguas": 1,
+   "duplicadas": 23,
+   "candidatas": 3,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNESCO",
+   "prefijo": "unesco",
+   "total": 79,
+   "error": null,
+   "fuera": 53,
+   "antiguas": 0,
+   "duplicadas": 24,
+   "candidatas": 2,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIM (IOM)",
+   "prefijo": "oim",
+   "total": 179,
+   "error": null,
+   "fuera": 163,
+   "antiguas": 0,
+   "duplicadas": 16,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "prefijo": "wmo",
+   "total": 5,
+   "error": null,
+   "fuera": 4,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "FAO",
+   "prefijo": "fao",
+   "total": 70,
+   "error": null,
+   "fuera": 61,
+   "antiguas": 4,
+   "duplicadas": 4,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PMA – Programa Mundial de Alimentos (WFP)",
+   "prefijo": "pma",
+   "total": 0,
+   "error": "HTTP 429 (https://wfp.wd3.myworkdayjobs.com/wday/cxs/wfp/job_openings/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIT – Organización Internacional del Trabajo",
+   "prefijo": "oit",
+   "total": 36,
+   "error": null,
+   "fuera": 35,
+   "antiguas": 0,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   }

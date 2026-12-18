@@ -396,6 +396,7 @@
 "0741f93ab7f3",
 "3416c62fb366",
 "3c4e5eb2c44d",
+"6088e4f5bdad",
 "8ac2cc391d3f",
 "d7fdfa084007",
 "dd16c6eb0cb6"
@@ -472,12 +473,14 @@
 "0b93635e1fe7",
 "22a00ffcb85a",
 "2abaef041604",
+"2facfe10e11b",
 "3717b9efd1e0",
 "65f395220986",
 "92dd84a22e74",
 "9b301baf4ca4",
 "d671a3b6d2aa",
 "d7d3618ceb7a",
+"e36ce40254d6",
 "e3a0c1253d16"
 ],
 "https://lac.wetlands.org/?s=convocatoria": [
@@ -644,6 +647,7 @@
 "7fdb48062c7a",
 "809475d76f0d",
 "8367f514b3c2",
+"8e35c4bb8bb7",
 "8fc527e32481",
 "9b2cbe655269",
 "9b2e64d54271",
@@ -654,6 +658,7 @@
 "b628d4d72565",
 "bae78f6f5294",
 "be25717f199b",
+"c1ee9b59636d",
 "c259f6561802",
 "c36f24f514ae",
 "c6459eb3b154",
@@ -677,5 +682,11 @@
 "20fde055c695",
 "50c33839d9e5",
 "5a184b18ec5e"
+],
+"https://i25a.gt/convocatorias/": [
+"3a1e0afb5c14",
+"4f334eecf488",
+"8b90f13da7f9",
+"bc23014cac2d"
 ]
 }

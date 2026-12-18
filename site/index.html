@@ -626,12 +626,12 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     nums.forEach(p => { if (p - prev > 1) bot += '<span aria-hidden="true">…</span>'; bot += `<button type="button" class="pg${p === pagina ? ' on' : ''}" data-p="${p}" aria-label="Página ${p}"${p === pagina ? ' aria-current="page"' : ''}>${p}</button>`; prev = p; });
     const titulo = correo ? `${l.length === 1 ? '1 vacante' : l.length + ' vacantes'}${correo.pronto.length ? ': nuevas desde el ' + corta(correo.desde) + ' y las que cierran pronto' : (l.length === 1 ? ' nueva' : ' nuevas') + ' desde el ' + corta(correo.desde)}`
       : `${l.length === 1 ? '1 vacante' : l.length + ' vacantes'}${sus ? ' según tu suscripción' : ''}`;
-    // Del correo: si alguna ya cerró, se dice; y un enlace a todas las abiertas que calzan con la suscripción.
+    // Del correo: si alguna ya no está (cerró, se descartó o cambió en Notion), se dice sin adivinar por qué; y un enlace a todas las abiertas que calzan con la suscripción.
     let nota = '';
     if (correo) {
-      const pedidas = new Set([...correo.nuevas, ...correo.pronto]).size, cerradas = pedidas - jobs.filter(delCorreo).length;
+      const pedidas = new Set([...correo.nuevas, ...correo.pronto]).size, fuera = pedidas - jobs.filter(delCorreo).length;
       const mias = jobs.filter(j => !sus || reglas.calza(j, sus)).length;
-      nota = `<p>${cerradas ? `${cerradas === 1 ? '1 ya cerró' : cerradas + ' ya cerraron'} desde que te escribimos. ` : ''}<button class="lnk" type="button" data-mias>Ver todas mis vacantes abiertas (${mias})</button></p>`;
+      nota = `<p>${fuera ? `${fuera === 1 ? '1 ya no está disponible' : fuera + ' ya no están disponibles'} desde que te escribimos. ` : ''}<button class="lnk" type="button" data-mias>Ver todas mis vacantes abiertas (${mias})</button></p>`;
     }
     return `<div class="bhead"><div><h2>${titulo}</h2>${nota}</div>${volver}</div>
       ${l.length ? l.slice(ini, ini + porPagina).map(fila).join('') : '<p class="vacio">No encontramos vacantes con estos filtros. Prueba quitando alguno.</p>'}

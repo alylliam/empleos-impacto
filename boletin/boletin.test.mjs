@@ -124,6 +124,8 @@ test('bienvenida sin vacantes y cuándo llega el primer diario', () => {
   const vacia = armarBienvenida(P({ frecuencia: 'diaria' }), { total: 0, pronto: [], mas: [] }, '2026-12-18', N).html;
   assert.ok(vacia.includes('Hoy no hay vacantes abiertas así') && !vacia.includes('Ver las 0'));
   assert.ok(vacia.includes('Tu primer boletín llega el lunes. Desde ahí, de lunes a viernes.')); // viernes 18
+  assert.ok(vacia.includes('Cada día recibirás solo las vacantes nuevas') && !vacia.includes('Cierran pronto')); // el diario no trae «Cierran pronto»
+  assert.ok(armarBienvenida(P(), { total: 0, pronto: [], mas: [] }, '2026-12-18', N).html.includes('las que cierran en los próximos 7 días'));
   assert.ok(armarBienvenida(P({ frecuencia: 'diaria' }), { total: 0, pronto: [], mas: [] }, '2026-12-15', N).html.includes('llega mañana'));
 });
 test('hora de Chile', () => assert.deepEqual(enChile(new Date('2026-12-14T13:30:00Z')), { dia: '2026-12-14', hora: 10 }));

@@ -24,6 +24,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | `radar/vigilancia.py` | Páginas de texto libre que se vigilan | Radar y Explorador |
 | `radar/sitios.py`, `radar/plataformas.py` | Lectores de cada sitio o plataforma | Radar |
 | `radar/bloqueadas.py`, `radar/leer_mac.py` | Fuentes que fallan desde GitHub y se leen desde la Mac | Tarea "fuentes-desde-la-mac" |
+| `radar/certificados/intermedios.pem` | Certificados intermedios que algunos sitios no envían (AECID); `util.bajar` los usa solo si falla la verificación, y `probar-fuentes.yml` los prueba | Radar (GitHub) |
 | `radar/INSTRUCCIONES-CLAUDE.md` | Reglas para cargar vacantes: qué es de impacto, campos, Estado, descartes | Rutina "Radar de empleos (nuevo)" en la nube |
 | `radar/GUIA.md`, `README.md` | Cómo funciona todo, horarios, carpetas | Lily y Claude |
 | `site/index.html`, `site/privacidad.html` | La página: textos, filtros, etiquetas, mezcla de portada | Público |

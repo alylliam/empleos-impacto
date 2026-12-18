@@ -1,5 +1,6 @@
-// Envía el boletín después de la primera publicación de la mañana (lunes a viernes).
-//   MODO=auto    → lo normal. Solo sale si el sitio ya se publicó hoy después de las 9:00 de Chile.
+// Envía el boletín después de la publicación del Radar de la mañana (lunes a viernes).
+//   MODO=auto    → lo normal. Solo sale si el sitio ya se publicó hoy desde las 10:00 de Chile
+//                  (el Radar de las 10:00 publica cerca de las 10:15; la Bandeja de las 9:00 no cuenta; si el Radar falla, sale con el respaldo de las 11:00).
 //   MODO=prueba  → manda UN correo a CORREO_PRUEBA, o a CORREO_PRUEBA_2 con PARA=segundo (TIPO=semanal, diaria o bienvenida). No marca nada como enviado.
 //   MODO=aprobado → Lily dio su OK a la muestra de hoy (cerró el aviso TITULO).
 //   REVISAR_HASTA=AAAA-MM-DD → hasta ese día, primero va una muestra a CORREO_PRUEBA y se espera el OK.
@@ -104,7 +105,7 @@ const aprobado = MODO === 'aprobado';
 if (aprobado && TITULO !== tituloAviso(hoy)) salir('Ese aviso es de otro día: no se envía.');
 // GitHub puede atrasar horas la corrida de las 14:00: si hoy no hubo ni muestra ni boletín, avisa igual.
 if (hora < 9 || hora >= (aprobado ? 21 : 16)) salir('Fuera del horario de envío.', AVISAR === 'si' && estado.muestra?.dia !== hoy);
-if (!pub || pub.dia !== hoy || pub.hora < 9) salir('El sitio todavía no se publica hoy en la mañana.', AVISAR === 'si');
+if (!pub || pub.dia !== hoy || pub.hora < 10) salir('El Radar de la mañana todavía no publica el sitio.', AVISAR === 'si');
 
 const paso = queHacer({ hasta: REVISAR_HASTA, estado, hoy, aprobado });
 if (paso === 'nada') salir('Hoy no hay una muestra que aprobar.');

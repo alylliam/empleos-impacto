@@ -364,7 +364,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
         <p>Empleos con Impacto LATAM reúne una selección de oportunidades laborales en sostenibilidad, ESG, desarrollo social, acción humanitaria, agro y conservación en la región.</p>
         <p>No es una lista exhaustiva. Agregamos organizaciones con frecuencia, pero no publicamos todas las vacantes del mercado. Postulas directamente en el sitio de la organización listada.</p>
         <p id="cobertura" hidden></p>
-        <p class="horario">El listado se actualiza de lunes a viernes, a las 11:00 y a las 17:00 (hora Chile).</p>
+        <p class="horario">El listado se actualiza de lunes a viernes, en la mañana y en la tarde (hora de Chile).</p>
       </div>
     </div>
     <div class="arriba"><a href="#arriba">↑ Volver arriba</a></div>
@@ -800,7 +800,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     const n = jobs.filter(susCalza).length;
     const que = 'vacantes nuevas' + (mods.length ? ' en modalidad ' + mods.map(m => m.toLowerCase().replace(/o$/, 'a')).join(', ').replace(/, ([^,]*)$/, ' o $1') + ' (o sin modalidad indicada)' : '') + (temas.length ? ' de ' + y(temas) : ' de todos los temas');
     const donde = todo ? 'en toda LATAM' : 'en ' + y([...susR, ...susP].map(x => x === 'Caribe' ? 'el Caribe' : x)) + (!mods.length || mods.includes('Remoto') ? `, más las ${rem ? '' : 'remotas '}abiertas a toda LATAM` : '');
-    $('susResumen').innerHTML = `<b>Recibirás ${f.elements.frec.value === 'diaria' ? 'cada día' : 'cada lunes'}:</b> ${que} ${donde}.<br>${falla ? '' : n ? `Hoy hay <b>${n}</b> ${n === 1 ? 'vacante abierta' : 'vacantes abiertas'} así.` : 'Hoy no hay ninguna así. Te escribiremos cuando aparezca.'}`;
+    $('susResumen').innerHTML = `<b>Recibirás ${f.elements.frec.value === 'diaria' ? 'de lunes a viernes' : 'cada lunes'}:</b> ${que} ${donde}.<br>${falla ? '' : n ? `Hoy hay <b>${n}</b> ${n === 1 ? 'vacante abierta' : 'vacantes abiertas'} así.` : 'Hoy no hay ninguna así. Te escribiremos cuando aparezca.'}`;
   }
   $('fSus').addEventListener('change', e => {
     const t = e.target;

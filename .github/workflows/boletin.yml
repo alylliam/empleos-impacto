@@ -1,6 +1,6 @@
 name: Boletín
 # Lo arranca actualizar.yml al terminar de publicar (tipo=auto).
-# Sale después de la primera publicación de la mañana, de lunes a viernes. Si a las 14:00 de Chile no salió, abre un aviso.
+# Sale con la primera publicación desde las 10:00 de Chile (la del Radar de la mañana), de lunes a viernes. Si a las 14:00 de Chile no salió, abre un aviso.
 # BOLETIN_ABIERTO: "no" = solo a CORREO_PRUEBA y CORREO_PRUEBA_2. Cambiar a "si" el día de la apertura.
 on:
   issues:

@@ -75,6 +75,8 @@ PAGINAS = [
     ("FONPLATA – Banco de Desarrollo", "fonplata", "https://fonplata.org/en/opportunities/staff-recruitment", MUL, ["Finanzas", "Desarrollo Social"], None),
     ("Banco de Desarrollo del Caribe (CDB)", "cdb", "https://www.caribank.org/work-with-us/careers/open-positions", MUL, ["Finanzas", "Desarrollo Social"], "Barbados"),
     ("UICN – Unión Internacional para la Conservación de la Naturaleza", "uicn", "https://www.iucn.org/involved/jobs/", MUL, ["Naturaleza"], None),
+    # Perfiles en PDF como imágenes con link (18/12/2026, pedido de Lily)
+    ("Instituto 25A (I25A)", "i25a", "https://i25a.gt/convocatorias/", ONG, ["Desarrollo Social"], "Guatemala"),
 ]
 
 _EMPLEO = re.compile(
@@ -91,10 +93,14 @@ def _huellas(html):
         l = linea.strip()
         if 8 <= len(l) <= 300 and _EMPLEO.search(norm(l)):
             out[norm(l)] = l
-    for m in re.finditer(r'<a\b[^>]*href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', html, re.S | re.I):
-        t = texto(m.group(2))
-        if t and (_EMPLEO.search(norm(t)) or _EMPLEO.search(norm(m.group(1)))) and len(t) <= 200:
-            out[norm(t) + " -> " + m.group(1)] = "%s -> %s" % (t, m.group(1))
+    for m in re.finditer(r'<a\b([^>]*)href=["\']([^"\'#]+)["\']([^>]*)>(.*?)</a>', html, re.S | re.I):
+        t = texto(m.group(4))
+        if not t:  # link que es solo una imagen (p. ej. Instituto 25A): usar su title
+            tit = re.search(r'\btitle=["\']([^"\']+)["\']', m.group(1) + m.group(3), re.I)
+            t = texto(tit.group(1)) if tit else ""
+        href = m.group(2)
+        if t and (_EMPLEO.search(norm(t)) or _EMPLEO.search(norm(href))) and len(t) <= 200:
+            out[norm(t) + " -> " + href] = "%s -> %s" % (t, href)
     return out
 
 

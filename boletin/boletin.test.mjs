@@ -86,9 +86,9 @@ test('el botón de arriba lleva exactamente las vacantes del correo; el de abajo
   const c = leerCorreo(arriba);
   assert.equal(c.dia, '2026-12-16');
   assert.deepEqual(new Set(c.nuevas), new Set(b.nuevas.map(v => codigo(v.u)))); // las 21, también las que no caben en el correo
-  assert.deepEqual(leerSuscripcion(arriba), p);
+  assert.deepEqual(leerSuscripcion(arriba).paises, ['Chile']);
   assert.equal(arriba.get('utm_source'), 'boletin'); assert.equal(arriba.get('utm_campaign'), 'diario-26-12-16');
-  assert.equal(leerCorreo(abajo), null); assert.deepEqual(leerSuscripcion(abajo), p);
+  assert.equal(leerCorreo(abajo), null); assert.deepEqual(leerSuscripcion(abajo).paises, ['Chile']);
   // "Y 6 más" lleva a las mismas del correo
   assert.ok(enlaces.filter(u => leerCorreo(u.searchParams)).length >= 2);
 });

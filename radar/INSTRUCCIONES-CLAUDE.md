@@ -113,7 +113,7 @@ Base Vacantes: `collection://89de640a-9552-465f-82f9-59ee24e9539e`. Crea todas l
 | Empresa/Organización | `empresa`. En los agregadores (Pegas con Sentido, matteria), la organización que contrata. |
 | ID única | `id_unica` tal cual |
 | Fuente | `link` tal cual. Nunca lo cambies ni lo armes. |
-| País | `paises` (corrígelos si la descripción dice otra cosa). Remoto sin país: vacío (ver "Vacantes sin país"). Si falta una opción de País, agrégala con notion-update-data-source. |
+| País | `paises` (corrígelos si la descripción dice otra cosa). Solo países reales: nunca "Otro" ni "Remoto". Remoto sin país: vacío (ver "Vacantes sin país"). Si el país no está entre las opciones, no lo inventes: déjalo vacío, escríbelo en Notas y avísalo en el resumen de la corrida, para sumarlo a la lista única (Notion, `radar/util.py` y `suscripcion/opciones.js`). |
 | Región | `region_sugerida`; LATAM + EE. UU./Canadá → Américas; mundial → Global. |
 | Tipo de organización | `tipo_organizacion` (en Pegas, el de quien contrata; si no se sabe, vacío). Todo organismo del sistema ONU (PNUD, UNICEF, OIM, OPS, CEPAL, FAO, ITC, Pacto Global de la ONU, etc.) va como "ONU", nunca como "Multilateral / Banco de Desarrollo"; esa queda para BID, CAF, Banco Mundial, IICA, GGGI y similares. |
 | Modalidad | Según la sección "Modalidad" (paso 2): `modalidad_sugerida`, corregida solo si el aviso dice otra cosa. Si queda vacía: Notas "Modalidad no indicada en el aviso" y Estado Nueva. |

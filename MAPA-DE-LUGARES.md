@@ -91,6 +91,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Regla de qué se carga (impacto, país, pasantías, modalidad) | `radar/INSTRUCCIONES-CLAUDE.md`; skill agregar-vacantes; `explorador-prompt.md` y rutina Explorador si toca el criterio de impacto; descripciones de campos en Vacantes; memoria |
 | Etiquetas o campos (tipo de organización, vertical, país, estado) | Opciones en Vacantes y en la ficha técnica; `radar/fuentes.py`; `radar/INSTRUCCIONES-CLAUDE.md`; skill agregar-vacantes; `site/index.html` (filtros); `boletin/calce.mjs`; `suscripcion/opciones.js`; skill post-vacante-linkedin; memoria |
 | Horarios | Workflows de GitHub; rutinas en la nube; tareas de la Mac; `README.md`; `radar/GUIA.md`; textos del sitio o del boletín que nombren la hora; memoria |
+| Lista de países (sumar o sacar un país) | Opción de País en Vacantes (Notion); `radar/util.py` (PAISES y sus alias); `suscripcion/opciones.js` (REGIONES; la prueba `scripts/paises.test.mjs` exige que sea igual a la del Radar); republicar el sitio; memoria. País nunca lleva "Otro" ni "Remoto" |
 | Textos públicos (nombre, lema, promesas) | `site/index.html`; `site/privacidad.html`; `boletin/`; `suscripcion/`; `marca/`; página de LinkedIn; memoria |
 | Diseño o marca | `marca/`; `site/index.html`; `boletin/correo.mjs`; skill post-vacante-linkedin; memoria |
 | Servicio o herramienta nueva | Workflows y secretos de GitHub; `README.md`; este mapa; memoria |

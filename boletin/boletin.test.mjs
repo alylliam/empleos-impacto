@@ -109,16 +109,20 @@ test('el sitio no acepta cualquier cosa como vacantes del correo', () => {
   const c = delCorreo({ desde: '2026-12-16', nuevas: [V({ u: 'a' })] });
   assert.deepEqual(leerCorreo(ponerCorreo(new URLSearchParams(), c)), c);
 });
-test('bienvenida: hasta 10, primero las que cierran pronto, y el mismo total que el sitio', () => {
+test('bienvenida: hasta 5, primero las que cierran pronto, y el mismo total que el sitio', () => {
   const pronto = Array.from({ length: 3 }, (_, i) => V({ u: 'p' + i, dl: '2026-12-1' + (6 + i), o: 'O' + i }));
   const otras = Array.from({ length: 12 }, (_, i) => V({ u: 'o' + i, dl: '2027-01-20', o: 'Q' + i }));
   const b = paraBienvenida([...otras, ...pronto, V({ u: 'cerrada', dl: '2026-12-01' }), V({ u: 'peru', p: ['Perú'] })], P({ paises: ['Chile'] }), '2026-12-14');
   assert.equal(b.total, 15);
   assert.deepEqual(b.pronto.map(v => v.u), ['p0', 'p1', 'p2']);
-  assert.equal(b.mas.length, 7);
+  assert.equal(b.mas.length, 2);
   const c = armarBienvenida(P({ paises: ['Chile'] }), b, '2026-12-14', N);
   assert.equal(c.asunto, 'Te damos la bienvenida a Empleos con Impacto LATAM');
-  assert.ok(c.html.includes('Hoy hay 15 vacantes abiertas para ti') && c.html.includes('Ver las 15 en el sitio') && c.html.includes('Más vacantes para ti'));
+  assert.ok(c.html.includes('Hoy hay 15 vacantes abiertas para ti') && c.html.includes('Ver las 15 en el sitio') && c.html.includes('Más vacantes para ti') && c.html.includes('Y 10 más en el sitio'));
+  // Si todas caben, no dice "más en el sitio"; si solo hay de las que cierran pronto, el aviso va bajo esa lista.
+  assert.ok(!armarBienvenida(P(), paraBienvenida(pronto, P(), '2026-12-14'), '2026-12-14', N).html.includes('más en el sitio'));
+  const solo = paraBienvenida(Array.from({ length: 7 }, (_, i) => V({ u: 'x' + i, dl: '2026-12-16', o: 'X' + i })), P(), '2026-12-14');
+  assert.ok(armarBienvenida(P(), solo, '2026-12-14', N).html.includes('Y 2 más en el sitio'));
   assert.ok(c.html.includes('Tu primer boletín llega el lunes 21 de diciembre') && c.html.includes('?suscripcion=1&amp;sp=Chile&amp;utm_source=boletin&amp;utm_campaign=bienvenida#vacantes'));
   assert.ok(!/[–—]/.test(c.html));
 });

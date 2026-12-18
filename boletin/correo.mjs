@@ -24,10 +24,10 @@ function fila(v, hoy) {
   }
   return `<tr><td width="76" valign="top" style="width:76px;padding:13px 0 14px;border-top:1px solid ${FINA};font-family:${SANS};color:${SUAVE}">${f}</td><td valign="top" style="padding:13px 0 14px;border-top:1px solid ${FINA};font-family:${SANS};font-size:15px;line-height:1.4;color:${SUAVE}"><a href="${e(/^https?:/.test(v.u) ? v.u : '#')}" target="_blank" style="font-family:${SERIF};font-size:17px;line-height:1.28;font-weight:600;color:${NAVY};text-decoration:underline;text-decoration-color:${FINA};text-underline-offset:3px">${e(v.t)}</a><div style="margin-top:3px;color:${NAVY}">${e(v.o)}${lugar ? ', ' + e(lugar) : ''}.${mod ? ' ' + e(mod) + '.' : ''}</div><div style="margin-top:4px;font-size:13px">${temas}</div></td></tr>\n`;
 }
-function seccion(titulo, color, l, tope, hoy, sitio) {
+// resto = cuántas quedan fuera del correo ("Y N más en el sitio"); por defecto, las que pasan del tope.
+function seccion(titulo, color, l, tope, hoy, sitio, resto = l.length - tope) {
   if (!l.length) return '';
   const cab = titulo ? `<tr><td colspan="2" style="border-top:5px solid ${color};padding:9px 0 11px;font-family:${SERIF};font-size:22px;line-height:1.2;font-weight:600;color:${color}">${titulo}</td></tr>` : '';
-  const resto = l.length - tope;
   const mas = resto > 0 ? `<tr><td></td><td style="padding:13px 0;border-top:1px solid ${FINA};font-family:${SANS};font-size:15px"><a href="${sitio}" style="color:${VERDE};font-weight:600">Y ${resto} más en el sitio</a></td></tr>` : '';
   const c = t => `<td style="padding:0 0 5px;font-family:${SANS};font-size:13px;color:${SUAVE}">${t}</td>`;
   return `<tr><td style="padding:0 0 30px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">${cab}<tr>${c('Cierre')}${c('Vacante')}</tr>${l.slice(0, tope).map(v => fila(v, hoy)).join('')}${mas}</table></td></tr>`;
@@ -90,11 +90,12 @@ function primerBoletin(p, hoy) {
 // Correo de bienvenida, apenas la persona confirma. b = paraBienvenida(...). Siempre sale, aunque hoy no haya vacantes.
 export function armarBienvenida(p, b, hoy, enlaces) {
   const sitio = enlaceSitio(p, 'bienvenida'), ver = boton(sitio, `Ver las ${b.total} en el sitio`);
+  const fuera = b.total - b.pronto.length - b.mas.length; // las que no caben en el correo: van al sitio
   const punto = t => `<tr><td style="padding:0 0 12px;font-family:${SANS};font-size:15px;line-height:1.5;color:${SUAVE}">${t}</td></tr>`;
   const vacantes = b.total
     ? `<tr><td style="padding:0 0 14px;font-family:${SERIF};font-size:24px;line-height:1.2;font-weight:600;color:${NAVY}">Hoy hay ${n(b.total, 'vacante abierta', 'vacantes abiertas')} para ti</td></tr>
 <tr><td style="padding:0 0 28px">${ver}</td></tr>
-${seccion('Cierran pronto', ROJO, b.pronto, Infinity, hoy, sitio)}${seccion('Más vacantes para ti', VERDE, b.mas, Infinity, hoy, sitio)}<tr><td style="padding:0 0 34px">${ver}</td></tr>\n`
+${seccion('Cierran pronto', ROJO, b.pronto, Infinity, hoy, sitio, b.mas.length ? 0 : fuera)}${seccion('Más vacantes para ti', VERDE, b.mas, Infinity, hoy, sitio, fuera)}<tr><td style="padding:0 0 34px">${ver}</td></tr>\n`
     : `<tr><td style="padding:0 0 30px;font-family:${SANS};font-size:16px;line-height:1.55;color:${NAVY}">Hoy no hay vacantes abiertas así. Te escribiremos apenas aparezca una. Si quieres recibir más, <a href="${enlaces.cambiar}" style="color:${VERDE};font-weight:600">amplía lo que elegiste</a>.</td></tr>\n`;
   const html = pagina({ titulo: 'Te damos la bienvenida', previa: 'Confirmamos tu suscripción a Empleos con Impacto LATAM.',
     cuerpo: `<tr><td style="padding:0 0 18px;font-family:${SANS};font-size:16px;line-height:1.55;color:${NAVY}">Confirmamos tu suscripción.${b.total ? ' A continuación, te presentamos las vacantes de tu preferencia abiertas actualmente.' : ''}</td></tr>

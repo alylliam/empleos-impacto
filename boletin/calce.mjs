@@ -96,8 +96,8 @@ export function elegir(vacantes, p, estado, hoy, ultimo) {
   const pronto = mias.filter(v => cierraPronto(v.dl, hoy)).sort((a, b) => a.dl.localeCompare(b.dl));
   return { pronto, nuevas: orden(mias.filter(v => vista(v) > desde && !pronto.includes(v))), abiertas, desde };
 }
-// Bienvenida: hasta `tope` vacantes abiertas que calzan. Primero las que cierran en 7 días, después las más recientes.
-export function paraBienvenida(vacantes, p, hoy, tope = 10) {
+// Bienvenida: hasta `tope` vacantes abiertas que calzan (5, corto para el celular; el resto, en el sitio). Primero las que cierran en 7 días, después las más recientes.
+export function paraBienvenida(vacantes, p, hoy, tope = 5) {
   const mias = vacantes.filter(v => abiertaEl(v, hoy) && calza(v, p));
   const pronto = mias.filter(v => cierraPronto(v.dl, hoy)).sort((a, b) => a.dl.localeCompare(b.dl));
   const resto = mezclar(mias.filter(v => !pronto.includes(v)).sort((a, b) => (b.fd || '').localeCompare(a.fd || '')));

@@ -67,6 +67,7 @@ test('el correo', () => {
   assert.ok(s.html.includes('Y 3 más en el sitio'));
   const d = armar(P({ frecuencia: 'diaria' }), { pronto: [], nuevas: Array.from({ length: 20 }, () => V()), abiertas: 20 }, '2026-12-15', N);
   assert.ok(d.html.includes('Y 15 más en el sitio'));
+  assert.ok(d.html.includes('Recibes este correo porque te suscribiste') && s.html.includes('Recibes este correo cada lunes porque'));
 });
 test('el enlace de la suscripción se lee igual en el sitio', () => {
   const p = P({ regiones: ['Centroamérica'], paises: ['Chile'], modalidades: ['Remoto'], temas: ['Clima', 'Naturaleza'] });

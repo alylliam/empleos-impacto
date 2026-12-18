@@ -78,7 +78,7 @@ export function armar(p, { pronto, nuevas, abiertas, desde }, hoy, enlaces, comp
     cuerpo: `${cambiar(p, enlaces)}
 <tr><td style="padding:0 0 30px">${arriba}</td></tr>
 ${seccion('Cierran pronto', ROJO, pronto, completo ? Infinity : tope.pronto, hoy, sitio)}${seccion(lunes ? 'Nuevas desde el lunes pasado' : '', VERDE, nuevas, completo ? Infinity : tope.nuevas, hoy, sitio)}<tr><td style="padding:6px 0 10px">${abajo}</td></tr>\n`,
-    pie: `Recibes este correo ${lunes ? 'cada lunes' : 'a diario'} porque te suscribiste en ${L('https://empleosconimpacto.com', 'empleosconimpacto.com')}.<br><br>¿Encontraste trabajo? ${L(enlaces.baja, 'Cuéntanos y date de baja')}<br>${L(enlaces.baja, 'Darme de baja')} &nbsp;·&nbsp; ${L('https://empleosconimpacto.com/privacidad.html', 'Política de privacidad')}` });
+    pie: `Recibes este correo ${lunes ? 'cada lunes ' : ''}porque te suscribiste en ${L('https://empleosconimpacto.com', 'empleosconimpacto.com')}.<br><br>¿Encontraste trabajo? ${L(enlaces.baja, 'Cuéntanos y date de baja')}<br>${L(enlaces.baja, 'Darme de baja')} &nbsp;·&nbsp; ${L('https://empleosconimpacto.com/privacidad.html', 'Política de privacidad')}` });
   return { asunto: titulo, html };
 }
 

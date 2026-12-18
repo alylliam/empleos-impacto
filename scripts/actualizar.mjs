@@ -5,6 +5,7 @@
 // Siempre genera dist/ (la web) con las vacantes publicables.
 
 import { copyFile, cp, mkdir, readFile, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import { armarCatalogo, elegirCatalogo, nombrePublico } from './catalogo.mjs';
 import { linkValido, revisar, vigentes } from './freno.mjs';
 import { estadoEl } from '../boletin/calce.mjs'; // plazos de las vacantes: los mismos del sitio y del boletín
@@ -149,7 +150,6 @@ const organizaciones = catalogo && {
 };
 if (catalogo) await writeFile('dist/catalogo.json', JSON.stringify(catalogo));
 await writeFile('dist/vacantes.json', JSON.stringify({ actualizado: `${ahora} (hora de Chile)`, ...(organizaciones && { organizaciones }), vacantes: unicas }));
-const pagina = await readFile('site/index.html', 'utf8');
 // Íconos e imagen para compartir (carpeta marca/)
 const SITIO = 'https://empleosconimpacto.com';
 const TITULO = 'Empleos con Impacto LATAM · Trabajo con propósito';
@@ -163,8 +163,14 @@ try { await cp('site/fotos', 'dist/fotos', { recursive: true }); }
 catch (e) { console.warn('Aviso: no encontré site/fotos; la web se publica sin fotos.'); }
 // Reglas del cuadro de suscripción: el sitio usa los mismos archivos que el boletín, no una copia.
 await mkdir('dist/suscripcion', { recursive: true }); await mkdir('dist/boletin', { recursive: true });
-await copyFile('suscripcion/opciones.js', 'dist/suscripcion/opciones.js');
-await copyFile('boletin/calce.mjs', 'dist/boletin/calce.js');
+// Cada publicación les pone su versión (?v=…): así el navegador nunca mezcla una página nueva con reglas viejas
+// guardadas en caché (el sitio quedaba en blanco hasta 10 minutos después de publicar).
+const opciones = await readFile('suscripcion/opciones.js', 'utf8'), calce = await readFile('boletin/calce.mjs', 'utf8');
+const version = createHash('sha1').update(opciones).update(calce).digest('hex').slice(0, 10);
+const conVersion = (texto, ruta) => { if (!texto.includes(`'${ruta}'`)) throw new Error(`No encontré ${ruta} para ponerle versión.`); return texto.replace(`'${ruta}'`, `'${ruta}?v=${version}'`); };
+await writeFile('dist/suscripcion/opciones.js', opciones);
+await writeFile('dist/boletin/calce.js', conVersion(calce, '../suscripcion/opciones.js'));
+const pagina = conVersion(conVersion(await readFile('site/index.html', 'utf8'), './suscripcion/opciones.js'), './boletin/calce.js');
 // Política de privacidad (página aparte, ya trae su propio <head>)
 await copyFile('site/privacidad.html', 'dist/privacidad.html');
 const cabecera = [

@@ -16,8 +16,10 @@ test('el sitio no repite la lista de países ni la regla de calce', () => {
 test('el sitio carga las reglas compartidas y actualizar.mjs las publica', () => {
   assert.match(sitio, /import\('\.\/suscripcion\/opciones\.js'\)/);
   assert.match(sitio, /import\('\.\/boletin\/calce\.js'\)/);
-  assert.match(actualizar, /'suscripcion\/opciones\.js', 'dist\/suscripcion\/opciones\.js'/);
-  assert.match(actualizar, /'boletin\/calce\.mjs', 'dist\/boletin\/calce\.js'/);
+  assert.match(actualizar, /'dist\/suscripcion\/opciones\.js', opciones/);
+  assert.match(actualizar, /'dist\/boletin\/calce\.js', conVersion\(calce, '\.\.\/suscripcion\/opciones\.js'\)/);
+  // con versión: la página y las reglas siempre de la misma publicación
+  assert.match(actualizar, /conVersion\(conVersion\(await readFile\('site\/index\.html', 'utf8'\), '\.\/suscripcion\/opciones\.js'\), '\.\/boletin\/calce\.js'\)/);
 });
 test('los temas del sitio son los mismos del cuadro, en el mismo orden', () => {
   const delSitio = [...sitio.match(/const TEMAS = \[([\s\S]*?)\];/)[1].matchAll(/id: '([^']+)'/g)].map(m => m[1]);

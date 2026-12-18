@@ -99,7 +99,7 @@ ${seccion('Cierran pronto', ROJO, b.pronto, Infinity, hoy, sitio, b.mas.length ?
 ${cambiar(p, enlaces, p.frecuencia === 'diaria' ? ' · Diario' : ' · Cada lunes')}
 ${vacantes}<tr><td style="border-top:5px solid ${NAVY};padding:9px 0 14px;font-family:${SERIF};font-size:22px;line-height:1.2;font-weight:600;color:${NAVY}">Qué esperar</td></tr>
 ${punto(`<b style="color:${NAVY}">${primerBoletin(p, hoy)}</b>`)}${punto(p.frecuencia === 'diaria'
-  ? 'Cada día recibirás solo las vacantes nuevas que calcen contigo. Si no hay nada nuevo, ese día no te escribimos.'
+  ? 'Recibirás solo las vacantes nuevas que calcen contigo. Si no hay nada nuevo, ese día no te escribimos.'
   : 'Cada lunes recibirás las vacantes nuevas de la semana y las que cierran en los próximos 7 días, para que no se te pasen. Si no hay nada que calce, esa semana no te escribimos.')}${punto(`Agrega <b style="color:${NAVY}">boletin@empleosconimpacto.com</b> a tus contactos, para no caer en spam.`)}`,
     pie: `Recibes este correo porque confirmaste tu suscripción en ${L('https://empleosconimpacto.com', 'empleosconimpacto.com')}.<br><br>${L(enlaces.baja, 'Darme de baja')} &nbsp;·&nbsp; ${L('https://empleosconimpacto.com/privacidad.html', 'Política de privacidad')}` });
   return { asunto: 'Te damos la bienvenida a Empleos con Impacto LATAM', html };

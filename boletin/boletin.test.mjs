@@ -87,7 +87,7 @@ test('el botón de arriba lleva exactamente las vacantes del correo; el de abajo
   const b = elegir(l, p, estado, '2026-12-16', '2026-12-15');
   assert.equal(b.nuevas.length, 21); assert.equal(b.abiertas, 22);
   const html = armar(p, b, '2026-12-16', N).html.replace(/&amp;/g, '&');
-  assert.ok(html.includes('Ver mis vacantes nuevas (21)') && html.includes('Ver todas mis vacantes abiertas (22)') && html.includes('Y 6 más en el sitio'));
+  assert.ok(html.includes('Ver mis vacantes nuevas (21)') && html.includes('Ver todas mis vacantes abiertas (22)') && html.includes('Y 16 más en el sitio'));
   const enlaces = [...html.matchAll(/href="(https:\/\/empleosconimpacto\.com\/\?[^"]+)"/g)].map(m => new URL(m[1]));
   const arriba = enlaces[0].searchParams, abajo = enlaces.at(-1).searchParams;
   const c = leerCorreo(arriba);
@@ -96,7 +96,7 @@ test('el botón de arriba lleva exactamente las vacantes del correo; el de abajo
   assert.deepEqual(leerSuscripcion(arriba).paises, ['Chile']);
   assert.equal(arriba.get('utm_source'), 'boletin'); assert.equal(arriba.get('utm_campaign'), 'diario-26-12-16');
   assert.equal(leerCorreo(abajo), null); assert.deepEqual(leerSuscripcion(abajo).paises, ['Chile']);
-  // "Y 6 más" lleva a las mismas del correo
+  // "Y 16 más" lleva a las mismas del correo
   assert.ok(enlaces.filter(u => leerCorreo(u.searchParams)).length >= 2);
 });
 test('semanal: el botón dice cuántas trae el correo y separa cierran pronto de nuevas', () => {

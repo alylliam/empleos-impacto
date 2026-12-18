@@ -68,7 +68,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 |---|---|---|
 | Radar de empleos (nuevo), `trig_012Kmt4CcsMkCjKXE87kVEbk` | Nube, lunes a viernes 10:00 y 16:00 | `radar/INSTRUCCIONES-CLAUDE.md` desde el repo |
 | Explorador de organizaciones, `trig_01YMtv6z8Rp78g9Y1DWZaDyU` | Nube, martes (apagada desde el 8/12) | Su propio prompt (copia en `explorador-prompt.md`) |
-| bandeja-de-vacantes | Mac, lunes a viernes 15:00 | Skill agregar-vacantes |
+| bandeja-de-vacantes | Mac, lunes a viernes 9:00 y 15:00 (1 h antes de cada Radar) | Skill agregar-vacantes |
 | fuentes-desde-la-mac | Mac | `radar/bloqueadas.py` y skill agregar-vacantes |
 | carruseles-del-lunes | Mac, viernes | Skill post-vacante-linkedin |
 | Workflows de GitHub | GitHub | Ver `.github/workflows/` |

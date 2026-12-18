@@ -1,11 +1,13 @@
 """Vigía de la Bandeja de vacantes (mejora 7, 4/12/2026).
 
-La Bandeja se procesa en el Mac de lunes a viernes a las 15:00 Chile. Si el Mac estaba apagado,
-los links quedan esperando y nadie se entera. Este script lo corre vigia.yml en el turno de la tarde
-(17:15 Chile): si hay links en Pendiente (o sin Estado) guardados antes de las 14:30 de hoy, deja
-"PROBLEMA: ..." en bandeja.txt y el workflow abre un aviso (issue) que llega por correo.
+La Bandeja se procesa en el Mac de lunes a viernes a las 9:00 y a las 15:00 Chile (la de las 9:00
+desde el 18/12/2026). Si el Mac estaba apagado, los links quedan esperando y nadie se entera.
+Este script lo corre vigia.yml en sus dos turnos: a las 11:15 revisa la corrida de las 9:00 (links
+guardados antes de las 8:30) y a las 17:15 la de las 15:00 (links guardados antes de las 14:30).
+Si quedó alguno en Pendiente (o sin Estado), deja "PROBLEMA: ..." en bandeja.txt y el workflow abre
+un aviso (issue) que llega por correo.
 
-Uso: python3 radar/vigia_bandeja.py [--forzar]   (--forzar revisa aunque no sea el turno de la tarde)
+Uso: python3 radar/vigia_bandeja.py [--forzar]   (--forzar revisa aunque no sea un turno: usa el último)
 """
 import datetime
 import os
@@ -28,10 +30,17 @@ def escribir(lineas):
 
 def main():
     ahora = datetime.datetime.now(CHILE)
-    if "--forzar" not in sys.argv and (ahora.weekday() >= 5 or ahora.hour < 17):
-        escribir(["OK", "Fuera del turno de la tarde: no se revisa la Bandeja."])
+    forzar = "--forzar" in sys.argv
+    if ahora.hour >= 17 or (forzar and ahora.hour >= 15):
+        turno, hora_bandeja, corte_h = "tarde", "15:00", 14
+    elif ahora.hour >= 11 or forzar:
+        turno, hora_bandeja, corte_h = "mañana", "9:00", 8
+    else:
+        turno = None
+    if not forzar and (ahora.weekday() >= 5 or turno is None):
+        escribir(["OK", "Fuera de turno: no se revisa la Bandeja."])
         return
-    corte = ahora.replace(hour=14, minute=30, second=0, microsecond=0)
+    corte = ahora.replace(hour=corte_h, minute=30, second=0, microsecond=0)
     try:
         r = notion._post("databases/%s/query" % BANDEJA, {
             "filter": {"or": [{"property": "Estado", "select": {"is_empty": True}},
@@ -53,9 +62,9 @@ def main():
     if not atrasados:
         escribir(["OK", "La Bandeja no tiene links atrasados."])
         return
-    escribir(["PROBLEMA: la Bandeja no se procesó hoy (%s)" % ahora.strftime("%d/%m"), "",
-              "Hay %d link(s) esperando desde antes de las 15:00:" % len(atrasados), ""] + atrasados +
-             ["", "Lo más probable es que el Mac estuviera apagado o la app de Claude cerrada a las 15:00. "
+    escribir(["PROBLEMA: la Bandeja no se procesó hoy (%s, %s)" % (ahora.strftime("%d/%m"), turno), "",
+              "Hay %d link(s) esperando desde antes de las %s:" % (len(atrasados), hora_bandeja), ""] + atrasados +
+             ["", "Lo más probable es que el Mac estuviera apagado o la app de Claude cerrada a las %s. " % hora_bandeja +
               "Abre la app y pídele a Claude que procese la Bandeja, o se hará sola en el próximo turno."])
 
 

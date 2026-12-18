@@ -3,7 +3,7 @@ name: Vigía del Radar
 # Después de cada turno del Radar (lunes a viernes) revisa en Notion si la corrida salió bien.
 # Solo si algo falló abre un aviso (issue) en GitHub, y GitHub se lo manda a Lily por correo.
 # Si el aviso del mismo turno ya existe, no repite.
-# En el turno de la tarde también revisa si la Bandeja (que corre en el Mac) quedó sin procesar.
+# En los dos turnos también revisa si la Bandeja (que corre en el Mac a las 9:00 y 15:00) quedó sin procesar.
 # Horario: 11:15 y 17:15 hora de Chile (dos crons por hora para verano e invierno; GitHub suele atrasarlos).
 on:
   schedule:
@@ -52,7 +52,7 @@ jobs:
               ;;
             *) echo "Todo bien: no se avisa." ;;
           esac
-      - name: Revisar la Bandeja (solo en el turno de la tarde)
+      - name: Revisar la Bandeja (corridas de las 9:00 y de las 15:00)
         if: ${{ always() }}
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}

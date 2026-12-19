@@ -131,8 +131,10 @@ async function boletin(lunes, domingo, desde, hasta) {
   }
 
   let entregados = 0, clics = 0, quejas = 0;
+  const hoyChile = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Santiago' });
+  const fin = domingo < hoyChile ? domingo : hoyChile; // Brevo no acepta días futuros
   for (const tag of ENVIOS) {
-    const r = await brevo(BREVO_KEY, 'GET', `/smtp/statistics/aggregatedReport?startDate=${lunes}&endDate=${domingo}&tag=${tag}`);
+    const r = await brevo(BREVO_KEY, 'GET', `/smtp/statistics/aggregatedReport?startDate=${lunes}&endDate=${fin}&tag=${tag}`);
     entregados += r.delivered || 0; clics += r.uniqueClicks || 0; quejas += r.spamReports || 0;
   }
   const a = c => c.attributes;

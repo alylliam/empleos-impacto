@@ -110,7 +110,7 @@ Cómo se ve la página, de arriba a abajo, y de dónde saca cada parte lo que mu
 | 7 | Vacantes | En la portada: bloques Nuevas (hoy y ayer), Cierran esta semana y uno por tema, 5 por bloque, mezclando organizaciones. Al filtrar o buscar: lista con páginas de 10, 20, 50 o 100 | `vacantes.json`; plazos de `boletin/calce.mjs`; la mezcla, en `index.html` |
 | 8 | Acerca de | Qué es el proyecto, cuántas organizaciones se revisan por tipo, horario de actualización y contacto | Texto en `index.html`; cifras del catálogo (ficha técnica); foto `guatemala.jpg` |
 | 9 | Suscripción | ¿Dónde?, ¿Qué modalidad?, ¿Qué temas?, frecuencia (diaria o semanal) y correo | Opciones de `suscripcion/opciones.js`; envía al Worker de suscripción, que guarda en Brevo y manda el correo de confirmación (`boletin/correo.mjs`) |
-| 10 | Pie | Nombre, LinkedIn, Política de privacidad y créditos de fotos | Texto en `index.html` (créditos iguales a `site/fotos/CREDITOS.md`) |
+| 10 | Pie | Nombre, LinkedIn, Política de privacidad y créditos de fotos | Texto en `index.html`; los créditos de fotos se arman al publicar desde `site/fotos/CREDITOS.md` |
 | - | Botón volver arriba | Flecha flotante | `index.html` |
 
 **Lo que no se ve:** cada clic en una vacante avisa al Worker de clics (`clics/`, sin cookies). Los links con `utm_source` (posts de LinkedIn y boletín) guardan de dónde llegó la persona, sin cambiar lo que se ve. Cloudflare Web Analytics cuenta las visitas.

@@ -27,7 +27,8 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | `radar/certificados/intermedios.pem` | Certificados intermedios que algunos sitios no envían (AECID); `util.bajar` los usa solo si falla la verificación, y `probar-fuentes.yml` los prueba | Radar (GitHub) |
 | `radar/INSTRUCCIONES-CLAUDE.md` | Reglas para cargar vacantes: qué es de impacto, campos, Estado, descartes | Rutina "Radar de empleos (nuevo)" en la nube |
 | `radar/GUIA.md`, `README.md` | Cómo funciona todo, horarios, carpetas | Lily y Claude |
-| `site/index.html`, `site/privacidad.html` | La página: textos, filtros, etiquetas, mezcla de portada | Público |
+| `site/index.html` | La página principal: textos, filtros, etiquetas, mezcla de portada (ver "Partes del sitio") | Público |
+| `site/privacidad.html` | La política de privacidad: qué datos se guardan, para qué, quién más los trata, cuánto tiempo y los derechos. Debe nombrar cada dato de `CAMPOS` en `suscripcion/brevo.js` (lo revisa `suscripcion.test.mjs`) | Público |
 | `site/fotos/` | Fotos de la portada, de cada tema y de Acerca de; sus autores y licencias en `site/fotos/CREDITOS.md` | Sitio |
 | `site/fuentes/` | Letras de la marca (IBM Plex Serif y Familjen Grotesk, licencia OFL), guardadas en el sitio: no se piden a Google | Sitio, privacidad, página de la suscripción y correos |
 | `scripts/actualizar.mjs`, `scripts/catalogo.mjs` | Estados de vacantes, publicación, catálogo de organizaciones (sale de la ficha técnica) | `actualizar.yml` |

@@ -1,6 +1,9 @@
+import { brevo, idsListas } from '../suscripcion/brevo.js';
+
 // Métricas semanales de empleosconimpacto.com → Notion ("Métricas semanales").
 // Corre los lunes (GitHub Actions). Mira la semana anterior, de lunes a domingo, hora de Chile.
-// Lee: visitas de Cloudflare Web Analytics y clics en vacantes del Worker empleos-clics.
+// Lee: visitas de Cloudflare Web Analytics, clics en vacantes del Worker empleos-clics y el boletín en Brevo
+// (suscriptores, nuevos, tasa de clic en correos, bajas, quejas de spam y perfil: temas y lugares elegidos).
 // Si la fila de esa semana ya existe, no hace nada (así puede correr dos veces sin duplicar).
 // Uso manual: node scripts/metricas.mjs [AAAA-MM-DD del lunes] [--simular]
 
@@ -9,6 +12,7 @@ const NOTION_TOKEN = process.env.NOTION_TOKEN;
 const CUENTA = 'e97560b832e3c28fc32926b4469e1a13';
 const SITIO = 'empleosconimpacto.com';
 const DB = '42d576618de08170a5e0f565b6f1b1c2';
+const BREVO_KEY = process.env.BREVO_API_KEY;
 const SIMULAR = process.argv.includes('--simular');
 
 const dia = d => d.toISOString().slice(0, 10);
@@ -95,6 +99,51 @@ async function clics(desde, hasta) {
   };
 }
 
+// Boletín (Brevo): solo lee, nunca cambia nada en Brevo. Los registros de GitHub son públicos: aquí solo salen números, nunca correos.
+// Cuenta a todas las personas confirmadas, también los correos de prueba de Lily (decisión del 19/12: son 3 y ella lo sabe).
+const ENVIOS = ['boletin-diaria', 'boletin-semanal', 'bienvenida']; // correos con vacantes; fuera muestras, pruebas y confirmación
+const separa = s => (s ? String(s).split('|').filter(Boolean) : []);
+function reparto(personas, elegir, todo) {
+  const n = new Map();
+  for (const p of personas) for (const x of (elegir(p).length ? elegir(p) : [todo])) n.set(x, (n.get(x) || 0) + 1);
+  return [...n].sort((a, b) => b[1] - a[1]).slice(0, 8)
+    .map(([k, c]) => `${k} ${c} (${Math.round((c / personas.length) * 100)}%)`).join(', ');
+}
+
+async function boletin(lunes, domingo, desde, hasta) {
+  const ids = await idsListas(BREVO_KEY);
+  const porCorreo = new Map();
+  for (const id of [ids.diaria, ids.semanal])
+    for (let offset = 0; ; offset += 500) {
+      const { contacts = [] } = await brevo(BREVO_KEY, 'GET', `/contacts/lists/${id}/contacts?limit=500&offset=${offset}`);
+      for (const c of contacts) porCorreo.set(String(c.email).toLowerCase(), c);
+      if (contacts.length < 500) break;
+    }
+  const confirmadas = [...porCorreo.values()].filter(c => !c.emailBlacklisted && c.attributes?.CONFIRMADO && c.attributes.CONFIRMADO <= domingo);
+  const nuevas = confirmadas.filter(c => c.attributes.CONFIRMADO >= lunes).length;
+
+  // Bajas: quienes quedaron en la lista de bajas durante la semana (el enlace de baja los marca así).
+  let bajas = 0;
+  for (let offset = 0; ; offset += 1000) {
+    const { contacts = [] } = await brevo(BREVO_KEY, 'GET', `/contacts?limit=1000&offset=${offset}&modifiedSince=${encodeURIComponent(desde.replace('Z', '.000Z'))}`);
+    bajas += contacts.filter(c => c.emailBlacklisted && new Date(c.modifiedAt) < new Date(hasta)).length;
+    if (contacts.length < 1000) break;
+  }
+
+  let entregados = 0, clics = 0, quejas = 0;
+  for (const tag of ENVIOS) {
+    const r = await brevo(BREVO_KEY, 'GET', `/smtp/statistics/aggregatedReport?startDate=${lunes}&endDate=${domingo}&tag=${tag}`);
+    entregados += r.delivered || 0; clics += r.uniqueClicks || 0; quejas += r.spamReports || 0;
+  }
+  const a = c => c.attributes;
+  return {
+    suscriptores: confirmadas.length, nuevas, bajas, quejas, entregados, clics,
+    tasa: entregados ? Math.round((clics / entregados) * 1000) / 1000 : null,
+    temas: confirmadas.length ? reparto(confirmadas, c => separa(a(c).TEMAS), 'Todos los temas') : '',
+    lugares: confirmadas.length ? reparto(confirmadas, c => [...separa(a(c).REGIONES), ...separa(a(c).PAISES)], 'Toda la región') : '',
+  };
+}
+
 const texto = s => ({ rich_text: s ? [{ text: { content: s.slice(0, 1900) } }] : [] });
 
 async function main() {
@@ -113,6 +162,7 @@ async function main() {
   const v = await visitas(desde, hasta);
   const antes = await visitas(`${sumar(lunes, -7)}T03:00:00Z`, desde);
   const c = await clics(desde, hasta);
+  const b = await boletin(lunes, domingo, desde, hasta);
   let abiertas = null;
   try { abiertas = (await (await fetch(`https://${SITIO}/vacantes.json`)).json()).vacantes.length; } catch {}
 
@@ -129,8 +179,15 @@ async function main() {
     'Top fuentes': texto(v.fuentes),
     'Top vacantes': texto(c.vacantes),
     'Países de los clics': texto(c.paises),
+    Suscriptores: { number: b.suscriptores },
+    'Nuevos suscriptores': { number: b.nuevas },
+    'Tasa de clic en correos': { number: b.tasa },
+    Bajas: { number: b.bajas },
+    'Quejas de spam': { number: b.quejas },
+    'Temas de los suscriptores': texto(b.temas),
+    'Lugares de los suscriptores': texto(b.lugares),
   };
-  console.log(JSON.stringify({ visitas: v, semanaAnterior: antes.visitas, clics: c, abiertas }, null, 2));
+  console.log(JSON.stringify({ visitas: v, semanaAnterior: antes.visitas, clics: c, abiertas, boletin: b }, null, 2));
   if (SIMULAR) { console.log('Simulación: no se escribió en Notion.'); return; }
   await notion('pages', { parent: { database_id: DB }, properties: fila });
   console.log('Fila creada en Notion.');

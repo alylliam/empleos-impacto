@@ -58,15 +58,14 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 |---|---|
 | `CLAUDE.md` | Esta regla, para que toda sesión la lea |
 | `.claude/settings.json`, `.claude/hooks/revisar-memoria.sh` | Aviso al comenzar cada conversación si la memoria se desordena (más de una "LEER PRIMERO", estado viejo, nota fuera del índice) |
-| `.claude/launch.json` | Vista previa local (`vista-previa/`) |
+| `.claude/launch.json` | Vistas previas locales (vacío desde el 19/12) |
 | `.claude/skills/agregar-vacantes/` | Reglas para cargar vacantes a mano (deben decir lo mismo que `radar/INSTRUCCIONES-CLAUDE.md`) |
 | `.claude/skills/post-vacante-linkedin/` | Diseño y textos de los posts de LinkedIn |
 | `posts-linkedin/` | Posts ya hechos (historial) y propuestas de diseño |
 | `mapa-procesos/` | Mapa de procesos: la versión vigente es el artifact que nombra `LEEME.txt`; `revision-manual-semanal-propuesta.md` es una propuesta del 4/12 que no se hizo (las fuentes manuales quedaron en pausa), es historial |
 | `propuesta-organizaciones/` | Propuesta de la sección de organizaciones del sitio (9/12; se publicó el 10/12). Historial, no se edita |
 | `radar-mac/` | Salida de las fuentes leídas desde la Mac (se regenera sola) |
-| `vista-previa/` | Copia de ensayo del sitio y del boletín (no la usa nadie en producción) |
-| `archivo/` | Versiones viejas (historial, no se edita) |
+| `archivo/` | Versiones viejas (historial, no se edita). Desde el 19/12 incluye `vista-previa/` (copia de ensayo del sitio y del boletín) y `explorador-prompt.md` |
 | `plan-1-ano.md` | Plan a un año |
 
 ### 4. Tareas que corren solas

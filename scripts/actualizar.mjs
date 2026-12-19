@@ -10,7 +10,7 @@ import { armarCatalogo, elegirCatalogo, nombrePublico } from './catalogo.mjs';
 import { linkValido, revisar, vigentes } from './freno.mjs';
 import { FUENTES } from '../boletin/marca.mjs'; // letras de la marca: las mismas reglas que los correos
 import { estadoEl } from '../boletin/calce.mjs'; // plazos de las vacantes: los mismos del sitio y del boletín
-import { FUERA_DE_LATAM, PAISES } from '../suscripcion/opciones.js';
+import { FUERA_DE_LATAM, PAISES, TEMAS } from '../suscripcion/opciones.js';
 
 const DB_ID = 'f3819c15afe2437e9245d2cd28e8b622';
 const FICHA_ID = 'e8f09b5197e04ebfb5e2b3e21c0eac96'; // Sitios Web - Auditoría de APIs (catálogo de organizaciones)
@@ -86,6 +86,14 @@ async function leerCatalogo() {
 
 // 1. Leer todas las vacantes
 const filas = await leerBase(DB_ID);
+
+// Los temas de Notion (campo Vertical) tienen que llamarse igual que en suscripcion/opciones.js, la lista del sitio y del boletín.
+// Notion no puede leer GitHub, así que es la única copia: si no calzan, se avisa (no frena la publicación).
+try {
+  const enNotion = ((await notion(`databases/${DB_ID}`, null, 'GET')).properties?.['Vertical']?.multi_select?.options || []).map(o => o.name);
+  const faltan = TEMAS.filter(t => !enNotion.includes(t)), sobran = enNotion.filter(t => !TEMAS.includes(t));
+  if (faltan.length || sobran.length) console.warn(`Aviso de temas: Notion (Vertical) y suscripcion/opciones.js no calzan.${sobran.length ? ` Solo en Notion: ${sobran.join(', ')}.` : ''}${faltan.length ? ` Solo en opciones.js: ${faltan.join(', ')}.` : ''} Iguálalos para que los suscriptores reciban sus temas.`);
+} catch (e) { console.warn(`Aviso: no pude revisar los temas de Notion (${e.message}).`); }
 console.log(`Leídas ${filas.length} vacantes. Hoy (Chile): ${hoy}. Modo: ${MODO}.`);
 
 // País: solo países reales. Una remota sin país va vacía (la Región dice desde dónde se postula).

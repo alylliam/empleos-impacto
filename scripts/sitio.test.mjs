@@ -23,9 +23,10 @@ test('el sitio carga las reglas compartidas y actualizar.mjs las publica', () =>
   // con versión: la página y las reglas siempre de la misma publicación
   assert.match(actualizar, /conVersion\(conVersion\(await readFile\('site\/index\.html', 'utf8'\), '\.\/suscripcion\/opciones\.js'\), '\.\/boletin\/calce\.js'\)/);
 });
-test('los temas del sitio son los mismos del cuadro, en el mismo orden', () => {
-  const delSitio = [...sitio.match(/const TEMAS = \[([\s\S]*?)\];/)[1].matchAll(/id: '([^']+)'/g)].map(m => m[1]);
-  assert.deepEqual(delSitio, TEMAS);
+test('los nombres de los temas viven solo en opciones.js; el sitio guarda color y foto de cada uno', () => {
+  assert.match(sitio, /const TEMAS = \(reglas\?\.TEMAS \|\| \[\]\)\.map\(/);
+  const estilo = [...sitio.match(/const ESTILO_TEMA = \{([\s\S]*?)\n  \};/)[1].matchAll(/'([^']+)': \{ color: '#[0-9A-Fa-f]{6}', foto: 'fotos\/[^']+' \}/g)].map(m => m[1]);
+  assert.deepEqual([...estilo].sort(), [...TEMAS].sort(), 'cada tema de opciones.js necesita su color y su foto en ESTILO_TEMA, y nada más');
 });
 test('los plazos (15 días abierta, Nueva, cierra pronto) viven solo en boletin/calce.mjs', async () => {
   const archivos = { 'site/index.html': sitio, 'scripts/actualizar.mjs': actualizar, 'scripts/freno.mjs': await leer('./freno.mjs'), 'boletin/correo.mjs': await leer('../boletin/correo.mjs') };

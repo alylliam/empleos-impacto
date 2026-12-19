@@ -44,17 +44,20 @@ El archivo tiene `resumen`, `candidatas`, `paginas_con_cambios` y `fuentes`. Si 
 
 ## 2. Decidir cada candidata
 
+Las secciones 2, 3 y 4 son las únicas reglas de qué se carga. Las leen también la Bandeja, `/agregar-vacantes` y Fuentes desde la Mac: si una regla cambia, se cambia aquí y en ningún otro lugar.
+
 Para cada candidata, una de tres:
 
 **A. Cargar** en Vacantes, si cumple todo:
 - Es un empleo o consultoría individual. No: pasantías, internships, prácticas profesionales ni fellowships (tampoco en portugués, "estágio"; decisión de Lily, 4/12/2026; un empleo que administra un programa de pasantías o fellowships sí entra), becas, premios, grants, cursos, licitaciones o propuestas de firmas, auditorías, "talent pool", postulaciones generales ni convocatorias internas.
 - Lugar: trabajo o elegibilidad en LATAM/Caribe; o remoto con elegibilidad LATAM + EE. UU./Canadá; o remoto global. Si limita a un país fuera de LATAM (salvo el caso Américas), no se carga. "Flexible" o "Approved Locations" sin país LATAM (hay una lista que no se ve): va como Por revisar (caso C). Sin país: aplica la regla "Vacantes sin país".
 - Tiene link propio (`sin_link_propio` = false).
+- Sigue abierta (si ya cerró: Descartadas, "Cerrada o antigua").
 - La organización es de impacto (importa sobre todo en los agregadores: Pegas con Sentido y matteria). La misión de la organización manda, no el puesto: una empresa grande de inspección, certificación industrial, minería o consultoría genérica no cuenta aunque el puesto diga "ambiental" o "sostenibilidad" (por eso SGS salió del Radar el 15/12/2026).
 
 **B. Descartar**: no cumple lo anterior. Las convocatorias "Roster" (bancos de postulantes) se descartan siempre, sin dejarlas en duda: Motivo "No es empleo". Se anota en "Radar · Descartadas" (paso 4) para que el programa no la vuelva a mostrar.
 
-**C. Por revisar**: duda real que debe decidir Lily (ubicación ambigua, no se sabe si es empleo o licitación, `alerta` con link roto). Cárgala en Vacantes igual que una A (paso 3, con todos los campos que se puedan llenar), pero con **Estado = Por revisar** y Notas que empiecen con tu recomendación: "Recomiendo publicar: <motivo en pocas palabras>." o "Recomiendo descartar: <motivo>.", y después la duda en una línea. La web no muestra "Por revisar". Lily la ve en la vista "Para decidir" y cambia el Estado a Nueva (se publica) o Descartar.
+**C. Por revisar**: duda real que debe decidir Lily (ubicación ambigua, no se sabe si es empleo o licitación, `alerta` con link roto). Criterio de Lily: si el aviso menciona LATAM (por ejemplo, "útil vivir en el Cono Sur") aunque el portal la limite a EE. UU., va como Por revisar con Región Américas y Modalidad Remoto. Cárgala en Vacantes igual que una A (paso 3, con todos los campos que se puedan llenar), pero con **Estado = Por revisar** y Notas que empiecen con tu recomendación: "Recomiendo publicar: <motivo en pocas palabras>." o "Recomiendo descartar: <motivo>.", y después la duda en una línea. La web no muestra "Por revisar". Lily la ve en la vista "Para decidir" y cambia el Estado a Nueva (se publica) o Descartar.
 
 ### Vacantes sin país
 

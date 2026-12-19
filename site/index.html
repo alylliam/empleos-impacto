@@ -458,13 +458,15 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   // Hoy en hora de Chile: una vacante sigue abierta hasta el fin del día de cierre en Chile.
   const HOY = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Santiago' }).format(new Date());
   const MESES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
-  const TEMAS = [
-    { id: 'Desarrollo Social', color: '#FFB39B', foto: 'fotos/uros.jpg' },
-    { id: 'Naturaleza', color: '#B9E68A', foto: 'fotos/naturaleza-momoto.jpg' },
-    { id: 'Agro', color: '#F5C451', foto: 'fotos/agro-cafe.jpg' },
-    { id: 'Clima', color: '#8FD3F4', foto: 'fotos/clima-paine.jpg' },
-    { id: 'Finanzas', color: '#CBBEFF', foto: 'fotos/finanzas-telar.jpg' },
-  ];
+  // Los nombres y el orden de los temas vienen de suscripcion/opciones.js (la única lista). Aquí solo el color y la foto de cada uno.
+  const ESTILO_TEMA = {
+    'Desarrollo Social': { color: '#FFB39B', foto: 'fotos/uros.jpg' },
+    'Naturaleza': { color: '#B9E68A', foto: 'fotos/naturaleza-momoto.jpg' },
+    'Agro': { color: '#F5C451', foto: 'fotos/agro-cafe.jpg' },
+    'Clima': { color: '#8FD3F4', foto: 'fotos/clima-paine.jpg' },
+    'Finanzas': { color: '#CBBEFF', foto: 'fotos/finanzas-telar.jpg' },
+  };
+  const TEMAS = (reglas?.TEMAS || []).map(id => ({ id, color: '#B9E68A', ...ESTILO_TEMA[id] }));
   const REGIONES = ['LATAM', 'Américas', 'Sudamérica', 'Centroamérica', 'México', 'Caribe', 'Global'];
   // Una región amplia incluye a las más chicas: LATAM reúne todas las vacantes de la región, y Américas además las de alcance continental.
   function selUno(id, k, todos) {

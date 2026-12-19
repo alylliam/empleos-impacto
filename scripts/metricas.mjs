@@ -3,7 +3,7 @@ import { brevo, idsListas } from '../suscripcion/brevo.js';
 // Métricas semanales de empleosconimpacto.com → Notion ("Métricas semanales").
 // Corre los lunes (GitHub Actions). Mira la semana anterior, de lunes a domingo, hora de Chile.
 // Lee: visitas de Cloudflare Web Analytics, clics en vacantes del Worker empleos-clics y el boletín en Brevo
-// (suscriptores, nuevos, tasa de clic en correos, bajas, quejas de spam, perfil: temas y lugares elegidos, y la alerta de quejas y rebotes).
+// (suscriptores, nuevos, tasa de clic en correos, bajas, quejas de spam, perfil: temas y lugares elegidos, la alerta de quejas y rebotes, e inactivos de 90 días).
 // Si la fila de esa semana ya existe, no hace nada (así puede correr dos veces sin duplicar).
 // Uso manual: node scripts/metricas.mjs [AAAA-MM-DD del lunes] [--simular]
 
@@ -114,12 +114,13 @@ function reparto(personas, elegir, todo) {
 // Con menos de 100 correos en la semana no se juzga (Lily, 19/12). Ojo: desde 100, una sola queja ya pasa el 0,1%.
 const MINIMO_ALERTA = 100, TOPE_QUEJAS = 0.001, TOPE_REBOTES = 0.02;
 const pct = x => (Math.round(x * 1000) / 10).toLocaleString('es-CL') + '%';
-function alerta(enviados, quejas, rebotes) {
-  if (enviados < MINIMO_ALERTA) return `Muy pocos correos para juzgar (${enviados}; se juzga desde ${MINIMO_ALERTA}).`;
+function alerta(enviados, quejas, rebotes, inactivos) {
+  const extra = inactivos ? ` ${inactivos} inactivos hace 90 días o más: revisar con Claude.` : '';
+  if (enviados < MINIMO_ALERTA) return `Muy pocos correos para juzgar (${enviados}; se juzga desde ${MINIMO_ALERTA}).` + extra;
   const avisos = [];
   if (quejas / enviados >= TOPE_QUEJAS) avisos.push(`Quejas de spam ${pct(quejas / enviados)} (lo seguro es menos de 0,1%).`);
   if (rebotes / enviados >= TOPE_REBOTES) avisos.push(`Rebotes ${pct(rebotes / enviados)} (lo seguro es menos de 2%).`);
-  return avisos.length ? avisos.join(' ') + ' Revisar con Claude antes del próximo envío.' : 'Todo bien.';
+  return (avisos.length ? avisos.join(' ') + ' Revisar con Claude antes del próximo envío.' : 'Todo bien.') + extra;
 }
 
 async function boletin(lunes, domingo, desde, hasta) {
@@ -150,10 +151,21 @@ async function boletin(lunes, domingo, desde, hasta) {
     enviados += r.requests || 0; entregados += r.delivered || 0; clics += r.uniqueClicks || 0; quejas += r.spamReports || 0;
     rebotes += r.hardBounces || 0; // solo los definitivos (dirección que no existe); los temporales no cuentan
   }
+  // Inactivos: suscritos hace 90 días o más que no hicieron clic en ningún correo en los últimos 90 días (Brevo guarda 90 días de eventos).
+  // Solo cuenta: sacar a alguien del boletín siempre lo decide Lily.
+  const conClic = new Set();
+  for (let offset = 0; ; offset += 2500) {
+    const { events = [] } = await brevo(BREVO_KEY, 'GET', `/smtp/statistics/events?event=clicks&days=90&limit=2500&offset=${offset}`);
+    for (const e of events) conClic.add(String(e.email).toLowerCase());
+    if (events.length < 2500) break;
+  }
+  const hace90 = new Date(Date.now() - 90 * 864e5).toISOString().slice(0, 10);
+  const inactivos = confirmadas.filter(c => c.attributes.CONFIRMADO <= hace90 && !conClic.has(String(c.email).toLowerCase())).length;
   const a = c => c.attributes;
   return {
     suscriptores: confirmadas.length, nuevas, bajas, quejas, rebotes, enviados, entregados, clics,
-    alerta: alerta(enviados, quejas, rebotes),
+    inactivos,
+    alerta: alerta(enviados, quejas, rebotes, inactivos),
     tasa: entregados ? Math.round((clics / entregados) * 1000) / 1000 : null,
     temas: confirmadas.length ? reparto(confirmadas, c => separa(a(c).TEMAS), 'Todos los temas') : '',
     lugares: confirmadas.length ? reparto(confirmadas, c => [...separa(a(c).REGIONES), ...separa(a(c).PAISES)], 'Toda la región') : '',
@@ -203,6 +215,7 @@ async function main() {
     'Temas de los suscriptores': texto(b.temas),
     'Lugares de los suscriptores': texto(b.lugares),
     'Alerta del boletín': texto(b.alerta),
+    'Inactivos (90 días sin clic)': { number: b.inactivos },
   };
   console.log(JSON.stringify({ visitas: v, semanaAnterior: antes.visitas, clics: c, abiertas, boletin: b }, null, 2));
   if (SIMULAR) { console.log('Simulación: no se escribió en Notion.'); return; }

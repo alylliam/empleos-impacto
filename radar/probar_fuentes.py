@@ -18,6 +18,15 @@ PRUEBAS = [
     ("WWF Paraguay", "https://www.wwf.org.py/informate/convocatorias/", None),
     ("WWF Chile", "https://www.wwf.cl/quienes_somos/trabaja_con_nosotros/", None),
     ("CBF", "https://caribbeanbiodiversityfund.org/join-our-team/", None),
+    # Sumadas el 19/12/2026: las de Workday pueden recibir 429 desde GitHub
+    ("IRC", "https://theirc.wd1.myworkdayjobs.com/wday/cxs/theirc/External_Careers/jobs", CUERPO),
+    ("PATH", "https://path.wd1.myworkdayjobs.com/wday/cxs/path/External/jobs", CUERPO),
+    ("Habitat", "https://habitat.wd12.myworkdayjobs.com/wday/cxs/habitat/External/jobs", CUERPO),
+    ("Plan International", "https://jobs.plan-international.org/sitemap.xml", None),
+    ("CICR", "https://careers.icrc.org/sitemap.xml", None),
+    ("NRC", "https://ekum.fa.em2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs;siteNumber=CX_2019,limit=5", None),
+    ("MSF", "https://msf.recruitee.com/api/offers/", None),
+    ("TECHO", "https://techo.org/wp-json/wp/v2/talento-techo?per_page=20", None),
 ]
 
 

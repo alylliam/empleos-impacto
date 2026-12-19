@@ -151,6 +151,15 @@ FUENTES = [
     # Bienestar animal (4/12/2026, pedido de Lily). SGS se quitó el 15/12/2026: sus avisos eran
     # sobre todo inspección y monitoreo ambiental para minería e industria, no trabajo de impacto.
     F("Mercy For Animals", "mfa", "Mercy For Animals", ONG, [AGRO], lambda: P.greenhouse("mercyforanimals")),
+    # ONG humanitarias y de desarrollo con oficinas en LATAM (19/12/2026, pedido de Lily)
+    F("IRC – International Rescue Committee", "irc", "IRC (International Rescue Committee)", ONG, [DS], lambda: P.workday("theirc.wd1.myworkdayjobs.com", "theirc", "External_Careers")),
+    F("Plan International", "plan", "Plan International", ONG, [DS], lambda: S.sitemap_successfactors("jobs.plan-international.org", "DMY")),
+    F("NRC – Consejo Noruego para Refugiados", "nrc", "Consejo Noruego para Refugiados (NRC)", ONG, [DS], lambda: P.oracle_hcm("ekum.fa.em2.oraclecloud.com", "CX_2019")),
+    F("CICR – Comité Internacional de la Cruz Roja", "cicr", "CICR (Comité Internacional de la Cruz Roja)", ONG, [DS], lambda: S.sitemap_successfactors("careers.icrc.org", "DMY")),
+    F("PATH", "path", "PATH", ONG, [DS], lambda: P.workday("path.wd1.myworkdayjobs.com", "path", "External")),
+    F("Habitat for Humanity International", "habitat", "Habitat for Humanity", ONG, [DS], lambda: P.workday("habitat.wd12.myworkdayjobs.com", "habitat", "External")),
+    F("MSF – Médicos Sin Fronteras", "msf", "Médicos Sin Fronteras (MSF)", ONG, [DS], lambda: P.recruitee(["msf", "medecinssansfrontiereswaca"])),
+    F("TECHO", "techo", "TECHO", ONG, [DS], lambda: P.wordpress("https://techo.org/wp-json/wp/v2/talento-techo?per_page=20"), americas=True),
 
     # --- C. ONU (solo en la tarde) ---
     F("ONU (careers.un.org)", "onu", "Naciones Unidas", ONU, [DS], S.onu, onu=True),

@@ -123,6 +123,23 @@ def _sr_detalle(empresa, id_):
     return f
 
 
+def recruitee(cuentas):
+    """Recruitee: una o varias cuentas (p.ej. MSF tiene una por sección)."""
+    out = []
+    for c in ([cuentas] if isinstance(cuentas, str) else cuentas):
+        d = bajar_json("https://%s.recruitee.com/api/offers/" % c)
+        for j in d.get("offers", []):
+            out.append({
+                "id": str(j["id"]), "titulo": j.get("title"), "url": j.get("careers_url"),
+                "ubicacion": j.get("location") or ", ".join(x for x in (j.get("city"), j.get("country")) if x),
+                "paises": [ISO_A_PAIS[j["country_code"]]] if ISO_A_PAIS.get(j.get("country_code") or "") else [],
+                "remoto": bool(j.get("remote")),
+                "publicado": fecha_iso(j.get("published_at") or j.get("created_at")),
+                "cierre": fecha_iso(j.get("close_at")), "descripcion": texto(j.get("description"), LARGO),
+            })
+    return out
+
+
 def teamtailor(url_json):
     d = bajar_json(url_json)
     out = []

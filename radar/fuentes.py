@@ -162,6 +162,9 @@ FUENTES = [
     F("TECHO", "techo", "TECHO", ONG, [DS], lambda: P.wordpress("https://techo.org/wp-json/wp/v2/talento-techo?per_page=20"), americas=True),
     F("PADF – Fundación Panamericana para el Desarrollo", "padf", "PADF (Fundación Panamericana para el Desarrollo)", ONG, [DS], lambda: P.ultipro("https://recruiting.ultipro.com/PAN1010PADF/JobBoard/6653db0e-77c4-4ff9-873d-4746a2327353"), americas=True),
     F("HIAS", "hias", "HIAS", ONG, [DS], lambda: P.clearcompany("3fc09a8a-81c3-bc36-68b7-85c7db454e52")),
+    # Su sitio bloquea robots (Cloudflare), pero publican en Oracle, que se lee directo (19/12/2026)
+    F("Save the Children", "stc", "Save the Children", ONG, [DS], lambda: P.oracle_hcm("hcri.fa.em2.oraclecloud.com", "CX_1")),
+    F("CRS – Catholic Relief Services", "crs", "CRS (Catholic Relief Services)", ONG, [DS, AGRO], lambda: P.oracle_hcm("eipn.fa.us2.oraclecloud.com", "CX_1")),
 
     # --- C. ONU (solo en la tarde) ---
     F("ONU (careers.un.org)", "onu", "Naciones Unidas", ONU, [DS], S.onu, onu=True),

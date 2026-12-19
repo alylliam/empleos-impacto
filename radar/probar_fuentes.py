@@ -28,6 +28,8 @@ PRUEBAS = [
     ("MSF", "https://msf.recruitee.com/api/offers/", None),
     ("TECHO", "https://techo.org/wp-json/wp/v2/talento-techo?per_page=20", None),
     ("HIAS", "https://careers-api.clearcompany.com/v1/3fc09a8a-81c3-bc36-68b7-85c7db454e52", None),
+    ("Save the Children", "https://hcri.fa.em2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs;siteNumber=CX_1,limit=5", None),
+    ("CRS", "https://eipn.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs;siteNumber=CX_1,limit=5", None),
     ("PADF", "https://recruiting.ultipro.com/PAN1010PADF/JobBoard/6653db0e-77c4-4ff9-873d-4746a2327353/JobBoardView/LoadSearchResults",
      json.dumps({"opportunitySearch": {"Top": 5, "Skip": 0, "QueryString": "", "Filters": [], "OrderBy": []}})),
 ]

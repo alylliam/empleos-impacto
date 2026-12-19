@@ -2,6 +2,7 @@
 // Reglas simples y sin conexión, para poder probarlas (catalogo.test.mjs).
 //   - Nombre público (si está vacío, el de Fuente): el que se muestra. Mismo nombre = una sola organización.
 //   - Otros nombres (separados por ;): variantes que se unen bajo el nombre público.
+//   - Al comparar no importan mayúsculas, acentos ni guiones.
 //   - Cuentan como revisadas las que están "En el radar", sin los agregadores.
 
 const REVISADAS = new Set(['En el radar']);
@@ -16,7 +17,9 @@ const TIPOS = {
 };
 const CAIDA_MAXIMA = 0.7; // si el total cae a menos del 70 %, se usa el catálogo anterior
 
-const clave = s => (s || '').normalize('NFC').toLowerCase().replace(/[–—]/g, '-').replace(/\s+/g, ' ').trim();
+// Para comparar nombres no importan mayúsculas, acentos, espacios ni el tipo de guion ("ONU – Hábitat" = "onu-habitat").
+const clave = s => (s || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+  .replace(/[\u2010-\u2015]/g, '-').replace(/\s*-\s*/g, '-').replace(/\s+/g, ' ').trim();
 
 // filas: [{ fuente, publico, otros, estado, tipo }] → { total, tipos, nombres, otros, avisos }
 export function armarCatalogo(filas) {
@@ -43,6 +46,14 @@ export function armarCatalogo(filas) {
 }
 
 export const nombrePublico = (catalogo, o) => catalogo?.nombres?.[clave(o)] || o;
+
+// Nombres de la ONU que no calzan con ninguna fila de la ficha técnica (hay que sumarlos a "Otros nombres").
+// Solo la ONU: toda agencia suya debe tener fila; las demás organizaciones pueden llegar por agregadores o a mano sin fila.
+export function onuSinFicha(catalogo, vacantes) {
+  if (!catalogo?.nombres) return [];
+  const conocidos = new Set(Object.values(catalogo.nombres));
+  return [...new Set(vacantes.filter(j => j.to === 'ONU' && !conocidos.has(j.o)).map(j => j.o))].sort();
+}
 
 // Si Notion falla o entrega un catálogo incompleto, se usa el último publicado.
 export function elegirCatalogo(nuevo, anterior) {

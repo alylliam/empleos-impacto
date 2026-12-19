@@ -1,5 +1,8 @@
 """Resumen semanal de fuentes que fallaron. Lo corre .github/workflows/resumen-semanal.yml los viernes.
 
+También avisa los nombres de la ONU que se publicaron sin calzar con la ficha técnica
+(sin-ficha.json, que deja scripts/actualizar.mjs en el sitio): hay que sumarlos a "Otros nombres".
+
 Mira las listas que el Radar guardó en los últimos 7 días (historial de git) y las filas "Mac" de
 Radar · Corridas. Deja el resultado en resumen.txt: primera línea "OK" (nada que avisar) o
 "PROBLEMA: <título>" y después el detalle. El workflow abre un aviso (issue) solo si hay PROBLEMA.
@@ -9,6 +12,7 @@ import json
 import os
 import subprocess
 import sys
+import urllib.request
 from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -17,6 +21,7 @@ from bloqueadas import NOMBRES_MAC  # noqa: E402
 
 CORRIDAS = os.environ.get("NOTION_CORRIDAS", "429576618de0811cb404ff09d2192462")
 ARCHIVO = "radar/salida/candidatas.json"
+SIN_FICHA = "https://empleosconimpacto.com/sin-ficha.json"
 
 
 def git(*args):
@@ -45,6 +50,16 @@ def fallas_github():
     for p in paginas:
         revisadas[p] = corridas
     return fallas, revisadas, corridas, ultimo
+
+
+def onu_sin_ficha():
+    """Nombres de la ONU publicados que no calzan con la ficha técnica. Si no se puede leer, lista vacía."""
+    try:
+        with urllib.request.urlopen(SIN_FICHA, timeout=20) as r:
+            return json.load(r).get("onu", [])
+    except Exception as e:
+        print("No pude leer %s: %s" % (SIN_FICHA, e))
+        return []
 
 
 def corridas_mac():
@@ -96,9 +111,15 @@ def main():
         lineas += ["No pude leer Radar · Corridas: %s" % e, ""]
     if corridas == 0:
         lineas += ["El Radar no guardó ninguna lista en los últimos 7 días.", ""]
+    hay_fallas = bool(lineas)
+    nombres = onu_sin_ficha()
+    if nombres:
+        lineas += ["## Nombres de la ONU que no están en la ficha técnica", "",
+                   "Súmalos a \"Otros nombres\" de su agencia (o crea la fila) para que el sitio no los muestre como otra organización:", ""]
+        lineas += ["- %s" % n for n in nombres] + [""]
     if lineas:
-        n = len(otras)
-        titulo = "PROBLEMA: Fuentes con fallas, semana al %s" % datetime.date.today().strftime("%d/%m")
+        hoy = datetime.date.today().strftime("%d/%m")
+        titulo = ("PROBLEMA: Fuentes con fallas, semana al %s" if hay_fallas else "PROBLEMA: Nombres de la ONU sin ficha, semana al %s") % hoy
         salida = [titulo, "", "Corridas del Radar revisadas: %d." % corridas, ""] + lineas
     else:
         salida = ["OK", "%d corridas revisadas, sin fallas." % corridas]

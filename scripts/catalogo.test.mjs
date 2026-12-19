@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { armarCatalogo, elegirCatalogo, nombrePublico } from './catalogo.mjs';
+import { armarCatalogo, elegirCatalogo, nombrePublico, onuSinFicha } from './catalogo.mjs';
 
 const f = (fuente, estado, tipo, publico = '', otros = '') => ({ fuente, estado, tipo, publico, otros });
 const ONG = 'ONG / sin fines de lucro';
@@ -25,6 +25,17 @@ test('une las variantes bajo el nombre público', () => {
   assert.equal(nombrePublico(cat, 'WWF (SmartRecruiters)'), 'WWF');
   assert.equal(nombrePublico(cat, 'united nations  environment programme'), 'PNUMA');
   assert.equal(nombrePublico(cat, 'CEPAL (ECLAC)'), 'CEPAL');
+});
+test('no le importan acentos ni guiones', () => {
+  const c = armarCatalogo([f('ONU-Habitat', 'Llega por otra fuente', 'ONU', '', 'UN – Habitat')]);
+  assert.equal(nombrePublico(c, 'ONU-Hábitat'), 'ONU-Habitat');
+  assert.equal(nombrePublico(c, 'ONU - Habitat'), 'ONU-Habitat');
+  assert.equal(nombrePublico(c, 'UN-Habitat'), 'ONU-Habitat');
+});
+test('lista los nombres de la ONU que no calzan con la ficha', () => {
+  const v = [{ o: 'PNUMA', to: 'ONU' }, { o: 'UNCTAD', to: 'ONU' }, { o: 'UNCTAD', to: 'ONU' }, { o: 'Fundación X', to: ONG }];
+  assert.deepEqual(onuSinFicha(cat, v), ['UNCTAD']);
+  assert.deepEqual(onuSinFicha(null, v), []);
 });
 test('deja igual los nombres que no están en el catálogo', () => assert.equal(nombrePublico(cat, 'Fundación X'), 'Fundación X'));
 test('sin catálogo no rompe', () => assert.equal(nombrePublico(null, 'UNEP'), 'UNEP'));

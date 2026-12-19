@@ -1,6 +1,7 @@
 name: Resumen semanal de fuentes
 
-# Los viernes junta las fuentes que fallaron en la semana. Solo si hubo fallas abre un aviso (issue)
+# Los viernes junta las fuentes que fallaron en la semana y los nombres de la ONU sin ficha técnica.
+# Solo si hay algo abre un aviso (issue)
 # en GitHub, y GitHub se lo manda a Lily por correo. GitHub suele atrasar el horario.
 on:
   schedule:

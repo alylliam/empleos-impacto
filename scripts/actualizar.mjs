@@ -6,7 +6,7 @@
 
 import { copyFile, cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { armarCatalogo, elegirCatalogo, nombrePublico } from './catalogo.mjs';
+import { armarCatalogo, elegirCatalogo, nombrePublico, onuSinFicha } from './catalogo.mjs';
 import { linkValido, revisar, vigentes } from './freno.mjs';
 import { FUENTES } from '../boletin/marca.mjs'; // letras de la marca: las mismas reglas que los correos
 import { estadoEl } from '../boletin/calce.mjs'; // plazos de las vacantes: los mismos del sitio y del boletín
@@ -160,6 +160,9 @@ const ahora = new Intl.DateTimeFormat('es-CL', { timeZone: 'America/Santiago', d
 await mkdir('dist', { recursive: true });
 const catalogo = await leerCatalogo();
 unicas.forEach(j => { j.o = nombrePublico(catalogo, j.o); });
+const sinFicha = onuSinFicha(catalogo, unicas);
+sinFicha.forEach(o => console.warn(`Aviso: "${o}" es de la ONU y no calza con ninguna fila de la ficha técnica: súmalo a "Otros nombres".`));
+await writeFile('dist/sin-ficha.json', JSON.stringify({ onu: sinFicha })); // lo lee el resumen de los viernes
 const enLista = new Set(unicas.map(j => j.o));
 const organizaciones = catalogo && {
   total: catalogo.total, tipos: catalogo.tipos,

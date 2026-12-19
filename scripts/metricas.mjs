@@ -113,9 +113,13 @@ function reparto(personas, elegir, todo) {
 // Alerta del boletín: Gmail manda a spam si las quejas pasan de 0,1%; Brevo puede frenar la cuenta si los rebotes pasan de 2%.
 // Con menos de 100 correos en la semana no se juzga (Lily, 19/12). Ojo: desde 100, una sola queja ya pasa el 0,1%.
 const MINIMO_ALERTA = 100, TOPE_QUEJAS = 0.001, TOPE_REBOTES = 0.02;
+// Brevo gratis manda hasta 300 correos al día y el boletín se topa en 190 (CORREOS_DIA): con 150 suscriptores, pasar al plan pagado (Lily, 19/12).
+// Cuando Lily ya pague el plan, sacar este aviso.
+const PLAN_PAGADO_DESDE = 150;
 const pct = x => (Math.round(x * 1000) / 10).toLocaleString('es-CL') + '%';
-function alerta(enviados, quejas, rebotes, inactivos) {
-  const extra = inactivos ? ` ${inactivos} inactivos hace 90 días o más: revisar con Claude.` : '';
+function alerta(enviados, quejas, rebotes, inactivos, suscriptores) {
+  let extra = inactivos ? ` ${inactivos} inactivos hace 90 días o más: revisar con Claude.` : '';
+  if (suscriptores >= PLAN_PAGADO_DESDE) extra += ` ${suscriptores} suscriptores: hora de pasar al plan pagado de Brevo. Revisar con Claude.`;
   if (enviados < MINIMO_ALERTA) return `Muy pocos correos para juzgar (${enviados}; se juzga desde ${MINIMO_ALERTA}).` + extra;
   const avisos = [];
   if (quejas / enviados >= TOPE_QUEJAS) avisos.push(`Quejas de spam ${pct(quejas / enviados)} (lo seguro es menos de 0,1%).`);
@@ -165,7 +169,7 @@ async function boletin(lunes, domingo, desde, hasta) {
   return {
     suscriptores: confirmadas.length, nuevas, bajas, quejas, rebotes, enviados, entregados, clics,
     inactivos,
-    alerta: alerta(enviados, quejas, rebotes, inactivos),
+    alerta: alerta(enviados, quejas, rebotes, inactivos, confirmadas.length),
     tasa: entregados ? Math.round((clics / entregados) * 1000) / 1000 : null,
     temas: confirmadas.length ? reparto(confirmadas, c => separa(a(c).TEMAS), 'Todos los temas') : '',
     lugares: confirmadas.length ? reparto(confirmadas, c => [...separa(a(c).REGIONES), ...separa(a(c).PAISES)], 'Toda la región') : '',

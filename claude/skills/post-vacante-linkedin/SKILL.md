@@ -1,0 +1,93 @@
+---
+name: post-vacante-linkedin
+description: Arma las piezas de LinkedIn de Empleos con Impacto LATAM (carrusel de vacantes nuevas, carrusel de vacantes que cierran esta semana, lista en slides o post suelto de una vacante), con imágenes 1080x1350 y el texto listo para copiar. Úsala cuando Lily pegue una vacante, un link, una captura o una ficha de Notion, o nombre varias vacantes, y pida "post", "carrusel", "lista", "publicación para LinkedIn", "armar la imagen" o similar.
+---
+
+# Piezas de LinkedIn de Empleos con Impacto LATAM
+
+Convierte vacantes en piezas listas para publicar. Lily publica; la skill nunca publica.
+Todo lo dibuja `generar.py` (en esta carpeta). La skill decide qué datos van y revisa el resultado.
+
+## Diseño (aprobado el 2/12/2026, ya fijado en generar.py)
+
+- Solo tres fondos: **navy** #1B2A41, **verde** #0E6655 y **pergamino** #F3ECDD.
+- Títulos en **IBM Plex Serif**; datos en **Familjen Grotesk**. El título se achica solo si es largo.
+- **El tema se escribe en una pastilla de color** arriba a la derecha. Los datos (ubicación, modalidad, idioma) usan el mismo color. La fecha de cierre resalta en navy.
+
+  | Tema | Pastilla |
+  |---|---|
+  | Naturaleza | #B9E68A |
+  | Clima | #8FD3F4 |
+  | Desarrollo Social | #FFB39B |
+  | Agro | #F5C451 |
+  | Finanzas | #CBBEFF |
+
+- **Una pastilla por país** (desde el 2/12): si la vacante tiene varios países, cada uno va en su propia pastilla, nunca juntos separados por comas. Si no hay país, va la región en una sola pastilla.
+- Las slides de vacante siempre van en pergamino.
+- **Grupo "nuevas"**: portada y slide final en verde. **Grupo "cierran"** (cierran esta semana): portada y slide final en navy. La lista en slides va siempre en navy (ver abajo).
+- El slide final nunca menciona los filtros del sitio (pedido de Lily, 9/12/2026).
+- **Lista en slides** (aprobada por Lily el 18/12/2026): en vez de una slide por vacante, hasta 4 vacantes por slide (1 a 4 vacantes: 1 slide; 5 a 8: 2; 9 a 10: 3), siempre en **navy** (nuevas y cierran), **sin banderas**, con las vacantes centradas entre el título y el pie, y una slide final para que nos sigan ("Encuentra la tuya" o "Aún estás a tiempo" + "Síguenos para no perderte ninguna vacante."). Sin PDF: PNG sueltos.
+- Nunca guiones largos (– ni —): el generador los cambia por "-".
+
+## Formatos
+
+| Pedido de Lily | Comando | Sale |
+|---|---|---|
+| Carrusel de vacantes nuevas | `--formato carrusel --grupo nuevas` | carrusel-nuevas.pdf, slides-nuevas/, texto-carrusel-nuevas.txt |
+| Carrusel de las que cierran esta semana | `--formato carrusel --grupo cierran` | carrusel-cierran.pdf, slides-cierran/, texto-carrusel-cierran.txt |
+| Lista en slides (post aparte) | `--formato lista --grupo nuevas` o `cierran` | slides-<grupo>-lista/ (`<grupo>-01.png`…), texto-lista-<grupo>.txt |
+| Post de una sola vacante | `--formato post` | una carpeta por vacante con post.png y texto.txt |
+
+Opciones extra (8/12/2026):
+- `--lugar "México"`: carrusel por país o región. La portada dice "N vacantes en México", los archivos llevan el lugar en el nombre (`slides-nuevas-mexico/`). El texto cierra con el link de la web filtrada: "Para más empleos en México, visita: https://empleosconimpacto.com/?pais=México" (las regiones usan `?region=`, por ejemplo Centroamérica).
+- Enlace medible (12/12/2026): todos los textos llevan al sitio con `utm_source=linkedin&utm_campaign=AA-MM-DD-grupo` (más el lugar o la organización). Así Brevo guarda en ORIGEN desde qué post llegó cada suscriptor. No lo quites al copiar el texto.
+- **Banderas** (15/12/2026): cada pastilla de país lleva su bandera (las regiones no), y con `--lugar` de un país la portada muestra la bandera grande sobre el título. Se dibujan con la fuente de emoji del Mac; el texto del post sigue sin emojis. Los códigos están en `ISO` dentro de generar.py. La lista en slides no lleva banderas (Lily, 18/12/2026).
+- `--foto <ruta> --credito "Autor, licencia"` (15/12/2026): portada con foto arriba a la derecha, borde curvo y el crédito encima (formato que eligió Lily). Fotos ya usadas, de `repo/site/fotos/` (créditos en su CREDITOS.md): Perú `uros.jpg` ("Diego Delso, CC BY-SA 4.0"), Colombia `agro-cafe.jpg` ("Andres Hernandez, Unsplash"), Brasil `amazonia-ciat.jpg` ("Neil Palmer / CIAT, CC BY-SA 2.0"). Las de Wikimedia exigen el crédito con la licencia. Para otro país, pedir a Lily OK antes de descargar una foto nueva.
+- **Orden de las vacantes** (pedido de Lily, 15/12/2026): de la fecha de cierre más cercana a la más lejana; las que no tienen fecha van al final.
+- `--tema "remotas desde LATAM"`: carrusel temático (9/12/2026). La portada dice "N vacantes / remotas desde LATAM" y los archivos llevan el tema en el nombre.
+- `--idioma pt`: piezas en portugués (para Brasil). Se traducen fecha, pastillas de tema, idioma y país, frases fijas y texto del post. **El título de la vacante y la organización nunca se traducen.** Las etiquetas están en `VALORES_PT` dentro de generar.py.
+
+Carrusel y lista van a `posts-linkedin/AA-MM-DD/`. Los posts sueltos van a `posts-linkedin/AAAA-MM-DD-organizacion-cargo/`.
+
+## Pasos
+
+1. **Elegir las vacantes.** Lily dice cuáles van; nunca las elijas por ella. **Nunca ONU ni BID** en LinkedIn (Tipo de organización "ONU" o "Multilateral / Banco de Desarrollo", ni organizaciones como PNUD, UNICEF, OIM, CEPAL, BID, BID Invest, BID Lab). Para "cierran esta semana", busca en la base Vacantes de Notion las publicadas con cierre entre hoy y el domingo, sin ONU ni BID, y muéstraselas antes de generar. Cada vez que le muestres candidatas, pon siempre el link de cada vacante para que ella la revise (pedido de Lily, 17/12/2026). Máximo 10 vacantes en Cierran y 8 en Nuevas.
+
+2. **Leer los datos de Notion** con el conector. Si Lily trae un link, captura o texto de una vacante que no está en Notion, usa esos datos tal cual.
+
+3. **Escribir `entrada.json`** en el scratchpad: una lista con los campos copiados **tal cual** de Notion, sin resumir ni traducir:
+
+   | Campo | Qué va |
+   |---|---|
+   | `titulo` | Nombre del cargo tal cual, en su idioma original. |
+   | `organizacion` | Organización. |
+   | `pais` | Lista de países (vacía si no hay). |
+   | `region` | Se muestra solo si no hay país. |
+   | `modalidad` | Presencial, Híbrido, Remoto… |
+   | `vertical` | Lista de temas; manda el primero conocido. |
+   | `idiomas` | Lista de idiomas. |
+   | `cierre` | AAAA-MM-DD, o `null` si Notion no tiene fecha. Nunca inventes una. |
+   | `link` | Link oficial (campo Fuente). |
+   | `complemento` | Opcional: el final del título que va en cursiva, copiado igual ("(sede en Perú)", "en el marco del ProREST del SERFOR"). El script se detiene si no coincide con el final del título. |
+   | `salario` | **No se usa** (decisión de Lily, 4/12/2026): nunca pongas el salario en las piezas de LinkedIn, aunque Notion lo tenga. |
+
+   `ejemplo.json` muestra el formato.
+
+4. **Generar:**
+   ```bash
+   python3 "<carpeta de esta skill>/generar.py" entrada.json --formato carrusel --grupo nuevas --fecha AAAA-MM-DD
+   ```
+   Muestra la carpeta de salida. Si una vacante ya cerró, avisa por la consola: díselo a Lily.
+
+5. **Revisar las imágenes** con Read: que el título se lea completo, que nada choque y que los datos coincidan con Notion. Si algo falla, corrige el JSON y genera de nuevo.
+
+6. **Revisar el texto.** El generador ya lo escribe:
+   - Carrusel y lista: la primera línea es `[ESCRIBE AQUÍ TU FRASE] · fecha` y Lily la reemplaza. Luego va cada vacante numerada con su link.
+   - Post suelto: "[Organización] busca [cargo]…", los datos, el link y el cierre fijo.
+   - Sin emojis, sin íconos y sin descripción del puesto.
+
+7. **Entregar:** manda las imágenes con SendUserFile y el texto en un bloque para copiar. Si Lily lo pide, sube a Drive: Empleos con Impacto LATAM / LinkedIn / AA-MM-DD (id de la carpeta LinkedIn: 15DcOZcrj1CyIku5c20r_TU6dI-oHBcnb). Lily arma el carrusel en LinkedIn subiendo **las imágenes una por una** (el PDF no le funcionó): sube cada slide como PNG suelto en una subcarpeta por grupo, con nombres en orden (`cierran-01.png`, `cierran-02.png`…), más el texto. No subas el PDF. Señala lo que Lily debería revisar.
+
+Para cambiar el diseño, edita el CSS o las funciones de `generar.py` y prueba con:
+`python3 generar.py ejemplo.json --formato carrusel --salida <scratchpad>`.
+Los diseños anteriores están en `posts-linkedin/archivo-disenos-anteriores/`.

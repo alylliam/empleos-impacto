@@ -1,0 +1,535 @@
+#!/usr/bin/env python3
+"""Genera las piezas de LinkedIn de Empleos con Impacto LATAM (diseño aprobado el 2/12/2026).
+
+Uso:
+  python3 generar.py entrada.json --formato carrusel|lista|post [--grupo nuevas|cierran]
+                     [--fecha AAAA-MM-DD] [--salida carpeta] [--lugar "Brasil"] [--idioma es|pt]
+
+entrada.json es una lista de vacantes con los campos de Notion, copiados tal cual:
+  titulo, organizacion, pais (lista), region, modalidad, vertical (lista),
+  idiomas (lista), cierre (AAAA-MM-DD o null), link
+Opcionales: complemento (el final del titulo que va en cursiva, con las mismas
+palabras), salario (solo si la vacante lo publica).
+
+Formatos:
+  carrusel -> portada + una slide por vacante + slide final, en PDF y PNG, y el texto del post
+  lista    -> lista en slides (hasta 4 vacantes por slide, fondo navy, sin banderas) + slide final
+              para que nos sigan, en PNG sueltos, y su texto (Lily, 18/12/2026)
+  post     -> una imagen suelta por vacante con su texto (una carpeta por vacante)
+Grupos (carrusel y lista):
+  nuevas   -> portada y cierre en verde
+  cierran  -> portada y cierre en navy ("cierran esta semana")
+
+Diseño: fondos navy, verde y pergamino; títulos en IBM Plex Serif y datos en
+Familjen Grotesk; el tema va en una pastilla de color y los datos toman ese
+color; la fecha de cierre resalta en navy.
+"""
+import argparse, datetime as dt, html, json, os, re, subprocess, sys, tempfile, unicodedata
+
+CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+AQUI = os.path.dirname(os.path.abspath(__file__))
+# generar.py vive en repo/claude/skills/post-vacante-linkedin (GitHub); el proyecto es la carpeta que contiene repo/.
+PROYECTO = os.path.abspath(os.path.join(os.path.realpath(AQUI), "..", "..", "..", ".."))
+
+NAVY, VERDE, PERG = "#1B2A41", "#0E6655", "#F3ECDD"
+PASTILLA = {  # color de la pastilla del tema (texto siempre navy)
+    "Naturaleza": "#B9E68A",
+    "Clima": "#8FD3F4",
+    "Desarrollo Social": "#FFB39B",
+    "Agro": "#F5C451",
+    "Finanzas": "#CBBEFF",
+}
+NEUTRA = "#E2D9C6"  # si la vacante no tiene un tema conocido
+MESES = {"es": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
+                 "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
+         "pt": ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
+                "agosto", "setembro", "outubro", "novembro", "dezembro"]}
+DIAS = {"es": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"],
+        "pt": ["Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado", "Domingo"]}
+
+# Idioma de las piezas (--idioma). Solo se traducen las etiquetas: el título de la
+# vacante y la organización se copian siempre tal cual.
+IDIOMA = "es"
+VALORES_PT = {  # etiquetas que vienen de Notion en español
+    "Naturaleza": "Natureza", "Desarrollo Social": "Desenvolvimento Social", "Finanzas": "Finanças",
+    "Español": "Espanhol", "Inglés": "Inglês", "Portugués": "Português", "Francés": "Francês",
+    "Árabe": "Árabe", "Otro": "Outro",
+    "Colombia": "Colômbia", "Perú": "Peru", "España": "Espanha", "Panamá": "Panamá",
+    "República Dominicana": "República Dominicana", "Haití": "Haiti", "Belice": "Belize",
+    "Trinidad y Tobago": "Trinidad e Tobago", "Granada": "Granada",
+    "Centroamérica": "América Central", "Sudamérica": "América do Sul", "Caribe": "Caribe",
+    "LATAM": "América Latina", "Américas": "Américas", "Global": "Global",
+}
+PREP_PT = {  # "5 vagas no Brasil", "na Colômbia"…
+    "Brasil": "no", "México": "no", "Peru": "no", "Chile": "no", "Equador": "no", "Paraguai": "no",
+    "Uruguai": "no", "Panamá": "no", "Haiti": "no", "Caribe": "no",
+    "Colômbia": "na", "Argentina": "na", "Bolívia": "na", "Venezuela": "na", "Guatemala": "na",
+    "Costa Rica": "na", "Nicarágua": "na", "América Central": "na", "América do Sul": "na",
+    "América Latina": "na", "Jamaica": "na",
+}
+
+
+# Banderas (Lily, 15/12/2026): van en la portada de los carruseles por país y en
+# cada pastilla de país. Se dibujan con la fuente de emoji del Mac (no van en el texto del post).
+ISO = {
+    "Argentina": "AR", "Belice": "BZ", "Bolivia": "BO", "Brasil": "BR", "Chile": "CL", "Colombia": "CO",
+    "Costa Rica": "CR", "Cuba": "CU", "Ecuador": "EC", "El Salvador": "SV", "Guatemala": "GT",
+    "Guyana": "GY", "Suriname": "SR", "Haití": "HT", "Honduras": "HN", "Jamaica": "JM", "México": "MX", "Nicaragua": "NI",
+    "Panamá": "PA", "Paraguay": "PY", "Perú": "PE", "República Dominicana": "DO", "Surinam": "SR", "Curaçao": "CW",
+    "Trinidad y Tobago": "TT", "Uruguay": "UY", "Venezuela": "VE", "Barbados": "BB", "Bahamas": "BS",
+    "Granada": "GD", "Dominica": "DM", "Santa Lucía": "LC", "San Vicente y las Granadinas": "VC",
+    "Antigua y Barbuda": "AG", "San Cristóbal y Nieves": "KN", "Puerto Rico": "PR", "España": "ES",
+    "Estados Unidos": "US", "Canadá": "CA",
+}
+
+
+def bandera(pais, clase="flag"):
+    c = ISO.get(pais or "")
+    if not c:
+        return ""
+    return f'<span class="{clase}">{"".join(chr(0x1F1E6 + ord(x) - 65) for x in c)}</span>'
+
+
+def L(es, pt):
+    """Texto fijo según el idioma elegido."""
+    return pt if IDIOMA == "pt" else es
+
+
+def tr(x):
+    """Traduce una etiqueta de Notion (tema, idioma, país, región). Nunca títulos ni organizaciones."""
+    if IDIOMA == "pt" and x:
+        return VALORES_PT.get(x, x)
+    return x
+
+
+def limpio(t):
+    """Única transformación permitida: los guiones largos pasan a '-'."""
+    return re.sub(r"\s*[–—]\s*", " - ", t or "").strip()
+
+
+def e(t):
+    return html.escape(limpio(t))
+
+
+def fecha_txt(d, con_dia=False, anio_ref=None):
+    s = f"{d.day} de {MESES[IDIOMA][d.month - 1]}"
+    if anio_ref and d.year != anio_ref:
+        s += f" de {d.year}"
+    return f"{DIAS[IDIOMA][d.weekday()]}, {s}" if (con_dia and IDIOMA == "pt") else (
+        f"{DIAS[IDIOMA][d.weekday()]} {s}" if con_dia else s)
+
+
+def cierra_txt(d, anio_ref):
+    return L("Cierra ", "Encerra em ") + fecha_txt(d, anio_ref=anio_ref)
+
+
+def tema(v):
+    for x in v.get("vertical") or []:
+        if x in PASTILLA:
+            return x
+    return None
+
+
+def ubicacion(v):
+    return ", ".join(tr(p) for p in (v.get("pais") or [])) or tr(v.get("region") or "")
+
+
+def palabras(t):
+    return re.findall(r"\w+", (t or "").lower())
+
+
+def partes_titulo(v):
+    """Devuelve (principal, complemento). El complemento debe ser el final exacto del título."""
+    t, c = limpio(v["titulo"]), limpio(v.get("complemento"))
+    if not c:
+        return t, ""
+    pt, pc = palabras(t), palabras(c)
+    if not pc or pt[-len(pc):] != pc:
+        sys.exit(f"Error: 'complemento' no es el final del título.\n  titulo: {t}\n  complemento: {c}")
+    # corta el título justo donde empieza el complemento (sin tocar las palabras)
+    i = t.lower().rfind(c.lower())
+    if i < 0:
+        sys.exit(f"Error: 'complemento' debe copiarse tal cual del título.\n  titulo: {t}\n  complemento: {c}")
+    return t[:i].rstrip(), t[i:]
+
+
+def logo(fg, bg):
+    return (f'<svg width="56" height="56" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="{bg}"/>'
+            f'<path d="M14 31a10 10 0 0 1 20 0z" fill="{fg}"/>'
+            f'<path d="M24 17V13M32 19.5L34.3 16.3M16 19.5L13.7 16.3M37.2 26.2L40.9 24.8M10.8 26.2L7.1 24.8M8 36h32" '
+            f'stroke="{fg}" stroke-width="2.8" stroke-linecap="round"/></svg>')
+
+
+CSS = f"""
+@page{{size:1080px 1350px;margin:0}}
+*{{box-sizing:border-box;margin:0;padding:0}}
+body{{font-family:'Familjen Grotesk',sans-serif}}
+.s{{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--bg);color:var(--fg);
+   padding:92px 92px 84px;display:flex;flex-direction:column;page-break-after:always;break-after:page}}
+.s:last-child{{page-break-after:auto;break-after:auto}}
+.perg{{--bg:{PERG};--fg:{NAVY};--sub:#55607a;--chip:rgba(27,42,65,.08);--line:rgba(27,42,65,.25)}}
+.navy{{--bg:{NAVY};--fg:{PERG};--sub:#b9c0cc;--chip:rgba(255,255,255,.1);--line:rgba(255,255,255,.25)}}
+.verde{{--bg:{VERDE};--fg:{PERG};--sub:#bcd8cf;--chip:rgba(255,255,255,.1);--line:rgba(255,255,255,.25)}}
+.top{{display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:500}}
+.marca{{display:flex;align-items:center;gap:16px}}
+.pill{{border-radius:40px;padding:10px 28px;font-size:28px;font-weight:600;color:{NAVY};background:var(--p)}}
+h1,.big,h3{{font-family:'IBM Plex Serif',serif}}
+h1{{font-weight:600;line-height:1.08;letter-spacing:-.012em;margin-top:auto}}
+h1 em{{font-style:italic;font-weight:400;color:var(--sub)}}
+.org{{font-size:46px;margin-top:38px;font-weight:500}}
+.datos{{margin-top:60px;display:flex;flex-wrap:wrap;gap:16px}}
+.datos b{{background:var(--p);color:{NAVY};border-radius:16px;padding:18px 30px;font-size:40px;font-weight:500}}
+.datos b.cierra{{background:{NAVY};color:{PERG};font-weight:600;box-shadow:0 0 0 4px var(--bg),0 0 0 7px {NAVY}}}
+.pie{{margin-top:60px;padding-top:30px;border-top:2px solid var(--line);display:flex;justify-content:space-between;font-size:28px}}
+.big{{font-size:150px;line-height:1;font-weight:600;letter-spacing:-.025em;margin-top:auto}}
+.big em{{font-style:italic;font-weight:400}}
+.bajada{{font-size:42px;line-height:1.3;margin-top:40px;max-width:840px;color:var(--sub)}}
+.url{{font-size:60px;font-weight:600;margin-top:40px}}
+.flag{{font-family:'Apple Color Emoji';font-size:.95em;margin-right:12px;vertical-align:-.06em}}
+.flag-big{{font-family:'Apple Color Emoji';font-size:150px;line-height:1;display:block;margin:auto 0 28px}}
+.flag-big+.big{{margin-top:0}}
+.foto{{position:absolute;top:0;right:0;width:780px;height:640px;object-fit:cover;
+   clip-path:path('M 330 0 L 780 0 L 780 590 C 620 560 500 600 420 560 C 320 510 285 400 275 290 C 266 190 285 80 330 0 Z')}}
+.credito{{position:absolute;top:22px;right:36px;font-size:20px;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.7)}}
+.s>.top{{position:relative;z-index:1}}
+.pills{{display:flex;flex-wrap:wrap;gap:12px;margin-top:56px}}
+.pills .pill{{font-size:30px}}
+.lista{{display:flex;flex-direction:column}}
+.item{{background:var(--chip);border-radius:18px}}
+.item h3{{line-height:1.15;font-weight:600}}
+.item .meta{{display:flex;align-items:center;flex-wrap:wrap;gap:14px;color:var(--sub)}}
+.item .pill{{padding:5px 16px}}
+"""
+
+FIT = """<script>
+document.fonts.ready.then(()=>{document.querySelectorAll("h1.fit").forEach(h=>{
+ const n=h.textContent.length;let fs=n<=40?116:n<=70?100:n<=100?86:n<=140?74:64;h.style.fontSize=fs+"px";
+ while((h.scrollHeight>560||h.scrollWidth>h.clientWidth)&&fs>48){fs-=4;h.style.fontSize=fs+"px";}});});
+</script>"""
+
+
+def pagina(cuerpo):
+    return (f'<!doctype html><html lang="{IDIOMA}"><meta charset="utf-8">'
+            '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@'
+            '0,400;0,500;0,600;1,400&family=Familjen+Grotesk:wght@400;500;600&display=block">'
+            f'<style>{CSS}</style><body>{cuerpo}{FIT}</body></html>')
+
+
+def cabeza(fondo, derecha=""):
+    fg, bg = (PERG, NAVY) if fondo == "perg" else ((NAVY if fondo == "navy" else VERDE), PERG)
+    return f'<div class="top"><div class="marca">{logo(fg, bg)}Empleos con Impacto LATAM</div>{derecha}</div>'
+
+
+def pie(a, b):
+    return f'<div class="pie"><span>{a}</span><span>{b}</span></div>'
+
+
+def pills(vs):
+    temas = []
+    for v in vs:
+        t = tema(v)
+        if t and t not in temas:
+            temas.append(t)
+    return '<div class="pills">' + "".join(
+        f'<span class="pill" style="--p:{PASTILLA[t]}">{tr(t)}</span>' for t in temas) + "</div>"
+
+
+def slide_vacante(v, contador, anio):
+    t = tema(v)
+    p = PASTILLA.get(t, NEUTRA)
+    pastilla = f'<div class="pill">{tr(t)}</div>' if t else ""
+    principal, comp = partes_titulo(v)
+    h1 = html.escape(principal) + (f" <em>{html.escape(comp)}</em>" if comp else "")
+    # Una pastilla por país (o la región si no hay país).
+    # Cada país lleva su bandera (Lily, 15/12/2026); la región, no.
+    paises = list(v.get("pais") or [])
+    chips = "".join(f"<b>{bandera(x)}{e(tr(x))}</b>" for x in paises) or (
+        f"<b>{e(tr(v['region']))}</b>" if v.get("region") else "")
+    datos = [v.get("modalidad"), " · ".join(tr(x) for x in (v.get("idiomas") or [])), v.get("salario")]
+    chips += "".join(f"<b>{e(x)}</b>" for x in datos if x)
+    if v.get("cierre"):
+        chips += f'<b class="cierra">{cierra_txt(dt.date.fromisoformat(v["cierre"]), anio)}</b>'
+    return (f'<div class="s perg" style="--p:{p}">{cabeza("perg", pastilla)}'
+            f'<h1 class="fit">{h1}</h1><div class="org">{e(v["organizacion"])}</div>'
+            f'<div class="datos">{chips}</div>{pie("empleosconimpacto.com", contador)}</div>')
+
+
+def fin_semana(vs, fecha):
+    cierres = [dt.date.fromisoformat(v["cierre"]) for v in vs if v.get("cierre")]
+    return max(cierres) if cierres else fecha + dt.timedelta(days=6 - fecha.weekday())
+
+
+def portada(vs, grupo, fecha, lugar=None, tema_portada=None, foto=None, credito=None):
+    n = len(vs)
+    uno = n == 1
+    vacantes = L("vacante" if uno else "vacantes", "vaga" if uno else "vagas")
+    if tema_portada:  # carrusel temático: "5 vacantes / remotas desde LATAM"
+        titulo = f"{n} {vacantes}<br><em>{e(tema_portada)}</em>"
+        bajada = fecha_txt(fecha, con_dia=True)
+        fondo = "navy" if grupo == "cierran" else "verde"
+    elif lugar:
+        lug = tr(lugar)
+        prep = L("en", PREP_PT.get(lug, "em"))
+        titulo = f"{n} {vacantes}<br><em>{prep} {e(lug)}</em>"
+        bajada = fecha_txt(fecha, con_dia=True)
+        fondo = "navy" if grupo == "cierran" else "verde"
+    elif grupo == "cierran":
+        verbo = L("cierra" if uno else "cierran", "encerra" if uno else "encerram")
+        titulo = f"{n} {vacantes}<br><em>{verbo} {L('esta semana', 'esta semana')}</em>"
+        fin = fin_semana(vs, fecha)
+        if fin == fecha:
+            bajada = fecha_txt(fecha, con_dia=True)
+        elif fin.month == fecha.month and fin.year == fecha.year:
+            bajada = L(f"Del {fecha.day} al {fecha_txt(fin)}", f"De {fecha.day} a {fecha_txt(fin)}")
+        else:
+            bajada = L(f"Del {fecha_txt(fecha)} al {fecha_txt(fin)}", f"De {fecha_txt(fecha)} a {fecha_txt(fin)}")
+        fondo = "navy"
+    else:
+        nuevas = L("nueva" if uno else "nuevas", "nova" if uno else "novas")
+        titulo = f"{n} {vacantes}<br><em>{nuevas}</em>"
+        bajada = fecha_txt(fecha, con_dia=True)
+        fondo = "verde"
+    flag = bandera(lugar, "flag-big") if lugar else ""
+    # Foto de la portada (Lily, 15/12/2026): arriba a la derecha con borde curvo y su crédito.
+    if foto:
+        flag = (f'<img class="foto" src="file://{html.escape(os.path.abspath(foto))}">'
+                + (f'<div class="credito">{L("Foto", "Foto")}: {e(credito)}</div>' if credito else "") + flag)
+    return (f'<div class="s {fondo}">{cabeza(fondo)}{flag}<div class="big">{titulo}</div>'
+            f'<div class="bajada">{bajada}</div>{pills(vs)}{pie(L("Desliza →", "Deslize →"), "empleosconimpacto.com")}</div>')
+
+
+def final(grupo, contador, lugar=None, fondo=None):
+    # Lily, 12/12/2026: sin "Revisa la fecha de cierre..." y con "vacante" al final
+    siguenos = L("Síguenos para no perderte ninguna vacante.", "Siga-nos para não perder nenhuma vaga.")
+    if grupo == "cierran":
+        titulo = L("Aún estás<br><em>a tiempo</em>", "Ainda dá<br><em>tempo</em>")
+        bajada = siguenos
+    else:
+        titulo = L("Encuentra<br><em>la tuya</em>", "Encontre<br><em>a sua</em>")
+        bajada = siguenos  # sin la frase de los filtros en ningún carrusel (Lily, 9/12/2026)
+    fondo = fondo or ("navy" if grupo == "cierran" else "verde")  # la lista va siempre en navy
+    return (f'<div class="s {fondo}">{cabeza(fondo)}<div class="big">{titulo}</div>'
+            f'<div class="url">empleosconimpacto.com</div><div class="bajada">{bajada}</div>'
+            f'{pie(L("Los links para postular están en el post", "Os links para se candidatar estão no post"), contador)}</div>')
+
+
+def lista(vs, grupo, fecha):
+    """Lista en slides (Lily, 18/12/2026): hasta 4 vacantes por slide, fondo navy, sin banderas,
+    vacantes centradas, y una slide final para que nos sigan. Devuelve la lista de slides."""
+    n = len(vs)
+    partes = -(-n // 4)  # 1 a 4 vacantes: 1 slide; 5 a 8: 2; 9 a 10: 3
+    por = -(-n // partes)
+    grupos = [vs[i:i + por] for i in range(0, n, por)]
+    total = len(grupos) + 1
+    uno = n == 1
+    vac = L("vacante" if uno else "vacantes", "vaga" if uno else "vagas")
+    if grupo == "cierran":
+        verbo = L("cierra" if uno else "cierran", "encerra" if uno else "encerram")
+        primero = f"{n} {vac} <em>{verbo} {L('esta semana', 'esta semana')}</em>"
+        siguiente = L("Cierran <em>esta semana</em>", "Encerram <em>esta semana</em>")
+    else:
+        nuevas = L("nueva" if uno else "nuevas", "nova" if uno else "novas")
+        primero = f"{n} {vac} <em>{nuevas}</em>"
+        siguiente = L("Vacantes <em>nuevas</em>", "Vagas <em>novas</em>")
+    slides, k = [], 0
+    for idx, parte in enumerate(grupos, 1):
+        items = []
+        for v in parte:
+            k += 1
+            t = tema(v)
+            lugar = ", ".join(e(tr(p)) for p in (v.get("pais") or [])) or e(tr(v.get("region") or ""))
+            meta = [e(v["organizacion"]), lugar]
+            if v.get("cierre"):
+                meta.append(cierra_txt(dt.date.fromisoformat(v["cierre"]), fecha.year))
+            pastilla = f'<span class="pill" style="--p:{PASTILLA[t]};font-size:21px">{tr(t)}</span>' if t else ""
+            items.append(
+                '<div class="item" style="padding:22px 30px;display:flex;gap:26px;align-items:flex-start">'
+                f'<div style="font-family:\'IBM Plex Serif\',serif;font-size:38px;font-weight:600;opacity:.55;min-width:50px">{k:02d}</div><div>'
+                f'<h3 style="font-size:34px">{e(v["titulo"])}</h3>'
+                f'<div class="meta" style="font-size:23px;margin-top:12px">{pastilla}<span>{" · ".join(x for x in meta if x)}</span></div></div></div>')
+        titulo = primero if idx == 1 else siguiente
+        slides.append(
+            f'<div class="s navy">{cabeza("navy")}'
+            f'<div class="big" style="font-size:84px;margin-top:48px">{titulo}</div>'
+            f'<div class="bajada" style="font-size:34px;margin-top:16px">{fecha_txt(fecha, con_dia=True)}</div>'
+            f'<div class="lista" style="margin:auto 0;padding-top:36px;gap:16px">{"".join(items)}</div>'
+            f'{pie(L("Links en el post", "Links no post"), f"{idx} / {total}")}</div>')
+    slides.append(final(grupo, f"{total} / {total}", fondo="navy"))
+    return slides
+
+
+# ---------- textos ----------
+def hashtags(vs):
+    tags = ["#EmpleosConImpacto", L("#TrabajoConPropósito", "#TrabalhoComPropósito"), "#LATAM"]
+    for v in vs:
+        for x in v.get("vertical") or []:
+            t = "#" + tr(x).replace(" ", "")
+            if t not in tags:
+                tags.append(t)
+    return " ".join(tags[:6])
+
+
+REGIONES_WEB = {"Centroamérica", "Sudamérica", "Caribe", "LATAM", "Américas", "Global"}
+
+
+def web(campana, lugar=None):
+    """Link al sitio con la marca de LinkedIn (12/12/2026): el sitio la recuerda durante la visita y, si la persona
+    se suscribe, Brevo guarda el origen (ORIGEN = linkedin/<campaña>). Con lugar, el sitio ya filtrado (?pais= o ?region=)."""
+    ps = []
+    if lugar:
+        ps.append(f"{'region' if lugar in REGIONES_WEB else 'pais'}={lugar.replace(' ', '%20')}")
+    ps += ["utm_source=linkedin", f"utm_campaign={campana}"]
+    return "https://empleosconimpacto.com/?" + "&".join(ps)
+
+
+def campana(fecha, nombre):
+    """26-12-14-cierran, 26-12-09-nuevas-mexico, 26-12-10-post-wwf: corta y solo con letras, números y guiones."""
+    return re.sub(r"-+", "-", f"{fecha.strftime('%y-%m-%d')}-{slug(nombre, 30)}").strip("-")[:40]
+
+
+def texto_grupo(vs, grupo, fecha, es_lista=False, lugar=None):
+    enlace = web(campana(fecha, grupo + ("-lista" if es_lista else "") + (f"-{lugar}" if lugar else "")), lugar)
+    cuando = fecha_txt(fecha, con_dia=True).lower()
+    partes = [f"{L('[ESCRIBE AQUÍ TU FRASE]', '[ESCRIBE AQUÍ TU FRASE EN PORTUGUÉS]')} · {cuando}", ""]
+    for i, v in enumerate(vs, 1):
+        partes.append(f"{i:02d} · {limpio(v['titulo'])}")
+        linea = [limpio(v["organizacion"]), ubicacion(v)]
+        if v.get("cierre"):
+            linea.append(cierra_txt(dt.date.fromisoformat(v["cierre"]), fecha.year))
+        partes.append(" · ".join(x for x in linea if x))
+        partes.append(f"• {v['link']}")
+        partes.append("")
+    partes.append(L("Empleos con Impacto LATAM solo difunde estas vacantes, el proceso lo lleva cada organización.",
+                    "Empleos con Impacto LATAM apenas divulga estas vagas, o processo seletivo é conduzido por cada organização."))
+    partes.append("")
+    if lugar:  # 8/12/2026: Lily pidió cerrar con el link filtrado por país
+        lug = tr(lugar)
+        partes.append(L(f"Para más empleos en {lugar}, visita: ",
+                        f"Para mais vagas {PREP_PT.get(lug, 'em')} {lug}, acesse: ") + enlace)
+    else:
+        partes.append(L("Para más empleos con impacto en Latinoamérica, visita: ",
+                        "Para mais vagas com impacto na América Latina, acesse: ") + enlace)
+    partes.append("")
+    partes.append(hashtags(vs))
+    return "\n".join(partes)
+
+
+def texto_post(v, anio, fecha=None):
+    enlace = web(campana(fecha or dt.date.today(), "post-" + slug(v["organizacion"], 20)))
+    lugar = ubicacion(v)
+    mod = limpio(v.get("modalidad"))
+    paises = ", ".join(tr(p) for p in (v.get("pais") or []))
+    lineas = [f"{limpio(v['organizacion'])} {L('busca', 'procura')} {limpio(v['titulo'])}"
+              + (f" {L('en', 'em')} {paises}." if paises else "."), ""]
+    dato = " · ".join(x for x in [lugar, mod] if x)
+    if dato:
+        lineas.append(f"{L('Ubicación', 'Localização')}: {dato}")
+    if v.get("idiomas"):
+        lineas.append("Idioma: " + ", ".join(tr(x) for x in v["idiomas"]))
+    if v.get("salario"):
+        lineas.append(L("Salario: ", "Salário: ") + limpio(v["salario"]))
+    if v.get("cierre"):
+        lineas.append(L("Cierra el ", "Encerra em ") + fecha_txt(dt.date.fromisoformat(v["cierre"]), anio_ref=anio))
+    lineas += ["", L("Postula directamente en su sitio web: ", "Candidate-se diretamente no site da organização: ") + v["link"],
+               L("Empleos con Impacto LATAM solo difunde esta vacante, el proceso lo lleva la organización.",
+                 "Empleos con Impacto LATAM apenas divulga esta vaga, o processo seletivo é conduzido pela organização."), "",
+               L("Para más empleos con impacto en Latinoamérica, visita: ",
+                 "Para mais vagas com impacto na América Latina, acesse: ") + enlace, "",
+               hashtags([v])]
+    return "\n".join(lineas)
+
+
+# ---------- render ----------
+def chrome(args):
+    if not os.path.exists(CHROME):
+        sys.exit("No encontré Google Chrome, que se usa para dibujar las imágenes.")
+    subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars",
+                    "--force-device-scale-factor=1", "--virtual-time-budget=10000", *args],
+                   check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=120)
+
+
+def png(slide, ruta, tmp):
+    f = os.path.join(tmp, "s.html")
+    open(f, "w", encoding="utf-8").write(pagina(slide))
+    chrome(["--window-size=1080,1350", f"--screenshot={ruta}", "file://" + f])
+
+
+def slug(t, n=40):
+    t = unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")[:n].strip("-")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("entrada")
+    ap.add_argument("--formato", choices=["carrusel", "lista", "post"], default="carrusel")
+    ap.add_argument("--grupo", choices=["nuevas", "cierran"], default="nuevas")
+    ap.add_argument("--fecha", default=dt.date.today().isoformat())
+    ap.add_argument("--salida")
+    ap.add_argument("--lugar", help="País o región del carrusel; va en la portada y en el nombre de los archivos")
+    ap.add_argument("--tema", help="Carrusel temático: frase de la portada tras 'N vacantes' (ej. 'remotas desde LATAM')")
+    ap.add_argument("--foto", help="Foto para la portada (arriba a la derecha, borde curvo)")
+    ap.add_argument("--credito", help="Crédito de la foto: autor y licencia, va sobre la foto")
+    ap.add_argument("--idioma", choices=["es", "pt"], default="es",
+                    help="Idioma de las etiquetas y textos fijos (los títulos nunca se traducen)")
+    a = ap.parse_args()
+    global IDIOMA
+    IDIOMA = a.idioma
+
+    vs = json.load(open(a.entrada, encoding="utf-8"))
+    if isinstance(vs, dict):
+        vs = [vs]
+    for v in vs:
+        for campo in ("titulo", "organizacion", "link"):
+            if not v.get(campo):
+                sys.exit(f"Error: a una vacante le falta '{campo}'.")
+        partes_titulo(v)  # valida el complemento antes de dibujar nada
+    fecha = dt.date.fromisoformat(a.fecha)
+    for v in vs:
+        if v.get("cierre") and dt.date.fromisoformat(v["cierre"]) < fecha:
+            print(f"Aviso: '{limpio(v['titulo'])}' ya cerró ({v['cierre']}).", file=sys.stderr)
+    base = os.path.join(PROYECTO, "posts-linkedin")
+    hechos = []
+
+    with tempfile.TemporaryDirectory() as tmp:
+        if a.formato == "post":
+            for v in vs:
+                salida = a.salida if (a.salida and len(vs) == 1) else os.path.join(
+                    a.salida or base,
+                    re.sub(r"-+", "-", f"{fecha.isoformat()}-{slug(v['organizacion'], 20)}-{slug(v['titulo'])}"))
+                os.makedirs(salida, exist_ok=True)
+                png(slide_vacante(v, "Link en el post", fecha.year), os.path.join(salida, "post.png"), tmp)
+                open(os.path.join(salida, "texto.txt"), "w", encoding="utf-8").write(texto_post(v, fecha.year, fecha))
+                hechos.append(salida)
+        else:
+            salida = a.salida or os.path.join(base, fecha.strftime("%y-%m-%d"))
+            os.makedirs(salida, exist_ok=True)
+            if a.formato == "lista":
+                carpeta = os.path.join(salida, f"slides-{a.grupo}-lista")
+                os.makedirs(carpeta, exist_ok=True)
+                for i, s_ in enumerate(lista(vs, a.grupo, fecha), 1):
+                    png(s_, os.path.join(carpeta, f"{a.grupo}-{i:02d}.png"), tmp)
+                open(os.path.join(salida, f"texto-lista-{a.grupo}.txt"), "w", encoding="utf-8").write(
+                    texto_grupo(vs, a.grupo, fecha, es_lista=True))
+            else:
+                total = len(vs) + 2
+                nombre = a.grupo + (f"-{slug(a.tema or a.lugar, 30)}" if (a.tema or a.lugar) else "")
+                slides = ([portada(vs, a.grupo, fecha, a.lugar, a.tema, a.foto, a.credito)]
+                          + [slide_vacante(v, f"{i} / {total}", fecha.year) for i, v in enumerate(vs, 2)]
+                          + [final(a.grupo, f"{total} / {total}", a.lugar)])
+                doc = os.path.join(tmp, "carrusel.html")
+                open(doc, "w", encoding="utf-8").write(pagina("".join(slides)))
+                chrome(["--no-pdf-header-footer",
+                        f"--print-to-pdf={os.path.join(salida, f'carrusel-{nombre}.pdf')}", "file://" + doc])
+                carpeta = os.path.join(salida, f"slides-{nombre}")
+                os.makedirs(carpeta, exist_ok=True)
+                for i, s_ in enumerate(slides, 1):
+                    png(s_, os.path.join(carpeta, f"{i:02d}.png"), tmp)
+                open(os.path.join(salida, f"texto-carrusel-{nombre}.txt"), "w", encoding="utf-8").write(
+                    texto_grupo(vs, a.grupo, fecha, lugar=a.lugar))
+            hechos.append(salida)
+    print("\n".join(hechos))
+
+
+if __name__ == "__main__":
+    main()

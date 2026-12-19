@@ -11,6 +11,7 @@ import { linkValido, revisar, vigentes } from './freno.mjs';
 import { FUENTES } from '../boletin/marca.mjs'; // letras de la marca: las mismas reglas que los correos
 import { estadoEl } from '../boletin/calce.mjs'; // plazos de las vacantes: los mismos del sitio y del boletín
 import { FUERA_DE_LATAM, PAISES, TEMAS } from '../suscripcion/opciones.js';
+import { conCreditos } from './creditos.mjs'; // créditos de fotos: la única lista es site/fotos/CREDITOS.md
 
 const DB_ID = 'f3819c15afe2437e9245d2cd28e8b622';
 const FICHA_ID = 'e8f09b5197e04ebfb5e2b3e21c0eac96'; // Sitios Web - Auditoría de APIs (catálogo de organizaciones)
@@ -189,7 +190,7 @@ const version = createHash('sha1').update(opciones).update(calce).digest('hex').
 const conVersion = (texto, ruta) => { if (!texto.includes(`'${ruta}'`)) throw new Error(`No encontré ${ruta} para ponerle versión.`); return texto.replace(`'${ruta}'`, `'${ruta}?v=${version}'`); };
 await writeFile('dist/suscripcion/opciones.js', opciones);
 await writeFile('dist/boletin/calce.js', conVersion(calce, '../suscripcion/opciones.js'));
-const pagina = conVersion(conVersion(await readFile('site/index.html', 'utf8'), './suscripcion/opciones.js'), './boletin/calce.js');
+const pagina = conCreditos(conVersion(conVersion(await readFile('site/index.html', 'utf8'), './suscripcion/opciones.js'), './boletin/calce.js'), await readFile('site/fotos/CREDITOS.md', 'utf8'));
 // Política de privacidad (página aparte, ya trae su propio <head>)
 await copyFile('site/privacidad.html', 'dist/privacidad.html');
 const cabecera = [

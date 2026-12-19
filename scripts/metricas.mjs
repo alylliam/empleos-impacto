@@ -111,8 +111,8 @@ function reparto(personas, elegir, todo) {
 }
 
 // Alerta del boletín: Gmail manda a spam si las quejas pasan de 0,1%; Brevo puede frenar la cuenta si los rebotes pasan de 2%.
-// Con menos de 500 correos en la semana una sola persona mueve mucho el porcentaje: no se juzga.
-const MINIMO_ALERTA = 500, TOPE_QUEJAS = 0.001, TOPE_REBOTES = 0.02;
+// Con menos de 100 correos en la semana no se juzga (Lily, 19/12). Ojo: desde 100, una sola queja ya pasa el 0,1%.
+const MINIMO_ALERTA = 100, TOPE_QUEJAS = 0.001, TOPE_REBOTES = 0.02;
 const pct = x => (Math.round(x * 1000) / 10).toLocaleString('es-CL') + '%';
 function alerta(enviados, quejas, rebotes) {
   if (enviados < MINIMO_ALERTA) return `Muy pocos correos para juzgar (${enviados}; se juzga desde ${MINIMO_ALERTA}).`;

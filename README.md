@@ -20,7 +20,7 @@ Para saber qué otros lugares (Notion, rutinas, skills) hay que revisar cuando a
 | Carpeta | Qué tiene |
 |---|---|
 | `site/` | La página (`index.html`, una sola página), `privacidad.html` y las fotos con sus créditos. |
-| `scripts/` | `actualizar.mjs` (estados y web), `freno.mjs` (no publica si Notion devuelve muy pocas vacantes), `catalogo.mjs` (nombres de organizaciones desde la ficha de Notion), `metricas.mjs` (cada lunes a Notion: visitas y clics del sitio, y del boletín en Brevo, solo lectura: suscriptores, nuevos, tasa de clic en correos, bajas, quejas, temas y lugares elegidos, y una alerta de quejas y rebotes que juzga desde 500 correos por semana) y sus pruebas. |
+| `scripts/` | `actualizar.mjs` (estados y web), `freno.mjs` (no publica si Notion devuelve muy pocas vacantes), `catalogo.mjs` (nombres de organizaciones desde la ficha de Notion), `metricas.mjs` (cada lunes a Notion: visitas y clics del sitio, y del boletín en Brevo, solo lectura: suscriptores, nuevos, tasa de clic en correos, bajas, quejas, temas y lugares elegidos, y una alerta de quejas y rebotes que juzga desde 100 correos por semana) y sus pruebas. |
 | `radar/` | El Radar en Python, sin dependencias. `GUIA.md` lo explica paso a paso. |
 | `boletin/` | Arma y envía los correos. `calce.mjs` decide qué vacante le sirve a cada suscriptor; el sitio usa el mismo archivo. |
 | `suscripcion/` | Worker de Cloudflare en suscripcion.empleosconimpacto.com: recibe el cuadro del sitio, confirma el correo, guarda en Brevo y maneja cambios y bajas. `opciones.js` tiene las opciones del cuadro; el sitio también lo usa. |

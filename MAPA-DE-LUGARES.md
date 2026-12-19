@@ -20,8 +20,8 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 
 | Lugar | Qué tiene | Quién lo usa |
 |---|---|---|
-| `radar/fuentes.py` | Las fuentes que lee el Radar: nombre, prefijo de ID, tipo de organización, verticales, lector | Radar (GitHub) y la rutina Explorador (para no proponer repetidas) |
-| `radar/vigilancia.py` | Páginas de texto libre que se vigilan | Radar y Explorador |
+| `radar/fuentes.py` | Las fuentes que lee el Radar: nombre, prefijo de ID, tipo de organización, verticales, lector | Radar (GitHub) y las búsquedas de organizaciones por tandas (para no proponer repetidas) |
+| `radar/vigilancia.py` | Páginas de texto libre que se vigilan | Radar y búsquedas por tandas |
 | `radar/sitios.py`, `radar/plataformas.py` | Lectores de cada sitio o plataforma | Radar |
 | `radar/bloqueadas.py`, `radar/leer_mac.py` | Fuentes que fallan desde GitHub y se leen desde la Mac | Tarea "fuentes-desde-la-mac" |
 | `radar/certificados/intermedios.pem` | Certificados intermedios que algunos sitios no envían (AECID); `util.bajar` los usa solo si falla la verificación, y `probar-fuentes.yml` los prueba | Radar (GitHub) |
@@ -44,7 +44,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 |---|---|
 | Vacantes Nuevas (`collection://89de640a-9552-465f-82f9-59ee24e9539e`) | Cada vacante. Opciones de Estado, País, Región, Tipo de organización, Modalidad, Vertical, Enfoque de impacto, Idioma. Las descripciones de los campos explican cada uno |
 | Sitios Web - Auditoría de APIs = ficha técnica (`collection://c7a3f02c-834f-4cdc-bb1b-40cbda4ebbe9`) | Una fila por fuente. Su Estado decide si el Radar la lee ("En el radar") y el sitio arma el catálogo de organizaciones con ella |
-| Radar · Organizaciones propuestas (`collection://42c57661-8de0-818e-87b9-000bead6feaa`) | Organizaciones propuestas por el Explorador y su decisión |
+| Radar · Organizaciones propuestas (`collection://42c57661-8de0-818e-87b9-000bead6feaa`) | Organizaciones propuestas en las búsquedas por tandas y su decisión |
 | Radar · Descartadas | Vacantes revisadas y no cargadas (para no repetirlas) |
 | Radar · Corridas | Historial de cada corrida (no se edita) |
 | Bandeja de vacantes (`collection://42c57661-8de0-816b-975d-000b1fb81fde`) | Links que Lily guarda para cargar |
@@ -59,7 +59,6 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | `CLAUDE.md` | Esta regla, para que toda sesión la lea |
 | `.claude/settings.json`, `.claude/hooks/revisar-memoria.sh` | Aviso al comenzar cada conversación si la memoria se desordena (más de una "LEER PRIMERO", estado viejo, nota fuera del índice) |
 | `.claude/launch.json` | Vista previa local (`vista-previa/`) |
-| `explorador-prompt.md` | Copia de las instrucciones de la rutina Explorador. Si cambia, cambiar también la rutina en la nube |
 | `.claude/skills/agregar-vacantes/` | Reglas para cargar vacantes a mano (deben decir lo mismo que `radar/INSTRUCCIONES-CLAUDE.md`) |
 | `.claude/skills/post-vacante-linkedin/` | Diseño y textos de los posts de LinkedIn |
 | `posts-linkedin/` | Posts ya hechos (historial) y propuestas de diseño |
@@ -75,7 +74,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Tarea | Dónde | Qué lee |
 |---|---|---|
 | Radar de empleos (nuevo), `trig_012Kmt4CcsMkCjKXE87kVEbk` | Nube, lunes a viernes 10:00 y 16:00 | `radar/INSTRUCCIONES-CLAUDE.md` desde el repo |
-| Explorador de organizaciones, `trig_01YMtv6z8Rp78g9Y1DWZaDyU` | Nube, martes (apagada desde el 8/12) | Su propio prompt (copia en `explorador-prompt.md`) |
+| Explorador de organizaciones, `trig_01YMtv6z8Rp78g9Y1DWZaDyU` | Nube, ARCHIVADA el 19/12 (no servía; Lily busca a mano por tandas). No se reactiva | Su prompt quedó en `archivo/explorador-prompt.md` (carpeta local) |
 | bandeja-de-vacantes | Mac, lunes a viernes 9:00 y 15:00 (1 h antes de cada Radar) | Skill agregar-vacantes |
 | fuentes-desde-la-mac | Mac | `radar/bloqueadas.py` y skill agregar-vacantes |
 | carruseles-del-lunes | Mac, viernes | Skill post-vacante-linkedin |
@@ -130,7 +129,7 @@ Cómo se ve la página, de arriba a abajo, y de dónde saca cada parte lo que mu
 | Cambio | Lugares |
 |---|---|
 | Sumar o sacar una organización | Lugares: `radar/fuentes.py` o `radar/vigilancia.py` con su lector en `sitios.py` (el código queda limpio: lo que sale se borra, no se comenta); ficha técnica (Estado y Notas, es el interruptor del Radar y del catálogo del sitio); Organizaciones propuestas (decisión y porqué); vacantes vigentes en Vacantes (a Descartar si sale). Pasos: `bloqueadas.py` solo si se lee desde la Mac; republicar el sitio; memoria |
-| Regla de qué se carga (impacto, país, pasantías, modalidad) | `radar/INSTRUCCIONES-CLAUDE.md`; skill agregar-vacantes; `explorador-prompt.md` y rutina Explorador si toca el criterio de impacto; descripciones de campos en Vacantes; memoria |
+| Regla de qué se carga (impacto, país, pasantías, modalidad) | `radar/INSTRUCCIONES-CLAUDE.md`; skill agregar-vacantes; descripciones de campos en Vacantes; memoria |
 | Etiquetas o campos (tipo de organización, vertical, país, estado) | Opciones en Vacantes y en la ficha técnica; `radar/fuentes.py`; `radar/INSTRUCCIONES-CLAUDE.md`; skill agregar-vacantes; `site/index.html` (filtros); `boletin/calce.mjs`; `suscripcion/opciones.js`; skill post-vacante-linkedin; memoria |
 | Horarios | Workflows de GitHub; rutinas en la nube; tareas de la Mac; `README.md`; `radar/GUIA.md`; textos del sitio o del boletín que nombren la hora; memoria |
 | Lista de países (sumar o sacar un país) | Opción de País en Vacantes (Notion); `radar/util.py` (PAISES y sus alias); `suscripcion/opciones.js` (REGIONES; la prueba `scripts/paises.test.mjs` exige que sea igual a la del Radar); republicar el sitio; memoria. País nunca lleva "Otro" ni "Remoto" |

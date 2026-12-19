@@ -28,6 +28,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | `radar/INSTRUCCIONES-CLAUDE.md` | Reglas para cargar vacantes: qué es de impacto, campos, Estado, descartes | Rutina "Radar de empleos (nuevo)" en la nube |
 | `radar/GUIA.md`, `README.md` | Cómo funciona todo, horarios, carpetas | Lily y Claude |
 | `site/index.html`, `site/privacidad.html` | La página: textos, filtros, etiquetas, mezcla de portada | Público |
+| `site/fotos/` | Fotos de la portada, de cada tema y de Acerca de; sus autores y licencias en `site/fotos/CREDITOS.md` | Sitio |
 | `site/fuentes/` | Letras de la marca (IBM Plex Serif y Familjen Grotesk, licencia OFL), guardadas en el sitio: no se piden a Google | Sitio, privacidad, página de la suscripción y correos |
 | `scripts/actualizar.mjs`, `scripts/catalogo.mjs` | Estados de vacantes, publicación, catálogo de organizaciones (sale de la ficha técnica) | `actualizar.yml` |
 | `boletin/` | Correos (bienvenida, diario, semanal y confirmación en `correo.mjs`), `marca.mjs` (letras, colores, logo y marco de todos los correos y de la página de la suscripción: la única copia) y `calce.mjs` (qué vacante calza con cada suscriptor; el sitio usa el mismo) | `boletin.yml` y Worker de suscripción |
@@ -90,6 +91,39 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | LinkedIn | Página de empresa y posts publicados |
 | Memoria de Claude | `estado-actual.md` (lo de hoy y los pendientes) y una nota por decisión, con su porqué |
 
+## Partes del sitio (empleosconimpacto.com)
+
+Cómo se ve la página, de arriba a abajo, y de dónde saca cada parte lo que muestra. El cuerpo está en `site/index.html`; `scripts/actualizar.mjs` le pone el `<head>` (título, íconos, vista previa al compartir) y lo publica junto con `vacantes.json`.
+
+**De dónde salen los datos:** las vacantes salen de Notion (Vacantes: todas menos las Cerradas, Por revisar y Descartar, y solo si tienen link) y las organizaciones salen de la ficha técnica; `actualizar.mjs` las junta en `vacantes.json` y `catalogo.json`. Las opciones de la suscripción y los plazos ("Nueva", "Cierra pronto") salen de `suscripcion/opciones.js` y `boletin/calce.mjs`, los mismos que usan los correos.
+
+### Página principal (`site/index.html`)
+
+| # | Parte | Qué muestra | De dónde sale |
+|---|---|---|---|
+| 1 | Encabezado y menú | Logo, menú (Vacantes, Acerca de, Recibir vacantes) y LinkedIn | Texto fijo en `index.html`; logo y colores de `marca/` |
+| 2 | Franja de resumen | Vacantes abiertas, sumadas en los últimos 7 días, organizaciones revisadas y hora de actualización | `vacantes.json` y el catálogo (ficha técnica) |
+| 3 | Portada | Lema, buscador (cargo u organización) y filtros rápidos: país o región, tema y modalidad | Lema en `index.html`; opciones según las vacantes abiertas; foto `amazonia-ciat.jpg` |
+| 4 | Temas ("¿En qué quieres trabajar?") | Una tarjeta por tema con su foto y cuántas vacantes tiene | Lista `TEMAS` en `index.html` (nombre, color y foto) y el campo Vertical de cada vacante |
+| 5 | Barra de vacantes | Botón Filtros, filtros elegidos y orden (más recientes o cierran antes) | `index.html` |
+| 6 | Panel de filtros | Publicada, Fecha de cierre, Región, País, Modalidad, Tema, Tipo de organización, Organización, Idioma | Los campos de las vacantes en Notion; cada filtro queda en el link (`?pais=…`) |
+| 7 | Vacantes | En la portada: bloques Nuevas (hoy y ayer), Cierran esta semana y uno por tema, 5 por bloque, mezclando organizaciones. Al filtrar o buscar: lista con páginas de 10, 20, 50 o 100 | `vacantes.json`; plazos de `boletin/calce.mjs`; la mezcla, en `index.html` |
+| 8 | Acerca de | Qué es el proyecto, cuántas organizaciones se revisan por tipo, horario de actualización y contacto | Texto en `index.html`; cifras del catálogo (ficha técnica); foto `guatemala.jpg` |
+| 9 | Suscripción | ¿Dónde?, ¿Qué modalidad?, ¿Qué temas?, frecuencia (diaria o semanal) y correo | Opciones de `suscripcion/opciones.js`; envía al Worker de suscripción, que guarda en Brevo y manda el correo de confirmación (`boletin/correo.mjs`) |
+| 10 | Pie | Nombre, LinkedIn, Política de privacidad y créditos de fotos | Texto en `index.html` (créditos iguales a `site/fotos/CREDITOS.md`) |
+| - | Botón volver arriba | Flecha flotante | `index.html` |
+
+**Lo que no se ve:** cada clic en una vacante avisa al Worker de clics (`clics/`, sin cookies). Los links con `utm_source` (posts de LinkedIn y boletín) guardan de dónde llegó la persona, sin cambiar lo que se ve. Cloudflare Web Analytics cuenta las visitas.
+
+### Otras páginas
+
+| Página | Qué tiene | Dónde vive |
+|---|---|---|
+| Política de privacidad (`/privacidad.html`) | Responsable, qué datos se recogen, para qué, base legal, quién más los trata, cuánto tiempo, derechos y cambios | `site/privacidad.html` (debe nombrar cada campo de `CAMPOS` en `suscripcion/brevo.js`) |
+| Confirmar suscripción, cambiar lo que recibo y darse de baja | Se abren desde los links de los correos | `suscripcion/pagina.js` (Worker), con el diseño de `boletin/marca.mjs` |
+
+**Copias que hay que cuidar:** los nombres de `TEMAS` en `index.html` tienen que ser iguales a `TEMAS` de `suscripcion/opciones.js` y a las opciones de Vertical en Notion. Los créditos de fotos están en el pie y en `CREDITOS.md`.
+
 ## Qué revisar según el cambio
 
 | Cambio | Lugares |
@@ -100,6 +134,8 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Horarios | Workflows de GitHub; rutinas en la nube; tareas de la Mac; `README.md`; `radar/GUIA.md`; textos del sitio o del boletín que nombren la hora; memoria |
 | Lista de países (sumar o sacar un país) | Opción de País en Vacantes (Notion); `radar/util.py` (PAISES y sus alias); `suscripcion/opciones.js` (REGIONES; la prueba `scripts/paises.test.mjs` exige que sea igual a la del Radar); republicar el sitio; memoria. País nunca lleva "Otro" ni "Remoto" |
 | Textos públicos (nombre, lema, promesas) | `site/index.html`; `site/privacidad.html`; `boletin/`; `suscripcion/`; `marca/`; página de LinkedIn; memoria |
+| Una parte del sitio (sumar, sacar o mover una sección, un filtro o un texto fijo) | `site/index.html`; la sección "Partes del sitio" de este mapa; si nombra horarios, plazos o temas, revisar también esas filas; republicar el sitio |
+| Una foto del sitio | `site/fotos/`; `site/fotos/CREDITOS.md`; créditos en el pie de `site/index.html`; `TEMAS` en `index.html` si es la foto de un tema |
 | Diseño o marca | `marca/`; `site/index.html` y `site/privacidad.html`; letras en `site/fuentes/`; `boletin/marca.mjs` (correos y página de la suscripción; con eso cambian solos la bienvenida, el diario, el semanal, la confirmación y la página de confirmar o darse de baja); skill post-vacante-linkedin; memoria. Una letra nueva: sumar su archivo a `site/fuentes/` y a `ARCHIVOS` en `marca.mjs` |
 | Datos de suscriptores (un campo nuevo en Brevo, otro plazo, otra herramienta que reciba datos) | `CAMPOS` en `suscripcion/brevo.js` (la única lista; `brevo()` no guarda campos que no estén ahí); `site/privacidad.html` (la prueba `suscripcion.test.mjs` exige que nombre cada campo); página "Manejo de datos brevo" en Notion; `README.md` si cambia una herramienta; memoria |
 | Cambio de etapa o pendiente resuelto (algo se abre, se cierra o se decide) | Memoria: `estado-actual.md` (la única "LEER PRIMERO"), HECHO en la nota de origen, HISTORIAL e índice `MEMORY.md` si una nota queda vieja; `README.md` si nombra la etapa; `CLAUDE.md` tiene la regla y `.claude/hooks/revisar-memoria.sh` avisa si se desordena |

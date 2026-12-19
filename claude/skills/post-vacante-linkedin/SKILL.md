@@ -12,7 +12,7 @@ Todo lo dibuja `generar.py` (en esta carpeta). La skill decide qué datos van y 
 
 - Solo tres fondos: **navy** #1B2A41, **verde** #0E6655 y **pergamino** #F3ECDD.
 - Títulos en **IBM Plex Serif**; datos en **Familjen Grotesk**. El título se achica solo si es largo.
-- **El tema se escribe en una pastilla de color** arriba a la derecha. Los datos (ubicación, modalidad, idioma) usan el mismo color. La fecha de cierre resalta en navy.
+- **El tema se escribe en una pastilla de color** arriba a la derecha. Los datos (ubicación, modalidad, idioma) usan el mismo color. La fecha de cierre resalta en navy. Los colores de cada tema no se escriben aquí ni en generar.py: generar.py los lee de `ESTILO_TEMA` en `site/index.html` (19/12/2026); para cambiar un color, se cambia solo en el sitio.
 
   | Tema | Pastilla |
   |---|---|

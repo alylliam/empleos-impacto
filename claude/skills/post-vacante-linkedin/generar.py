@@ -32,13 +32,22 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 PROYECTO = os.path.abspath(os.path.join(os.path.realpath(AQUI), "..", "..", "..", ".."))
 
 NAVY, VERDE, PERG = "#1B2A41", "#0E6655", "#F3ECDD"
-PASTILLA = {  # color de la pastilla del tema (texto siempre navy)
-    "Naturaleza": "#B9E68A",
-    "Clima": "#8FD3F4",
-    "Desarrollo Social": "#FFB39B",
-    "Agro": "#F5C451",
-    "Finanzas": "#CBBEFF",
-}
+def leer_colores_del_sitio():
+    """Color de la pastilla de cada tema (texto siempre navy). No hay copia aquí:
+    se leen de ESTILO_TEMA en site/index.html, el único lugar de los colores (19/12/2026)."""
+    sitio = os.path.join(os.path.realpath(AQUI), "..", "..", "..", "site", "index.html")
+    try:
+        with open(sitio, encoding="utf-8") as f:
+            bloque = re.search(r"const ESTILO_TEMA = \{(.*?)\n\s*\};", f.read(), re.S).group(1)
+        colores = dict(re.findall(r"'([^']+)':\s*\{\s*color:\s*'(#[0-9A-Fa-f]{6})'", bloque))
+        if not colores:
+            raise ValueError("sin colores")
+        return colores
+    except (OSError, AttributeError, ValueError):
+        sys.exit(f"No encontré los colores de los temas en {os.path.abspath(sitio)} (ESTILO_TEMA). "
+                 "Revisa que la carpeta repo esté completa; no se armaron imágenes.")
+
+PASTILLA = leer_colores_del_sitio()
 NEUTRA = "#E2D9C6"  # si la vacante no tiene un tema conocido
 MESES = {"es": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
                  "agosto", "septiembre", "octubre", "noviembre", "diciembre"],

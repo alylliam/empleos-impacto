@@ -51,7 +51,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Radar · Corridas | Historial de cada corrida (no se edita) |
 | Bandeja de vacantes (`collection://42c57661-8de0-816b-975d-000b1fb81fde`) | Links que Lily guarda para cargar |
 | Métricas semanales | Números de cada semana |
-| Manejo de datos brevo (`42d57661-8de0-81ba-9a74-cd059bb2a51c`) | Qué datos guarda Brevo de cada suscriptor y qué hacer si alguien pide verlos, corregirlos o borrarlos |
+| Manejo de datos brevo (`42d57661-8de0-81ba-9a74-cd059bb2a51c`) | Qué hacer si alguien pide ver, corregir o borrar sus datos. Desde el 19/12 no copia la lista de campos: apunta a la política de privacidad y a `CAMPOS` |
 | Página "Empleos con Impacto LATAM" y "3. Documentación" | Resumen del proyecto y documentos de trabajo |
 
 ### 3. Carpeta local "Claude-Job Board" (Mac)
@@ -137,6 +137,6 @@ Cómo se ve la página, de arriba a abajo, y de dónde saca cada parte lo que mu
 | Una parte del sitio (sumar, sacar o mover una sección, un filtro o un texto fijo) | `site/index.html`; la sección "Partes del sitio" de este mapa; si nombra horarios, plazos o temas, revisar también esas filas; republicar el sitio |
 | Una foto del sitio | `site/fotos/`; `site/fotos/CREDITOS.md`; pies de foto (figcaption) en `site/index.html` si la foto los tiene; `ESTILO_TEMA` en `index.html` si es la foto de un tema |
 | Diseño o marca | `marca/`; `site/index.html` y `site/privacidad.html`; letras en `site/fuentes/`; `boletin/marca.mjs` (correos y página de la suscripción; con eso cambian solos la bienvenida, el diario, el semanal, la confirmación y la página de confirmar o darse de baja); skill post-vacante-linkedin; memoria. Una letra nueva: sumar su archivo a `site/fuentes/` y a `ARCHIVOS` en `marca.mjs` |
-| Datos de suscriptores (un campo nuevo en Brevo, otro plazo, otra herramienta que reciba datos) | `CAMPOS` en `suscripcion/brevo.js` (la única lista; `brevo()` no guarda campos que no estén ahí); `site/privacidad.html` (la prueba `suscripcion.test.mjs` exige que nombre cada campo); página "Manejo de datos brevo" en Notion; `README.md` si cambia una herramienta; memoria |
+| Datos de suscriptores (un campo nuevo en Brevo, otro plazo, otra herramienta que reciba datos) | `CAMPOS` en `suscripcion/brevo.js` (la única lista; `brevo()` no guarda campos que no estén ahí); `site/privacidad.html` (la prueba `suscripcion.test.mjs` exige que nombre cada campo); `README.md` si cambia una herramienta; memoria |
 | Cambio de etapa o pendiente resuelto (algo se abre, se cierra o se decide) | Memoria: `estado-actual.md` (la única "LEER PRIMERO"), HECHO en la nota de origen, HISTORIAL e índice `MEMORY.md` si una nota queda vieja; `README.md` si nombra la etapa; `CLAUDE.md` tiene la regla y `.claude/hooks/revisar-memoria.sh` avisa si se desordena |
 | Servicio o herramienta nueva | Workflows y secretos de GitHub; `README.md`; este mapa; memoria |

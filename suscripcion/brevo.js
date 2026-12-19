@@ -1,7 +1,7 @@
 // Lo único que habla con Brevo.
 // CAMPOS: la única lista de datos que se guardan de cada suscriptor, con las palabras con que los nombra la política de privacidad.
-// Para sumar un campo: agregarlo aquí y nombrarlo en site/privacidad.html (una prueba lo exige), y actualizar la página
-// "Manejo de datos brevo" en Notion (ver la fila "Datos de suscriptores" en MAPA-DE-LUGARES.md). brevo() no guarda campos que no estén aquí.
+// Para sumar un campo: agregarlo aquí y nombrarlo en site/privacidad.html (una prueba lo exige). La página "Manejo de datos brevo"
+// de Notion no copia esta lista: apunta aquí (ver la fila "Datos de suscriptores" en MAPA-DE-LUGARES.md). brevo() no guarda campos que no estén aquí.
 export const CAMPOS = {
   REGIONES: 'lugares', PAISES: 'lugares', MODALIDADES: 'modalidad', TEMAS: 'temas', FRECUENCIA: 'frecuencia',
   CONFIRMADO: 'la fecha en que confirmaste', ULTIMO_ENVIO: 'la del último correo', ORIGEN: 'si llegaste desde un enlace', MOTIVO_BAJA: 'el motivo',

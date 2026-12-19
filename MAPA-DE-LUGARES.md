@@ -61,7 +61,8 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | `.claude/skills/agregar-vacantes/` | Reglas para cargar vacantes a mano (deben decir lo mismo que `radar/INSTRUCCIONES-CLAUDE.md`) |
 | `.claude/skills/post-vacante-linkedin/` | Diseño y textos de los posts de LinkedIn |
 | `posts-linkedin/` | Posts ya hechos (historial) y propuestas de diseño |
-| `mapa-procesos/` | Mapa de procesos |
+| `mapa-procesos/` | Mapa de procesos: la versión vigente es el artifact que nombra `LEEME.txt`; `revision-manual-semanal-propuesta.md` es una propuesta del 4/12 que no se hizo (las fuentes manuales quedaron en pausa), es historial |
+| `propuesta-organizaciones/` | Propuesta de la sección de organizaciones del sitio (9/12; se publicó el 10/12). Historial, no se edita |
 | `radar-mac/` | Salida de las fuentes leídas desde la Mac (se regenera sola) |
 | `vista-previa/` | Copia de ensayo del sitio y del boletín (no la usa nadie en producción) |
 | `archivo/` | Versiones viejas (historial, no se edita) |

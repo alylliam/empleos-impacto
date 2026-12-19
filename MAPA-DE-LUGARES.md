@@ -25,7 +25,9 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | `radar/sitios.py`, `radar/plataformas.py` | Lectores de cada sitio o plataforma | Radar |
 | `radar/bloqueadas.py`, `radar/leer_mac.py` | Fuentes que fallan desde GitHub y se leen desde la Mac | Tarea "fuentes-desde-la-mac" |
 | `radar/certificados/intermedios.pem` | Certificados intermedios que algunos sitios no envían (AECID); `util.bajar` los usa solo si falla la verificación, y `probar-fuentes.yml` los prueba | Radar (GitHub) |
-| `radar/INSTRUCCIONES-CLAUDE.md` | Reglas para cargar vacantes: qué es de impacto, campos, Estado, descartes | Rutina "Radar de empleos (nuevo)" en la nube |
+| `radar/INSTRUCCIONES-CLAUDE.md` | Reglas para cargar vacantes: qué es de impacto, campos, Estado, descartes. Única copia (19/12) | Rutina "Radar de empleos (nuevo)" en la nube, la Bandeja, `/agregar-vacantes` y Fuentes desde la Mac |
+| `claude/skills/` | Skills `agregar-vacantes` (sin copia de las reglas: lee INSTRUCCIONES-CLAUDE.md) y `post-vacante-linkedin` (con `generar.py`). En la Mac, `.claude/skills` es un acceso directo aquí | Lily y las tareas de la Mac |
+| `claude/tareas/` | Lo que hace cada tarea de la Mac (Bandeja, Fuentes desde la Mac, Carruseles del lunes) | Las tareas de la Mac, que bajan lo último y leen su archivo |
 | `radar/GUIA.md`, `README.md` | Cómo funciona todo, horarios, carpetas | Lily y Claude |
 | `site/index.html` | La página principal: textos, filtros, etiquetas, mezcla de portada (ver "Partes del sitio") | Público |
 | `site/privacidad.html` | La política de privacidad: qué datos se guardan, para qué, quién más los trata, cuánto tiempo y los derechos. Debe nombrar cada dato de `CAMPOS` en `suscripcion/brevo.js` (lo revisa `suscripcion.test.mjs`) | Público |
@@ -59,8 +61,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | `CLAUDE.md` | Esta regla, para que toda sesión la lea |
 | `.claude/settings.json`, `.claude/hooks/revisar-memoria.sh` | Aviso al comenzar cada conversación si la memoria se desordena (más de una "LEER PRIMERO", estado viejo, nota fuera del índice) |
 | `.claude/launch.json` | Vistas previas locales (vacío desde el 19/12) |
-| `.claude/skills/agregar-vacantes/` | Reglas para cargar vacantes a mano (deben decir lo mismo que `radar/INSTRUCCIONES-CLAUDE.md`) |
-| `.claude/skills/post-vacante-linkedin/` | Diseño y textos de los posts de LinkedIn |
+| `.claude/skills` | Acceso directo a `repo/claude/skills/` (desde el 19/12 las skills viven en GitHub). Ojo: la carpeta está en iCloud; si aparece "skills 2", renombrarla a "skills" |
 | `posts-linkedin/` | Posts ya hechos (historial) y propuestas de diseño |
 | `mapa-procesos/` | Mapa de procesos: la versión vigente es el artifact que nombra `LEEME.txt`; `revision-manual-semanal-propuesta.md` es una propuesta del 4/12 que no se hizo (las fuentes manuales quedaron en pausa), es historial |
 | `propuesta-organizaciones/` | Propuesta de la sección de organizaciones del sitio (9/12; se publicó el 10/12). Historial, no se edita |
@@ -74,9 +75,9 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 |---|---|---|
 | Radar de empleos (nuevo), `trig_012Kmt4CcsMkCjKXE87kVEbk` | Nube, lunes a viernes 10:00 y 16:00 | `radar/INSTRUCCIONES-CLAUDE.md` desde el repo |
 | Explorador de organizaciones, `trig_01YMtv6z8Rp78g9Y1DWZaDyU` | Nube, ARCHIVADA el 19/12 (no servía; Lily busca a mano por tandas). No se reactiva | Su prompt quedó en `archivo/explorador-prompt.md` (carpeta local) |
-| bandeja-de-vacantes | Mac, lunes a viernes 9:00 y 15:00 (1 h antes de cada Radar) | Skill agregar-vacantes |
-| fuentes-desde-la-mac | Mac | `radar/bloqueadas.py` y skill agregar-vacantes |
-| carruseles-del-lunes | Mac, viernes | Skill post-vacante-linkedin |
+| bandeja-de-vacantes | Mac, lunes a viernes 9:00 y 15:00 (1 h antes de cada Radar) | `repo/claude/tareas/bandeja-de-vacantes.md` (baja lo último antes) y skill agregar-vacantes |
+| fuentes-desde-la-mac | Mac, lunes y jueves | `repo/claude/tareas/fuentes-desde-la-mac.md`, `radar/bloqueadas.py` e INSTRUCCIONES-CLAUDE.md |
+| carruseles-del-lunes | Mac, viernes | `repo/claude/tareas/carruseles-del-lunes.md` y skill post-vacante-linkedin |
 | lista-cierran-28-12 | Mac, una vez: mié 23/12 17:00 Chile (post del lun 28/12, feriado de Lily) | Skill post-vacante-linkedin |
 | Workflows de GitHub | GitHub | Ver `.github/workflows/` |
 
@@ -103,7 +104,7 @@ Cómo se ve la página, de arriba a abajo, y de dónde saca cada parte lo que mu
 | 1 | Encabezado y menú | Logo, menú (Vacantes, Acerca de, Recibir vacantes) y LinkedIn | Texto fijo en `index.html`; logo y colores de `marca/` |
 | 2 | Franja de resumen | Vacantes abiertas, sumadas en los últimos 7 días, organizaciones revisadas y hora de actualización | `vacantes.json` y el catálogo (ficha técnica) |
 | 3 | Portada | Lema, buscador (cargo u organización) y filtros rápidos: país o región, tema y modalidad | Lema en `index.html`; opciones según las vacantes abiertas; foto `amazonia-ciat.jpg` |
-| 4 | Temas ("¿En qué quieres trabajar?") | Una tarjeta por tema con su foto y cuántas vacantes tiene | Lista `TEMAS` en `index.html` (nombre, color y foto) y el campo Vertical de cada vacante |
+| 4 | Temas ("¿En qué quieres trabajar?") | Una tarjeta por tema con su foto y cuántas vacantes tiene | Nombres de `TEMAS` en `suscripcion/opciones.js`; color y foto en `ESTILO_TEMA` de `index.html`; el campo Vertical de cada vacante |
 | 5 | Barra de vacantes | Botón Filtros, filtros elegidos y orden (más recientes o cierran antes) | `index.html` |
 | 6 | Panel de filtros | Publicada, Fecha de cierre, Región, País, Modalidad, Tema, Tipo de organización, Organización, Idioma | Los campos de las vacantes en Notion; cada filtro queda en el link (`?pais=…`) |
 | 7 | Vacantes | En la portada: bloques Nuevas (hoy y ayer), Cierran esta semana y uno por tema, 5 por bloque, mezclando organizaciones. Al filtrar o buscar: lista con páginas de 10, 20, 50 o 100 | `vacantes.json`; plazos de `boletin/calce.mjs`; la mezcla, en `index.html` |
@@ -121,20 +122,20 @@ Cómo se ve la página, de arriba a abajo, y de dónde saca cada parte lo que mu
 | Política de privacidad (`/privacidad.html`) | Responsable, qué datos se recogen, para qué, base legal, quién más los trata, cuánto tiempo, derechos y cambios | `site/privacidad.html` (debe nombrar cada campo de `CAMPOS` en `suscripcion/brevo.js`) |
 | Confirmar suscripción, cambiar lo que recibo y darse de baja | Se abren desde los links de los correos | `suscripcion/pagina.js` (Worker), con el diseño de `boletin/marca.mjs` |
 
-**Copias que hay que cuidar:** los nombres de `TEMAS` en `index.html` tienen que ser iguales a `TEMAS` de `suscripcion/opciones.js` y a las opciones de Vertical en Notion. Los créditos de fotos están en el pie y en `CREDITOS.md`.
+**Copias que hay que cuidar:** los nombres de los temas viven solo en `TEMAS` de `suscripcion/opciones.js` (19/12). Notion (opciones de Vertical) es la única copia que no se puede evitar: cada publicación avisa si no calzan ("Aviso de temas" en actualizar.yml). `ESTILO_TEMA` en `index.html` guarda solo color y foto, y una prueba exige uno por tema. Los colores de los temas también están en `PASTILLA` de `claude/skills/post-vacante-linkedin/generar.py`. Los créditos de fotos están en el pie y en `CREDITOS.md`.
 
 ## Qué revisar según el cambio
 
 | Cambio | Lugares |
 |---|---|
 | Sumar o sacar una organización | Lugares: `radar/fuentes.py` o `radar/vigilancia.py` con su lector en `sitios.py` (el código queda limpio: lo que sale se borra, no se comenta); ficha técnica (Estado y Notas, es el interruptor del Radar y del catálogo del sitio); Organizaciones propuestas (decisión y porqué); vacantes vigentes en Vacantes (a Descartar si sale). Pasos: `bloqueadas.py` solo si se lee desde la Mac; republicar el sitio; memoria |
-| Regla de qué se carga (impacto, país, pasantías, modalidad) | `radar/INSTRUCCIONES-CLAUDE.md`; skill agregar-vacantes; descripciones de campos en Vacantes; memoria |
+| Regla de qué se carga (impacto, país, pasantías, modalidad) | `radar/INSTRUCCIONES-CLAUDE.md` (única copia; la skill agregar-vacantes y las tareas solo la leen); descripciones de campos en Vacantes; memoria |
 | Etiquetas o campos (tipo de organización, vertical, país, estado) | Opciones en Vacantes y en la ficha técnica; `radar/fuentes.py`; `radar/INSTRUCCIONES-CLAUDE.md`; skill agregar-vacantes; `site/index.html` (filtros); `boletin/calce.mjs`; `suscripcion/opciones.js`; skill post-vacante-linkedin; memoria |
 | Horarios | Workflows de GitHub; rutinas en la nube; tareas de la Mac; `README.md`; `radar/GUIA.md`; textos del sitio o del boletín que nombren la hora; memoria |
 | Lista de países (sumar o sacar un país) | Opción de País en Vacantes (Notion); `radar/util.py` (PAISES y sus alias); `suscripcion/opciones.js` (REGIONES; la prueba `scripts/paises.test.mjs` exige que sea igual a la del Radar); republicar el sitio; memoria. País nunca lleva "Otro" ni "Remoto" |
 | Textos públicos (nombre, lema, promesas) | `site/index.html`; `site/privacidad.html`; `boletin/`; `suscripcion/`; `marca/`; página de LinkedIn; memoria |
 | Una parte del sitio (sumar, sacar o mover una sección, un filtro o un texto fijo) | `site/index.html`; la sección "Partes del sitio" de este mapa; si nombra horarios, plazos o temas, revisar también esas filas; republicar el sitio |
-| Una foto del sitio | `site/fotos/`; `site/fotos/CREDITOS.md`; créditos en el pie de `site/index.html`; `TEMAS` en `index.html` si es la foto de un tema |
+| Una foto del sitio | `site/fotos/`; `site/fotos/CREDITOS.md`; créditos en el pie de `site/index.html`; `ESTILO_TEMA` en `index.html` si es la foto de un tema |
 | Diseño o marca | `marca/`; `site/index.html` y `site/privacidad.html`; letras en `site/fuentes/`; `boletin/marca.mjs` (correos y página de la suscripción; con eso cambian solos la bienvenida, el diario, el semanal, la confirmación y la página de confirmar o darse de baja); skill post-vacante-linkedin; memoria. Una letra nueva: sumar su archivo a `site/fuentes/` y a `ARCHIVOS` en `marca.mjs` |
 | Datos de suscriptores (un campo nuevo en Brevo, otro plazo, otra herramienta que reciba datos) | `CAMPOS` en `suscripcion/brevo.js` (la única lista; `brevo()` no guarda campos que no estén ahí); `site/privacidad.html` (la prueba `suscripcion.test.mjs` exige que nombre cada campo); página "Manejo de datos brevo" en Notion; `README.md` si cambia una herramienta; memoria |
 | Cambio de etapa o pendiente resuelto (algo se abre, se cierra o se decide) | Memoria: `estado-actual.md` (la única "LEER PRIMERO"), HECHO en la nota de origen, HISTORIAL e índice `MEMORY.md` si una nota queda vieja; `README.md` si nombra la etapa; `CLAUDE.md` tiene la regla y `.claude/hooks/revisar-memoria.sh` avisa si se desordena |

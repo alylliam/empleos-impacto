@@ -3,7 +3,7 @@ import { brevo, idsListas } from '../suscripcion/brevo.js';
 // Métricas semanales de empleosconimpacto.com → Notion ("Métricas semanales").
 // Corre los lunes (GitHub Actions). Mira la semana anterior, de lunes a domingo, hora de Chile.
 // Lee: visitas de Cloudflare Web Analytics, clics en vacantes del Worker empleos-clics y el boletín en Brevo
-// (suscriptores, nuevos, tasa de clic en correos, bajas, quejas de spam y perfil: temas y lugares elegidos).
+// (suscriptores, nuevos, tasa de clic en correos, bajas, quejas de spam, perfil: temas y lugares elegidos, y la alerta de quejas y rebotes).
 // Si la fila de esa semana ya existe, no hace nada (así puede correr dos veces sin duplicar).
 // Uso manual: node scripts/metricas.mjs [AAAA-MM-DD del lunes] [--simular]
 
@@ -110,6 +110,18 @@ function reparto(personas, elegir, todo) {
     .map(([k, c]) => `${k} ${c} (${Math.round((c / personas.length) * 100)}%)`).join(', ');
 }
 
+// Alerta del boletín: Gmail manda a spam si las quejas pasan de 0,1%; Brevo puede frenar la cuenta si los rebotes pasan de 2%.
+// Con menos de 500 correos en la semana una sola persona mueve mucho el porcentaje: no se juzga.
+const MINIMO_ALERTA = 500, TOPE_QUEJAS = 0.001, TOPE_REBOTES = 0.02;
+const pct = x => (Math.round(x * 1000) / 10).toLocaleString('es-CL') + '%';
+function alerta(enviados, quejas, rebotes) {
+  if (enviados < MINIMO_ALERTA) return `Muy pocos correos para juzgar (${enviados}; se juzga desde ${MINIMO_ALERTA}).`;
+  const avisos = [];
+  if (quejas / enviados >= TOPE_QUEJAS) avisos.push(`Quejas de spam ${pct(quejas / enviados)} (lo seguro es menos de 0,1%).`);
+  if (rebotes / enviados >= TOPE_REBOTES) avisos.push(`Rebotes ${pct(rebotes / enviados)} (lo seguro es menos de 2%).`);
+  return avisos.length ? avisos.join(' ') + ' Revisar con Claude antes del próximo envío.' : 'Todo bien.';
+}
+
 async function boletin(lunes, domingo, desde, hasta) {
   const ids = await idsListas(BREVO_KEY);
   const porCorreo = new Map();
@@ -130,16 +142,18 @@ async function boletin(lunes, domingo, desde, hasta) {
     if (contacts.length < 1000) break;
   }
 
-  let entregados = 0, clics = 0, quejas = 0;
+  let enviados = 0, entregados = 0, clics = 0, quejas = 0, rebotes = 0;
   const hoyChile = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Santiago' });
   const fin = domingo < hoyChile ? domingo : hoyChile; // Brevo no acepta días futuros
   for (const tag of ENVIOS) {
     const r = await brevo(BREVO_KEY, 'GET', `/smtp/statistics/aggregatedReport?startDate=${lunes}&endDate=${fin}&tag=${tag}`);
-    entregados += r.delivered || 0; clics += r.uniqueClicks || 0; quejas += r.spamReports || 0;
+    enviados += r.requests || 0; entregados += r.delivered || 0; clics += r.uniqueClicks || 0; quejas += r.spamReports || 0;
+    rebotes += r.hardBounces || 0; // solo los definitivos (dirección que no existe); los temporales no cuentan
   }
   const a = c => c.attributes;
   return {
-    suscriptores: confirmadas.length, nuevas, bajas, quejas, entregados, clics,
+    suscriptores: confirmadas.length, nuevas, bajas, quejas, rebotes, enviados, entregados, clics,
+    alerta: alerta(enviados, quejas, rebotes),
     tasa: entregados ? Math.round((clics / entregados) * 1000) / 1000 : null,
     temas: confirmadas.length ? reparto(confirmadas, c => separa(a(c).TEMAS), 'Todos los temas') : '',
     lugares: confirmadas.length ? reparto(confirmadas, c => [...separa(a(c).REGIONES), ...separa(a(c).PAISES)], 'Toda la región') : '',
@@ -188,6 +202,7 @@ async function main() {
     'Quejas de spam': { number: b.quejas },
     'Temas de los suscriptores': texto(b.temas),
     'Lugares de los suscriptores': texto(b.lugares),
+    'Alerta del boletín': texto(b.alerta),
   };
   console.log(JSON.stringify({ visitas: v, semanaAnterior: antes.visitas, clics: c, abiertas, boletin: b }, null, 2));
   if (SIMULAR) { console.log('Simulación: no se escribió en Notion.'); return; }

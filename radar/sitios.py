@@ -150,6 +150,12 @@ def _detalle_sf(url, formato_cierre):
         m = re.search(r"(Posting End Date|Application deadline[^:]*|Closing date|Fecha de cierre)\s*:?\s*([^\n]{6,40})", txt, re.I)
         if m:
             a["cierre"] = fecha_texto(m.group(2), formato_cierre)
+        else:
+            # Plan International y CICR la escriben dentro del aviso: "Fecha límite para postulación: Domingo 20 de...",
+            # "FECHA LÍMITE DE APLICACIÓN 24 DE DICIEMBRE". A veces con el día partido ("2 2 de diciembre" = 22).
+            m = re.search(r"Fecha l[ií]mite[^:\n]{0,30}?:?\s*((?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)?[\s,]*\d[^\n]{4,38})", txt, re.I)
+            if m:
+                a["cierre"] = fecha_texto(re.sub(r"^(\D*)(\d) (\d)\b", r"\1\2\3", m.group(1)), formato_cierre)
         m = re.search(r"(Duty Station|City|Location|Lugar de destino)\s*:\s*([^\n]{2,60})", txt)
         if m:
             a["ubicacion"] = m.group(2) + " · " + a["ubicacion"]

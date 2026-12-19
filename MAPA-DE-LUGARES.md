@@ -50,7 +50,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Radar · Descartadas | Vacantes revisadas y no cargadas (para no repetirlas) |
 | Radar · Corridas | Historial de cada corrida (no se edita) |
 | Bandeja de vacantes (`collection://42c57661-8de0-816b-975d-000b1fb81fde`) | Links que Lily guarda para cargar |
-| Métricas semanales | Números de cada semana |
+| Métricas semanales | Números de cada semana: sitio (Cloudflare) y boletín (Brevo, solo lectura), los llena `scripts/metricas.mjs` cada lunes; columnas nuevas = Notion + `metricas.mjs` |
 | Manejo de datos brevo (`42d57661-8de0-81ba-9a74-cd059bb2a51c`) | Qué hacer si alguien pide ver, corregir o borrar sus datos. Desde el 19/12 no copia la lista de campos: apunta a la política de privacidad y a `CAMPOS` |
 | Página "Empleos con Impacto LATAM" y "3. Documentación" | Resumen del proyecto y documentos de trabajo |
 

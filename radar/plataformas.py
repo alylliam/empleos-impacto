@@ -140,6 +140,46 @@ def recruitee(cuentas):
     return out
 
 
+def ultipro(base):
+    """UKG (UltiPro). base: https://recruiting.ultipro.com/<EMPRESA>/JobBoard/<id>"""
+    out, skip = [], 0
+    while True:
+        d = bajar_json(base + "/JobBoardView/LoadSearchResults", metodo="POST", datos={"opportunitySearch": {
+            "Top": 50, "Skip": skip, "QueryString": "", "Filters": [],
+            "OrderBy": [{"Value": "postedDateDesc", "PropertyName": "PostedDate", "Ascending": False}]}})
+        ops = d.get("opportunities") or []
+        for o in ops:
+            lugares, paises = [], []
+            for l in o.get("Locations") or []:
+                ad = l.get("Address") or {}
+                pais = (ad.get("Country") or {}).get("Name") or ""
+                cod = (ad.get("Country") or {}).get("Code") or ""
+                lugares.append(", ".join(x for x in (ad.get("City") if ad.get("City") != "N/A" else None, pais) if x) or (l.get("LocalizedDescription") or ""))
+                if ISO_A_PAIS.get(cod):
+                    paises.append(ISO_A_PAIS[cod])
+            out.append({"id": o.get("RequisitionNumber") or o["Id"], "titulo": o.get("Title"),
+                        "url": base + "/OpportunityDetail?opportunityId=" + o["Id"],
+                        "ubicacion": " / ".join(lugares), "paises": paises,
+                        "remoto": o.get("JobLocationType") == 2,
+                        "publicado": fecha_iso(o.get("PostedDate")), "cierre": None,
+                        "descripcion": texto(o.get("BriefDescription"), LARGO)})
+        skip += 50
+        if len(ops) < 50 or skip >= d.get("totalCount", 0):
+            break
+    return out
+
+def clearcompany(site_id):
+    """ClearCompany: el site_id sale del data-site-id de su página de empleos."""
+    d = bajar_json("https://careers-api.clearcompany.com/v1/%s" % site_id)
+    out = []
+    for j in d.get("results") or []:
+        lugares = [c.get("customFieldOptionName") for c in j.get("customFieldAnswers") or [] if "Location" in (c.get("customFieldName") or "")]
+        out.append({"id": j["id"][:8], "titulo": j.get("positionTitle"), "url": j.get("applyLink"),
+                    "ubicacion": " / ".join(lugares) or j.get("location") or "",
+                    "publicado": None, "cierre": None, "descripcion": texto(j.get("description"), LARGO)})
+    return out
+
+
 def teamtailor(url_json):
     d = bajar_json(url_json)
     out = []

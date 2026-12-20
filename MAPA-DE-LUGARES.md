@@ -9,8 +9,11 @@ Cada vez que cambie algo (una organización, una regla, una etiqueta, un horario
 1. Buscar en la tabla "Qué revisar según el cambio" qué lugares toca.
 2. Buscar el nombre o la palabra en todos esos lugares, no solo en el primero (`grep` en el repo y en la carpeta local, búsqueda en Notion, prompts de las rutinas).
 3. Cambiar todos de la misma forma y con las mismas palabras.
-4. Avisarle a Lily con una lista corta: qué se cambió, dónde, y qué se dejó igual a propósito (por ejemplo, el historial).
-5. Si aparece un lugar que no está en este mapa, sumarlo aquí.
+4. Si aparece un lugar que no está en este mapa, cambiarlo y sumarlo aquí.
+5. Correr las pruebas del repo (las de `.github/workflows/pruebas.yml`); si alguna falla, arreglarla antes de seguir.
+6. Avisarle a Lily con la lista de cierre, corta: **Cambié** (qué y dónde), **Revisé y quedó igual** (lugares mirados que no tocaba cambiar, por ejemplo el historial) y **Pruebas** (pasaron o no). Si un paso no se pudo hacer, decirlo. No decir "listo" si falta algo.
+
+Es el "cierre obligatorio" de `CLAUDE.md` (carpeta local), sumado el 20/12/2026.
 
 No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o descartadas, posts ya publicados. Excepción, solo si Lily lo decide: cuando se junta o renombra una opción de un campo sin perder información, se pueden pasar también las cerradas y borrar la opción vieja (así se hizo con Modalidad el 18/12/2026: 188 vacantes "Remoto – …" pasaron a "Remoto"; la Región guarda desde dónde se postula).
 

@@ -27,9 +27,9 @@ Carpeta del proyecto: /Users/lilliam/Documents/LYL/Claude-Job Board (el repo est
 - Radar: en Notion, base "Radar · Corridas", días hábiles sin corrida de las 10:00 o de las 16:00.
 - Caja fuerte (copia diaria de Notion, repo privado `alylliam/empleos-respaldo`, ver `EMERGENCIAS.md`): `~/.local/bin/gh run list -R alylliam/empleos-respaldo -L 7` y `~/.local/bin/gh api repos/alylliam/empleos-respaldo/contents/ULTIMA-COPIA.md -q .content | base64 -d`. Si la última copia tiene más de 2 días o alguna base dice FALLÓ, es "Revisar". Anota siempre "Última copia: <fecha>" en Qué está bien o en Qué revisar.
 
-**Números**
-- Suscriptores reales: última fila de "Métricas semanales" en Notion, menos los 3 correos de prueba de Lily. Meta: 100 al 31/1/2027.
-- Vacantes publicadas y % ONU: baja `https://empleosconimpacto.com/vacantes.json` y cuenta (ONU = Tipo de organización "ONU"). Meta de enero: ONU menos de 40%.
+**Números** (se leen de Métricas semanales y del sitio; no se copian a la fila de Mejora continua, salvo % ONU que no está en otro lado)
+- Suscriptores reales: última fila de "Métricas semanales" en Notion, menos los 3 correos de prueba de Lily. Meta: 100 al 31/1/2027. Mira también "Tasa de suscripción" y compárala con la semana anterior. En el mensaje di solo si cambió algo que importe.
+- % ONU: baja `https://empleosconimpacto.com/vacantes.json` y cuenta (ONU = Tipo de organización "ONU"). Meta de enero: ONU menos de 40%.
 - Bandeja: cuántos links de la "Bandeja de vacantes" se cargaron esta semana y cuántos quedaron con dudas.
 
 **Copias donde GitHub no llega**
@@ -49,6 +49,6 @@ Carpeta del proyecto: /Users/lilliam/Documents/LYL/Claude-Job Board (el repo est
 
 ## 3. Anotar y contar
 
-1. Crea la fila en Mejora continua: Semana (fecha del viernes), Fecha, Tipo ("Pulso" o "Pulso + Revisión del mes"), Estado ("Todo bien", "Revisar" o "Urgente"), Qué está bien, Qué revisar, Preguntas a Lily, Suscriptores reales, Vacantes publicadas, % ONU, Copias encontradas.
+1. Crea la fila en Mejora continua: Semana (fecha del viernes), Fecha, Tipo ("Pulso" o "Pulso + Revisión del mes"), Estado ("Todo bien", "Revisar" o "Urgente"), Qué está bien, Qué revisar, Preguntas a Lily, % ONU, Copias encontradas. Los suscriptores y las vacantes no van en la fila: viven en Métricas semanales.
 2. Mensaje a Lily (máximo 8 líneas): qué está bien, qué revisar, el link a la fila de Notion y hasta 3 preguntas. Termina el turno esperando su respuesta si preguntaste algo.
 3. Cuando Lily responda, anota su respuesta en "Decisión de Lily" de la fila.

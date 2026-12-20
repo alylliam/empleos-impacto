@@ -129,6 +129,7 @@ test('bienvenida: hasta 5, primero las que cierran pronto, y el mismo total que 
   assert.ok(!armarBienvenida(P(), paraBienvenida(pronto, P(), '2026-12-14'), '2026-12-14', N).html.includes('más en el sitio'));
   const solo = paraBienvenida(Array.from({ length: 7 }, (_, i) => V({ u: 'x' + i, dl: '2026-12-16', o: 'X' + i })), P(), '2026-12-14');
   assert.ok(armarBienvenida(P(), solo, '2026-12-14', N).html.includes('Y 2 más en el sitio'));
+  assert.ok(c.html.includes('¿Qué tipo de trabajo con impacto buscas?</b> Responde este correo y cuéntanos.')); // voz del usuario (10.5)
   assert.ok(c.html.includes('Tu primer boletín llega el lunes 21 de diciembre') && c.html.includes('?suscripcion=1&amp;sp=Chile&amp;utm_source=boletin&amp;utm_campaign=bienvenida#vacantes'));
   assert.ok(!/[–—]/.test(c.html));
 });

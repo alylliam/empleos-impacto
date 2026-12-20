@@ -67,7 +67,7 @@ async function notion(ruta, cuerpo, metodo = 'POST') {
 async function visitas(desde, hasta) {
   const f = { requestHost: SITIO, bot: 0, datetime_geq: desde, datetime_lt: hasta };
   const q = `query($c:String!,$f:AccountRumPageloadEventsAdaptiveGroupsFilter_InputObject){viewer{accounts(filter:{accountTag:$c}){
-    total: rumPageloadEventsAdaptiveGroups(limit:1, filter:$f){count sum{visits}}
+    total: rumPageloadEventsAdaptiveGroups(limit:1, filter:$f){sum{visits}}
     paises: rumPageloadEventsAdaptiveGroups(limit:5, filter:$f, orderBy:[sum_visits_DESC]){sum{visits} dimensions{countryName}}
     fuentes: rumPageloadEventsAdaptiveGroups(limit:6, filter:$f, orderBy:[sum_visits_DESC]){sum{visits} dimensions{refererHost}}
   }}}`;
@@ -81,7 +81,7 @@ async function visitas(desde, hasta) {
     const k = fuente(h); fuentes.set(k, (fuentes.get(k) || 0) + x.sum.visits);
   }
   return {
-    visitas: t.sum.visits, paginas: t.count,
+    visitas: t.sum.visits,
     paises: a.paises.map(x => `${pais(x.dimensions.countryName)} ${x.sum.visits}`).join(', '),
     fuentes: [...fuentes].sort((a, b) => b[1] - a[1]).slice(0, 5).map(([k, n]) => `${k} ${n}`).join(', '),
   };
@@ -91,11 +91,9 @@ async function clics(desde, hasta) {
   const donde = `FROM clics_postular WHERE timestamp >= toDateTime('${desde.replace('T', ' ').slice(0, 19)}') AND timestamp < toDateTime('${hasta.replace('T', ' ').slice(0, 19)}') AND blob2 != 'PRUEBA'`;
   const [total] = await sql(`SELECT SUM(_sample_interval) AS n ${donde} FORMAT JSON`);
   const vac = await sql(`SELECT blob1 AS t, blob2 AS o, SUM(_sample_interval) AS n ${donde} GROUP BY t, o ORDER BY n DESC LIMIT 5 FORMAT JSON`);
-  const pai = await sql(`SELECT blob4 AS p, SUM(_sample_interval) AS n ${donde} GROUP BY p ORDER BY n DESC LIMIT 5 FORMAT JSON`);
   return {
     total: Number(total?.n || 0),
     vacantes: vac.map((x, i) => `${i + 1}. ${x.t} (${x.o}) - ${x.n}`).join('\n'),
-    paises: pai.map(x => `${pais(x.p)} ${x.n}`).join(', '),
   };
 }
 
@@ -192,7 +190,6 @@ async function main() {
   }
 
   const v = await visitas(desde, hasta);
-  const antes = await visitas(`${sumar(lunes, -7)}T03:00:00Z`, desde);
   const c = await clics(desde, hasta);
   const b = await boletin(lunes, domingo, desde, hasta);
   let abiertas = null;
@@ -202,17 +199,16 @@ async function main() {
     Semana: { title: [{ text: { content: titulo } }] },
     Inicio: { date: { start: lunes } },
     Visitas: { number: v.visitas },
-    'Cambio visitas': { number: antes.visitas ? Math.round((v.visitas / antes.visitas - 1) * 1000) / 1000 : null },
-    'Páginas vistas': { number: v.paginas },
     'Clics en Postular': { number: c.total },
     'Tasa de clic': { number: v.visitas ? Math.round((c.total / v.visitas) * 1000) / 1000 : null },
     'Vacantes abiertas': { number: abiertas },
     'Top países': texto(v.paises),
     'Top fuentes': texto(v.fuentes),
     'Top vacantes': texto(c.vacantes),
-    'Países de los clics': texto(c.paises),
     Suscriptores: { number: b.suscriptores },
     'Nuevos suscriptores': { number: b.nuevas },
+    // De cada visita, cuántas terminan en suscripción (mejora 10.4, 20/12).
+    'Tasa de suscripción': { number: v.visitas ? Math.round((b.nuevas / v.visitas) * 1000) / 1000 : null },
     'Tasa de clic en correos': { number: b.tasa },
     Bajas: { number: b.bajas },
     'Quejas de spam': { number: b.quejas },

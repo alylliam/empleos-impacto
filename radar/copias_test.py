@@ -1,4 +1,6 @@
-"""Pruebas de copias: avisan si una regla vuelve a quedar copiada (y distinta) en varios lugares.
+"""Pruebas especiales de copias: las que comparan dos cosas y no caben en el registro general.
+
+Las copias simples (una huella fuera de su lugar) las vigila radar/unicos_test.py con claude/unicos.json.
 
 Mejora 9.3.2 del mapa de procesos (20/12/2026). Revisan los textos de las skills y las
 tareas (carpeta claude/) y las reglas del Radar. No usan internet ni Notion.
@@ -27,33 +29,12 @@ def textos():
     return {os.path.relpath(r, RAIZ): leer(r) for r in rutas}
 
 
-class Colores(unittest.TestCase):
-    def test_colores_de_temas_solo_en_el_sitio(self):
-        """Los colores de los temas viven solo en ESTILO_TEMA de site/index.html."""
-        sitio = leer(os.path.join(RAIZ, "site", "index.html"))
-        bloque = re.search(r"const ESTILO_TEMA = \{(.*?)\n  \};", sitio, re.S)
-        self.assertIsNotNone(bloque, "No encontré ESTILO_TEMA en site/index.html")
-        colores = set(c.upper() for c in re.findall(r"#[0-9A-Fa-f]{6}", bloque.group(1)))
-        self.assertTrue(colores, "ESTILO_TEMA no tiene colores")
-        for ruta, texto in textos().items():
-            copiados = sorted(c for c in colores if c in texto.upper())
-            self.assertFalse(copiados, f"{ruta} copia colores de temas {copiados}: se leen de ESTILO_TEMA en el sitio")
-
-
 class ListaOnu(unittest.TestCase):
-    MARCA = "PNUMA"  # nombre que solo aparece en la lista "Nunca ONU ni BID"
-
     def lista(self):
         texto = leer(SKILL_LINKEDIN)
         seccion = re.search(r"## Nunca ONU ni BID \(única lista\)(.*?)(\n## |\Z)", texto, re.S)
         self.assertIsNotNone(seccion, "La skill post-vacante-linkedin no tiene la sección 'Nunca ONU ni BID (única lista)'")
         return seccion.group(1)
-
-    def test_una_sola_copia(self):
-        """La lista vive solo en la skill; las tareas la leen de ahí."""
-        con_lista = sorted(r for r, t in textos().items() if self.MARCA in t)
-        self.assertEqual(con_lista, [os.path.relpath(SKILL_LINKEDIN, RAIZ)],
-                         "La lista 'Nunca ONU ni BID' está copiada: déjala solo en la skill post-vacante-linkedin")
 
     def test_nombra_cada_organizacion_onu_del_radar(self):
         """Si el Radar suma una organización de la ONU, la lista tiene que nombrarla."""

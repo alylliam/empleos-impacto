@@ -1,0 +1,49 @@
+{
+  "que_es": "Registro de datos que viven en un solo lugar (mejora 9.3.2, 20/12/2026). Lo lee la prueba radar/unicos_test.py en cada cambio: si una huella aparece fuera de su lugar, avisa. Cada fila necesita una huella (texto que solo está en su lugar) o una prueba propia. Al crear o mover un dato que no debe copiarse, sumar su fila aquí (cierre obligatorio de CLAUDE.md).",
+  "datos": [
+    {
+      "dato": "Colores de los temas",
+      "lugar": ["site/index.html"],
+      "huellas": ["#FFB39B", "#B9E68A", "#F5C451", "#8FD3F4", "#CBBEFF"],
+      "excepciones": {
+        "boletin/correo.mjs": "Copia encontrada el 20/12/2026 al crear este registro. Pendiente: Lily decide si se arregla."
+      }
+    },
+    {
+      "dato": "Lista \"Nunca ONU ni BID\" de LinkedIn",
+      "lugar": ["claude/skills/post-vacante-linkedin/SKILL.md"],
+      "huellas": ["BID Lab o IDB Lab"],
+      "prueba": "radar/copias_test.py"
+    },
+    {
+      "dato": "Nombres de los temas",
+      "lugar": ["suscripcion/opciones.js"],
+      "prueba": "scripts/sitio.test.mjs"
+    },
+    {
+      "dato": "Plazos (15 días abierta, Nueva, Cierra pronto)",
+      "lugar": ["boletin/calce.mjs"],
+      "prueba": "scripts/sitio.test.mjs"
+    },
+    {
+      "dato": "Letras de la marca",
+      "lugar": ["boletin/marca.mjs", "site/fuentes"],
+      "prueba": "scripts/sitio.test.mjs"
+    },
+    {
+      "dato": "Lista de países",
+      "lugar": ["radar/util.py", "suscripcion/opciones.js"],
+      "prueba": "scripts/paises.test.mjs"
+    },
+    {
+      "dato": "Créditos de fotos",
+      "lugar": ["site/fotos/CREDITOS.md"],
+      "prueba": "scripts/creditos.test.mjs"
+    },
+    {
+      "dato": "Datos que se guardan de cada suscriptor",
+      "lugar": ["suscripcion/brevo.js"],
+      "prueba": "suscripcion/suscripcion.test.mjs"
+    }
+  ]
+}

@@ -79,6 +79,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | fuentes-desde-la-mac | Mac, lunes y jueves | `repo/claude/tareas/fuentes-desde-la-mac.md`, `radar/bloqueadas.py` e INSTRUCCIONES-CLAUDE.md |
 | carruseles-del-lunes | Mac, viernes | `repo/claude/tareas/carruseles-del-lunes.md` y skill post-vacante-linkedin |
 | lista-cierran-28-12 | Mac, una vez: mié 23/12 17:00 Chile (post del lun 28/12, feriado de Lily) | Skill post-vacante-linkedin |
+| revisar-fuentes-pendientes-21-12 | Mac, una vez: lun 21/12 17:00 hora de la Mac | Organizaciones propuestas en Notion (las "Por revisar" de la tanda del 19/12) |
 | Workflows de GitHub | GitHub | Ver `.github/workflows/` |
 
 ### 5. Fuera de Claude

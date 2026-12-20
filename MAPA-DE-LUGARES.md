@@ -32,7 +32,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | `radar/INSTRUCCIONES-CLAUDE.md` | Reglas para cargar vacantes: qué es de impacto, campos, Estado, descartes. Única copia (19/12) | Rutina "Radar de empleos (nuevo)" en la nube, la Bandeja y Fuentes desde la Mac |
 | `claude/skills/` | Skills `post-vacante-linkedin` (con `generar.py`) y `simplificar` (20/12: busca lo que está en dos lados o sin uso y lo propone; sus criterios, en "Qué cuenta como duplicación", son la única copia y `CLAUDE.md` apunta ahí). La skill `agregar-vacantes` se borró el 20/12: su receta pasó a `claude/tareas/bandeja-de-vacantes.md`. En la Mac, `.claude/skills` es un acceso directo aquí | Lily y las tareas de la Mac |
 | `claude/unicos.json` | Registro de datos que viven en un solo lugar: dato, lugar y huella o prueba propia | `radar/unicos_test.py` (pruebas de GitHub), el cierre obligatorio de `CLAUDE.md`, y el detector de duplicaciones y `/simplificar` (respetan sus excepciones; el registro cuida lo ya decidido dentro del repo, el detector busca lo nuevo en todos lados) |
-| `claude/tareas/` | Lo que hace cada tarea de la Mac (Bandeja, Fuentes desde la Mac, Carruseles del lunes) | Las tareas de la Mac, que bajan lo último y leen su archivo |
+| `claude/tareas/` | Lo que hace cada tarea de la Mac (Bandeja, Fuentes desde la Mac, Carruseles del lunes, Mejora continua) | Las tareas de la Mac, que bajan lo último y leen su archivo |
 | `radar/GUIA.md`, `README.md` | Cómo funciona todo, horarios, carpetas | Lily y Claude |
 | `site/index.html` | La página principal: textos, filtros, etiquetas, mezcla de portada (ver "Partes del sitio") | Público |
 | `site/privacidad.html` | La política de privacidad: qué datos se guardan, para qué, quién más los trata, cuánto tiempo y los derechos. Debe nombrar cada dato de `CAMPOS` en `suscripcion/brevo.js` (lo revisa `suscripcion.test.mjs`) | Público |
@@ -55,6 +55,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Radar · Descartadas | Vacantes revisadas y no cargadas (para no repetirlas) |
 | Radar · Corridas | Historial de cada corrida (no se edita) |
 | Bandeja de vacantes (`collection://42c57661-8de0-816b-975d-000b1fb81fde`) | Links que Lily guarda para cargar |
+| Mejora continua (`collection://43c57661-8de0-81e8-85af-000bd6a38894`) | Una fila por viernes: lo que encontró la tarea mejora-continua (qué está bien, qué revisar, preguntas y la decisión de Lily, números y copias encontradas) |
 | Métricas semanales | Números de cada semana: sitio (Cloudflare) y boletín (Brevo, solo lectura), los llena `scripts/metricas.mjs` cada lunes; columnas nuevas = Notion (con "Fuente: …" en su descripción, 19/12) + `metricas.mjs` |
 | Manejo de datos brevo (`42d57661-8de0-81ba-9a74-cd059bb2a51c`) | Qué hacer si alguien pide ver, corregir o borrar sus datos. Desde el 19/12 no copia la lista de campos: apunta a la política de privacidad y a `CAMPOS` |
 | Página "Empleos con Impacto LATAM" y "3. Documentación" | Resumen del proyecto y documentos de trabajo |
@@ -83,6 +84,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | bandeja-de-vacantes | Mac, lunes a viernes 9:00 y 15:00 (1 h antes de cada Radar) | `repo/claude/tareas/bandeja-de-vacantes.md` (baja lo último antes; tiene adentro la receta de carga a mano, única copia) |
 | fuentes-desde-la-mac | Mac, lunes y jueves | `repo/claude/tareas/fuentes-desde-la-mac.md`, `radar/bloqueadas.py` e INSTRUCCIONES-CLAUDE.md |
 | carruseles-del-lunes | Mac, viernes | `repo/claude/tareas/carruseles-del-lunes.md` y skill post-vacante-linkedin |
+| mejora-continua | Mac, viernes 16:30 Chile (13:30 hora de la Mac); el primer viernes del mes suma la revisión del mes | `repo/claude/tareas/mejora-continua.md`, `claude/unicos.json`, este mapa; escribe en la base Mejora continua |
 | lista-cierran-28-12 | Mac, una vez: mié 23/12 17:00 Chile (post del lun 28/12, feriado de Lily) | Skill post-vacante-linkedin |
 | revisar-fuentes-pendientes-21-12 | Mac, una vez: lun 21/12 17:00 hora de la Mac | Organizaciones propuestas en Notion (las "Por revisar" de la tanda del 19/12), PADF en pausa y las 23 "Revisión manual" de la ficha técnica con su propuesta |
 | Workflows de GitHub | GitHub | Ver `.github/workflows/` |

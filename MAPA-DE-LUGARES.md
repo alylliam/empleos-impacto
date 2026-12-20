@@ -59,7 +59,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Mejora continua (`collection://43c57661-8de0-81e8-85af-000bd6a38894`) | Una fila por viernes: lo que encontró la tarea mejora-continua (qué está bien, qué revisar, preguntas y la decisión de Lily, números y copias encontradas) |
 | Métricas semanales | Números de cada semana: sitio (Cloudflare) y boletín (Brevo, solo lectura), los llena `scripts/metricas.mjs` cada lunes; columnas nuevas = Notion (con "Fuente: …" en su descripción, 19/12) + `metricas.mjs` |
 | Manejo de datos brevo (`42d57661-8de0-81ba-9a74-cd059bb2a51c`) | Qué hacer si alguien pide ver, corregir o borrar sus datos. Desde el 19/12 no copia la lista de campos: apunta a la política de privacidad y a `CAMPOS` |
-| Página "Empleos con Impacto LATAM" y "3. Documentación" | Resumen del proyecto y documentos de trabajo |
+| Página "Empleos con Impacto LATAM" | Ordenada el 20/12 en 6 secciones: 1. Vacantes (Vacantes Nuevas, Bandeja, Descartadas), 2. Organizaciones (ficha técnica, una sola vez, con sus vistas "Por estado" y "Por tipo"; Organizaciones propuestas), 3. Seguimiento (Corridas, Métricas semanales, Mejora continua), 4. Boletín (Manejo de datos brevo), 5. Ideas (Monetización, Impact Jobs LATAM, Benchmark) y 6. Archivo (lo viejo, no se edita). Arriba, el aviso 🆘 con el link a `EMERGENCIAS.md`. Los procesos y la caja fuerte buscan cada base por su número, no por su lugar en la página: una base nueva va dentro de esta página (así la integración la puede leer) y, si debe respaldarse, también en `BASES` de `respaldo.py` (repo `empleos-respaldo`) |
 
 ### 3. Carpeta local "Claude-Job Board" (Mac)
 

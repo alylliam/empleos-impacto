@@ -34,6 +34,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | `claude/unicos.json` | Registro de datos que viven en un solo lugar: dato, lugar y huella o prueba propia | `radar/unicos_test.py` (pruebas de GitHub), el cierre obligatorio de `CLAUDE.md`, y el detector de duplicaciones y `/simplificar` (respetan sus excepciones; el registro cuida lo ya decidido dentro del repo, el detector busca lo nuevo en todos lados) |
 | `claude/tareas/` | Lo que hace cada tarea de la Mac (Bandeja, Fuentes desde la Mac, Carruseles del lunes, Mejora continua) | Las tareas de la Mac, que bajan lo último y leen su archivo |
 | `radar/GUIA.md`, `README.md` | Cómo funciona todo, horarios, carpetas | Lily y Claude |
+| `EMERGENCIAS.md` | Guía corta "si pasa esto, haz esto" (claves, base de Notion borrada, Mac rota, sitio caído, dominio, Lily ausente) y la caja fuerte (20/12, mejora 10.3) | Lily, con link desde la página principal de Notion |
 | `site/index.html` | La página principal: textos, filtros, etiquetas, mezcla de portada (ver "Partes del sitio") | Público |
 | `site/privacidad.html` | La política de privacidad: qué datos se guardan, para qué, quién más los trata, cuánto tiempo y los derechos. Debe nombrar cada dato de `CAMPOS` en `suscripcion/brevo.js` (lo revisa `suscripcion.test.mjs`) | Público |
 | `site/fotos/` | Fotos de la portada, de cada tema y de Acerca de; sus autores y licencias en `site/fotos/CREDITOS.md` | Sitio |
@@ -97,6 +98,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Brevo | Suscriptores y envío del boletín |
 | Cloudflare | Workers de suscripción y clics, Web Analytics |
 | LinkedIn | Página de empresa y posts publicados |
+| GitHub `alylliam/empleos-respaldo` (privado) | Caja fuerte: copia diaria (~4:00 Chile) de las 8 bases de Notion en `bases/` (CSV y JSON), `ULTIMA-COPIA.md` con la fecha; historial en sus commits. Programa `respaldo.py` (lista de bases en `BASES`) y `.github/workflows/respaldo.yml`; secreto propio `NOTION_TOKEN`. La tarea mejora-continua revisa la fecha cada viernes (20/12, mejora 10.3) |
 | Memoria de Claude | `estado-actual.md` (lo de hoy y los pendientes) y una nota por decisión, con su porqué |
 
 ## Partes del sitio (empleosconimpacto.com)
@@ -147,4 +149,6 @@ Cómo se ve la página, de arriba a abajo, y de dónde saca cada parte lo que mu
 | Diseño o marca | `marca/`; `site/index.html` y `site/privacidad.html`; color de un tema: `ESTILO_TEMA` en `index.html` y `COL` en `boletin/correo.mjs`; letras en `site/fuentes/`; `boletin/marca.mjs` (correos y página de la suscripción; con eso cambian solos la bienvenida, el diario, el semanal, la confirmación y la página de confirmar o darse de baja); skill post-vacante-linkedin; memoria. Una letra nueva: sumar su archivo a `site/fuentes/` y a `ARCHIVOS` en `marca.mjs` |
 | Datos de suscriptores (un campo nuevo en Brevo, otro plazo, otra herramienta que reciba datos) | `CAMPOS` en `suscripcion/brevo.js` (la única lista; `brevo()` no guarda campos que no estén ahí); `site/privacidad.html` (la prueba `suscripcion.test.mjs` exige que nombre cada campo); `README.md` si cambia una herramienta; memoria |
 | Cambio de etapa o pendiente resuelto (algo se abre, se cierra o se decide) | Memoria: `estado-actual.md` (la única "LEER PRIMERO"), HECHO en la nota de origen, HISTORIAL e índice `MEMORY.md` si una nota queda vieja; `README.md` si nombra la etapa; `CLAUDE.md` tiene la regla y `.claude/hooks/revisar-memoria.sh` avisa si se desordena |
-| Servicio o herramienta nueva | Workflows y secretos de GitHub; `README.md`; este mapa; memoria |
+| Servicio o herramienta nueva | Workflows y secretos de GitHub; `README.md`; `EMERGENCIAS.md` (si puede fallar o vence); este mapa; memoria |
+| Base nueva de Notion (o se borra una) | `BASES` en `respaldo.py` del repo `empleos-respaldo` (si no, la caja fuerte no la copia; la integración "Empleos Impacto" debe estar conectada a la base); la lista de Notion de este mapa |
+| Clave de Notion (`NOTION_TOKEN`) cambia | **Copia conocida:** el secreto vive en dos repos, `empleos-impacto` y `empleos-respaldo` (aceptado por Lily con la propuesta 10.3 el 20/12: así la caja fuerte no depende del repo público); cambiarla en los dos. Ver `EMERGENCIAS.md` |

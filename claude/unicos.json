@@ -97,6 +97,15 @@
       "huellas": [
         "(máximo 7 por tanda)"
       ]
+    },
+    {
+      "dato": "Guía de emergencias (si pasa esto, haz esto)",
+      "lugar": [
+        "EMERGENCIAS.md"
+      ],
+      "huellas": [
+        "Lo vas a notar así"
+      ]
     }
   ]
 }

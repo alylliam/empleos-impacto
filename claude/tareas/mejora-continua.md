@@ -25,6 +25,7 @@ Carpeta del proyecto: /Users/lilliam/Documents/LYL/Claude-Job Board (el repo est
 - GitHub: `~/.local/bin/gh run list -L 100` y cuenta las corridas con falla por workflow. Avisos abiertos: `~/.local/bin/gh issue list`.
 - Tareas de la Mac: con las herramientas de tareas programadas (listar tareas y sus corridas), cuáles no corrieron cuando les tocaba o terminaron con error.
 - Radar: en Notion, base "Radar · Corridas", días hábiles sin corrida de las 10:00 o de las 16:00.
+- Caja fuerte (copia diaria de Notion, repo privado `alylliam/empleos-respaldo`, ver `EMERGENCIAS.md`): `~/.local/bin/gh run list -R alylliam/empleos-respaldo -L 7` y `~/.local/bin/gh api repos/alylliam/empleos-respaldo/contents/ULTIMA-COPIA.md -q .content | base64 -d`. Si la última copia tiene más de 2 días o alguna base dice FALLÓ, es "Revisar". Anota siempre "Última copia: <fecha>" en Qué está bien o en Qué revisar.
 
 **Números**
 - Suscriptores reales: última fila de "Métricas semanales" en Notion, menos los 3 correos de prueba de Lily. Meta: 100 al 31/1/2027.

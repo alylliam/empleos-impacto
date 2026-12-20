@@ -160,6 +160,7 @@ FUENTES = [
     F("Habitat for Humanity International", "habitat", "Habitat for Humanity", ONG, [DS], lambda: P.workday("habitat.wd12.myworkdayjobs.com", "habitat", "External")),
     F("MSF – Médicos Sin Fronteras", "msf", "Médicos Sin Fronteras (MSF)", ONG, [DS], lambda: P.recruitee(["msf", "medecinssansfrontiereswaca"])),
     F("TECHO", "techo", "TECHO", ONG, [DS], lambda: P.wordpress("https://techo.org/wp-json/wp/v2/talento-techo?per_page=20"), americas=True),
+    # PADF: PAUSADA en la ficha (Por decidir) el 19/12: P.ultipro usa */JobBoardView, que el robots.txt de UKG prohíbe.
     F("PADF – Fundación Panamericana para el Desarrollo", "padf", "PADF (Fundación Panamericana para el Desarrollo)", ONG, [DS], lambda: P.ultipro("https://recruiting.ultipro.com/PAN1010PADF/JobBoard/6653db0e-77c4-4ff9-873d-4746a2327353"), americas=True),
     F("HIAS", "hias", "HIAS", ONG, [DS], lambda: P.clearcompany("3fc09a8a-81c3-bc36-68b7-85c7db454e52")),
     # Su sitio bloquea robots (Cloudflare), pero publican en Oracle, que se lee directo (19/12/2026)

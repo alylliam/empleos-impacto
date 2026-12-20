@@ -141,7 +141,8 @@ def recruitee(cuentas):
 
 
 def ultipro(base):
-    """UKG (UltiPro). base: https://recruiting.ultipro.com/<EMPRESA>/JobBoard/<id>"""
+    """UKG (UltiPro). OJO: el robots.txt de recruiting.ultipro.com prohíbe */JobBoardView (esta lista); no activar fuentes con este lector.
+    base: https://recruiting.ultipro.com/<EMPRESA>/JobBoard/<id>"""
     out, skip = [], 0
     while True:
         d = bajar_json(base + "/JobBoardView/LoadSearchResults", metodo="POST", datos={"opportunitySearch": {

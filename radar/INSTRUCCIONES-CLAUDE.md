@@ -44,7 +44,7 @@ El archivo tiene `resumen`, `candidatas`, `paginas_con_cambios` y `fuentes`. Si 
 
 ## 2. Decidir cada candidata
 
-Las secciones 2, 3 y 4 son las únicas reglas de qué se carga. Las leen también la Bandeja, `/agregar-vacantes` y Fuentes desde la Mac: si una regla cambia, se cambia aquí y en ningún otro lugar.
+Las secciones 2, 3 y 4 son las únicas reglas de qué se carga. Las leen también la Bandeja y Fuentes desde la Mac: si una regla cambia, se cambia aquí y en ningún otro lugar.
 
 Para cada candidata, una de tres:
 
@@ -81,7 +81,7 @@ Pistas que trae cada candidata: `motivo_ubicacion` (latam / region / remoto), `p
 
 ### Modalidad
 
-Es la única regla de modalidad. La usan también la Bandeja y `/agregar-vacantes`. Cada candidata trae `modalidad_sugerida` y `modalidad_razon`, que el Radar calcula leyendo el aviso **completo**, en este orden:
+Es la única regla de modalidad. La usa también la Bandeja. Cada candidata trae `modalidad_sugerida` y `modalidad_razon`, que el Radar calcula leyendo el aviso **completo**, en este orden:
 
 1. **Lo que marca el portal** (remoto, híbrido o presencial).
 2. **Lo que dice el aviso.** "Home based", "teletrabajo" o "lugar de residencia del consultor" es remoto, aunque nombre una ciudad o sede. "Office-based", "on-site" o "presencial" es presencial. "Not remote" o "sin teletrabajo" también es presencial. "Remote sensing" o "zonas remotas" no cuentan.

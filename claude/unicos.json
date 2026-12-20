@@ -70,6 +70,24 @@
         "suscripcion/brevo.js"
       ],
       "prueba": "suscripcion/suscripcion.test.mjs"
+    },
+    {
+      "dato": "Receta para cargar vacantes encontradas a mano (leer el aviso, ID única, Fuente, Notas)",
+      "lugar": [
+        "claude/tareas/bandeja-de-vacantes.md"
+      ],
+      "huellas": [
+        "ilga-lac:<id de Drive>"
+      ]
+    },
+    {
+      "dato": "Qué cuenta como duplicación (criterios del detector y de /simplificar)",
+      "lugar": [
+        "claude/skills/simplificar/SKILL.md"
+      ],
+      "huellas": [
+        "## Qué cuenta como duplicación"
+      ]
     }
   ]
 }

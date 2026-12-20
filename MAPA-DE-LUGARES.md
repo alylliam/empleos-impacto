@@ -29,9 +29,9 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | `radar/sitios.py`, `radar/plataformas.py` | Lectores de cada sitio o plataforma | Radar |
 | `radar/bloqueadas.py`, `radar/leer_mac.py` | Fuentes que fallan desde GitHub y se leen desde la Mac | Tarea "fuentes-desde-la-mac" |
 | `radar/certificados/intermedios.pem` | Certificados intermedios que algunos sitios no envían (AECID); `util.bajar` los usa solo si falla la verificación, y `probar-fuentes.yml` los prueba | Radar (GitHub) |
-| `radar/INSTRUCCIONES-CLAUDE.md` | Reglas para cargar vacantes: qué es de impacto, campos, Estado, descartes. Única copia (19/12) | Rutina "Radar de empleos (nuevo)" en la nube, la Bandeja, `/agregar-vacantes` y Fuentes desde la Mac |
-| `claude/skills/` | Skills `agregar-vacantes` (sin copia de las reglas: lee INSTRUCCIONES-CLAUDE.md) y `post-vacante-linkedin` (con `generar.py`). En la Mac, `.claude/skills` es un acceso directo aquí | `agregar-vacantes`: solo la Bandeja (Lily ya no la llama: sube los links a la Bandeja de Notion, 20/12). `post-vacante-linkedin`: Lily y las tareas de la Mac |
-| `claude/unicos.json` | Registro de datos que viven en un solo lugar: dato, lugar y huella o prueba propia | `radar/unicos_test.py` (pruebas de GitHub) y el cierre obligatorio de `CLAUDE.md` |
+| `radar/INSTRUCCIONES-CLAUDE.md` | Reglas para cargar vacantes: qué es de impacto, campos, Estado, descartes. Única copia (19/12) | Rutina "Radar de empleos (nuevo)" en la nube, la Bandeja y Fuentes desde la Mac |
+| `claude/skills/` | Skills `post-vacante-linkedin` (con `generar.py`) y `simplificar` (20/12: busca lo que está en dos lados o sin uso y lo propone; sus criterios, en "Qué cuenta como duplicación", son la única copia y `CLAUDE.md` apunta ahí). La skill `agregar-vacantes` se borró el 20/12: su receta pasó a `claude/tareas/bandeja-de-vacantes.md`. En la Mac, `.claude/skills` es un acceso directo aquí | Lily y las tareas de la Mac |
+| `claude/unicos.json` | Registro de datos que viven en un solo lugar: dato, lugar y huella o prueba propia | `radar/unicos_test.py` (pruebas de GitHub), el cierre obligatorio de `CLAUDE.md`, y el detector de duplicaciones y `/simplificar` (respetan sus excepciones; el registro cuida lo ya decidido dentro del repo, el detector busca lo nuevo en todos lados) |
 | `claude/tareas/` | Lo que hace cada tarea de la Mac (Bandeja, Fuentes desde la Mac, Carruseles del lunes) | Las tareas de la Mac, que bajan lo último y leen su archivo |
 | `radar/GUIA.md`, `README.md` | Cómo funciona todo, horarios, carpetas | Lily y Claude |
 | `site/index.html` | La página principal: textos, filtros, etiquetas, mezcla de portada (ver "Partes del sitio") | Público |
@@ -63,7 +63,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 
 | Lugar | Qué tiene |
 |---|---|
-| `CLAUDE.md` | Esta regla, para que toda sesión la lea |
+| `CLAUDE.md` | Esta regla, el detector de duplicaciones (avisar al final en "Para simplificar", sin cambiar; 20/12) y la regla de estado, para que toda sesión la lea |
 | `.claude/settings.json`, `.claude/hooks/revisar-memoria.sh` | Aviso al comenzar cada conversación si la memoria se desordena (más de una "LEER PRIMERO", estado viejo, nota fuera del índice) |
 | `.claude/launch.json` | Vistas previas locales (vacío desde el 19/12) |
 | `.claude/skills` | Acceso directo a `repo/claude/skills/` (desde el 19/12 las skills viven en GitHub). Ojo: la carpeta está en iCloud; si aparece "skills 2", renombrarla a "skills" |
@@ -80,7 +80,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 |---|---|---|
 | Radar de empleos (nuevo), `trig_012Kmt4CcsMkCjKXE87kVEbk` | Nube, lunes a viernes 10:00 y 16:00 | `radar/INSTRUCCIONES-CLAUDE.md` desde el repo |
 | Explorador de organizaciones, `trig_01YMtv6z8Rp78g9Y1DWZaDyU` | Nube, ARCHIVADA el 19/12 (no servía; Lily busca a mano por tandas). No se reactiva | Su prompt quedó en `archivo/explorador-prompt.md` (carpeta local) |
-| bandeja-de-vacantes | Mac, lunes a viernes 9:00 y 15:00 (1 h antes de cada Radar) | `repo/claude/tareas/bandeja-de-vacantes.md` (baja lo último antes) y skill agregar-vacantes |
+| bandeja-de-vacantes | Mac, lunes a viernes 9:00 y 15:00 (1 h antes de cada Radar) | `repo/claude/tareas/bandeja-de-vacantes.md` (baja lo último antes; tiene adentro la receta de carga a mano, única copia) |
 | fuentes-desde-la-mac | Mac, lunes y jueves | `repo/claude/tareas/fuentes-desde-la-mac.md`, `radar/bloqueadas.py` e INSTRUCCIONES-CLAUDE.md |
 | carruseles-del-lunes | Mac, viernes | `repo/claude/tareas/carruseles-del-lunes.md` y skill post-vacante-linkedin |
 | lista-cierran-28-12 | Mac, una vez: mié 23/12 17:00 Chile (post del lun 28/12, feriado de Lily) | Skill post-vacante-linkedin |
@@ -135,8 +135,8 @@ Cómo se ve la página, de arriba a abajo, y de dónde saca cada parte lo que mu
 | Cambio | Lugares |
 |---|---|
 | Sumar o sacar una organización | Lugares: `radar/fuentes.py` o `radar/vigilancia.py` con su lector en `sitios.py` (el código queda limpio: lo que sale se borra, no se comenta); ficha técnica (Estado y Notas, es el interruptor del Radar y del catálogo del sitio); Organizaciones propuestas (decisión y porqué); vacantes vigentes en Vacantes (a Descartar si sale). Pasos: `bloqueadas.py` solo si se lee desde la Mac; si es de la ONU, sumarla a la lista "Nunca ONU ni BID" de la skill post-vacante-linkedin (`copias_test.py` lo exige); republicar el sitio; memoria |
-| Regla de qué se carga (impacto, país, pasantías, modalidad) | `radar/INSTRUCCIONES-CLAUDE.md` (única copia; la skill agregar-vacantes y las tareas solo la leen); descripciones de campos en Vacantes; memoria |
-| Etiquetas o campos (tipo de organización, vertical, país, estado) | Opciones en Vacantes y en la ficha técnica; `radar/fuentes.py`; `radar/INSTRUCCIONES-CLAUDE.md`; skill agregar-vacantes; `site/index.html` (filtros); `boletin/calce.mjs`; `suscripcion/opciones.js`; skill post-vacante-linkedin; memoria |
+| Regla de qué se carga (impacto, país, pasantías, modalidad) | `radar/INSTRUCCIONES-CLAUDE.md` (única copia; las tareas solo la leen); descripciones de campos en Vacantes; memoria |
+| Etiquetas o campos (tipo de organización, vertical, país, estado) | Opciones en Vacantes y en la ficha técnica; `radar/fuentes.py`; `radar/INSTRUCCIONES-CLAUDE.md`; `claude/tareas/bandeja-de-vacantes.md`; `site/index.html` (filtros); `boletin/calce.mjs`; `suscripcion/opciones.js`; skill post-vacante-linkedin; memoria |
 | Horarios | Workflows de GitHub; rutinas en la nube; tareas de la Mac; `README.md`; `radar/GUIA.md`; textos del sitio o del boletín que nombren la hora; memoria |
 | Lista de países (sumar o sacar un país) | Opción de País en Vacantes (Notion); `radar/util.py` (PAISES y sus alias); `suscripcion/opciones.js` (REGIONES; la prueba `scripts/paises.test.mjs` exige que sea igual a la del Radar); republicar el sitio; memoria. País nunca lleva "Otro" ni "Remoto" |
 | Textos públicos (nombre, lema, promesas) | `site/index.html`; `site/privacidad.html`; `boletin/`; `suscripcion/`; `marca/`; página de LinkedIn; memoria |

@@ -14,20 +14,19 @@ Todo lo dibuja `generar.py` (en esta carpeta). La skill decide qué datos van y 
 - Títulos en **IBM Plex Serif**; datos en **Familjen Grotesk**. El título se achica solo si es largo.
 - **El tema se escribe en una pastilla de color** arriba a la derecha. Los datos (ubicación, modalidad, idioma) usan el mismo color. La fecha de cierre resalta en navy. Los colores de cada tema no se escriben aquí ni en generar.py: generar.py los lee de `ESTILO_TEMA` en `site/index.html` (19/12/2026); para cambiar un color, se cambia solo en el sitio.
 
-  | Tema | Pastilla |
-  |---|---|
-  | Naturaleza | #B9E68A |
-  | Clima | #8FD3F4 |
-  | Desarrollo Social | #FFB39B |
-  | Agro | #F5C451 |
-  | Finanzas | #CBBEFF |
-
 - **Una pastilla por país** (desde el 2/12): si la vacante tiene varios países, cada uno va en su propia pastilla, nunca juntos separados por comas. Si no hay país, va la región en una sola pastilla.
 - Las slides de vacante siempre van en pergamino.
 - **Grupo "nuevas"**: portada y slide final en verde. **Grupo "cierran"** (cierran esta semana): portada y slide final en navy. La lista en slides va siempre en navy (ver abajo).
 - El slide final nunca menciona los filtros del sitio (pedido de Lily, 9/12/2026).
 - **Lista en slides** (aprobada por Lily el 18/12/2026): en vez de una slide por vacante, hasta 4 vacantes por slide (1 a 4 vacantes: 1 slide; 5 a 8: 2; 9 a 10: 3), siempre en **navy** (nuevas y cierran), **sin banderas**, con las vacantes centradas entre el título y el pie, y una slide final para que nos sigan ("Encuentra la tuya" o "Aún estás a tiempo" + "Síguenos para no perderte ninguna vacante."). Sin PDF: PNG sueltos.
 - Nunca guiones largos (– ni —): el generador los cambia por "-".
+
+## Nunca ONU ni BID (única lista)
+
+Decisión de Lily (3/12/2026): en LinkedIn nunca van vacantes de la ONU ni del BID. En la web sí aparecen. Esta es la única copia de la lista: las tareas de la Mac la leen aquí y no la copian (una prueba de GitHub, `radar/copias_test.py`, avisa si aparece copiada o si le falta una organización de la ONU que el Radar lee).
+
+- Excluye las vacantes con Tipo de organización "ONU" o "Multilateral / Banco de Desarrollo".
+- Por si el tipo viene vacío o mal puesto, excluye también las que en Empresa/Organización digan: ONU, UN, Naciones Unidas, United Nations, PNUD, UNDP, PNUMA, UNEP, UNICEF, UNESCO, OIM, IOM, OMM, WMO, FAO, PMA, WFP, OIT, ILO, OPS, PAHO, OMS, WHO, CEPAL, ECLAC, ONU Mujeres, UN Women, ITC, BID, IDB, BID Invest, BID Lab o IDB Lab.
 
 ## Formatos
 
@@ -51,7 +50,7 @@ Carrusel y lista van a `posts-linkedin/AA-MM-DD/`. Los posts sueltos van a `post
 
 ## Pasos
 
-1. **Elegir las vacantes.** Lily dice cuáles van; nunca las elijas por ella. **Nunca ONU ni BID** en LinkedIn (Tipo de organización "ONU" o "Multilateral / Banco de Desarrollo", ni organizaciones como PNUD, UNICEF, OIM, CEPAL, BID, BID Invest, BID Lab). Para "cierran esta semana", busca en la base Vacantes de Notion las publicadas con cierre entre hoy y el domingo, sin ONU ni BID, y muéstraselas antes de generar. Cada vez que le muestres candidatas, pon siempre el link de cada vacante para que ella la revise (pedido de Lily, 17/12/2026). Máximo 10 vacantes en Cierran y 8 en Nuevas.
+1. **Elegir las vacantes.** Lily dice cuáles van; nunca las elijas por ella. **Nunca ONU ni BID** en LinkedIn (ver la sección "Nunca ONU ni BID" más abajo). Para "cierran esta semana", busca en la base Vacantes de Notion las publicadas con cierre entre hoy y el domingo, sin ONU ni BID, y muéstraselas antes de generar. Cada vez que le muestres candidatas, pon siempre el link de cada vacante para que ella la revise (pedido de Lily, 17/12/2026). Máximo 10 vacantes en Cierran y 8 en Nuevas.
 
 2. **Leer los datos de Notion** con el conector. Si Lily trae un link, captura o texto de una vacante que no está en Notion, usa esos datos tal cual.
 

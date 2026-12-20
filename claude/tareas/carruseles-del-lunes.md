@@ -20,7 +20,7 @@ Reglas fijas (no esperes a que Lily las recuerde):
 Base Vacantes: collection://89de640a-9552-465f-82f9-59ee24e9539e
 Estados publicados (los únicos que pueden ir): Nueva, Abierta, Cierra en 7 días, Cierra en 2 días. Nunca Por revisar, Descartar ni Cerrada.
 
-**Nunca ONU ni BID** (decisión de Lily, 3/12): excluye las vacantes con Tipo de organización "ONU" o "Multilateral / Banco de Desarrollo". Por si el tipo viene vacío o mal puesto, excluye también las que en Empresa/Organización digan ONU, UN, Naciones Unidas, United Nations, PNUD, UNDP, PNUMA, UNEP, UNICEF, UNESCO, OIM, IOM, OMM, WMO, CEPAL, ECLAC, ONU Mujeres, UN Women, ITC, BID, IDB, BID Invest, BID Lab o IDB Lab. Usa filter_properties con solo las columnas necesarias para que el resultado no sea enorme.
+**Nunca ONU ni BID** (decisión de Lily, 3/12): excluye las vacantes que dice la sección "Nunca ONU ni BID" de la skill post-vacante-linkedin (la única lista; no la copies aquí). Usa filter_properties con solo las columnas necesarias para que el resultado no sea enorme.
 
 A. "Cierran esta semana" (grupo cierran): candidatas = vacantes publicadas con Deadline entre LUNES y DOMINGO, ambos incluidos, ordenadas por Deadline. Si hay duplicados (mismo cargo y mismo link o mismo aviso), muéstralos una sola vez.
 

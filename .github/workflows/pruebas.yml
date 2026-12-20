@@ -3,7 +3,7 @@ name: Pruebas
 # Revisa el código cada vez que se sube un cambio. No usa Notion ni publica nada.
 on:
   push:
-    paths: ['radar/**', 'scripts/**', 'boletin/**', 'suscripcion/**', 'site/**', '.github/workflows/**']
+    paths: ['radar/**', 'scripts/**', 'boletin/**', 'suscripcion/**', 'site/**', 'claude/**', '.github/workflows/**']
 
 permissions:
   contents: read

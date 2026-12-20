@@ -10,7 +10,7 @@ Lily pide una tanda de un tema; Claude revisa unas 20 organizaciones, propone la
 ## 1. Tema de la tanda
 
 - Si Lily nombra un tema, se usa ese.
-- Si no, proponle **3 temas** de a una pregunta (cuadro de opciones). Para elegirlos, mira qué ya se buscó: la columna "Búsqueda" de Organizaciones propuestas (paso 2) y la nota de memoria `explorador-organizaciones.md`. Prefiere temas que sumen lo que falta: verticales con pocas fuentes, países o tipos de organización poco cubiertos, y organizaciones que no sean de la ONU (meta: ONU bajo 40% a fines de enero 2027).
+- Si no, proponle **3 temas** de a una pregunta (cuadro de opciones). Para elegirlos, mira qué ya se buscó: la columna "Búsqueda" de Organizaciones propuestas (paso 2) y la nota de memoria `busqueda-organizaciones.md`. Prefiere temas que sumen lo que falta: verticales con pocas fuentes, países o tipos de organización poco cubiertos, y organizaciones que no sean de la ONU (meta: ONU bajo 40% a fines de enero 2027).
 
 ## 2. Leer antes de buscar
 
@@ -71,6 +71,6 @@ Sigue la fila "Sumar o sacar una organización" de `repo/MAPA-DE-LUGARES.md` (es
 2. Probar la lectura sin Notion (que traiga vacantes o, si hoy no hay, que responda bien) y correr las pruebas de `.github/workflows/pruebas.yml`.
 3. Ficha técnica: fila nueva "En el radar" con Company Unique ID igual al prefijo del código, Nombre público, Otros nombres, Tipo de organización, Plataforma, Forma de lectura y URL.
 4. Subir a GitHub (commit en main) y republicar el sitio para que el catálogo la muestre.
-5. Memoria: sumar la tanda a `explorador-organizaciones.md` y, si cambia el número de fuentes activas, a `estado-actual.md`.
+5. Memoria: sumar la tanda a `busqueda-organizaciones.md` y, si cambia el número de fuentes activas, a `estado-actual.md`.
 
 Termina con la lista de cierre de `CLAUDE.md`: **Cambié**, **Revisé y quedó igual** y **Pruebas**.

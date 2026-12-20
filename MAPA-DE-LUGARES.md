@@ -69,7 +69,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | `.claude/launch.json` | Vistas previas locales (vacío desde el 19/12) |
 | `.claude/skills` | Acceso directo a `repo/claude/skills/` (desde el 19/12 las skills viven en GitHub). Ojo: la carpeta está en iCloud; si aparece "skills 2", renombrarla a "skills" |
 | `posts-linkedin/` | Posts ya hechos (historial) y propuestas de diseño |
-| `mapa-procesos/` | Mapa de procesos: la versión vigente es el artifact que nombra `LEEME.txt`; `revision-manual-semanal-propuesta.md` es una propuesta del 4/12 que no se hizo (las fuentes manuales quedaron en pausa), es historial |
+| `mapa-procesos/` | Mapa de procesos: la versión vigente es el artifact que nombra `LEEME.txt` (`index.html` es su copia local: si cambia el artifact, cambiarla igual; procesos en la sección 1 y skills en la 2); `revision-manual-semanal-propuesta.md` es una propuesta del 4/12 que no se hizo (las fuentes manuales quedaron en pausa), es historial |
 | `propuesta-organizaciones/` | Propuesta de la sección de organizaciones del sitio (9/12; se publicó el 10/12). Historial, no se edita |
 | `radar-mac/` | Salida de las fuentes leídas desde la Mac (se regenera sola) |
 | `archivo/` | Versiones viejas (historial, no se edita). Desde el 19/12 incluye `vista-previa/` (copia de ensayo del sitio y del boletín) y `explorador-prompt.md` |
@@ -136,7 +136,7 @@ Cómo se ve la página, de arriba a abajo, y de dónde saca cada parte lo que mu
 
 | Cambio | Lugares |
 |---|---|
-| Sumar o sacar una organización | Lugares: `radar/fuentes.py` o `radar/vigilancia.py` con su lector en `sitios.py` (el código queda limpio: lo que sale se borra, no se comenta); ficha técnica (Estado y Notas, es el interruptor del Radar y del catálogo del sitio); Organizaciones propuestas (decisión y porqué); vacantes vigentes en Vacantes (a Descartar si sale). Pasos: `bloqueadas.py` solo si se lee desde la Mac; si es de la ONU, sumarla a la lista "Nunca ONU ni BID" de la skill post-vacante-linkedin (`copias_test.py` lo exige); republicar el sitio; memoria |
+| Sumar o sacar una organización | La skill `buscar-organizaciones` sigue esta fila al sumar las aprobadas de una tanda. Lugares: `radar/fuentes.py` o `radar/vigilancia.py` con su lector en `sitios.py` (el código queda limpio: lo que sale se borra, no se comenta); ficha técnica (Estado y Notas, es el interruptor del Radar y del catálogo del sitio); Organizaciones propuestas (decisión y porqué); vacantes vigentes en Vacantes (a Descartar si sale). Pasos: `bloqueadas.py` solo si se lee desde la Mac; si es de la ONU, sumarla a la lista "Nunca ONU ni BID" de la skill post-vacante-linkedin (`copias_test.py` lo exige); republicar el sitio; memoria |
 | Regla de qué se carga (impacto, país, pasantías, modalidad) | `radar/INSTRUCCIONES-CLAUDE.md` (única copia; las tareas solo la leen); descripciones de campos en Vacantes; memoria |
 | Etiquetas o campos (tipo de organización, vertical, país, estado) | Opciones en Vacantes y en la ficha técnica; `radar/fuentes.py`; `radar/INSTRUCCIONES-CLAUDE.md`; `claude/tareas/bandeja-de-vacantes.md`; `site/index.html` (filtros); `boletin/calce.mjs`; `suscripcion/opciones.js`; skill post-vacante-linkedin; memoria |
 | Horarios | Workflows de GitHub; rutinas en la nube; tareas de la Mac; `README.md`; `radar/GUIA.md`; textos del sitio o del boletín que nombren la hora; memoria |

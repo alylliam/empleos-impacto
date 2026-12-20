@@ -24,13 +24,13 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 
 | Lugar | Qué tiene | Quién lo usa |
 |---|---|---|
-| `radar/fuentes.py` | Las fuentes que lee el Radar: nombre, prefijo de ID, tipo de organización, verticales, lector | Radar (GitHub) y las búsquedas de organizaciones por tandas (para no proponer repetidas) |
-| `radar/vigilancia.py` | Páginas de texto libre que se vigilan | Radar y búsquedas por tandas |
+| `radar/fuentes.py` | Las fuentes que lee el Radar: nombre, prefijo de ID, tipo de organización, verticales, lector | Radar (GitHub) y la skill `buscar-organizaciones` (tandas) (para no proponer repetidas) |
+| `radar/vigilancia.py` | Páginas de texto libre que se vigilan | Radar y la skill `buscar-organizaciones` |
 | `radar/sitios.py`, `radar/plataformas.py` | Lectores de cada sitio o plataforma | Radar |
 | `radar/bloqueadas.py`, `radar/leer_mac.py` | Fuentes que fallan desde GitHub y se leen desde la Mac | Tarea "fuentes-desde-la-mac" |
 | `radar/certificados/intermedios.pem` | Certificados intermedios que algunos sitios no envían (AECID); `util.bajar` los usa solo si falla la verificación, y `probar-fuentes.yml` los prueba | Radar (GitHub) |
 | `radar/INSTRUCCIONES-CLAUDE.md` | Reglas para cargar vacantes: qué es de impacto, campos, Estado, descartes. Única copia (19/12) | Rutina "Radar de empleos (nuevo)" en la nube, la Bandeja y Fuentes desde la Mac |
-| `claude/skills/` | Skills `post-vacante-linkedin` (con `generar.py`) y `simplificar` (20/12: busca lo que está en dos lados o sin uso y lo propone; sus criterios, en "Qué cuenta como duplicación", son la única copia y `CLAUDE.md` apunta ahí). La skill `agregar-vacantes` se borró el 20/12: su receta pasó a `claude/tareas/bandeja-de-vacantes.md`. En la Mac, `.claude/skills` es un acceso directo aquí | Lily y las tareas de la Mac |
+| `claude/skills/` | Skills `post-vacante-linkedin` (con `generar.py`), `buscar-organizaciones` (20/12: tandas por tema para sumar organizaciones al Radar, de buscar a conectar; reemplaza al Explorador archivado) y `simplificar` (20/12: busca lo que está en dos lados o sin uso y lo propone; sus criterios, en "Qué cuenta como duplicación", son la única copia y `CLAUDE.md` apunta ahí). La skill `agregar-vacantes` se borró el 20/12: su receta pasó a `claude/tareas/bandeja-de-vacantes.md`. En la Mac, `.claude/skills` es un acceso directo aquí | Lily y las tareas de la Mac |
 | `claude/unicos.json` | Registro de datos que viven en un solo lugar: dato, lugar y huella o prueba propia | `radar/unicos_test.py` (pruebas de GitHub), el cierre obligatorio de `CLAUDE.md`, y el detector de duplicaciones y `/simplificar` (respetan sus excepciones; el registro cuida lo ya decidido dentro del repo, el detector busca lo nuevo en todos lados) |
 | `claude/tareas/` | Lo que hace cada tarea de la Mac (Bandeja, Fuentes desde la Mac, Carruseles del lunes, Mejora continua) | Las tareas de la Mac, que bajan lo último y leen su archivo |
 | `radar/GUIA.md`, `README.md` | Cómo funciona todo, horarios, carpetas | Lily y Claude |
@@ -51,7 +51,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 |---|---|
 | Vacantes Nuevas (`collection://89de640a-9552-465f-82f9-59ee24e9539e`) | Cada vacante. Opciones de Estado, País, Región, Tipo de organización, Modalidad, Vertical, Enfoque de impacto, Idioma. Las descripciones de los campos explican cada uno |
 | Sitios Web - Auditoría de APIs = ficha técnica (`collection://c7a3f02c-834f-4cdc-bb1b-40cbda4ebbe9`) | Una fila por fuente. Su Estado decide si el Radar la lee ("En el radar") y el sitio arma el catálogo de organizaciones con ella |
-| Radar · Organizaciones propuestas (`collection://42c57661-8de0-818e-87b9-000bead6feaa`) | Organizaciones propuestas en las búsquedas por tandas y su decisión |
+| Radar · Organizaciones propuestas (`collection://42c57661-8de0-818e-87b9-000bead6feaa`) | Todas las organizaciones revisadas en las tandas de la skill `buscar-organizaciones`: Por revisar (propuesta), Descartada (con Motivo) o Aprobada; columnas Vertical y Motivo desde el 20/12 |
 | Radar · Descartadas | Vacantes revisadas y no cargadas (para no repetirlas) |
 | Radar · Corridas | Historial de cada corrida (no se edita) |
 | Bandeja de vacantes (`collection://42c57661-8de0-816b-975d-000b1fb81fde`) | Links que Lily guarda para cargar |
@@ -80,7 +80,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Tarea | Dónde | Qué lee |
 |---|---|---|
 | Radar de empleos (nuevo), `trig_012Kmt4CcsMkCjKXE87kVEbk` | Nube, lunes a viernes 10:00 y 16:00 | `radar/INSTRUCCIONES-CLAUDE.md` desde el repo |
-| Explorador de organizaciones, `trig_01YMtv6z8Rp78g9Y1DWZaDyU` | Nube, ARCHIVADA el 19/12 (no servía; Lily busca a mano por tandas). No se reactiva | Su prompt quedó en `archivo/explorador-prompt.md` (carpeta local) |
+| Explorador de organizaciones, `trig_01YMtv6z8Rp78g9Y1DWZaDyU` | Nube, ARCHIVADA el 19/12 (no servía; desde el 20/12 las tandas se hacen con Lily con la skill `buscar-organizaciones`). No se reactiva | Su prompt quedó en `archivo/explorador-prompt.md` (carpeta local) |
 | bandeja-de-vacantes | Mac, lunes a viernes 9:00 y 15:00 (1 h antes de cada Radar) | `repo/claude/tareas/bandeja-de-vacantes.md` (baja lo último antes; tiene adentro la receta de carga a mano, única copia) |
 | fuentes-desde-la-mac | Mac, lunes y jueves | `repo/claude/tareas/fuentes-desde-la-mac.md`, `radar/bloqueadas.py` e INSTRUCCIONES-CLAUDE.md |
 | carruseles-del-lunes | Mac, viernes | `repo/claude/tareas/carruseles-del-lunes.md` y skill post-vacante-linkedin |

@@ -88,6 +88,15 @@
       "huellas": [
         "## Qué cuenta como duplicación"
       ]
+    },
+    {
+      "dato": "Receta para buscar organizaciones nuevas por tandas (criterios para proponer, campos de Organizaciones propuestas, cómo se le muestra a Lily)",
+      "lugar": [
+        "claude/skills/buscar-organizaciones/SKILL.md"
+      ],
+      "huellas": [
+        "(máximo 7 por tanda)"
+      ]
     }
   ]
 }

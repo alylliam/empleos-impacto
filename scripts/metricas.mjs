@@ -217,7 +217,7 @@ async function main() {
     'Alerta del boletín': texto(b.alerta),
     'Inactivos (90 días sin clic)': { number: b.inactivos },
   };
-  console.log(JSON.stringify({ visitas: v, semanaAnterior: antes.visitas, clics: c, abiertas, boletin: b }, null, 2));
+  console.log(JSON.stringify({ visitas: v, clics: c, abiertas, boletin: b }, null, 2));
   if (SIMULAR) { console.log('Simulación: no se escribió en Notion.'); return; }
   await notion('pages', { parent: { database_id: DB }, properties: fila });
   console.log('Fila creada en Notion.');

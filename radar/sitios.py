@@ -2,6 +2,8 @@
 import html as htmlmod
 import json
 import re
+import threading
+import time
 import urllib.parse
 import xml.etree.ElementTree as ET
 
@@ -67,20 +69,47 @@ def unicef():
     out, vistos = [], set()
     for p in (1, 2, 3):
         t = bajar("https://jobs.unicef.org/jobs/search?query=LACR&page=%d" % p)
-        for href, txt, _ in _anclas(t):
-            if "/jobs/" not in href or "search" in href or "lacr" not in href.lower():
-                continue
+        if not t.strip():  # UNICEF frenó la consulta (HTTP 202 vacío)
+            if p == 1:
+                raise FalloFuente("UNICEF respondió vacío (freno para robots)")
+            break  # se quedan las de las páginas anteriores
+        anclas = [(h, x, pos) for h, x, pos in _anclas(t)
+                  if "/jobs/" in h and "search" not in h and "lacr" in h.lower()]
+        for i, (href, txt, pos) in enumerate(anclas):
             url = href if href.startswith("http") else "https://jobs.unicef.org" + href
             if url in vistos:
                 continue
             vistos.add(url)
+            # La lista trae "Closing at: 5 Jan 2027" en el bloque de cada vacante (hasta el link de la siguiente).
+            fin = next((q for h, _, q in anclas[i + 1:] if h != href), len(t))
             slug = url.rstrip("/").rsplit("/", 1)[-1]
             m = re.search(r"(00\d{6})", slug)
             aviso = {"id": m.group(1) if m else slug, "titulo": txt or slug.replace("-", " "), "url": url,
-                     "ubicacion": slug.replace("-", " "), "publicado": None, "cierre": None, "descripcion": ""}
-            aviso["detalle"] = _detalle_jsonld(url, usar_cierre=False)
+                     "ubicacion": slug.replace("-", " "), "publicado": None,
+                     "cierre": cierre_en_texto(texto(t[pos:fin])), "descripcion": ""}
+            aviso["detalle"] = _unicef_detalle(url)
             out.append(aviso)
     return out
+
+
+_UNICEF_UNO_A_LA_VEZ = threading.Lock()
+
+
+def _unicef_detalle(url):
+    """UNICEF frena a los robots: si se le piden varias páginas seguidas responde vacío (HTTP 202)
+    y la vacante quedaba sin fecha de cierre (20/12/2026). Se piden de a una, con pausa,
+    y si llega vacía se espera y se intenta una vez más. La fecha sale del texto ("Closing at: 5 Jan 2027"):
+    su validThrough es el vencimiento del aviso en el portal, no el cierre."""
+    base = _detalle_jsonld(url, usar_cierre=False)
+
+    def f(a):
+        with _UNICEF_UNO_A_LA_VEZ:
+            for espera in (2, 30):
+                time.sleep(espera)
+                base(a)
+                if a.get("descripcion"):
+                    return
+    return f
 
 
 def _detalle_jsonld(url, usar_cierre=True, sufijo=""):

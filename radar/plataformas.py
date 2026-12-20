@@ -397,7 +397,7 @@ def wordpress(url, campo_titulo="title"):
     return out
 
 
-_PAL_CIERRE = r"(deadline|closing date|close[sd]? on|apply by|applications? (?:will )?close|fecha l[ií]mite|fecha m[aá]xima|plazo|cierre|hasta el|prazo|data limite|date limite|until)"
+_PAL_CIERRE = r"(deadline|closing date|closing at|close[sd]? on|apply by|applications? (?:will )?close|fecha l[ií]mite|fecha m[aá]xima|plazo|cierre|hasta el|prazo|data limite|date limite|until)"
 
 
 def _cierre_en_texto(t, formato_num="DMY"):

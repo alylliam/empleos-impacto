@@ -5,8 +5,9 @@
 //      hace 2 días o menos (sin fecha de publicación: la Nueva del sitio), mismo orden y mezcla, hasta el tope del diario.
 //   2. Saca ONU y BID (la lista vive solo en la skill post-vacante-linkedin) y las que ya se propusieron otro día.
 //   3. Abre cada link en el momento (radar/calidad.py: mirar_pagina) y deja fuera las que no abren o dicen cerrada.
-//   4. Arma el texto con generar.py --formato recien y se lo manda por correo a Lily (CORREO_PRUEBA).
-//   MODO=auto   → lo normal. MODO=prueba → manda el correo igual, aunque ya haya salido hoy, y no guarda nada.
+//   4. Arma el texto con generar.py --formato recien y lo deja en recien/AA-MM-DD.txt de la rama boletin-estado.
+//      La Mac lo copia sola a Drive (scripts/recien-a-drive.sh): LinkedIn/AA-MM-DD/recien-publicadas.txt (Lily, 21/12/2026).
+//   MODO=auto   → lo normal. MODO=prueba → arma el texto igual, aunque ya haya salido hoy, y no marca nada como propuesto.
 import { spawnSync } from 'node:child_process';
 import { readFileSync, writeFileSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -14,7 +15,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { enChile, recienPublicadas, restar } from './calce.mjs';
 import { TOPES, leerActualizado } from './correo.mjs';
-import { conGithub, guardarArchivo, leerArchivo } from './estado.mjs';
+import { conGithub, guardarArchivo, leerArchivo, shaDe } from './estado.mjs';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SKILL = join(RAIZ, 'claude', 'skills', 'post-vacante-linkedin');
@@ -56,10 +57,8 @@ export function problema(m, hoy) {
 const comoEntrada = v => ({ titulo: v.t, organizacion: v.o, pais: v.p || [], region: v.r, modalidad: v.m, vertical: v.v || [], idiomas: v.i || [], cierre: v.dl || null, link: v.u });
 
 async function main() {
-  const { BREVO_API_KEY: CLAVE, GITHUB_TOKEN, GITHUB_REPOSITORY: REPO, MODO = 'auto' } = process.env;
-  const PARA = (process.env.CORREO_PRUEBA || '').trim();
-  for (const [k, v] of Object.entries({ CLAVE, PARA, GITHUB_TOKEN, REPO })) if (!v) { console.error('Falta', k); process.exit(1); }
-  const { brevo } = await import('../suscripcion/brevo.js');
+  const { GITHUB_TOKEN, GITHUB_REPOSITORY: REPO, MODO = 'auto' } = process.env;
+  for (const [k, v] of Object.entries({ GITHUB_TOKEN, REPO })) if (!v) { console.error('Falta', k); process.exit(1); }
   const salir = (txt, error) => { console.log(txt); process.exit(error ? 1 : 0); };
   const prueba = MODO === 'prueba';
   const { dia: hoy, hora } = enChile();
@@ -89,33 +88,29 @@ async function main() {
     });
   }
 
-  let cuerpo, asunto;
+  let cuerpo;
   if (!elegidas.length) {
-    asunto = 'Recién publicadas: hoy no hay post';
     cuerpo = `Hoy no hay vacantes recién publicadas que pasen la revisión (sin ONU ni BID, publicadas hace 2 días o menos y con el link abierto).`;
   } else {
     const dir = mkdtempSync(join(tmpdir(), 'recien-')), entrada = join(dir, 'entrada.json');
     writeFileSync(entrada, JSON.stringify(elegidas.map(comoEntrada)));
     const r = spawnSync('python3', [join(SKILL, 'generar.py'), entrada, '--formato', 'recien', '--fecha', hoy], { encoding: 'utf8' });
     if (r.status !== 0) salir('generar.py falló: ' + r.stderr, true);
-    asunto = `Recién publicadas: ${elegidas.length} para LinkedIn`;
     cuerpo = 'Copia desde la línea "Recién publicadas" hasta los hashtags y súbelo a LinkedIn.\n\n' + r.stdout.trim();
   }
   if (fuera.length) cuerpo += '\n\n---\nQuedaron fuera porque el link ya no sirve (revísalas en Notion):\n' + fuera.map(x => '- ' + x).join('\n');
   if (sinMirar.length) cuerpo += '\n\n---\nQuedaron fuera porque su sitio no dejó revisarlas hoy (no es un error, no hay que hacer nada):\n' + sinMirar.map(x => '- ' + x).join('\n');
-  await brevo(CLAVE, 'POST', '/smtp/email', {
-    sender: { name: 'Empleos con Impacto LATAM', email: 'boletin@empleosconimpacto.com' }, to: [{ email: PARA }],
-    subject: (prueba ? '[Prueba] ' : '') + asunto, textContent: cuerpo, tags: ['linkedin-recien'],
-  });
+  const archivo = `recien/${hoy.slice(2)}.txt`;
+  await guardarArchivo(gh, archivo, cuerpo + '\n', await shaDe(gh, archivo), 'Recién publicadas ' + hoy);
   console.log(cuerpo);
-  if (prueba) salir('Prueba: correo enviado, no se guardó nada.');
+  if (prueba) salir(`Prueba: texto guardado en ${archivo}, no se marcó nada como propuesto.`);
 
   estado.ultimo = hoy;
   for (const v of elegidas) estado.propuestas[v.u] = hoy;
   const viejo = restar(hoy, 30);
   for (const u in estado.propuestas) if (estado.propuestas[u] < viejo) delete estado.propuestas[u];
   await guardarArchivo(gh, ARCHIVO, estado, guardado?.sha, 'Recién publicadas ' + hoy);
-  salir(`Correo enviado con ${elegidas.length} vacantes.`);
+  salir(`Texto guardado en ${archivo} con ${elegidas.length} vacantes.`);
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) await main();

@@ -1,5 +1,6 @@
 name: LinkedIn - Recién publicadas
-# Post diario de LinkedIn "Recién publicadas" (pedido de Lily, 21/12/2026): le llega por correo, listo para copiar.
+# Post diario de LinkedIn "Recién publicadas" (pedido de Lily, 21/12/2026): deja el texto en recien/AA-MM-DD.txt de la rama
+# boletin-estado y la Mac lo copia a Drive (scripts/recien-a-drive.sh). Lily lo copia y lo sube.
 # Lo arranca actualizar.yml al terminar de publicar; boletin/linkedin.mjs decide si toca (lunes a viernes, una vez al día,
 # después de la publicación del Radar de la mañana). La corrida de las 12:30 es por si GitHub no lo arrancó.
 on:
@@ -9,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: 'auto = lo normal. prueba = manda el correo igual y no guarda nada'
+        description: 'auto = lo normal. prueba = arma el texto igual y no marca nada como propuesto'
         type: choice
         options: [auto, prueba]
 permissions:
@@ -31,8 +32,6 @@ jobs:
       - run: node boletin/linkedin.mjs
         env:
           MODO: ${{ inputs.modo || 'auto' }}
-          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
-          CORREO_PRUEBA: ${{ secrets.CORREO_PRUEBA }}
           GITHUB_TOKEN: ${{ github.token }}
       - if: failure() && inputs.modo != 'prueba'
         run: |

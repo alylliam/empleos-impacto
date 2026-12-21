@@ -151,7 +151,7 @@ Cada sospechosa trae `motivos` y lo que dice su página: `http` (código), `cier
 | `desaparecio` | Su fuente se leyó bien hoy y la vacante ya no está en la lista |
 | `operativo` | El título es de un puesto operativo (regla del paso 2) |
 | `postulacion` | El link lleva al formulario para postular, no a la descripción |
-| `repetida` | Mismo título, organización y país que otra publicada |
+| `repetida` | Mismo título, organización y país que otra publicada (une los "Otros nombres" de la ficha técnica y no mira el orden de las palabras del título) |
 | `sin_cierre` | No tiene Deadline |
 
 Para cada una, una de cuatro (con notion-update-page sobre la fila de `notion`):

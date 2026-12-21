@@ -54,6 +54,20 @@ class Motivos(unittest.TestCase):
         d, e = vac(id_unica="d", titulo="Officer (Legal Affairs)"), vac(id_unica="e", titulo="Officer (Public Policy)")
         self.assertEqual(calidad.repetidas_de([d, e]), set())
 
+    def test_repetidas_con_otros_nombres_y_otro_orden(self):
+        ficha = [{"nombre": "Oficina de Apoyo de la ONU en Haití (UNSOH)", "publico": "", "estado": "En el radar",
+                  "otros": "UN Support Office in Haiti (UNSOH); UNSOH"},
+                 {"nombre": "Otra", "publico": "", "estado": "Fuera", "otros": "HIAS"}]
+        nombres = calidad.nombres_oficiales(ficha)
+        a = vac(id_unica="a", titulo="Casual Labourer (Manœuvre)", empresa="UN Support Office in Haiti (UNSOH)")
+        b = vac(id_unica="b", titulo="Manœuvre/Casual Labourer", empresa="Oficina de Apoyo de la ONU en Haití (UNSOH)")
+        c = vac(id_unica="c", titulo="Casual Labourer (Manœuvre)", empresa="HIAS")
+        self.assertEqual(calidad.repetidas_de([a, b, c], nombres), {"a", "b"})
+        self.assertEqual(calidad.repetidas_de([a, b, c]), set())   # sin ficha, los nombres no se unen
+        ficha[0]["otros"] += "; ONU (Haití)"
+        self.assertNotIn("onu", calidad.nombres_oficiales(ficha))  # "ONU (Haití)" no se vuelve "ONU"
+        self.assertNotIn("hias", nombres)                          # las "Fuera" no cuentan
+
 
 class SinComparar(unittest.TestCase):
     def test_lista_que_no_calza_no_se_usa(self):

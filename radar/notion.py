@@ -86,11 +86,12 @@ def leer_conocidas():
 
 
 def leer_ficha():
-    """Estado de cada fuente en la ficha técnica: [{nombre, estado, prefijos}]."""
+    """Estado de cada fuente en la ficha técnica: [{nombre, publico, otros, estado, prefijos}]."""
     out = []
     for pg in _todas(FICHA):
         P = pg["properties"]
         pref = _txt(P.get("Company Unique ID"))
-        out.append({"nombre": _txt(P.get("Fuente")), "estado": ((P.get("Estado") or {}).get("select") or {}).get("name"),
+        out.append({"nombre": _txt(P.get("Fuente")), "publico": _txt(P.get("Nombre público")),
+                    "otros": _txt(P.get("Otros nombres")), "estado": ((P.get("Estado") or {}).get("select") or {}).get("name"),
                     "prefijos": {x.strip().lower() for x in pref.split(",") if x.strip()}})
     return out

@@ -10,7 +10,8 @@ Qué mira en cada vacante publicada:
   - postulacion:   el link lleva al formulario para postular, no a la descripción
   - operativo:     el título es de un puesto operativo (lista EXCLUIR de radar.py)
   - sin_cierre:    no tiene Deadline
-  - repetida:      mismo título, organización y país que otra publicada
+  - repetida:      mismo título, organización y país que otra publicada. Los distintos nombres de una organización
+                   ("Otros nombres" de la ficha técnica) cuentan como uno, y en el título no importa el orden de las palabras
 A cada sospechosa le suma lo que dice su página (código HTTP, fecha de cierre encontrada, aviso de cerrada y un extracto),
 porque Claude no abre páginas en la nube.
 """
@@ -67,12 +68,34 @@ def motivos_de(v, leidas, excluido, repetidas, hoy):
     return out
 
 
-def repetidas_de(publicadas):
+def _completo(s):
+    """norm() sin perder lo que va entre paréntesis: "ONU (Haití)" y "ONU (Panamá)" no son lo mismo."""
+    return norm(re.sub(r"[()\[\]/]", " ", s or ""))
+
+
+def nombres_oficiales(ficha):
+    """{nombre normalizado: nombre público} según la ficha técnica. Misma regla que scripts/catalogo.mjs (el sitio):
+    Nombre público (o Fuente) y Otros nombres separados por ";"; sin las "Fuera"; si un nombre choca, manda la "En el radar"."""
+    out = {}
+    for f in sorted((x for x in ficha or [] if x.get("nombre") and x.get("estado") != "Fuera"),
+                    key=lambda x: x.get("estado") != "En el radar"):
+        oficial = (f.get("publico") or f["nombre"]).strip()
+        for n in [oficial, f["nombre"]] + (f.get("otros") or "").split(";"):
+            if _completo(n):
+                out.setdefault(_completo(n), oficial)
+    return out
+
+
+def repetidas_de(publicadas, nombres=None):
     """ID única de las publicadas que comparten título, organización y país con otra."""
+    nombres = nombres or {}
     grupos = {}
     for v in publicadas:
         # el título se compara con lo que va entre paréntesis: "(Legal Affairs)" y "(Public Policy)" son cargos distintos
-        k = (norm(re.sub(r"[()\[\]]", " ", v.get("titulo") or "")), norm(v.get("empresa")), norm(" ".join(sorted(v.get("paises") or []))))
+        # y sin importar el orden: "Casual Labourer (Manœuvre)" y "Manœuvre/Casual Labourer" son el mismo
+        titulo = " ".join(sorted(_completo(v.get("titulo")).split()))
+        empresa = v.get("empresa")
+        k = (titulo, norm(nombres.get(_completo(empresa), empresa)), norm(" ".join(sorted(v.get("paises") or []))))
         if k[0]:
             grupos.setdefault(k, []).append(v.get("id_unica"))
     return {i for ids in grupos.values() if len(ids) > 1 for i in ids}
@@ -96,15 +119,16 @@ def mirar_pagina(url):
     return info
 
 
-def revisar(publicadas, leidas, excluido, hoy, manana, saltar_prefijos=(), hilos=12):
+def revisar(publicadas, leidas, excluido, hoy, manana, saltar_prefijos=(), hilos=12, ficha=None):
     """Devuelve {"publicadas", "sospechosas", "total_sospechosas", "links_revisados"}.
 
     publicadas: filas de Vacantes con Estado publicado (ver notion.leer_conocidas), con prefijo, clave y url_norm.
     leidas: {prefijo: {"claves": set, "urls": set}} de las fuentes leídas hoy sin error y con avisos.
     manana: True en la corrida de la mañana (revisa 404 de las que no se pueden mirar en su lista).
     saltar_prefijos: fuentes que GitHub no puede abrir (se leen desde la Mac).
+    ficha: filas de notion.leer_ficha(), para unir los distintos nombres de una organización.
     """
-    repetidas = repetidas_de(publicadas)
+    repetidas = repetidas_de(publicadas, nombres_oficiales(ficha))
     # Fuentes cuya lista no sirve para comparar: si menos de la mitad de sus publicadas aparece hoy en la lista,
     # el lector usa otra clave o trae solo una parte (pasa con el BID). Ahí no se usa "desaparecio".
     sin_comparar = []

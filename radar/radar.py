@@ -405,7 +405,7 @@ def main():
     revision = None
     if not args.sin_notion and not solo:
         try:
-            revision = calidad.revisar(publicadas_de(filas), leidas, excluido, hoy(), not tarde, saltar_prefijos=set(FUENTES_MAC))
+            revision = calidad.revisar(publicadas_de(filas), leidas, excluido, hoy(), not tarde, saltar_prefijos=set(FUENTES_MAC), ficha=ficha)
         except Exception as e:  # noqa: BLE001
             revision = {"error": "%s: %s" % (type(e).__name__, str(e)[:150])}
 

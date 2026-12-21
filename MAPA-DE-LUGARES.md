@@ -100,7 +100,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Cloudflare | Workers de suscripción y clics, Web Analytics |
 | LinkedIn | Página de empresa y posts publicados |
 | GitHub `alylliam/empleos-respaldo` (privado) | Caja fuerte: copia diaria (~4:00 Chile) de las 8 bases de Notion en `bases/` (CSV y JSON), `ULTIMA-COPIA.md` con la fecha; historial en sus commits. Programa `respaldo.py` (lista de bases en `BASES`) y `.github/workflows/respaldo.yml`; secreto propio `NOTION_TOKEN`. La tarea mejora-continua revisa la fecha cada viernes (20/12, mejora 10.3) |
-| Memoria de Claude | `estado-actual.md` (lo de hoy y los pendientes) y una nota por decisión, con su porqué |
+| Memoria de Claude | `estado-actual.md` (lo de hoy y los pendientes, máximo 2 líneas por punto; el detalle en la nota de origen) y una nota por decisión, con su porqué |
 
 ## Partes del sitio (empleosconimpacto.com)
 

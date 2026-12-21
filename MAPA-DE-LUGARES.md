@@ -83,7 +83,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 |---|---|---|
 | Radar de empleos (nuevo), `trig_012Kmt4CcsMkCjKXE87kVEbk` | Nube, lunes a viernes 10:00 y 16:00 | `radar/INSTRUCCIONES-CLAUDE.md` desde el repo |
 | Explorador de organizaciones, `trig_01YMtv6z8Rp78g9Y1DWZaDyU` | Nube, ARCHIVADA el 19/12 (no servía; desde el 20/12 las tandas se hacen con Lily con la skill `buscar-organizaciones`). No se reactiva | Su prompt quedó en `archivo/explorador-prompt.md` (carpeta local) |
-| bandeja-de-vacantes | Mac, lunes a viernes 9:00 y 15:00 (1 h antes de cada Radar) | `repo/claude/tareas/bandeja-de-vacantes.md` (baja lo último antes; tiene adentro la receta de carga a mano, única copia) |
+| bandeja-de-vacantes | Mac, lunes a viernes 15:00 (1 h antes del Radar de las 16:00; la de las 9:00 se quitó el 21/12) | `repo/claude/tareas/bandeja-de-vacantes.md` (baja lo último antes; tiene adentro la receta de carga a mano, única copia) |
 | fuentes-desde-la-mac | Mac, lunes y jueves | `repo/claude/tareas/fuentes-desde-la-mac.md`, `radar/bloqueadas.py` e INSTRUCCIONES-CLAUDE.md |
 | carruseles-del-lunes | Mac, viernes | `repo/claude/tareas/carruseles-del-lunes.md` y skill post-vacante-linkedin |
 | mejora-continua | Mac, viernes 16:30 Chile (13:30 hora de la Mac); el primer viernes del mes suma la revisión del mes | `repo/claude/tareas/mejora-continua.md`, `claude/unicos.json`, este mapa; escribe en la base Mejora continua |

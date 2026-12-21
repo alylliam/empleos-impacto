@@ -1,9 +1,9 @@
 """Vigía de la Bandeja de vacantes (mejora 7, 4/12/2026).
 
-La Bandeja se procesa en el Mac de lunes a viernes a las 9:00 y a las 15:00 Chile (la de las 9:00
-desde el 18/12/2026). Si el Mac estaba apagado, los links quedan esperando y nadie se entera.
-Este script lo corre vigia.yml en sus dos turnos: a las 11:15 revisa la corrida de las 9:00 (links
-guardados antes de las 8:30) y a las 17:15 la de las 15:00 (links guardados antes de las 14:30).
+La Bandeja se procesa en el Mac de lunes a viernes a las 15:00 Chile (desde el 21/12/2026 ya no a las
+9:00: a esa hora el Mac suele estar dormido). Si el Mac estaba apagado, los links quedan esperando y
+nadie se entera. vigia.yml lo corre en sus dos turnos, pero solo revisa en el de las 17:15 (links
+guardados antes de las 14:30); a las 11:15 no revisa, porque lo de la mañana espera a las 15:00.
 Si quedó alguno en Pendiente (o sin Estado), deja "PROBLEMA: ..." en bandeja.txt y el workflow abre
 un aviso (issue) que llega por correo.
 
@@ -31,10 +31,8 @@ def escribir(lineas):
 def main():
     ahora = datetime.datetime.now(CHILE)
     forzar = "--forzar" in sys.argv
-    if ahora.hour >= 17 or (forzar and ahora.hour >= 15):
+    if ahora.hour >= 17 or forzar:
         turno, hora_bandeja, corte_h = "tarde", "15:00", 14
-    elif ahora.hour >= 11 or forzar:
-        turno, hora_bandeja, corte_h = "mañana", "9:00", 8
     else:
         turno = None
     if not forzar and (ahora.weekday() >= 5 or turno is None):

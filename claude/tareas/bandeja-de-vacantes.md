@@ -8,7 +8,7 @@ Lily no está mirando. **No le preguntes nada mientras trabajas.** Todo lo que h
 Desde el 20/12 este archivo es la única receta para cargar vacantes encontradas a mano (antes estaba en la skill /agregar-vacantes, que se borró).
 
 ## 0. ¿Toca correr?
-Corre dos veces al día, de lunes a viernes, una hora antes de cada Radar: a las 9:00 de Chile (Radar de las 10:00) y a las 15:00 de Chile (Radar de las 16:00). Por eso se dispara a las 6:00, 7:00, 12:00 y 13:00 hora del Mac, para calzar en verano y en invierno. Corre `TZ='America/Santiago' date '+%H'`. Si NO da 09 ni 15, termina de inmediato sin hacer nada y sin mensaje (salvo que Lily te haya arrancado a mano con "Run now": en ese caso sigue igual).
+Corre una vez al día, de lunes a viernes, a las 15:00 de Chile (una hora antes del Radar de las 16:00). Desde el 21/12 ya no corre a las 9:00: a esa hora la Mac suele estar dormida y la corrida no avanza (decisión de Lily). Por eso se dispara a las 12:00 y 13:00 hora del Mac, para calzar en verano y en invierno. Corre `TZ='America/Santiago' date '+%H'`. Si NO da 15, termina de inmediato sin hacer nada y sin mensaje (salvo que Lily te haya arrancado a mano con "Run now": en ese caso sigue igual).
 
 ## 1. Bases y reglas
 

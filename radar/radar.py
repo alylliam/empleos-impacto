@@ -111,10 +111,21 @@ EXCLUIR = ["general application", "future opportunities", "talent pool", "talent
            # convocatorias Roster (bancos de postulantes), decisión de Lily 4/12/2026
            "roster", "rosters",
            # pasantías y fellows (decisión de Lily, 4/12/2026)
-           "practica profesional", "practicas profesionales", "intern", "interns", "pasante", "practicante", "estagiario", "estagiaria", "pessoa estagiaria", "fellow", "fellows"]
+           "practica profesional", "practicas profesionales", "intern", "interns", "pasante", "practicante", "estagiario", "estagiaria", "pessoa estagiaria", "fellow", "fellows",
+           # puestos operativos de apoyo, sin perfil profesional (decisión de Lily, 21/12/2026; la regla está en INSTRUCCIONES-CLAUDE.md,
+           # aquí van solo los títulos obvios: el resto lo decide Claude con esa regla)
+           "conductor", "conductora", "conductores", "chofer", "choferes", "driver", "drivers", "motorista", "motoristas", "condutor", "condutora",
+           "guardia", "guardias", "vigilante", "vigilantes", "security guard", "personal de limpieza", "auxiliar de limpieza", "aseo", "cleaner",
+           "conserje", "cocinero", "cocinera", "jardinero", "jardinera", "mensajero", "mensajera", "operario", "operaria"]
 # Solo se marcan para que Claude decida
 PALABRAS_FUERA = ["fellowship", "internship", "pasantia", "pasantias", "estagio", "practicas profesionales", "beca", "scholarship", "grant", "premio", "award", "licitacion", "request for proposal",
                   "call for proposals", "expression of interest", "reoi", "auditoria externa", "tender"]
+
+
+def excluido(titulo):
+    """True si el título trae una palabra de EXCLUIR (se descarta sin pasar a Claude)."""
+    t = " " + norm(titulo) + " "
+    return any((" " + norm(x) + " ") in t for x in EXCLUIR)
 
 
 def tipo_dudoso(a):
@@ -245,7 +256,7 @@ def main():
             if not a.get("id") or not a.get("url"):
                 e["fuera"] += 1
                 continue
-            if any((" " + norm(x) + " ") in (" " + norm(a.get("titulo")) + " ") for x in EXCLUIR):
+            if excluido(a.get("titulo")):
                 e["fuera"] += 1
                 continue
             if f.get("clave") == "ref" and a.get("ref"):

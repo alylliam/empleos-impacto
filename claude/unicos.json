@@ -106,6 +106,15 @@
       "huellas": [
         "Lo vas a notar así"
       ]
+    },
+    {
+      "dato": "Regla de puestos operativos (qué puestos no entran aunque la organización sea de impacto)",
+      "lugar": [
+        "radar/INSTRUCCIONES-CLAUDE.md"
+      ],
+      "huellas": [
+        "puesto operativo de apoyo sin perfil profesional"
+      ]
     }
   ]
 }

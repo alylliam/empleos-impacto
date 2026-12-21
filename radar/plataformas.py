@@ -175,7 +175,9 @@ def clearcompany(site_id):
     out = []
     for j in d.get("results") or []:
         lugares = [c.get("customFieldOptionName") for c in j.get("customFieldAnswers") or [] if "Location" in (c.get("customFieldName") or "")]
-        out.append({"id": j["id"][:8], "titulo": j.get("positionTitle"), "url": j.get("applyLink"),
+        # applyLink abre el formulario de postulación; sin "/apply" se ve la descripción del cargo (Lily, 21/12/2026)
+        url = re.sub(r"/apply/?$", "", j.get("applyLink") or "")
+        out.append({"id": j["id"][:8], "titulo": j.get("positionTitle"), "url": url,
                     "ubicacion": " / ".join(lugares) or j.get("location") or "",
                     "publicado": None, "cierre": None, "descripcion": texto(j.get("description"), LARGO)})
     return out

@@ -1,8 +1,9 @@
 // "Recién publicadas": el post diario de LinkedIn (pedido de Lily, 21/12/2026). Lily solo lo copia y lo sube.
 // Lo arranca actualizar.yml al terminar de publicar (y linkedin.yml a las 12:30 de Chile, por si acaso).
 // Sale una vez al día, de lunes a viernes, después de la publicación del Radar de la mañana (desde las 10:00 de Chile).
-//   1. Elige con las reglas del boletín diario (boletin/calce.mjs: recienPublicadas): abiertas que la organización publicó
-//      hace 2 días o menos (sin fecha de publicación: la Nueva del sitio), mismo orden y mezcla, hasta el tope del diario.
+//   1. Elige con boletin/calce.mjs (recienPublicadas): abiertas que la organización publicó hace 2 días o menos (sin fecha
+//      de publicación: la Nueva del sitio), hasta el tope del diario. Primero las organizaciones con menos vacantes abiertas
+//      en el sitio y máximo una por organización (Lily, 21/12/2026: las famosas salen en muchos lugares).
 //   2. Saca ONU y BID (la lista vive solo en la skill post-vacante-linkedin) y las que ya se propusieron otro día.
 //   3. Abre cada link en el momento (radar/calidad.py: mirar_pagina) y deja fuera las que no abren o dicen cerrada.
 //   4. Arma el texto con generar.py --formato recien y lo deja en recien/AA-MM-DD.txt de la rama boletin-estado.
@@ -84,7 +85,7 @@ async function main() {
     mirar(tanda.map(v => v.u)).forEach((m, k) => {
       const p = problema(m, hoy);
       if (p) (muerto(m, hoy) ? fuera : sinMirar).push(`${tanda[k].t} - ${tanda[k].o}: ${p}. ${tanda[k].u}`);
-      else if (elegidas.length < tope) elegidas.push(tanda[k]);
+      else if (elegidas.length < tope && !elegidas.some(e => e.o === tanda[k].o)) elegidas.push(tanda[k]);
     });
   }
 

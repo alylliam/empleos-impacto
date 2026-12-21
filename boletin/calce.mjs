@@ -109,12 +109,15 @@ export function elegir(vacantes, p, estado, hoy, ultimo) {
   return { pronto, nuevas: orden(mias.filter(v => vista(v) > desde && !pronto.includes(v))), abiertas, desde };
 }
 // "Recién publicadas" (post diario de LinkedIn, 21/12/2026): abiertas que la organización publicó hace PLAZOS.recien días o menos.
-// Sin fecha de publicación, cuenta la Nueva del sitio (detectada hoy o ayer). Mismo orden y mezcla que el boletín diario.
-// fuera(v) = true para las que no van (ONU y BID, ya propuestas otro día).
+// Sin fecha de publicación, cuenta la Nueva del sitio (detectada hoy o ayer).
+// Orden (Lily, 21/12/2026): primero las organizaciones con menos vacantes abiertas en el sitio (las famosas salen en muchos
+// lugares), después la más reciente. fuera(v) = true para las que no van (ONU y BID, ya propuestas otro día).
 export const esRecien = (v, hoy) => v.fp ? dias(hoy, v.fp) <= PLAZOS.recien && v.fp <= hoy : esNueva(v.fd, hoy);
 export function recienPublicadas(vacantes, hoy, fuera = () => false) {
-  const l = vacantes.filter(v => abiertaEl(v, hoy) && esRecien(v, hoy) && !fuera(v));
-  return mezclar(l.sort((a, b) => (b.fp || b.fd || '').localeCompare(a.fp || a.fd || '')));
+  const abiertas = vacantes.filter(v => abiertaEl(v, hoy)), cuantas = {};
+  for (const v of abiertas) cuantas[v.o] = (cuantas[v.o] || 0) + 1;
+  return abiertas.filter(v => esRecien(v, hoy) && !fuera(v))
+    .sort((a, b) => cuantas[a.o] - cuantas[b.o] || (b.fp || b.fd || '').localeCompare(a.fp || a.fd || ''));
 }
 // Bienvenida: hasta `tope` vacantes abiertas que calzan (5, corto para el celular; el resto, en el sitio). Primero las que cierran en 7 días, después las más recientes.
 export function paraBienvenida(vacantes, p, hoy, tope = 5) {

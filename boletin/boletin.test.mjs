@@ -176,6 +176,9 @@ test('Recién publicadas: publicada hace 2 días o menos; sin fecha de publicaci
   const l = [V({ u: 'a', fp: '2026-12-19' }), V({ u: 'b', fp: '2026-12-18' }), V({ u: 'c', fd: '2026-12-20' }), V({ u: 'd', fd: '2026-12-19' }),
     V({ u: 'e', fp: '2026-12-21', dl: '2026-12-20' }), V({ u: 'f', fp: '2026-12-21', o: 'UNICEF' })];
   assert.deepEqual(recienPublicadas(l, h, v => v.o === 'UNICEF').map(v => v.u).sort(), ['a', 'c']);
+  // primero las organizaciones con menos vacantes abiertas en el sitio
+  const g = [V({ u: 'g1', o: 'Grande', fp: '2026-12-21' }), V({ u: 'g2', o: 'Grande', fp: '2026-12-21' }), V({ u: 'g3', o: 'Grande', fd: '2026-12-01' }), V({ u: 'c1', o: 'Chica', fp: '2026-12-19' })];
+  assert.deepEqual(recienPublicadas(g, h).map(v => v.u), ['c1', 'g1', 'g2']);
 });
 test('Recién publicadas: lee la lista "Nunca ONU ni BID" de la skill y revisa los links', async () => {
   const { nuncaOnuNiBid, problema, muerto } = await import('./linkedin.mjs');

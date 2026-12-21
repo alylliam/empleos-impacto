@@ -214,10 +214,16 @@ body.fopen{overflow:hidden}
 .pbody{flex:1;overflow:auto;padding:4px 22px 12px}
 .grupo{padding:16px 0;border-bottom:1px solid var(--linea)}
 .grupo h3{font-family:var(--serif);font-size:17px;margin:0 0 8px;font-weight:600}
+.grupo.plegable{padding:0}
+.grupo.plegable h3{margin:0}
+.grupo .ops{padding:0 0 14px}
+.abre{display:flex;align-items:center;gap:12px;width:100%;min-height:50px;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.abre .eleg{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:right;font-family:var(--grot);font-size:14px;font-weight:600;color:var(--verde)}
+.abre::after{content:"";flex:none;width:8px;height:8px;margin:-4px 4px 0 auto;border:solid var(--suave);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.abre[aria-expanded=true]::after{margin-top:4px;transform:rotate(225deg)}
 .grupo label{display:flex;justify-content:space-between;gap:10px;padding:6px 0;font-size:15px;cursor:pointer}
 .grupo label span{display:flex;gap:9px;align-items:center}
 .grupo label em{font-style:normal;color:var(--suave);font-size:13px}
-.grupo label.cero{opacity:.45}
 .grupo input{accent-color:var(--verde);width:17px;height:17px}
 .pfoot{display:flex;justify-content:space-between;align-items:center;padding:14px 22px;border-top:1px solid var(--linea);background:var(--blanco)}
 
@@ -494,14 +500,14 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   const guion = s => (s || '').replace(/\s*[–—]\s*/g, ' - ');
 
   // Abierta, Nueva y "cierra pronto": los plazos de boletin/calce.mjs, los mismos de Notion y de los correos.
-  // Los tramos de los filtros (publicada esta semana, cierra este mes) son solo del sitio.
+  // "Publicadas esta semana" (últimos 7 días) es solo del sitio: la usan el filtro Fecha y el resumen de arriba.
+  const HOYAYER = 'Publicadas hoy y ayer', SEMANA = 'Publicadas esta semana', CIERRAN = 'Cierran esta semana';
   const jobs = (data.vacantes || []).filter(v => reglas.abiertaEl(v, HOY)).map(v => {
     const fd = v.fd || v.dl, nueva = reglas.esNueva(fd, HOY), pronto = reglas.cierraPronto(v.dl, HOY);
-    const antig = dif(HOY, fd), quedan = v.dl ? dif(v.dl, HOY) : null;
+    const quedan = v.dl ? dif(v.dl, HOY) : null;
     return { ...v, fd, p: v.p || [], v: v.v || [], i: v.i || [], to: v.to || 'Sin dato', m: (v.m || '').startsWith('Remoto') ? 'Remoto' : v.m || 'No indicada',
       quedan, nueva, pronto, cod: reglas.codigo(v.u),
-      pub: nueva ? 'Nueva' : antig <= 7 ? 'Esta semana' : 'Más antigua',
-      cierre: quedan === null ? 'Sin información' : pronto ? 'Esta semana' : quedan <= 31 ? 'Este mes' : 'Más adelante' };
+      f: [nueva && HOYAYER, dif(HOY, fd) <= 6 && SEMANA, pronto && CIERRAN].filter(Boolean) };
   });
 
   // Otros nombres de cada organización (catálogo de Notion): así "UNEP" encuentra al PNUMA.
@@ -509,8 +515,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   jobs.forEach(j => { j.busca = sinTilde([j.o, ...(CAT.otros?.[j.o] || [])].join(' ')); });
 
   const GRUPOS = [
-    { k: 'pub', param: 'publicada', label: 'Publicada', order: ['Nueva', 'Esta semana', 'Más antigua'] },
-    { k: 'cierre', param: 'cierre', label: 'Fecha de cierre', order: ['Esta semana', 'Este mes', 'Más adelante', 'Sin información'] },
+    { k: 'f', param: 'fecha', label: 'Fecha', una: 'Todas', order: [HOYAYER, SEMANA, CIERRAN] }, // una = se elige una sola, y siempre está a la vista
     { k: 'r', param: 'region', label: 'Región', order: ['Sudamérica', 'Centroamérica', 'México', 'Caribe', 'LATAM', 'Américas', 'Global'] },
     { k: 'p', param: 'pais', label: 'País' },
     { k: 'm', param: 'modalidad', label: 'Modalidad', order: ['Presencial', 'Híbrido', 'Remoto', 'No indicada'] },
@@ -529,7 +534,8 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   let post = null;
   const delPost = j => post.codigos.includes(j.cod);
   const postVivo = () => !!post && jobs.some(delPost);
-  const abiertos = new Set();
+  const abiertos = new Set(), desplegados = new Set(); // "Ver más" y filtros abiertos en el panel
+  const elegir = (k, x) => { if (GRUPOS.find(g => g.k === k).una) sel[k].clear(); if (x) sel[k].add(x); };
   const vals = (j, k) => Array.isArray(j[k]) ? j[k] : [j[k]];
   const nombre = (g, x) => guion(x);
   let modo = 'portada', pagina = 1, porPagina = 10;
@@ -549,7 +555,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   const porCierre = (a, b) => (a.dl || '9999').localeCompare(b.dl || '9999');
 
   // Resumen arriba: tres cifras. Las organizaciones salen del catálogo, no de las vacantes abiertas.
-  const semana = jobs.filter(j => dif(HOY, j.fd) <= 6).length;
+  const semana = jobs.filter(j => j.f.includes(SEMANA)).length;
   $('franja').parentElement.hidden = falla;
   document.querySelector('.temas').hidden = falla;
   document.querySelector('.toolbar').hidden = falla;
@@ -567,7 +573,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     const varias = !actual && sel.r.size + sel.p.size > 0;
     const op = (v, t) => `<option value="${esc(v)}"${v === actual ? ' selected' : ''}>${esc(t)}</option>`;
     const nPais = new Map(); jobs.forEach(j => j.p.forEach(x => nPais.set(x, (nPais.get(x) || 0) + 1)));
-    const regs = GRUPOS[2].order.map(r => [r, jobs.filter(j => enRegion(j.r, r)).length]).filter(([, n]) => n);
+    const regs = GRUPOS.find(g => g.k === 'r').order.map(r => [r, jobs.filter(j => enRegion(j.r, r)).length]).filter(([, n]) => n);
     $('lugar').innerHTML = (varias ? `<option value="__" selected>${sel.r.size + sel.p.size} ubicaciones</option>` : '') + op('', 'Toda América Latina') +
       `<optgroup label="Regiones">${regs.map(([r, n]) => op('r:' + r, `${r} (${n})`)).join('')}</optgroup>` +
       `<optgroup label="Países">${[...nPais].sort((a, b) => a[0].localeCompare(b[0], 'es')).map(([x, n]) => op('p:' + x, `${x} (${n})`)).join('')}</optgroup>`;
@@ -610,9 +616,9 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   function secciones() {
     const bloques = [];
     const nuevas = jobs.filter(j => j.nueva).sort(porRecientes);
-    if (nuevas.length) bloques.push({ t: 'Nuevas', s: 'Publicadas hoy y ayer', l: nuevas, a: ['pub', 'Nueva'] });
-    const pronto = jobs.filter(j => j.cierre === 'Esta semana').sort(porCierre);
-    if (pronto.length) bloques.push({ t: 'Cierran esta semana', s: 'Postula antes de que cierren', l: pronto, a: ['cierre', 'Esta semana'] });
+    if (nuevas.length) bloques.push({ t: 'Nuevas', s: 'Publicadas hoy y ayer', l: nuevas, a: ['f', HOYAYER] });
+    const pronto = jobs.filter(j => j.pronto).sort(porCierre);
+    if (pronto.length) bloques.push({ t: CIERRAN, s: 'Postula antes de que cierren', l: pronto, a: ['f', CIERRAN] });
     TEMAS.forEach(t => {
       const l = jobs.filter(j => j.v.includes(t.id)).sort(porRecientes);
       if (l.length) bloques.push({ t: t.id, l, a: ['v', t.id] });
@@ -673,12 +679,17 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
       const base = jobs.filter(j => cumple(j, g.k));
       if (g.k === 'r') cuenta.forEach((n, x) => cuenta.set(x, base.filter(j => enRegion(j.r, x)).length));
       else base.forEach(j => vals(j, g.k).forEach(x => x && cuenta.set(x, cuenta.get(x) + 1)));
-      let ops = [...cuenta.keys()];
+      let ops = [...cuenta.keys()].filter(x => cuenta.get(x) || sel[g.k].has(x)); // las opciones sin vacantes no se muestran
+      if (!ops.length && !g.una) return '';
       ops.sort(g.order ? (a, b) => ((g.order.indexOf(a) + 1) || 99) - ((g.order.indexOf(b) + 1) || 99) : (a, b) => cuenta.get(b) - cuenta.get(a) || a.localeCompare(b, 'es'));
       const lim = abiertos.has(g.k) ? ops.length : 6, extra = ops.length - lim;
-      return `<div class="grupo"><h3>${g.label}</h3>
-        ${ops.slice(0, lim).map(x => `<label class="${cuenta.get(x) ? '' : 'cero'}"><span><input type="checkbox" data-g="${g.k}" value="${esc(x)}"${sel[g.k].has(x) ? ' checked' : ''}>${esc(nombre(g, x))}</span><em>${cuenta.get(x)}</em></label>`).join('')}
-        ${extra > 0 ? `<button class="lnk" type="button" data-mas="${g.k}">Ver ${extra} más</button>` : abiertos.has(g.k) && ops.length > 6 ? `<button class="lnk" type="button" data-mas="${g.k}">Ver menos</button>` : ''}</div>`;
+      const op = (x, texto, n, marcada) => `<label><span><input type="${g.una ? 'radio' : 'checkbox'}" name="f-${g.k}" data-g="${g.k}" value="${esc(x)}"${marcada ? ' checked' : ''}>${esc(texto)}</span><em>${n}</em></label>`;
+      const lista = (g.una ? op('', g.una, base.length, !sel[g.k].size) : '') + ops.slice(0, lim).map(x => op(x, nombre(g, x), cuenta.get(x), sel[g.k].has(x))).join('') +
+        (extra > 0 ? `<button class="lnk" type="button" data-mas="${g.k}">Ver ${extra} más</button>` : abiertos.has(g.k) && ops.length > 6 ? `<button class="lnk" type="button" data-mas="${g.k}">Ver menos</button>` : '');
+      if (g.una) return `<div class="grupo" role="radiogroup" aria-labelledby="g-${g.k}"><h3 id="g-${g.k}">${g.label}</h3>${lista}</div>`;
+      const ab = desplegados.has(g.k), eleg = [...sel[g.k]].map(x => nombre(g, x)).join(', ');
+      return `<div class="grupo plegable"><h3><button class="abre" type="button" data-abre="${g.k}" aria-expanded="${ab}">${g.label}${eleg ? `<span class="eleg">${esc(eleg)}</span>` : ''}</button></h3>
+        ${ab ? `<div class="ops" role="group" aria-label="${g.label}">${lista}</div>` : ''}</div>`;
     }).join('');
     const total = jobs.filter(j => cumple(j)).length;
     $('verRes').textContent = `Ver ${total} ${total === 1 ? 'vacante' : 'vacantes'}`;
@@ -710,7 +721,15 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   function leerURL() {
     const ps = new URLSearchParams(location.search);
     if (ps.get('utm_source')) llegoDesde = [ps.get('utm_source'), ps.get('utm_campaign')].filter(Boolean).join('/');
-    GRUPOS.forEach(g => ps.getAll(g.param).forEach(x => x && sel[g.k].add(x)));
+    GRUPOS.forEach(g => ps.getAll(g.param).forEach(x => x && (!g.una || g.order.includes(x)) && elegir(g.k, x)));
+    // Enlaces de antes del 21/12/2026 (?publicada=… y ?cierre=…): abren lo más parecido del filtro Fecha, o todas si ese tramo ya no existe.
+    const pub = ps.getAll('publicada'), cie = ps.getAll('cierre');
+    if ((pub.length || cie.length) && !sel.f.size) {
+      modo = 'lista';
+      if (cie.length) $('orden').value = 'cierre';
+      if (pub.length && !pub.includes('Más antigua')) elegir('f', pub.includes('Esta semana') ? SEMANA : HOYAYER);
+      else if (!pub.length && cie.every(x => x === 'Esta semana')) elegir('f', CIERRAN);
+    }
     sus = reglas ? reglas.leerSuscripcion(ps) : null;
     correo = reglas ? reglas.leerCorreo(ps) : null;
     post = reglas ? reglas.leerPost(ps) : null;
@@ -778,7 +797,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
       setTimeout(() => { b.textContent = 'Copiar enlace'; }, 2000);
       return;
     }
-    if (b.dataset.g) { sel[b.dataset.g].add(b.dataset.v); if (b.dataset.g === 'cierre') $('orden').value = 'cierre'; pagina = 1; modo = 'lista'; pintar(); irVacantes(); }
+    if (b.dataset.g) { elegir(b.dataset.g, b.dataset.v); if (b.dataset.v === CIERRAN) $('orden').value = 'cierre'; pagina = 1; modo = 'lista'; pintar(); irVacantes(); }
     else if ('todas' in b.dataset) { modo = 'lista'; pagina = 1; pintar(); irVacantes(); }
     else if ('mias' in b.dataset) { correo = null; post = null; modo = 'lista'; pagina = 1; pintar(); irVacantes(); }
     else if ('inicio' in b.dataset) { GRUPOS.forEach(g => sel[g.k].clear()); sus = null; correo = null; post = null; $('q').value = ''; $('orden').value = 'recientes'; modo = 'portada'; pintar(); irVacantes(); }
@@ -801,10 +820,17 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('fopen')) cerrar(); });
   $('grupos').addEventListener('change', e => {
     const c = e.target; if (!c.dataset.g) return;
-    sel[c.dataset.g][c.checked ? 'add' : 'delete'](c.value);
+    c.checked ? elegir(c.dataset.g, c.value) : sel[c.dataset.g].delete(c.value);
     pagina = 1; modo = 'lista'; pintar(); filtros();
+    // El panel se vuelve a dibujar: el foco sigue en la misma opción (teclado y lector de pantalla).
+    [...$('grupos').querySelectorAll('input')].find(x => x.dataset.g === c.dataset.g && x.value === c.value)?.focus();
   });
-  $('grupos').addEventListener('click', e => { const b = e.target.closest('[data-mas]'); if (b) { const k = b.dataset.mas; abiertos.has(k) ? abiertos.delete(k) : abiertos.add(k); filtros(); } });
+  $('grupos').addEventListener('click', e => {
+    const b = e.target.closest('[data-mas],[data-abre]'); if (!b) return;
+    const attr = b.dataset.mas ? 'mas' : 'abre', k = b.dataset[attr], c = attr === 'mas' ? abiertos : desplegados;
+    c.has(k) ? c.delete(k) : c.add(k);
+    filtros(); $('grupos').querySelector(`[data-${attr}="${k}"]`)?.focus();
+  });
   $('limpiar').addEventListener('click', () => { GRUPOS.forEach(g => sel[g.k].clear()); sus = null; correo = null; post = null; pagina = 1; pintar(); filtros(); });
 
   // Suscripción

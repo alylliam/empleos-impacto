@@ -51,6 +51,8 @@ class Motivos(unittest.TestCase):
     def test_repetidas(self):
         a, b, c = vac(id_unica="a"), vac(id_unica="b"), vac(id_unica="c", paises=["Chile"])
         self.assertEqual(calidad.repetidas_de([a, b, c]), {"a", "b"})
+        d, e = vac(id_unica="d", titulo="Officer (Legal Affairs)"), vac(id_unica="e", titulo="Officer (Public Policy)")
+        self.assertEqual(calidad.repetidas_de([d, e]), set())
 
 
 class SinComparar(unittest.TestCase):

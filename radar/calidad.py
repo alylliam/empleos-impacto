@@ -71,7 +71,8 @@ def repetidas_de(publicadas):
     """ID única de las publicadas que comparten título, organización y país con otra."""
     grupos = {}
     for v in publicadas:
-        k = (norm(v.get("titulo")), norm(v.get("empresa")), norm(" ".join(sorted(v.get("paises") or []))))
+        # el título se compara con lo que va entre paréntesis: "(Legal Affairs)" y "(Public Policy)" son cargos distintos
+        k = (norm(re.sub(r"[()\[\]]", " ", v.get("titulo") or "")), norm(v.get("empresa")), norm(" ".join(sorted(v.get("paises") or []))))
         if k[0]:
             grupos.setdefault(k, []).append(v.get("id_unica"))
     return {i for ids in grupos.values() if len(ids) > 1 for i in ids}

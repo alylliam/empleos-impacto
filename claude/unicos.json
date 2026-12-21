@@ -115,6 +115,15 @@
       "huellas": [
         "puesto operativo de apoyo sin perfil profesional"
       ]
+    },
+    {
+      "dato": "Lista de fuentes que se leen desde la Mac",
+      "lugar": [
+        "radar/bloqueadas.py"
+      ],
+      "huellas": [
+        "\"pew\", \"osf\", \"ford\""
+      ]
     }
   ]
 }

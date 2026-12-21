@@ -8,11 +8,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          echo "== plan"
-          curl -s https://api.brevo.com/v3/account -H "api-key: $K" | jq -c '[.plan[]? | {type, credits, creditsType}]'
-          echo "== eventos de hoy por tipo (todas las etiquetas)"
-          curl -s "https://api.brevo.com/v3/smtp/statistics/events?startDate=2026-12-21&endDate=2026-12-21&limit=2500" -H "api-key: $K" | jq -r '[.events[]?.event] | group_by(.) | map("\(.[0]): \(length)") | .[]'
-          echo "== de las pruebas de la tarde, todos sus eventos"
-          curl -s "https://api.brevo.com/v3/smtp/statistics/events?startDate=2026-12-21&endDate=2026-12-21&limit=2500" -H "api-key: $K" | jq -r '.events[]? | select(.subject|test("Prueba")) | [.date,.event,.subject,(.reason//"")] | @tsv'
+          echo "== detalle de los correos de prueba de hoy"
+          for id in $(curl -s "https://api.brevo.com/v3/smtp/emails?startDate=2026-12-21&endDate=2026-12-21&limit=100&sort=desc" -H "api-key: $K" | jq -r '.transactionalEmails[]? | select(.subject|test("Prueba")) | .uuid'); do
+            curl -s "https://api.brevo.com/v3/smtp/emails/$id" -H "api-key: $K" | jq -c '{subject, date, events}'
+          done
+          echo "== cuenta (solo plan y estado)"
+          curl -s https://api.brevo.com/v3/account -H "api-key: $K" | jq -c '{plan, relay: .relay.enabled}' | sed -E 's/"[^"]*@[^"]*"/"(oculto)"/g'
         env:
           K: ${{ secrets.BREVO_API_KEY }}

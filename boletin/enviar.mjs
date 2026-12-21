@@ -11,13 +11,14 @@ import { CORREOS_DIA, limpiar } from '../suscripcion/opciones.js';
 import { crear } from '../suscripcion/token.js';
 import { elegir, enChile, lunesDe, paraBienvenida, restar, leToca, tocaSemanal } from './calce.mjs';
 import { armar, armarBienvenida, armarConfirmacion, leerActualizado } from './correo.mjs';
+import { conGithub, guardarArchivo, leerArchivo } from './estado.mjs';
 import { conFranja, queHacer, soloRevisadas, textoAviso, tituloAviso } from './revision.mjs';
 
 const { BREVO_API_KEY: CLAVE, TOKEN_KEY, GITHUB_TOKEN, GITHUB_REPOSITORY: REPO, MODO = 'prueba', TIPO = 'semanal', ABIERTO = 'no', AVISAR = 'no', REVISAR_HASTA = '', TITULO = '' } = process.env;
 const PRUEBA = (process.env.CORREO_PRUEBA || '').trim().toLowerCase();
 const PRUEBA_2 = (process.env.CORREO_PRUEBA_2 || '').trim().toLowerCase();
 const PRUEBAS = [PRUEBA, PRUEBA_2].filter(Boolean);
-const SERVICIO = 'https://suscripcion.empleosconimpacto.com', RAMA = 'boletin-estado', ARCHIVO = 'estado-boletin.json';
+const SERVICIO = 'https://suscripcion.empleosconimpacto.com', ARCHIVO = 'estado-boletin.json';
 for (const [k, v] of Object.entries({ CLAVE, TOKEN_KEY, PRUEBA })) if (!v) { console.error('Falta', k); process.exit(1); }
 
 const { dia: hoy, hora } = enChile();
@@ -27,26 +28,13 @@ const salir = (txt, error) => { console.log(txt); process.exit(error ? 1 : 0); }
 const datos = await (await fetch('https://empleosconimpacto.com/vacantes.json?t=' + Date.now())).json();
 if (!Array.isArray(datos.vacantes) || datos.vacantes.length < 20) salir('El sitio tiene muy pocas vacantes: no se envía nada.', true);
 
-const gh = (metodo, ruta, cuerpo) => fetch(`https://api.github.com/repos/${REPO}${ruta}`, { method: metodo, headers: { authorization: 'Bearer ' + GITHUB_TOKEN, accept: 'application/vnd.github+json', 'user-agent': 'boletin' }, body: cuerpo && JSON.stringify(cuerpo) });
+const gh = conGithub(GITHUB_TOKEN, REPO);
 async function leerEstado() {
-  const r = await gh('GET', `/contents/${ARCHIVO}?ref=${RAMA}`);
-  if (r.status === 404) { // primera vez: lo ya publicado cuenta desde el día en que se detectó
-    return { ultimoLunes: '2026-12-07', vistas: Object.fromEntries(datos.vacantes.map(v => [v.u, v.fd || hoy])) };
-  }
-  if (!r.ok) throw new Error('No pude leer el estado: ' + r.status);
-  const j = await r.json();
-  return { ...JSON.parse(Buffer.from(j.content, 'base64').toString()), sha: j.sha };
+  const e = await leerArchivo(gh, ARCHIVO);
+  // primera vez: lo ya publicado cuenta desde el día en que se detectó
+  return e ? { ...e.datos, sha: e.sha } : { ultimoLunes: '2026-12-07', vistas: Object.fromEntries(datos.vacantes.map(v => [v.u, v.fd || hoy])) };
 }
-async function guardarEstado({ sha, ...estado }) {
-  if (!sha && (await gh('GET', `/git/ref/heads/${RAMA}`)).status === 404) {
-    const main = await (await gh('GET', '/git/ref/heads/main')).json();
-    const r = await gh('POST', '/git/refs', { ref: 'refs/heads/' + RAMA, sha: main.object.sha });
-    if (!r.ok) throw new Error('No pude crear la rama del estado: ' + r.status);
-  }
-  const r = await gh('PUT', `/contents/${ARCHIVO}`, { message: 'Boletín ' + hoy, branch: RAMA, sha, content: Buffer.from(JSON.stringify(estado, null, 1)).toString('base64') });
-  if (!r.ok) throw new Error('No pude guardar el estado: ' + r.status);
-  return (await r.json()).content.sha;
-}
+const guardarEstado = ({ sha, ...estado }) => guardarArchivo(gh, ARCHIVO, estado, sha, 'Boletín ' + hoy);
 async function mandar(correo, p, estado, { ultimo, prefijo = '' } = {}) {
   const t = await crear(TOKEN_KEY, { tipo: 'gestion', correo });
   const c = armar(p, elegir(datos.vacantes, p, estado, hoy, ultimo), hoy, { cambiar: `${SERVICIO}/p#g=${t}`, baja: `${SERVICIO}/p#b=${t}` });

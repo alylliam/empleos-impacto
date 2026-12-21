@@ -9,7 +9,7 @@ const DIA = 'Domingo Lunes Martes Miércoles Jueves Viernes Sábado'.split(' ');
 // Remota sin país: la Región dice desde dónde se puede postular.
 const DESDE = { Global: 'Remoto, desde cualquier país', LATAM: 'Remoto, desde América Latina', 'Américas': 'Remoto, desde América' };
 // Cuántas vacantes van en el correo (corto para leer en el celular); el resto, con "Y N más en el sitio". Lily, 18/12/2026.
-const TOPES = { diaria: { pronto: 3, nuevas: 5 }, semanal: { pronto: 5, nuevas: 7 } };
+export const TOPES = { diaria: { pronto: 3, nuevas: 5 }, semanal: { pronto: 5, nuevas: 7 } };
 const e = s => String(s ?? '').replace(/\s*[–—]\s*/g, ' - ').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const y = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' y ' + l.at(-1);
 const n = (k, s, p) => `${k} ${k === 1 ? s : p}`;

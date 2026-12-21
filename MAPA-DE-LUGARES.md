@@ -41,11 +41,11 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | `site/fotos/` | Fotos de la portada, de cada tema y de Acerca de; sus autores y licencias en `site/fotos/CREDITOS.md` | Sitio |
 | `site/fuentes/` | Letras de la marca (IBM Plex Serif y Familjen Grotesk, licencia OFL), guardadas en el sitio: no se piden a Google | Sitio, privacidad, página de la suscripción y correos |
 | `scripts/actualizar.mjs`, `scripts/catalogo.mjs` | Estados de vacantes, publicación, catálogo de organizaciones (sale de la ficha técnica: "Otros nombres" es la única lista de variantes; al comparar no importan acentos ni guiones). Deja `sin-ficha.json` con los nombres de la ONU que no calzan con la ficha | `actualizar.yml` y `resumen-semanal.yml` (lo avisa los viernes) |
-| `boletin/` | Correos (bienvenida, diario, semanal y confirmación en `correo.mjs`), `marca.mjs` (letras, colores, logo y marco de todos los correos y de la página de la suscripción: la única copia) y `calce.mjs` (qué vacante calza con cada suscriptor; el sitio usa el mismo) | `boletin.yml` y Worker de suscripción |
+| `boletin/` | `linkedin.mjs`: post diario de LinkedIn "Recién publicadas" (21/12), elige con `recienPublicadas` de `calce.mjs` y le manda el texto a Lily por correo; `estado.mjs`: archivos de estado en la rama `boletin-estado` (boletín y LinkedIn). Correos (bienvenida, diario, semanal y confirmación en `correo.mjs`), `marca.mjs` (letras, colores, logo y marco de todos los correos y de la página de la suscripción: la única copia) y `calce.mjs` (qué vacante calza con cada suscriptor; el sitio usa el mismo) | `boletin.yml`, `linkedin.yml` y Worker de suscripción |
 | `suscripcion/` | `opciones.js` (opciones que elige el suscriptor), Brevo, `pagina.js` (página de confirmar, cambiar lo que recibo y darse de baja); el correo de confirmación lo arma `boletin/correo.mjs` | Worker de Cloudflare |
 | `clics/` | Contador de clics | Worker de Cloudflare |
 | `marca/` | Logo, colores, imágenes para redes | Sitio, LinkedIn |
-| `.github/workflows/` | Horarios y tareas automáticas (Radar, publicación, boletín, vigía, resumen semanal, métricas) | GitHub |
+| `.github/workflows/` | Horarios y tareas automáticas (Radar, publicación, boletín, LinkedIn "Recién publicadas", vigía, resumen semanal, métricas) | GitHub |
 
 ### 2. Notion (página "Empleos con Impacto LATAM")
 
@@ -89,6 +89,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | mejora-continua | Mac, viernes 16:30 Chile (13:30 hora de la Mac); el primer viernes del mes suma la revisión del mes | `repo/claude/tareas/mejora-continua.md`, `claude/unicos.json`, este mapa; escribe en la base Mejora continua |
 | lista-cierran-28-12 | Mac, una vez: mié 23/12 17:00 Chile (post del lun 28/12, feriado de Lily) | Skill post-vacante-linkedin |
 | revisar-fuentes-pendientes-21-12 | Mac, una vez: lun 21/12 17:00 hora de la Mac | Organizaciones propuestas en Notion (las "Por revisar" de la tanda del 19/12), PADF en pausa y las 23 "Revisión manual" de la ficha técnica con su propuesta |
+| LinkedIn - Recién publicadas (`linkedin.yml`) | GitHub, lunes a viernes tras la publicación de la mañana (respaldo 12:30 Chile) | `boletin/linkedin.mjs`, `vacantes.json` del sitio, lista "Nunca ONU ni BID" de la skill y `generar.py --formato recien`; correo a Lily (CORREO_PRUEBA) |
 | Workflows de GitHub | GitHub | Ver `.github/workflows/` |
 
 ### 5. Fuera de Claude

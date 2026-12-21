@@ -143,3 +143,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run boletin.yml --ref main -R "$GITHUB_REPOSITORY" -f tipo=auto
+
+      # El post diario de LinkedIn "Recién publicadas" (21/12/2026): decide solo si toca (una vez al día, tras el Radar de la mañana).
+      - name: Arrancar Recién publicadas
+        if: success() && steps.gate.outputs.run == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run linkedin.yml --ref main -R "$GITHUB_REPOSITORY"

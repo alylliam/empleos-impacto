@@ -36,6 +36,9 @@ Decisión de Lily (3/12/2026): en LinkedIn nunca van vacantes de la ONU ni del B
 | Carrusel de las que cierran esta semana | `--formato carrusel --grupo cierran` | carrusel-cierran.pdf, slides-cierran/, texto-carrusel-cierran.txt |
 | Lista en slides (post aparte) | `--formato lista --grupo nuevas` o `cierran` | slides-<grupo>-lista/ (`<grupo>-01.png`…), texto-lista-<grupo>.txt |
 | Post de una sola vacante | `--formato post` | una carpeta por vacante con post.png y texto.txt |
+| Post diario "Recién publicadas" (solo texto) | `--formato recien` | el texto por la consola, sin imágenes |
+
+**"Recién publicadas"** (21/12/2026): post diario solo de texto, sin frase de Lily (la primera línea es "Recién publicadas · fecha"). No se arma a mano: cada mañana GitHub lo arma (`boletin/linkedin.mjs`, que lee la lista "Nunca ONU ni BID" de esta skill) y se lo manda a Lily por correo para copiar.
 
 Opciones extra (8/12/2026):
 - `--lugar "México"`: carrusel por país o región. La portada dice "N vacantes en México", los archivos llevan el lugar en el nombre (`slides-nuevas-mexico/`). El texto cierra con el link de la web filtrada: "Para más empleos en México, visita: https://empleosconimpacto.com/?pais=México" (las regiones usan `?region=`, por ejemplo Centroamérica).

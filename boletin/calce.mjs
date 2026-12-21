@@ -9,6 +9,7 @@ export const PLAZOS = {
   nueva: 2,         // "Nueva" el día que la detectamos y el siguiente (48 h)
   cierraPronto: 7,  // "Cierra en 7 días", "Cierran esta semana", fecha en rojo
   cierraYa: 2,      // "Cierra en 2 días"
+  recien: 2,        // "Recién publicadas" de LinkedIn: la organización la publicó hace 2 días o menos (Lily, 21/12/2026)
 };
 export const abiertaEl = (v, hoy) => v.dl ? v.dl >= hoy : !!v.fd && dias(hoy, v.fd) <= PLAZOS.sinCierre;
 export const esNueva = (fd, hoy) => !!fd && dias(hoy, fd) < PLAZOS.nueva;
@@ -95,6 +96,14 @@ export function elegir(vacantes, p, estado, hoy, ultimo) {
   if (p.frecuencia === 'diaria') return { pronto: [], nuevas: orden(mias.filter(v => vista(v) > desde)), abiertas, desde };
   const pronto = mias.filter(v => cierraPronto(v.dl, hoy)).sort((a, b) => a.dl.localeCompare(b.dl));
   return { pronto, nuevas: orden(mias.filter(v => vista(v) > desde && !pronto.includes(v))), abiertas, desde };
+}
+// "Recién publicadas" (post diario de LinkedIn, 21/12/2026): abiertas que la organización publicó hace PLAZOS.recien días o menos.
+// Sin fecha de publicación, cuenta la Nueva del sitio (detectada hoy o ayer). Mismo orden y mezcla que el boletín diario.
+// fuera(v) = true para las que no van (ONU y BID, ya propuestas otro día).
+export const esRecien = (v, hoy) => v.fp ? dias(hoy, v.fp) <= PLAZOS.recien && v.fp <= hoy : esNueva(v.fd, hoy);
+export function recienPublicadas(vacantes, hoy, fuera = () => false) {
+  const l = vacantes.filter(v => abiertaEl(v, hoy) && esRecien(v, hoy) && !fuera(v));
+  return mezclar(l.sort((a, b) => (b.fp || b.fd || '').localeCompare(a.fp || a.fd || '')));
 }
 // Bienvenida: hasta `tope` vacantes abiertas que calzan (5, corto para el celular; el resto, en el sitio). Primero las que cierran en 7 días, después las más recientes.
 export function paraBienvenida(vacantes, p, hoy, tope = 5) {

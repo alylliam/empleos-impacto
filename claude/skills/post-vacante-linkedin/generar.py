@@ -396,10 +396,11 @@ def campana(fecha, nombre):
     return re.sub(r"-+", "-", f"{fecha.strftime('%y-%m-%d')}-{slug(nombre, 30)}").strip("-")[:40]
 
 
-def texto_grupo(vs, grupo, fecha, es_lista=False, lugar=None):
+def texto_grupo(vs, grupo, fecha, es_lista=False, lugar=None, cabeza=None):
+    """cabeza: primera línea fija en vez de la frase de Lily (post diario "Recién publicadas", 21/12/2026)."""
     enlace = web(campana(fecha, grupo + ("-lista" if es_lista else "") + (f"-{lugar}" if lugar else "")), lugar)
     cuando = fecha_txt(fecha, con_dia=True).lower()
-    partes = [f"{L('[ESCRIBE AQUÍ TU FRASE]', '[ESCRIBE AQUÍ TU FRASE EN PORTUGUÉS]')} · {cuando}", ""]
+    partes = [f"{cabeza or L('[ESCRIBE AQUÍ TU FRASE]', '[ESCRIBE AQUÍ TU FRASE EN PORTUGUÉS]')} · {cuando}", ""]
     for i, v in enumerate(vs, 1):
         partes.append(f"{i:02d} · {limpio(v['titulo'])}")
         linea = [limpio(v["organizacion"]), ubicacion(v)]
@@ -471,7 +472,8 @@ def slug(t, n=40):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("entrada")
-    ap.add_argument("--formato", choices=["carrusel", "lista", "post"], default="carrusel")
+    ap.add_argument("--formato", choices=["carrusel", "lista", "post", "recien"], default="carrusel",
+                    help="recien: solo el texto del post diario 'Recién publicadas', sin imágenes")
     ap.add_argument("--grupo", choices=["nuevas", "cierran"], default="nuevas")
     ap.add_argument("--fecha", default=dt.date.today().isoformat())
     ap.add_argument("--salida")
@@ -499,6 +501,9 @@ def main():
             print(f"Aviso: '{limpio(v['titulo'])}' ya cerró ({v['cierre']}).", file=sys.stderr)
     base = os.path.join(PROYECTO, "posts-linkedin")
     hechos = []
+    if a.formato == "recien":  # 21/12/2026: lo arma GitHub cada mañana (boletin/linkedin.mjs); sin imágenes ni Chrome
+        print(texto_grupo(vs, "recien", fecha, cabeza="Recién publicadas"))
+        return
 
     with tempfile.TemporaryDirectory() as tmp:
         if a.formato == "post":

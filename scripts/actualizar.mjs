@@ -118,7 +118,7 @@ for (const pg of filas) {
     if (!sel(P['Región'])) console.warn(`Aviso: "${txt(P['Vacante'])}" no tiene Región: no le llegará a quien filtra por lugar. Complétala en Notion.`);
     publicables.push({
       t: txt(P['Vacante']), o: txt(P['Empresa/Organización']), to: sel(P['Tipo de organización']),
-      u: P['Fuente']?.url || null, fd, dl,
+      u: P['Fuente']?.url || null, fd, dl, fp: fecha(P['Fecha de publicación']), // fp: para "Recién publicadas" de LinkedIn
       p: soloPaises(multi(P['País']), txt(P['Vacante'])), r: sel(P['Región']), m: (sel(P['Modalidad']) || '').startsWith('Remoto') ? 'Remoto' : sel(P['Modalidad']), // las opciones viejas "Remoto – …" valen como Remoto
       v: multi(P['Vertical']), i: multi(P['Idioma']), s: txt(P['Salario']) || null,
     });

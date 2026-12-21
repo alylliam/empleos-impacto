@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { calza, elegir, abiertaEl, estadoEl, esNueva, cierraPronto, leToca, lunesDe, mezclar, tocaSemanal, paramsSuscripcion, leerSuscripcion, paraBienvenida, enChile, codigo, delCorreo, ponerCorreo, leerCorreo } from './calce.mjs';
+import { calza, elegir, abiertaEl, estadoEl, esNueva, cierraPronto, leToca, lunesDe, mezclar, tocaSemanal, paramsSuscripcion, leerSuscripcion, paraBienvenida, recienPublicadas, enChile, codigo, delCorreo, ponerCorreo, leerCorreo } from './calce.mjs';
 import { armar, armarBienvenida, leerActualizado } from './correo.mjs';
 import { conFranja, queHacer, soloRevisadas } from './revision.mjs';
 const P = (x = {}) => ({ regiones: [], paises: [], modalidades: [], temas: [], frecuencia: 'semanal', ...x });
@@ -170,4 +170,23 @@ test('la muestra trae todas las vacantes y la franja', () => {
   const c = armar(P(), { pronto: [], nuevas: Array.from({ length: 20 }, () => V()) }, '2026-12-14', N, true);
   assert.ok(!c.html.includes('más en el sitio'));
   assert.ok(conFranja(c.html, 'https://aviso').includes('href="https://aviso"'));
+});
+test('Recién publicadas: publicada hace 2 días o menos; sin fecha de publicación, la Nueva del sitio', () => {
+  const h = '2026-12-21';
+  const l = [V({ u: 'a', fp: '2026-12-19' }), V({ u: 'b', fp: '2026-12-18' }), V({ u: 'c', fd: '2026-12-20' }), V({ u: 'd', fd: '2026-12-19' }),
+    V({ u: 'e', fp: '2026-12-21', dl: '2026-12-20' }), V({ u: 'f', fp: '2026-12-21', o: 'UNICEF' })];
+  assert.deepEqual(recienPublicadas(l, h, v => v.o === 'UNICEF').map(v => v.u).sort(), ['a', 'c']);
+});
+test('Recién publicadas: lee la lista "Nunca ONU ni BID" de la skill y revisa los links', async () => {
+  const { nuncaOnuNiBid, problema } = await import('./linkedin.mjs');
+  const { readFileSync } = await import('node:fs');
+  const fuera = nuncaOnuNiBid(readFileSync(new URL('../claude/skills/post-vacante-linkedin/SKILL.md', import.meta.url), 'utf8'));
+  assert.ok(fuera(V({ to: 'ONU', o: 'Otra' })) && fuera(V({ to: 'Multilateral / Banco de Desarrollo' })));
+  assert.ok(fuera(V({ to: 'ONG', o: 'UNICEF' })) && fuera(V({ o: 'BID Invest' })) && fuera(V({ o: 'ONU Mujeres' })));
+  assert.ok(!fuera(V({ to: 'ONG', o: 'Fundación Unidos' })) && !fuera(V({ o: 'WWF' })));
+  const h = '2026-12-21';
+  assert.equal(problema({ http: '200', cierre_en_pagina: null, dice_cerrada: null }, h), null);
+  assert.ok(problema({ http: '404' }, h) && problema({ http: '0' }, h));
+  assert.ok(problema({ http: '200', dice_cerrada: 'no longer accepting' }, h));
+  assert.ok(problema({ http: '200', cierre_en_pagina: '2026-12-20' }, h) && !problema({ http: '200', cierre_en_pagina: '2026-12-21' }, h));
 });

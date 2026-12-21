@@ -96,7 +96,8 @@ async function main() {
     writeFileSync(entrada, JSON.stringify(elegidas.map(comoEntrada)));
     const r = spawnSync('python3', [join(SKILL, 'generar.py'), entrada, '--formato', 'recien', '--fecha', hoy], { encoding: 'utf8' });
     if (r.status !== 0) salir('generar.py falló: ' + r.stderr, true);
-    cuerpo = 'Copia desde la línea "Recién publicadas" hasta los hashtags y súbelo a LinkedIn.\n\n' + r.stdout.trim();
+    cuerpo = 'Copia desde la línea "Recién publicadas" hasta los hashtags y súbelo a LinkedIn.\n\n' + r.stdout.trim()
+      + '\n\n---\nPara que las revises (no va en el post), el aviso de cada una:\n' + elegidas.map(v => `- ${v.t} - ${v.o}: ${v.u}`).join('\n');
   }
   if (fuera.length) cuerpo += '\n\n---\nQuedaron fuera porque el link ya no sirve (revísalas en Notion):\n' + fuera.map(x => '- ' + x).join('\n');
   if (sinMirar.length) cuerpo += '\n\n---\nQuedaron fuera porque su sitio no dejó revisarlas hoy (no es un error, no hay que hacer nada):\n' + sinMirar.map(x => '- ' + x).join('\n');

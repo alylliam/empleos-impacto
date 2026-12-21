@@ -191,3 +191,22 @@ test('Recién publicadas: lee la lista "Nunca ONU ni BID" de la skill y revisa l
   assert.ok(problema({ http: '200', dice_cerrada: 'no longer accepting' }, h));
   assert.ok(problema({ http: '200', cierre_en_pagina: '2026-12-20' }, h) && !problema({ http: '200', cierre_en_pagina: '2026-12-21' }, h));
 });
+test('link de los posts de LinkedIn: generar.py y el sitio reconocen las mismas vacantes', async () => {
+  const { spawnSync } = await import('node:child_process');
+  const { mkdtempSync, writeFileSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { leerPost, ponerPost } = await import('./calce.mjs');
+  const us = ['https://x.org/a?b=1', 'https://x.org/á%20ñ', 'https://careers.org/job/123'];
+  const f = mkdtempSync(tmpdir() + '/post-') + '/e.json';
+  writeFileSync(f, JSON.stringify(us.map((link, i) => ({ titulo: 'Cargo ' + i, organizacion: 'Org', link }))));
+  const r = spawnSync('python3', [new URL('../claude/skills/post-vacante-linkedin/generar.py', import.meta.url).pathname, f, '--formato', 'recien', '--fecha', '2026-12-21'], { encoding: 'utf8' });
+  assert.equal(r.status, 0, r.stderr);
+  const links = r.stdout.match(/https?:\S+/g);
+  assert.equal(links.length, 1, 'el post lleva un solo link, al sitio');
+  const q = new URL(links[0]).searchParams;
+  assert.deepEqual(leerPost(q), { codigos: us.map(codigo), lugar: '' });
+  assert.equal(q.get('utm_campaign'), '26-12-21-recien');
+  const p = { codigos: ['abc'], lugar: 'México' };
+  assert.deepEqual(leerPost(ponerPost(new URLSearchParams(), p)), p);
+  assert.equal(leerPost(new URLSearchParams('post=<b>')), null);
+});

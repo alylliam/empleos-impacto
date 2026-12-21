@@ -126,7 +126,7 @@ Cómo se ve la página, de arriba a abajo, y de dónde saca cada parte lo que mu
 | 10 | Pie | Nombre, LinkedIn, Política de privacidad y créditos de fotos | Texto en `index.html`; los créditos de fotos se arman al publicar desde `site/fotos/CREDITOS.md` |
 | - | Botón volver arriba | Flecha flotante | `index.html` |
 
-**Lo que no se ve:** cada clic en una vacante avisa al Worker de clics (`clics/`, sin cookies). Los links con `utm_source` (posts de LinkedIn y boletín) guardan de dónde llegó la persona, sin cambiar lo que se ve. Cloudflare Web Analytics cuenta las visitas.
+**Lo que no se ve:** cada clic en una vacante avisa al Worker de clics (`clics/`, sin cookies). El link de un post de LinkedIn (`?post=códigos`, 21/12: lo arma `generar.py` y lo lee `leerPost` de `calce.mjs`) abre solo las vacantes de ese post, con una invitación a suscribirse; si ya no queda ninguna, lo dice y muestra las demás. El código de una vacante se calcula en `calce.mjs` y, porque es Python, también en `generar.py`: `boletin.test.mjs` revisa que den igual. Los links con `utm_source` (posts de LinkedIn y boletín) guardan de dónde llegó la persona, sin cambiar lo que se ve. Cloudflare Web Analytics cuenta las visitas.
 
 ### Otras páginas
 
@@ -146,6 +146,7 @@ Cómo se ve la página, de arriba a abajo, y de dónde saca cada parte lo que mu
 | Etiquetas o campos (tipo de organización, vertical, país, estado) | Opciones en Vacantes y en la ficha técnica; `radar/fuentes.py`; `radar/INSTRUCCIONES-CLAUDE.md`; `claude/tareas/bandeja-de-vacantes.md`; `site/index.html` (filtros); `boletin/calce.mjs`; `suscripcion/opciones.js`; skill post-vacante-linkedin; memoria |
 | Horarios | Workflows de GitHub; rutinas en la nube; tareas de la Mac; `README.md`; `radar/GUIA.md`; textos del sitio o del boletín que nombren la hora; memoria |
 | Lista de países (sumar o sacar un país) | Opción de País en Vacantes (Notion); `radar/util.py` (PAISES y sus alias); `suscripcion/opciones.js` (REGIONES; la prueba `scripts/paises.test.mjs` exige que sea igual a la del Radar); republicar el sitio; memoria. País nunca lleva "Otro" ni "Remoto" |
+| Textos o link de los posts de LinkedIn | `generar.py` y `SKILL.md` de la skill post-vacante-linkedin; `boletin/linkedin.mjs` ("Recién publicadas"); `boletin/calce.mjs` (`leerPost`) y `site/index.html` (lo que ve quien llega del post); `claude/tareas/carruseles-del-lunes.md`; tareas de la Mac de una sola vez con textos de posts; memoria (linkedin-posts-identidad) |
 | Textos públicos (nombre, lema, promesas) | `site/index.html`; `site/privacidad.html`; `boletin/`; `suscripcion/`; `marca/`; página de LinkedIn; memoria |
 | Una parte del sitio (sumar, sacar o mover una sección, un filtro o un texto fijo) | `site/index.html`; la sección "Partes del sitio" de este mapa; si nombra horarios, plazos o temas, revisar también esas filas; republicar el sitio |
 | Una foto del sitio | `site/fotos/`; `site/fotos/CREDITOS.md`; pies de foto (figcaption) en `site/index.html` si la foto los tiene; `ESTILO_TEMA` en `index.html` si es la foto de un tema |

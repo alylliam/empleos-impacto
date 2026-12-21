@@ -25,6 +25,7 @@ Familjen Grotesk; el tema va en una pastilla de color y los datos toman ese
 color; la fecha de cierre resalta en navy.
 """
 import argparse, datetime as dt, html, json, os, re, subprocess, sys, tempfile, unicodedata
+from urllib.parse import quote
 
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -319,7 +320,7 @@ def final(grupo, contador, lugar=None, fondo=None):
     fondo = fondo or ("navy" if grupo == "cierran" else "verde")  # la lista va siempre en navy
     return (f'<div class="s {fondo}">{cabeza(fondo)}<div class="big">{titulo}</div>'
             f'<div class="url">empleosconimpacto.com</div><div class="bajada">{bajada}</div>'
-            f'{pie(L("Los links para postular están en el post", "Os links para se candidatar estão no post"), contador)}</div>')
+            f'{pie(L("Todas las vacantes, en un solo lugar", "Todas as vagas, em um só lugar"), contador)}</div>')
 
 
 def lista(vs, grupo, fecha):
@@ -362,7 +363,7 @@ def lista(vs, grupo, fecha):
             f'<div class="big" style="font-size:84px;margin-top:48px">{titulo}</div>'
             f'<div class="bajada" style="font-size:34px;margin-top:16px">{fecha_txt(fecha, con_dia=True)}</div>'
             f'<div class="lista" style="margin:auto 0;padding-top:36px;gap:16px">{"".join(items)}</div>'
-            f'{pie(L("Links en el post", "Links no post"), f"{idx} / {total}")}</div>')
+            f'{pie("empleosconimpacto.com", f"{idx} / {total}")}</div>')
     slides.append(final(grupo, f"{total} / {total}", fondo="navy"))
     return slides
 
@@ -378,17 +379,26 @@ def hashtags(vs):
     return " ".join(tags[:6])
 
 
-REGIONES_WEB = {"Centroamérica", "Sudamérica", "Caribe", "LATAM", "Américas", "Global"}
+def codigo(u):
+    """Código corto de una vacante: el mismo que codigo() de boletin/calce.mjs (boletin.test.mjs revisa que den igual)."""
+    h = 0x811c9dc5
+    for c in str(u):
+        h = ((h ^ ord(c)) * 0x01000193) & 0xffffffff
+    s = ""
+    while h:
+        s, h = "0123456789abcdefghijklmnopqrstuvwxyz"[h % 36] + s, h // 36
+    return s or "0"
 
 
-def web(campana, lugar=None):
-    """Link al sitio con la marca de LinkedIn (12/12/2026): el sitio la recuerda durante la visita y, si la persona
-    se suscribe, Brevo guarda el origen (ORIGEN = linkedin/<campaña>). Con lugar, el sitio ya filtrado (?pais= o ?region=)."""
-    ps = []
+def web(campana, vs, lugar=None):
+    """El único link del post (Lily, 21/12/2026): abre el sitio con las vacantes exactas de este post (?post=códigos;
+    lo lee leerPost de boletin/calce.mjs). Con lugar (&lugar=), si ya no queda ninguna, el sitio muestra primero las de ahí.
+    utm: el sitio la recuerda durante la visita y, si la persona se suscribe, Brevo guarda el origen (linkedin/<campaña>)."""
+    ps = ["post=" + ".".join(codigo(v["link"]) for v in vs)]
     if lugar:
-        ps.append(f"{'region' if lugar in REGIONES_WEB else 'pais'}={lugar.replace(' ', '%20')}")
+        ps.append("lugar=" + quote(lugar))
     ps += ["utm_source=linkedin", f"utm_campaign={campana}"]
-    return "https://empleosconimpacto.com/?" + "&".join(ps)
+    return "https://empleosconimpacto.com/?" + "&".join(ps) + "#vacantes"
 
 
 def campana(fecha, nombre):
@@ -396,36 +406,39 @@ def campana(fecha, nombre):
     return re.sub(r"-+", "-", f"{fecha.strftime('%y-%m-%d')}-{slug(nombre, 30)}").strip("-")[:40]
 
 
+def invitacion(n):
+    return (L("¿Quieres recibir vacantes como estas en tu correo? Suscríbete gratis en el mismo link.",
+              "Quer receber vagas como estas no seu e-mail? Inscreva-se grátis no mesmo link.") if n > 1 else
+            L("¿Quieres recibir vacantes como esta en tu correo? Suscríbete gratis en el mismo link.",
+              "Quer receber vagas como esta no seu e-mail? Inscreva-se grátis no mesmo link."))
+
+
 def texto_grupo(vs, grupo, fecha, es_lista=False, lugar=None, cabeza=None):
     """cabeza: primera línea fija en vez de la frase de Lily (post diario "Recién publicadas", 21/12/2026)."""
-    enlace = web(campana(fecha, grupo + ("-lista" if es_lista else "") + (f"-{lugar}" if lugar else "")), lugar)
+    enlace = web(campana(fecha, grupo + ("-lista" if es_lista else "") + (f"-{lugar}" if lugar else "")), vs, lugar)
+    n, lug = len(vs), tr(lugar) if lugar else ""
+    en = L(f" en {lugar}", f" {PREP_PT.get(lug, 'em')} {lug}") if lugar else ""
+    lema = (L(f"Las {n} vacantes{en}, en un solo lugar: ", f"As {n} vagas{en}, em um só lugar: ") if n > 1 else
+            L("Esta vacante y muchas más, en un solo lugar: ", "Esta vaga e muitas mais, em um só lugar: "))
     cuando = fecha_txt(fecha, con_dia=True).lower()
-    partes = [f"{cabeza or L('[ESCRIBE AQUÍ TU FRASE]', '[ESCRIBE AQUÍ TU FRASE EN PORTUGUÉS]')} · {cuando}", ""]
+    partes = [f"{cabeza or L('[ESCRIBE AQUÍ TU FRASE]', '[ESCRIBE AQUÍ TU FRASE EN PORTUGUÉS]')} · {cuando}", "", lema + enlace, ""]
     for i, v in enumerate(vs, 1):
         partes.append(f"{i:02d} · {limpio(v['titulo'])}")
         linea = [limpio(v["organizacion"]), ubicacion(v)]
         if v.get("cierre"):
             linea.append(cierra_txt(dt.date.fromisoformat(v["cierre"]), fecha.year))
         partes.append(" · ".join(x for x in linea if x))
-        partes.append(f"• {v['link']}")
         partes.append("")
+    partes += [invitacion(n), ""]
     partes.append(L("Empleos con Impacto LATAM solo difunde estas vacantes, el proceso lo lleva cada organización.",
                     "Empleos con Impacto LATAM apenas divulga estas vagas, o processo seletivo é conduzido por cada organização."))
-    partes.append("")
-    if lugar:  # 8/12/2026: Lily pidió cerrar con el link filtrado por país
-        lug = tr(lugar)
-        partes.append(L(f"Para más empleos en {lugar}, visita: ",
-                        f"Para mais vagas {PREP_PT.get(lug, 'em')} {lug}, acesse: ") + enlace)
-    else:
-        partes.append(L("Para más empleos con impacto en Latinoamérica, visita: ",
-                        "Para mais vagas com impacto na América Latina, acesse: ") + enlace)
     partes.append("")
     partes.append(hashtags(vs))
     return "\n".join(partes)
 
 
 def texto_post(v, anio, fecha=None):
-    enlace = web(campana(fecha or dt.date.today(), "post-" + slug(v["organizacion"], 20)))
+    enlace = web(campana(fecha or dt.date.today(), "post-" + slug(v["organizacion"], 20)), [v])
     lugar = ubicacion(v)
     mod = limpio(v.get("modalidad"))
     paises = ", ".join(tr(p) for p in (v.get("pais") or []))
@@ -440,11 +453,10 @@ def texto_post(v, anio, fecha=None):
         lineas.append(L("Salario: ", "Salário: ") + limpio(v["salario"]))
     if v.get("cierre"):
         lineas.append(L("Cierra el ", "Encerra em ") + fecha_txt(dt.date.fromisoformat(v["cierre"]), anio_ref=anio))
-    lineas += ["", L("Postula directamente en su sitio web: ", "Candidate-se diretamente no site da organização: ") + v["link"],
+    lineas += ["", L("Esta vacante y muchas más, en un solo lugar: ", "Esta vaga e muitas mais, em um só lugar: ") + enlace, "",
+               invitacion(1), "",
                L("Empleos con Impacto LATAM solo difunde esta vacante, el proceso lo lleva la organización.",
                  "Empleos con Impacto LATAM apenas divulga esta vaga, o processo seletivo é conduzido pela organização."), "",
-               L("Para más empleos con impacto en Latinoamérica, visita: ",
-                 "Para mais vagas com impacto na América Latina, acesse: ") + enlace, "",
                hashtags([v])]
     return "\n".join(lineas)
 
@@ -462,6 +474,25 @@ def png(slide, ruta, tmp):
     f = os.path.join(tmp, "s.html")
     open(f, "w", encoding="utf-8").write(pagina(slide))
     chrome(["--window-size=1080,1350", f"--screenshot={ruta}", "file://" + f])
+
+
+def avisar_si_no_esta(vs):
+    """El link del post solo muestra vacantes publicadas en el sitio: avisa si alguna no está (Lily, 21/12/2026)."""
+    r = subprocess.run(["curl", "-sfm", "20", "https://empleosconimpacto.com/vacantes.json"], capture_output=True)
+    try:
+        en_sitio = {x["u"] for x in json.loads(r.stdout)["vacantes"]}
+    except (ValueError, KeyError):
+        print("Aviso: no pude abrir el sitio para revisar que las vacantes estén publicadas.", file=sys.stderr)
+        return
+    for v in vs:
+        if v["link"] not in en_sitio:
+            print(f"Aviso: '{limpio(v['titulo'])}' no está en el sitio con ese link: el link del post no la mostrará.", file=sys.stderr)
+
+
+def guardar_entrada(vs, ruta):
+    """Datos y links de lo que se publicó: el texto ya no lleva el link de cada vacante, y con esto no se repiten."""
+    with open(ruta, "w", encoding="utf-8") as f:
+        json.dump(vs, f, ensure_ascii=False, indent=1)
 
 
 def slug(t, n=40):
@@ -505,6 +536,7 @@ def main():
         print(texto_grupo(vs, "recien", fecha, cabeza="Recién publicadas"))
         return
 
+    avisar_si_no_esta(vs)
     with tempfile.TemporaryDirectory() as tmp:
         if a.formato == "post":
             for v in vs:
@@ -512,8 +544,9 @@ def main():
                     a.salida or base,
                     re.sub(r"-+", "-", f"{fecha.isoformat()}-{slug(v['organizacion'], 20)}-{slug(v['titulo'])}"))
                 os.makedirs(salida, exist_ok=True)
-                png(slide_vacante(v, "Link en el post", fecha.year), os.path.join(salida, "post.png"), tmp)
+                png(slide_vacante(v, "", fecha.year), os.path.join(salida, "post.png"), tmp)
                 open(os.path.join(salida, "texto.txt"), "w", encoding="utf-8").write(texto_post(v, fecha.year, fecha))
+                guardar_entrada([v], os.path.join(salida, "entrada.json"))
                 hechos.append(salida)
         else:
             salida = a.salida or os.path.join(base, fecha.strftime("%y-%m-%d"))
@@ -525,6 +558,7 @@ def main():
                     png(s_, os.path.join(carpeta, f"{a.grupo}-{i:02d}.png"), tmp)
                 open(os.path.join(salida, f"texto-lista-{a.grupo}.txt"), "w", encoding="utf-8").write(
                     texto_grupo(vs, a.grupo, fecha, es_lista=True))
+                guardar_entrada(vs, os.path.join(salida, f"entrada-lista-{a.grupo}.json"))
             else:
                 total = len(vs) + 2
                 nombre = a.grupo + (f"-{slug(a.tema or a.lugar, 30)}" if (a.tema or a.lugar) else "")
@@ -541,6 +575,7 @@ def main():
                     png(s_, os.path.join(carpeta, f"{i:02d}.png"), tmp)
                 open(os.path.join(salida, f"texto-carrusel-{nombre}.txt"), "w", encoding="utf-8").write(
                     texto_grupo(vs, a.grupo, fecha, lugar=a.lugar))
+                guardar_entrada(vs, os.path.join(salida, f"entrada-carrusel-{nombre}.json"))
             hechos.append(salida)
     print("\n".join(hechos))
 

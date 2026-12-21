@@ -124,6 +124,14 @@
       "huellas": [
         "\"pew\", \"osf\", \"ford\""
       ]
+    },
+    {
+      "dato": "Código corto de una vacante (links del boletín y de los posts)",
+      "lugar": [
+        "boletin/calce.mjs",
+        "claude/skills/post-vacante-linkedin/generar.py"
+      ],
+      "prueba": "boletin/boletin.test.mjs"
     }
   ]
 }

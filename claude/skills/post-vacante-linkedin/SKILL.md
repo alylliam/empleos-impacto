@@ -41,8 +41,11 @@ Decisión de Lily (3/12/2026): en LinkedIn nunca van vacantes de la ONU ni del B
 **"Recién publicadas"** (21/12/2026): post diario solo de texto, sin frase de Lily (la primera línea es "Recién publicadas · fecha"). No se arma a mano: cada mañana GitHub lo arma (`boletin/linkedin.mjs`, que lee la lista "Nunca ONU ni BID" de esta skill) y la Mac lo deja en Drive (LinkedIn/AA-MM-DD/recien-publicadas.txt) para que Lily lo copie.
 
 Opciones extra (8/12/2026):
-- `--lugar "México"`: carrusel por país o región. La portada dice "N vacantes en México", los archivos llevan el lugar en el nombre (`slides-nuevas-mexico/`). El texto cierra con el link de la web filtrada: "Para más empleos en México, visita: https://empleosconimpacto.com/?pais=México" (las regiones usan `?region=`, por ejemplo Centroamérica).
-- Enlace medible (12/12/2026): todos los textos llevan al sitio con `utm_source=linkedin&utm_campaign=AA-MM-DD-grupo` (más el lugar o la organización). Así Brevo guarda en ORIGEN desde qué post llegó cada suscriptor. No lo quites al copiar el texto.
+- `--lugar "México"`: carrusel por país o región. La portada dice "N vacantes en México", los archivos llevan el lugar en el nombre (`slides-nuevas-mexico/`). La línea del link dice "Las N vacantes en México, en un solo lugar" y, cuando ya no quede ninguna, el sitio muestra primero las de México.
+- **Un solo link, a nuestro sitio** (Lily, 21/12/2026): los textos no llevan el link de cada organización. Arriba va "Las N vacantes, en un solo lugar: [link]" (en el post de una sola: "Esta vacante y muchas más, en un solo lugar: [link]"), y ese link abre el sitio con las vacantes exactas del post (`?post=códigos`, lo lee `leerPost` de `boletin/calce.mjs`). Si alguna ya no está, el sitio lo dice; si no queda ninguna, dice "Las vacantes ya no están disponibles" y muestra las demás. Nunca escribir "postula aquí" ni parecido: daría la impresión de que somos el sitio oficial de la organización.
+- Solo se ven las vacantes publicadas en el sitio con el mismo link (Fuente). Si falta una, generar.py avisa: díselo a Lily antes de entregar.
+- Junto al texto queda `entrada-*.json` con los datos y el link de cada vacante: sirve para no repetir vacantes ya publicadas.
+- Enlace medible (12/12/2026): el link lleva `utm_source=linkedin&utm_campaign=AA-MM-DD-grupo` (más el lugar o la organización). Así Brevo guarda en ORIGEN desde qué post llegó cada suscriptor. No lo quites al copiar el texto.
 - **Banderas** (15/12/2026): cada pastilla de país lleva su bandera (las regiones no), y con `--lugar` de un país la portada muestra la bandera grande sobre el título. Se dibujan con la fuente de emoji del Mac; el texto del post sigue sin emojis. Los códigos están en `ISO` dentro de generar.py. La lista en slides no lleva banderas (Lily, 18/12/2026).
 - `--foto <ruta> --credito "Autor, licencia"` (15/12/2026): portada con foto arriba a la derecha, borde curvo y el crédito encima (formato que eligió Lily). Fotos ya usadas, de `repo/site/fotos/`: Perú `uros.jpg`, Colombia `agro-cafe.jpg`, Brasil `amazonia-ciat.jpg`. El `--credito` sale de la fila de la foto en `repo/site/fotos/CREDITOS.md` (la única lista de créditos): "Autor, licencia" para Wikimedia (exige la licencia) y "Autor, Unsplash". Para otro país, pedir a Lily OK antes de descargar una foto nueva.
 - **Orden de las vacantes** (pedido de Lily, 15/12/2026): de la fecha de cierre más cercana a la más lejana; las que no tienen fecha van al final.
@@ -69,7 +72,7 @@ Carrusel y lista van a `posts-linkedin/AA-MM-DD/`. Los posts sueltos van a `post
    | `vertical` | Lista de temas; manda el primero conocido. |
    | `idiomas` | Lista de idiomas. |
    | `cierre` | AAAA-MM-DD, o `null` si Notion no tiene fecha. Nunca inventes una. |
-   | `link` | Link oficial (campo Fuente). |
+   | `link` | Link oficial (campo Fuente), idéntico: de ahí sale el código con que el sitio la reconoce. No aparece en el texto. |
    | `complemento` | Opcional: el final del título que va en cursiva, copiado igual ("(sede en Perú)", "en el marco del ProREST del SERFOR"). El script se detiene si no coincide con el final del título. |
    | `salario` | **No se usa** (decisión de Lily, 4/12/2026): nunca pongas el salario en las piezas de LinkedIn, aunque Notion lo tenga. |
 
@@ -84,8 +87,8 @@ Carrusel y lista van a `posts-linkedin/AA-MM-DD/`. Los posts sueltos van a `post
 5. **Revisar las imágenes** con Read: que el título se lea completo, que nada choque y que los datos coincidan con Notion. Si algo falla, corrige el JSON y genera de nuevo.
 
 6. **Revisar el texto.** El generador ya lo escribe:
-   - Carrusel y lista: la primera línea es `[ESCRIBE AQUÍ TU FRASE] · fecha` y Lily la reemplaza. Luego va cada vacante numerada con su link.
-   - Post suelto: "[Organización] busca [cargo]…", los datos, el link y el cierre fijo.
+   - Carrusel y lista: la primera línea es `[ESCRIBE AQUÍ TU FRASE] · fecha` y Lily la reemplaza. Luego la línea "en un solo lugar" con el único link, cada vacante numerada (sin link), la invitación a recibirlas por correo y el aviso de que el proceso lo lleva cada organización.
+   - Post suelto: "[Organización] busca [cargo]…", los datos, la línea "en un solo lugar" con el link a nuestro sitio, la invitación al correo y el cierre fijo.
    - Sin emojis, sin íconos y sin descripción del puesto.
 
 7. **Entregar:** manda las imágenes con SendUserFile y el texto en un bloque para copiar. Si Lily lo pide, sube a Drive: Empleos con Impacto LATAM / LinkedIn / AA-MM-DD (id de la carpeta LinkedIn: 15DcOZcrj1CyIku5c20r_TU6dI-oHBcnb). Lily arma el carrusel en LinkedIn subiendo **las imágenes una por una** (el PDF no le funcionó): sube cada slide como PNG suelto en una subcarpeta por grupo, con nombres en orden (`cierran-01.png`, `cierran-02.png`…), más el texto. No subas el PDF. Señala lo que Lily debería revisar.

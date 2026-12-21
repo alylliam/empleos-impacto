@@ -66,6 +66,17 @@ export function leerCorreo(q) {
   const c = { desde, nuevas: l('cv'), pronto: l('cp') };
   return /^\d{4}-\d{2}-\d{2}$/.test(desde) && (c.nuevas.length || c.pronto.length) ? c : null;
 }
+// Las vacantes de un post de LinkedIn (Lily, 21/12/2026): ?post=códigos y, si el post es de un país o región, &lugar=México.
+// El enlace lo arma generar.py de la skill post-vacante-linkedin. null si el enlace no viene de un post.
+export function leerPost(q) {
+  const codigos = (q.get('post') || '').split('.').filter(x => /^[0-9a-z]{1,7}$/.test(x));
+  return codigos.length ? { codigos, lugar: q.get('lugar') || '' } : null;
+}
+export function ponerPost(q, p) {
+  q.set('post', p.codigos.join('.'));
+  if (p.lugar) q.set('lugar', p.lugar);
+  return q;
+}
 // Evita dos seguidas de la misma organización, mientras se pueda.
 export function mezclar(l) {
   l = [...l]; const out = [];

@@ -43,7 +43,9 @@ function mirar(urls) {
   return JSON.parse(r.stdout.trim().split('\n').at(-1));
 }
 
-// Por qué un link no sirve hoy, o null si está bien.
+// Por qué un link no sirve hoy, o null si está bien. 'muerto' = la vacante ya no está (404/410, dice cerrada o cerró):
+// Lily la revisa. Otro código (0, 403, 429, 5xx) es el sitio que no deja entrar a GitHub: no va hoy, pero no es error.
+export const muerto = (m, hoy) => ['404', '410'].includes(m.http) || (m.http === '200' && !!problema(m, hoy));
 export function problema(m, hoy) {
   if (m.http !== '200') return m.http === '0' ? 'no abre' : `responde ${m.http}`;
   if (m.dice_cerrada) return `la página dice "${m.dice_cerrada}"`;
@@ -77,12 +79,12 @@ async function main() {
 
   const onu = nuncaOnuNiBid(readFileSync(join(SKILL, 'SKILL.md'), 'utf8'));
   const candidatas = recienPublicadas(datos.vacantes, hoy, v => onu(v) || !!estado.propuestas[v.u]);
-  const tope = TOPES.diaria.nuevas, elegidas = [], fuera = [];
+  const tope = TOPES.diaria.nuevas, elegidas = [], fuera = [], sinMirar = [];
   for (let i = 0; i < candidatas.length && elegidas.length < tope; i += tope * 2) {
     const tanda = candidatas.slice(i, i + tope * 2);
     mirar(tanda.map(v => v.u)).forEach((m, k) => {
       const p = problema(m, hoy);
-      if (p) fuera.push(`${tanda[k].t} - ${tanda[k].o}: ${p}. ${tanda[k].u}`);
+      if (p) (muerto(m, hoy) ? fuera : sinMirar).push(`${tanda[k].t} - ${tanda[k].o}: ${p}. ${tanda[k].u}`);
       else if (elegidas.length < tope) elegidas.push(tanda[k]);
     });
   }
@@ -99,7 +101,8 @@ async function main() {
     asunto = `Recién publicadas: ${elegidas.length} para LinkedIn`;
     cuerpo = 'Copia desde la línea "Recién publicadas" hasta los hashtags y súbelo a LinkedIn.\n\n' + r.stdout.trim();
   }
-  if (fuera.length) cuerpo += '\n\n---\nQuedaron fuera porque el link no está bien hoy (revísalas en Notion):\n' + fuera.map(x => '- ' + x).join('\n');
+  if (fuera.length) cuerpo += '\n\n---\nQuedaron fuera porque el link ya no sirve (revísalas en Notion):\n' + fuera.map(x => '- ' + x).join('\n');
+  if (sinMirar.length) cuerpo += '\n\n---\nQuedaron fuera porque su sitio no dejó revisarlas hoy (no es un error, no hay que hacer nada):\n' + sinMirar.map(x => '- ' + x).join('\n');
   await brevo(CLAVE, 'POST', '/smtp/email', {
     sender: { name: 'Empleos con Impacto LATAM', email: 'boletin@empleosconimpacto.com' }, to: [{ email: PARA }],
     subject: (prueba ? '[Prueba] ' : '') + asunto, textContent: cuerpo, tags: ['linkedin-recien'],

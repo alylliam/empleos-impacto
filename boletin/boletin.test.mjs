@@ -178,7 +178,7 @@ test('Recién publicadas: publicada hace 2 días o menos; sin fecha de publicaci
   assert.deepEqual(recienPublicadas(l, h, v => v.o === 'UNICEF').map(v => v.u).sort(), ['a', 'c']);
 });
 test('Recién publicadas: lee la lista "Nunca ONU ni BID" de la skill y revisa los links', async () => {
-  const { nuncaOnuNiBid, problema } = await import('./linkedin.mjs');
+  const { nuncaOnuNiBid, problema, muerto } = await import('./linkedin.mjs');
   const { readFileSync } = await import('node:fs');
   const fuera = nuncaOnuNiBid(readFileSync(new URL('../claude/skills/post-vacante-linkedin/SKILL.md', import.meta.url), 'utf8'));
   assert.ok(fuera(V({ to: 'ONU', o: 'Otra' })) && fuera(V({ to: 'Multilateral / Banco de Desarrollo' })));
@@ -187,6 +187,7 @@ test('Recién publicadas: lee la lista "Nunca ONU ni BID" de la skill y revisa l
   const h = '2026-12-21';
   assert.equal(problema({ http: '200', cierre_en_pagina: null, dice_cerrada: null }, h), null);
   assert.ok(problema({ http: '404' }, h) && problema({ http: '0' }, h));
+  assert.ok(muerto({ http: '404' }, h) && !muerto({ http: '429' }, h) && muerto({ http: '200', dice_cerrada: 'closed' }, h));
   assert.ok(problema({ http: '200', dice_cerrada: 'no longer accepting' }, h));
   assert.ok(problema({ http: '200', cierre_en_pagina: '2026-12-20' }, h) && !problema({ http: '200', cierre_en_pagina: '2026-12-21' }, h));
 });

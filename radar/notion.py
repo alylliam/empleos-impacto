@@ -1,4 +1,4 @@
-"""Lectura de Notion para evitar duplicados (solo lectura).
+"""Lectura de Notion para evitar duplicados y para la revisión de calidad (solo lectura).
 
 Lee dos bases:
   - Vacantes (todas las filas)
@@ -72,6 +72,10 @@ def leer_conocidas():
             "id_unica": _txt(P.get("ID única")), "url": (P.get("Fuente") or {}).get("url"),
             "titulo": _txt(P.get("Vacante")), "empresa": _txt(P.get("Empresa/Organización")),
             "paises": [o["name"] for o in (P.get("País") or {}).get("multi_select", [])],
+            # para la revisión de calidad (radar/calidad.py)
+            "estado": ((P.get("Estado") or {}).get("select") or {}).get("name"),
+            "deadline": ((P.get("Deadline") or {}).get("date") or {}).get("start"),
+            "notas": _txt(P.get("Notas")), "page_url": pg.get("url"),
         })
     if DESCARTADAS:
         for pg in _todas(DESCARTADAS):

@@ -1,0 +1,139 @@
+"""Revisión diaria de calidad de las vacantes publicadas (decisión de Lily, 21/12/2026; mejora 10.1 del mapa).
+
+La llama radar.py en cada corrida (10:00 y 16:00). Solo arma la lista de sospechosas: no escribe en Notion.
+Claude la revisa en el paso 4b de INSTRUCCIONES-CLAUDE.md y decide (corregir un dato claro o pasar a Por revisar).
+
+Qué mira en cada vacante publicada:
+  - desaparecio:   su fuente se leyó bien hoy y la vacante ya no está en la lista (puede haber cerrado)
+  - link_muerto:   el link responde 404 o 410 (solo en la corrida de la mañana, para las que no se pueden mirar en su lista)
+  - postulacion:   el link lleva al formulario para postular, no a la descripción
+  - operativo:     el título es de un puesto operativo (lista EXCLUIR de radar.py)
+  - sin_cierre:    no tiene Deadline
+  - repetida:      mismo título, organización y país que otra publicada
+A cada sospechosa le suma lo que dice su página (código HTTP, fecha de cierre encontrada, aviso de cerrada y un extracto),
+porque Claude no abre páginas en la nube.
+"""
+import re
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date
+
+from plataformas import cierre_en_texto
+from util import bajar, estado_http, norm, texto
+
+PUBLICADAS = {"Nueva", "Abierta", "Cierra en 7 días", "Cierra en 2 días"}
+MARCA_OK = "Calidad OK"          # Claude la deja en Notas cuando revisó y estaba bien: "Calidad OK AAAA-MM-DD: <motivo>"
+DIAS_SILENCIO = 7                # tras un "Calidad OK", la vacante no vuelve a salir por desaparecio en 7 días
+TOPE = 40                        # máximo de sospechosas por corrida (las demás salen en la siguiente)
+
+_POSTULACION = re.compile(r"(?i)/apply/?(?:[?#]|$)|/application/?(?:[?#]|$)|/login\b|/signin\b|/sign-in\b")
+_CERRADA = re.compile(r"(?i)no longer accepting|no longer available|position (?:has been |is )?(?:closed|filled)|"
+                      r"job (?:is |has )?(?:closed|expired)|this (?:job|posting|vacancy) (?:has )?expired|has been filled|"
+                      r"vacante (?:cerrada|ya no est)|convocatoria cerrada|proceso (?:de selecci[oó]n )?cerrado|"
+                      r"ya no (?:est[aá] disponible|acepta postulaciones)|vaga encerrada|n[aã]o est[aá] mais dispon")
+
+
+def es_postulacion(url):
+    return bool(_POSTULACION.search(url or ""))
+
+
+def _fecha_ok(notas):
+    """Fecha del último 'Calidad OK AAAA-MM-DD' en Notas, o None."""
+    m = re.findall(MARCA_OK + r"\s+(\d{4}-\d{2}-\d{2})", notas or "")
+    if not m:
+        return None
+    try:
+        return date.fromisoformat(m[-1])
+    except ValueError:
+        return None
+
+
+def motivos_de(v, leidas, excluido, repetidas, hoy):
+    """Motivos de sospecha de una vacante publicada (sin bajar su página)."""
+    out = []
+    ok = _fecha_ok(v.get("notas"))
+    lista = leidas.get(v.get("prefijo"))
+    if lista is not None and v.get("clave") not in lista["claves"] and v.get("url_norm") not in lista["urls"]:
+        if not ok or (hoy - ok).days >= DIAS_SILENCIO:
+            out.append("desaparecio")
+    if es_postulacion(v.get("url")):
+        out.append("postulacion")
+    if excluido(v.get("titulo")):
+        out.append("operativo")
+    if not v.get("deadline") and not ok:
+        out.append("sin_cierre")
+    if v.get("id_unica") in repetidas:
+        out.append("repetida")
+    return out
+
+
+def repetidas_de(publicadas):
+    """ID única de las publicadas que comparten título, organización y país con otra."""
+    grupos = {}
+    for v in publicadas:
+        k = (norm(v.get("titulo")), norm(v.get("empresa")), norm(" ".join(sorted(v.get("paises") or []))))
+        if k[0]:
+            grupos.setdefault(k, []).append(v.get("id_unica"))
+    return {i for ids in grupos.values() if len(ids) > 1 for i in ids}
+
+
+def mirar_pagina(url):
+    """Lo que dice la página del aviso: código HTTP, cierre encontrado, aviso de cerrada y un extracto."""
+    codigo = estado_http(url)
+    info = {"http": codigo, "cierre_en_pagina": None, "dice_cerrada": None, "extracto": ""}
+    if codigo != 200:
+        return info
+    try:
+        t = texto(bajar(url, tiempo=30, intentos=1))
+    except Exception as e:  # noqa: BLE001
+        info["extracto"] = "No pude leer la página: %s" % str(e)[:100]
+        return info
+    info["cierre_en_pagina"] = cierre_en_texto(t[:20000])
+    m = _CERRADA.search(t)
+    info["dice_cerrada"] = m.group(0) if m else None
+    info["extracto"] = t[:1200]
+    return info
+
+
+def revisar(publicadas, leidas, excluido, hoy, manana, saltar_prefijos=(), hilos=12):
+    """Devuelve {"publicadas", "sospechosas", "total_sospechosas", "links_revisados"}.
+
+    publicadas: filas de Vacantes con Estado publicado (ver notion.leer_conocidas), con prefijo, clave y url_norm.
+    leidas: {prefijo: {"claves": set, "urls": set}} de las fuentes leídas hoy sin error y con avisos.
+    manana: True en la corrida de la mañana (revisa 404 de las que no se pueden mirar en su lista).
+    saltar_prefijos: fuentes que GitHub no puede abrir (se leen desde la Mac).
+    """
+    repetidas = repetidas_de(publicadas)
+    sospechosas = []
+    for v in publicadas:
+        m = motivos_de(v, leidas, excluido, repetidas, hoy)
+        if m:
+            sospechosas.append(dict(v, motivos=m))
+
+    # Links de las que no se pueden mirar en su lista (páginas vigiladas, carga a mano, fuente no leída hoy)
+    revisados = 0
+    if manana:
+        ids = {s["id_unica"] for s in sospechosas}
+        otras = [v for v in publicadas if v.get("prefijo") not in leidas and v.get("prefijo") not in saltar_prefijos
+                 and v.get("url") and v.get("id_unica") not in ids]
+        with ThreadPoolExecutor(hilos) as ex:
+            codigos = list(ex.map(lambda v: estado_http(v["url"]), otras))
+        revisados = len(otras)
+        for v, c in zip(otras, codigos):
+            if c in (404, 410):
+                sospechosas.append(dict(v, motivos=["link_muerto"]))
+
+    # Las más graves primero; sin_cierre solo es lo menos urgente
+    orden = {"link_muerto": 0, "desaparecio": 1, "operativo": 2, "postulacion": 3, "repetida": 4, "sin_cierre": 5}
+    sospechosas.sort(key=lambda s: min(orden[x] for x in s["motivos"]))
+    total = len(sospechosas)
+    sospechosas = sospechosas[:TOPE]
+
+    with ThreadPoolExecutor(hilos) as ex:
+        paginas = list(ex.map(lambda s: mirar_pagina(s["url"]) if s.get("url") and s.get("prefijo") not in saltar_prefijos else {}, sospechosas))
+    salida = []
+    for s, p in zip(sospechosas, paginas):
+        salida.append({"id_unica": s.get("id_unica"), "vacante": s.get("titulo"), "empresa": s.get("empresa"),
+                       "notion": s.get("page_url"), "link": s.get("url"), "estado": s.get("estado"),
+                       "deadline": s.get("deadline"), "paises": s.get("paises"), "notas": s.get("notas"),
+                       "motivos": s["motivos"], **p})
+    return {"publicadas": len(publicadas), "sospechosas": salida, "total_sospechosas": total, "links_revisados": revisados}

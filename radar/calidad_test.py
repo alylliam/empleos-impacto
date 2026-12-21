@@ -1,0 +1,63 @@
+"""Pruebas de la revisión diaria de calidad (radar/calidad.py). Correr: python3 -m unittest discover -s radar -p '*_test.py'"""
+import unittest
+from datetime import date
+
+import calidad
+from radar import excluido
+
+HOY = date(2026, 12, 21)
+
+
+def vac(**kw):
+    v = {"id_unica": "hias:1", "prefijo": "hias", "clave": "hias:1", "url": "https://x.org/jobs/1", "url_norm": "x.org/jobs/1",
+         "titulo": "Oficial de Protección", "empresa": "HIAS", "paises": ["Panamá"], "deadline": "2027-01-10", "notas": ""}
+    v.update(kw)
+    return v
+
+
+LEIDAS = {"hias": {"claves": {"hias:1"}, "urls": {"x.org/jobs/1"}}}
+
+
+class Motivos(unittest.TestCase):
+    def m(self, v, leidas=LEIDAS, repetidas=()):
+        return calidad.motivos_de(v, leidas, excluido, set(repetidas), HOY)
+
+    def test_bien(self):
+        self.assertEqual(self.m(vac()), [])
+
+    def test_desaparecio(self):
+        self.assertIn("desaparecio", self.m(vac(id_unica="hias:2", clave="hias:2", url="https://x.org/jobs/2", url_norm="x.org/jobs/2")))
+
+    def test_fuente_no_leida_no_cuenta(self):
+        self.assertNotIn("desaparecio", self.m(vac(prefijo="otra", clave="otra:9"), leidas={}))
+
+    def test_link_postulacion(self):
+        self.assertIn("postulacion", self.m(vac(url="https://hias.clearcompany.com/careers/jobs/abc/apply")))
+        self.assertFalse(calidad.es_postulacion("https://apply.workable.com/j/F7AEF1EDD3"))
+
+    def test_operativo(self):
+        self.assertIn("operativo", self.m(vac(titulo="Conductor(a) y Apoyo Logístico en Terreno")))
+
+    def test_sin_cierre_y_marca_ok(self):
+        self.assertIn("sin_cierre", self.m(vac(deadline=None)))
+        self.assertNotIn("sin_cierre", self.m(vac(deadline=None, notas="Calidad OK 2026-12-20: abierta hasta llenar el cargo")))
+
+    def test_marca_ok_silencia_desaparecio_una_semana(self):
+        v = vac(clave="hias:2", url_norm="x.org/jobs/2")
+        self.assertNotIn("desaparecio", self.m(dict(v, notas="Calidad OK 2026-12-18: sigue abierta")))
+        self.assertIn("desaparecio", self.m(dict(v, notas="Calidad OK 2026-12-10: sigue abierta")))
+
+    def test_repetidas(self):
+        a, b, c = vac(id_unica="a"), vac(id_unica="b"), vac(id_unica="c", paises=["Chile"])
+        self.assertEqual(calidad.repetidas_de([a, b, c]), {"a", "b"})
+
+
+class Pagina(unittest.TestCase):
+    def test_dice_cerrada(self):
+        self.assertTrue(calidad._CERRADA.search("Sorry, this position has been filled."))
+        self.assertTrue(calidad._CERRADA.search("Esta convocatoria cerrada el 3 de enero"))
+        self.assertFalse(calidad._CERRADA.search("Applications close on 5 January 2027"))
+
+
+if __name__ == "__main__":
+    unittest.main()

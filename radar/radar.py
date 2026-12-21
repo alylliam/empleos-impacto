@@ -28,8 +28,10 @@ sys.path.insert(0, AQUI)
 from util import (CHILE, FalloFuente, dias_desde, es_remoto, estado_http, hoy, menciona_region, modalidad_sugerida, norm, pistas_modalidad,
                   paises_en, region_de)
 from fuentes import ALIAS_PREFIJO, FUENTES
+import calidad
 import notion
 import vigilancia
+from bloqueadas import FUENTES_MAC
 
 DIAS_MAX = 15            # antigüedad máxima de publicación
 SALIDA = os.path.join(AQUI, "salida")
@@ -170,6 +172,20 @@ def ubicar(a, fuente=None):
     return [], None
 
 
+def publicadas_de(filas):
+    """Filas de Vacantes publicadas en la web, con lo que calidad.py necesita para buscarlas en su fuente."""
+    out = []
+    for f in filas:
+        if f.get("estado") not in calidad.PUBLICADAS:
+            continue
+        i = (f.get("id_unica") or "").strip()
+        pre, resto = i.split(":", 1) if ":" in i else ("", i)
+        pre = ALIAS_PREFIJO.get(pre.lower(), pre.lower())
+        out.append(dict(f, prefijo=pre, clave=clave(pre, resto) if pre else None, url_norm=url_norm(f.get("url")),
+                        titulo=f.get("titulo"), empresa=f.get("empresa")))
+    return out
+
+
 def correr_fuente(f):
     try:
         avisos = f["leer"]() or []
@@ -248,7 +264,16 @@ def main():
         resultados = list(ex.map(correr_fuente, fuentes))
 
     estado, pendientes = [], []
+    leidas = {}  # para la revisión de calidad: lo que hoy está en cada fuente leída sin error
     for f, avisos, err in resultados:
+        if not err and avisos:
+            lista = leidas.setdefault(f["prefijo"], {"claves": set(), "urls": set()})
+            for a in avisos:
+                for x in (a.get("id"), a.get("ref")):
+                    if x:
+                        lista["claves"].add(clave(f["prefijo"], x))
+                if a.get("url"):
+                    lista["urls"].add(url_norm(a["url"]))
         e = {"fuente": f["nombre"], "prefijo": f["prefijo"], "total": len(avisos), "error": err,
              "fuera": 0, "antiguas": 0, "duplicadas": 0, "candidatas": 0, "cerradas": 0}
         estado.append(e)
@@ -375,7 +400,15 @@ def main():
     else:
         cambios, errores_vig = vigilancia.revisar(os.path.join(SALIDA, "vigilancia.json"), pag_activas)
 
-    # 5. Guardar
+    # 5. Revisión de calidad de las publicadas (calidad.py; Claude la revisa en el paso 4b de INSTRUCCIONES-CLAUDE.md)
+    revision = None
+    if not args.sin_notion and not solo:
+        try:
+            revision = calidad.revisar(publicadas_de(filas), leidas, excluido, hoy(), not tarde, saltar_prefijos=set(FUENTES_MAC))
+        except Exception as e:  # noqa: BLE001
+            revision = {"error": "%s: %s" % (type(e).__name__, str(e)[:150])}
+
+    # 6. Guardar
     os.makedirs(SALIDA, exist_ok=True)
     caidas = [e for e in estado if e["error"]]
     vacias = [e for e in estado if not e["error"] and e["total"] == 0]
@@ -384,9 +417,10 @@ def main():
         "fuentes_revisadas": len(estado), "fuentes_caidas": len(caidas), "conocidas_en_notion": conocidas.n,
         "candidatas": len(candidatas), "aviso_notion": aviso_notion, "aviso_ficha": aviso_ficha,
         "omitidas_por_ficha": omitidas, "paginas_con_cambios": len(cambios),
+        "calidad_sospechosas": (revision or {}).get("total_sospechosas"),
     }
     json.dump({"resumen": resumen, "candidatas": candidatas, "paginas_con_cambios": cambios, "fuentes": estado,
-               "paginas_con_error": errores_vig},
+               "paginas_con_error": errores_vig, "calidad": revision},
               open(os.path.join(SALIDA, "candidatas.json"), "w"), ensure_ascii=False, indent=1)
 
     lineas = ["# Corrida del Radar %s" % resumen["fecha"], "",
@@ -401,6 +435,12 @@ def main():
         lineas += ["## Páginas vigiladas con novedades: %d" % len(cambios), ""] + ["- %s (%d líneas nuevas)" % (c["fuente"], len(c["lineas_nuevas"])) for c in cambios] + [""]
     if errores_vig:
         lineas += ["## Páginas vigiladas con error", ""] + ["- %s: %s" % (x["fuente"], x["error"]) for x in errores_vig] + [""]
+    if revision:
+        if revision.get("error"):
+            lineas += ["## Revisión de calidad", "", "> No pude hacerla: " + revision["error"], ""]
+        else:
+            lineas += ["## Revisión de calidad: %d sospechosas de %d publicadas" % (revision["total_sospechosas"], revision["publicadas"]), ""]
+            lineas += ["- %s (%s): %s" % (x["vacante"], x["empresa"], ", ".join(x["motivos"])) for x in revision["sospechosas"]] + [""]
     if omitidas:
         lineas += ["## Fuentes omitidas por su Estado en la ficha", ""] + ["- " + x for x in omitidas] + [""]
     if caidas:

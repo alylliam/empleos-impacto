@@ -133,11 +133,34 @@ Base Vacantes: `collection://89de640a-9552-465f-82f9-59ee24e9539e`. Crea todas l
 | Estado | Nueva (las del caso C: Por revisar) |
 | Notas | Máximo 2 líneas: restricción de elegibilidad sin nombrar países, idioma deseable, `nota_radar`, dudas. |
 
-Nunca cambies filas que ya existen en Vacantes. Nunca borres nada.
+Nunca cambies filas que ya existen en Vacantes, salvo lo que dice el paso 4b. Nunca borres nada.
 
 ## 4. Anotar las descartadas
 
 Base "Radar · Descartadas": `collection://42957661-8de0-81fd-b35d-000b2ab5b13a`. Una fila por descartada, en una sola llamada: Vacante, ID única, Organización, Link, Motivo (Fuera de LATAM / No es empleo / Sin link propio / Organización sin impacto / Duplicado / Cerrada o antigua / Otro), Detalle (una línea), Fecha = hoy.
+
+## 4b. Revisión de calidad de las publicadas
+
+Solo en la corrida del Radar (la Bandeja y Fuentes desde la Mac no hacen este paso). Decisión de Lily (21/12/2026): ninguna vacante mala puede seguir publicada más de un día. El programa ya revisó todas las publicadas y dejó las sospechosas en `calidad` de `candidatas.json` (`sospechosas`, máximo 40, las más graves primero; `total_sospechosas` dice cuántas hay en total). Si `calidad` viene vacío o con `error`, anótalo en las Notas de la corrida y sigue al paso 5.
+
+Cada sospechosa trae `motivos` y lo que dice su página: `http` (código), `cierre_en_pagina` (fecha encontrada), `dice_cerrada` (frase de cierre encontrada) y `extracto`. No abras páginas: decide con eso. Los motivos:
+
+| Motivo | Qué significa |
+|---|---|
+| `link_muerto` | El link responde 404 o 410 |
+| `desaparecio` | Su fuente se leyó bien hoy y la vacante ya no está en la lista |
+| `operativo` | El título es de un puesto operativo (regla del paso 2) |
+| `postulacion` | El link lleva al formulario para postular, no a la descripción |
+| `repetida` | Mismo título, organización y país que otra publicada |
+| `sin_cierre` | No tiene Deadline |
+
+Para cada una, una de cuatro (con notion-update-page sobre la fila de `notion`):
+1. **Corregir un dato claro:** si `cierre_en_pagina` trae una fecha futura y no hay Deadline, ponla en Deadline. Si la fecha ya pasó, Estado = Cerrada. Agrega a Notas "Calidad OK AAAA-MM-DD: fecha desde la página".
+2. **Cerrada:** si `http` es 404 o 410, o `dice_cerrada` trae una frase de cierre clara, Estado = Cerrada y Notas "Calidad AAAA-MM-DD: <motivo en pocas palabras>".
+3. **Por revisar:** si está mal pero no es un dato que se pueda corregir (puesto operativo, link solo de postulación, repetida, desapareció de la fuente sin que la página lo confirme, página que no abre). Estado = Por revisar (la web deja de mostrarla en la próxima publicación) y Notas que empiecen con tu recomendación: "Calidad AAAA-MM-DD. Recomiendo descartar: <motivo>." o "Calidad AAAA-MM-DD. Recomiendo publicar: <motivo>.". En las repetidas, solo una de las dos va a Por revisar (la más nueva).
+4. **Está bien:** si la página muestra que sigue abierta y los datos calzan (por ejemplo, `sin_cierre` y la página dice "open until filled" o no da fecha), no cambies el Estado: agrega a Notas "Calidad OK AAAA-MM-DD: <motivo>". Esa marca evita que vuelva a salir mañana.
+
+Nunca borres filas ni cambies otros campos. Lo que agregues a Notas va al final de lo que ya hay.
 
 ## 5. Registrar la corrida
 
@@ -147,7 +170,7 @@ Base "Radar · Corridas": `collection://42957661-8de0-8137-ba6a-000b91e366c8`. U
 - Fuentes caídas: las del `informe.md` (nombre y error, una por línea). Si una fuente aparece caída en la corrida anterior también, agrega "(2ª vez: revisar)". WWF México, Paraguay y Chile y Caribbean Biodiversity Fund bloquean a GitHub (403) y se leen desde la Mac los lunes y jueves: anótalas en una sola línea como "WWF MX/PY/CL y CBF: bloqueo conocido, se leen desde la Mac".
 - Para validar: "N en Para decidir" (las cargadas como Por revisar), o vacío si no hubo.
 - Resultado: OK (o Falló en los casos del paso 1). El vigía de GitHub le avisa a Lily por correo si una corrida falla o no aparece.
-- Notas: cualquier cosa rara.
+- Notas: una línea "Calidad: N sospechosas de M publicadas; X corregidas, Y cerradas, Z a Por revisar, W bien" (del paso 4b) y cualquier cosa rara.
 
 No escribas en la página "Documentación Proceso" ni en la ficha técnica.
 
@@ -172,4 +195,4 @@ cd /home/user/empleos-impacto 2>/dev/null; rm -f instrucciones.md candidatas.jso
 ```
 
 
-Máximo 5 líneas: cuántas creadas (con 3 títulos), cuántas descartadas, fuentes caídas, cuántas quedaron Por revisar y si la web se publicó.
+Máximo 6 líneas: cuántas creadas (con 3 títulos), cuántas descartadas, fuentes caídas, cuántas quedaron Por revisar, la línea de Calidad del paso 4b y si la web se publicó.

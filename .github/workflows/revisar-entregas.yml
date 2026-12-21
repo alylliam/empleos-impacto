@@ -1,0 +1,17 @@
+name: Revisar entregas (temporal)
+# Temporal (21/12/2026): qué pasó con los correos de prueba de hoy. No muestra direcciones. Se borra después.
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for tag in linkedin-recien boletin-diaria boletin-muestra; do
+            echo "== $tag"
+            curl -s "https://api.brevo.com/v3/smtp/statistics/events?days=2&limit=50&tags=$tag" -H "api-key: $K" -H "accept: application/json" \
+              | jq -r '.events[]? | [.date, .event, .subject, (.reason // ""), .from] | @tsv'
+          done
+        env:
+          K: ${{ secrets.BREVO_API_KEY }}

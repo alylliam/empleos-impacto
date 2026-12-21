@@ -31,7 +31,7 @@ from fuentes import ALIAS_PREFIJO, FUENTES
 import calidad
 import notion
 import vigilancia
-from bloqueadas import FUENTES_MAC
+from bloqueadas import FUENTES_MAC, PAGINAS_MAC
 
 DIAS_MAX = 15            # antigüedad máxima de publicación
 SALIDA = os.path.join(AQUI, "salida")
@@ -411,11 +411,16 @@ def main():
 
     # 6. Guardar
     os.makedirs(SALIDA, exist_ok=True)
-    caidas = [e for e in estado if e["error"]]
+    # Las que GitHub no puede abrir y ya se leen desde la Mac no cuentan como caídas (6.8 del mapa, 21/12/2026).
+    desde_mac = [e for e in estado if e["error"] and e["prefijo"] in FUENTES_MAC]
+    desde_mac_pag = [x for x in errores_vig if x["fuente"] in PAGINAS_MAC]
+    caidas = [e for e in estado if e["error"] and e["prefijo"] not in FUENTES_MAC]
+    errores_vig_reales = [x for x in errores_vig if x["fuente"] not in PAGINAS_MAC]
+    n_mac = len(desde_mac) + len(desde_mac_pag)
     vacias = [e for e in estado if not e["error"] and e["total"] == 0]
     resumen = {
         "fecha": ahora.strftime("%Y-%m-%d %H:%M"), "bloque_onu": "procesado" if con_onu else "omitido (mañana)",
-        "fuentes_revisadas": len(estado), "fuentes_caidas": len(caidas), "conocidas_en_notion": conocidas.n,
+        "fuentes_revisadas": len(estado), "fuentes_caidas": len(caidas), "se_leen_desde_la_mac": n_mac, "conocidas_en_notion": conocidas.n,
         "candidatas": len(candidatas), "aviso_notion": aviso_notion, "aviso_ficha": aviso_ficha,
         "omitidas_por_ficha": omitidas, "paginas_con_cambios": len(cambios),
         "calidad_sospechosas": (revision or {}).get("total_sospechosas"),
@@ -434,8 +439,8 @@ def main():
         lineas += ["> " + aviso_ficha, ""]
     if cambios:
         lineas += ["## Páginas vigiladas con novedades: %d" % len(cambios), ""] + ["- %s (%d líneas nuevas)" % (c["fuente"], len(c["lineas_nuevas"])) for c in cambios] + [""]
-    if errores_vig:
-        lineas += ["## Páginas vigiladas con error", ""] + ["- %s: %s" % (x["fuente"], x["error"]) for x in errores_vig] + [""]
+    if errores_vig_reales:
+        lineas += ["## Páginas vigiladas con error", ""] + ["- %s: %s" % (x["fuente"], x["error"]) for x in errores_vig_reales] + [""]
     if revision:
         if revision.get("error"):
             lineas += ["## Revisión de calidad", "", "> No pude hacerla: " + revision["error"], ""]
@@ -446,12 +451,14 @@ def main():
         lineas += ["## Fuentes omitidas por su Estado en la ficha", ""] + ["- " + x for x in omitidas] + [""]
     if caidas:
         lineas += ["## Fuentes caídas", ""] + ["- %s: %s" % (e["fuente"], e["error"]) for e in caidas] + [""]
+    if n_mac:
+        lineas += ["## Se leen desde la Mac", "", "- %d, normal (GitHub no las puede abrir; la tarea de la Mac las lee lunes y jueves)" % n_mac, ""]
     if vacias:
         lineas += ["## Fuentes con 0 avisos (normal en algunas; revisar si se repite)", ""] + ["- " + e["fuente"] for e in vacias] + [""]
     lineas += ["## Conteo por fuente", "", "| Fuente | Total | Fuera de LATAM | Antiguas | Ya cargadas | Cerradas | Candidatas |",
                "|---|---|---|---|---|---|---|"]
     for e in sorted(estado, key=lambda x: -x["candidatas"]):
-        lineas.append("| %s | %s | %d | %d | %d | %d | %d |" % (e["fuente"], "caída" if e["error"] else e["total"], e["fuera"],
+        lineas.append("| %s | %s | %d | %d | %d | %d | %d |" % (e["fuente"], ("Mac" if e["prefijo"] in FUENTES_MAC else "caída") if e["error"] else e["total"], e["fuera"],
                                                              e["antiguas"], e["duplicadas"], e["cerradas"], e["candidatas"]))
     open(os.path.join(SALIDA, "informe.md"), "w").write("\n".join(lineas) + "\n")
 

@@ -169,7 +169,7 @@ Nunca borres filas ni cambies otros campos. Lo que agregues a Notas va al final 
 Base "Radar · Corridas": `collection://42957661-8de0-8137-ba6a-000b91e366c8`. Una fila:
 - Corrida: "AAAA-MM-DD mañana" o "AAAA-MM-DD tarde"
 - Fecha: hoy · Candidatas, Creadas, Descartadas: números
-- Fuentes caídas: las del `informe.md` (nombre y error, una por línea). Si una fuente aparece caída en la corrida anterior también, agrega "(2ª vez: revisar)". WWF México, Paraguay y Chile y Caribbean Biodiversity Fund bloquean a GitHub (403) y se leen desde la Mac los lunes y jueves: anótalas en una sola línea como "WWF MX/PY/CL y CBF: bloqueo conocido, se leen desde la Mac".
+- Fuentes caídas: las de "Fuentes caídas" y "Páginas vigiladas con error" del `informe.md` (nombre y error, una por línea). Si una fuente aparece caída en la corrida anterior también, agrega "(2ª vez: revisar)". Las que GitHub no puede abrir y se leen desde la Mac (lista en `radar/bloqueadas.py`) el informe ya las separa en "Se leen desde la Mac": no las listes; agrega al final una sola línea "Se leen desde la Mac: N, normal".
 - Para validar: "N en Para decidir" (las cargadas como Por revisar), o vacío si no hubo.
 - Resultado: OK (o Falló en los casos del paso 1). El vigía de GitHub le avisa a Lily por correo si una corrida falla o no aparece.
 - Notas: una línea "Calidad: N sospechosas de M publicadas; X corregidas, Y cerradas, Z a Por revisar, W bien" (del paso 4b) y cualquier cosa rara.

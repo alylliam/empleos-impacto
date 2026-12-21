@@ -8,10 +8,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for tag in linkedin-recien boletin-diaria boletin-muestra; do
-            echo "== $tag"
-            curl -s "https://api.brevo.com/v3/smtp/statistics/events?days=2&limit=50&tags=$tag" -H "api-key: $K" -H "accept: application/json" \
-              | jq -r '.events[]? | [.date, .event, .subject, (.reason // ""), .from] | @tsv'
-          done
+          echo "== plan"
+          curl -s https://api.brevo.com/v3/account -H "api-key: $K" | jq -c '[.plan[]? | {type, credits, creditsType}]'
+          echo "== eventos de hoy por tipo (todas las etiquetas)"
+          curl -s "https://api.brevo.com/v3/smtp/statistics/events?startDate=2026-12-21&endDate=2026-12-21&limit=2500" -H "api-key: $K" | jq -r '[.events[]?.event] | group_by(.) | map("\(.[0]): \(length)") | .[]'
+          echo "== de las pruebas de la tarde, todos sus eventos"
+          curl -s "https://api.brevo.com/v3/smtp/statistics/events?startDate=2026-12-21&endDate=2026-12-21&limit=2500" -H "api-key: $K" | jq -r '.events[]? | select(.subject|test("Prueba")) | [.date,.event,.subject,(.reason//"")] | @tsv'
         env:
           K: ${{ secrets.BREVO_API_KEY }}

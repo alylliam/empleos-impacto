@@ -1,20 +1,113 @@
 {
  "resumen": {
-  "fecha": "2026-12-21 14:05",
+  "fecha": "2026-12-21 16:08",
   "bloque_onu": "procesado",
   "fuentes_revisadas": 126,
-  "fuentes_caidas": 6,
-  "conocidas_en_notion": 2083,
-  "candidatas": 9,
+  "fuentes_caidas": 1,
+  "se_leen_desde_la_mac": 12,
+  "conocidas_en_notion": 2104,
+  "candidatas": 15,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [
    "PADF – Fundación Panamericana para el Desarrollo (Por decidir)"
   ],
-  "paginas_con_cambios": 0,
-  "calidad_sospechosas": 75
+  "paginas_con_cambios": 1,
+  "calidad_sospechosas": 87
  },
  "candidatas": [
+  {
+   "id_unica": "oxfam-lac:oficial-regional-de-proyecto-de-justicia-de-genero-lac",
+   "fuente": "Oxfam LAC",
+   "vacante": "Oficial regional de proyecto de justicia de genero lac",
+   "empresa": "Oxfam LAC",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://empleo-lac.oxfamintermon.org/jobs/oficial-regional-de-proyecto-de-justicia-de-genero-lac",
+   "paises": [],
+   "region_sugerida": null,
+   "ubicacion_original": "o (Bolivia, Perú, El Salvador, Guatemala, Honduras, México, Colombia). \n Título universitario en ciencias sociales, ciencias políticas u otra disciplina con experiencia en gestión de proyectos para el fortalecimiento institucional de organizaciones locales, su articulación en redes y la incidencia e",
+   "motivo_ubicacion": "region",
+   "publicacion": "2026-12-21",
+   "publicacion_aproximada": true,
+   "deadline": "2027-01-09",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "OBJETIVO DE LA CONVOCATORIA \n Contribuir a la implementación de las prioridades regionales de justicia de género de Oxfam en América Latina y el Caribe, mediante la gestión programática, administrativa y financiera de los proyectos y la articulación de iniciativas que promuevan la integración de enfoques feministas e interseccionales entre las agendas de justicia de género, justicia económica, justicia climática y espacio cívico.\n FUNCIONES PRINCIPALES \n Realizar gestiones administrativas que garanticen la operación del proyecto Wellspring en curso.\n Asegurar un correcto y cuidadoso establecimiento de alianzas, contratos y asocios, así como un seguimiento cercano basado en los principios feministas y con enfoque decolonial que garanticen la operación del proyecto Wellspring en curso.\n Elaborar informes de aprendizaje, administrativos y técnicos, a fin de garantizar la calidad y la coherencia financiera y programática.\n Generar sinergias con socias del movimiento a favor del medio ambiente, feminista y de derechos humanos.\n Facilitar la articulación de iniciativas regionales vinculadas a la protección, reconocimiento y fortalecimiento de las defensoras de derechos humanos, ambientales y territoriales. \n REQUISITOS MÍNIMOS: \n INDISPENSABLE contar con nacionalidad/ permiso de trabajo vigente en el país de base de trabajo (Bolivia, Perú, El Salvador, Guatemala, Honduras, México, Colombia). \n Título universitario en ciencias sociales, ciencias políticas u otra disciplina con experiencia en gestión de proyectos para el fortalecimiento institucional de organizaciones locales, su articulación en redes y la incidencia en políticas públicas orientada a la igualdad de género. \n Experiencia míni ma de 5 años en proyectos de desarrollo con un enfoque feminista y en derechos de las mujeres que articulen procesos con organizaciones locales y nacionales de mujeres. \n Experiencia de al menos 3 años en temas relacionado con espacio cívico, justicia climática y económica. \n Excelente manejo del español verbal y escrito y excelente manejo del inglés para competencias laborales. \n Fecha de cierre de la oferta: 09/01/2027."
+  },
+  {
+   "id_unica": "onu:290820",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Diagnóstico, análisis y propuesta de fortalecimiento de la cadena de valor de la miel en el estado de Guerrero, México",
+   "empresa": "Economic Commission for Latin America and the Caribbean",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290820?language=en",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "MEXICO CITY",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-21",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-30",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice remoto",
+   "pistas_modalidad": [
+    "nicas de la CEPAL a los gobiernos en materia de cadenas de valor. Work Location Working remotely Expected duration 01/02/27-31/05/27 Duties and Responsibilities Antecedentes La CEPAL ha planteado,"
+   ],
+   "descripcion": "Result of Service Al finalizar la consultoría, se contará con un documento donde se diagnostique y analice la cadena de valor de la miel en el estado de Guerrero y contenga medidas/recomendaciones para fortalecer el encadenamiento de este producto como parte de las estrategias de integración de sectores relevantes en esa entidad federativa. El estudio y análisis de la cadena de valor de la miel en el estado de Guerrero permitirá identificar las restricciones existentes en diferentes eslabones que obstaculizan la resiliencia y el fortalecimiento de la cadena. Y, con ello, se generará un aporte hacia a la superación de la triple trampa de desarrollo que la CEPAL ha planteado. Será de utilidad para el gobierno del estado de Guerrero y contribuirá al cumplimiento de las asistencias técnicas de la CEPAL a los gobiernos en materia de cadenas de valor. \n Work Location Working remotely \n Expected duration 01/02/27-31/05/27 \n Duties and Responsibilities Antecedentes La CEPAL ha planteado, en el marco de su 75° aniversario, que los países de América Latina y el Caribe (ALC) han enfrentado una crisis del desarrollo constituida por tres trampas que se refuerzan mutuamente y que conllevan a una nueva década perdida: una trampa de bajo crecimiento; una trampa de elevada desigualdad y de baja movilidad social, y una trampa de bajas capacidades institucionales y de gobernanza. La superación de la triple trampa de desarrollo pasa por un ejercicio de mapeo de “qué” hacer y “cómo” hacerlo para generar un futuro más productivo, inclusivo y sostenible en la región. En este marco, la CEPAL ha propuesto una estrategia de cambio estructural donde el ingrediente fundamental es que los países amplíen sus políticas de desarrollo productivo y de promoción de un gran impulso para la sostenibilidad para fortalecer el “cómo” y accionar los cambios perseguidos. Marcadas por el renacimiento de la adopción explícita de instrumentos de políticas industriales, estas estrategias y medidas se diferencian de las políticas industriales del pasado con relación a sus objetivos, instrumentos y gobernanza. En un contexto de retos y transformaciones globales, México necesita una política de desarrollo productivo que sea ambientalmente sostenible, incluyente, innovadora y territorial. Las políticas de desarrollo productivo deben conjugarse en un contexto geográfico determinado, en línea con las estrategias y capacidades de cada territorio, teniendo en cuenta que es a nivel local donde debe llevarse a "
+  },
+  {
+   "id_unica": "onu:290638",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "National Consultant for the delivery of training workshops on Alternative Low-GWP Substances and Energy Efficiency in the RAC Sector for Peru",
+   "empresa": "United Nations Environment Programme",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290638?language=en",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "PARIS",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-21",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-30",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice que se trabaja desde casa",
+   "pistas_modalidad": [
+    "refrigerants, supported by trained stakeholders and coordinated. Work Location Homebased Expected duration 10 months part time Duties and Responsibilities The United Nations Environment Pr"
+   ],
+   "descripcion": "Result of Service Enhanced national capacity and awareness in the RAC sector to adopt energy-efficient technologies and low-GWP refrigerants, supported by trained stakeholders and coordinated. \n Work Location Homebased \n Expected duration 10 months part time \n Duties and Responsibilities The United Nations Environment Programme (UNEP) is the leading global environmental authority that sets the global environmental agenda, promotes the coherent implementation of the environmental dimension of sustainable development within the United Nations system and serves as an authoritative advocate for the global environment.\" Its mandate is to coordinate the development of environmental policy consensus by keeping the global environment under review and bringing emerging issues to the attention of governments and the international community for action. UNEP's Law Division works with international and national partners, providing technical assistance and capacity development for the implementation of environmental policy, and strengthening the environmental management capacity of developing countries and countries with economies in transition. UNEP is an Implementing Agency of the Multilateral Fund of the Montreal Protocol on Substances that Deplete the Ozone Layer. That role is discharged through the Law Division's OzonAction Branch, whose goal is to enable developing countries to meet and sustain their compliance obligations under the treaty. OzonAction’s Compliance Assistance Programme (CAP) provides a range of services and project implementation support to assist those countries. In this context, the Government of Peru, through the Ministry of Production (PRODUCE) and its National Ozone Unit (NOU), in coordination with the United Nations Environment Programme (UNEP), submitted the project entitled “Pilot project to maintain and/or enhance the energy efficiency of replacement technologies and equipment in the context of HFC phase-down (non-investment activities)” as a complementary component to Stage I of the Kigali Implementation Plan (KIP I). The pilot project was approved by the Executive Committee of the Multilateral Fund at its 95th meeting, as reflected in document UNEP/OzL.Pro/ExCom/95/73, with funding of USD 115,000 plus implementing agency support costs with UNEP as a leading implementing agency. This initiative aims to strengthen the regulatory framework, technical capacities, and information mechanisms to integrate energy efficiency criteria and low Glob"
+  },
   {
    "id_unica": "onu:290817",
    "fuente": "ONU (careers.un.org)",
@@ -147,6 +240,36 @@
    "descripcion": "1.Enfoque por niveles (Tiered Approach) para el reclutamiento \n En línea con el compromiso de salvaguardar la capacidad y apoyar al personal que ya forma parte de la Organización, la mayoría de las vacantes de UNDP/UNCDF/UNV se publican utilizando un proceso de postulación por niveles, mediante el cual:\n Nivel 0 (Tier 0): Personal internacional (IP) de UNDP/UNCDF/UNV con contratos permanentes (PA) y de plazo fijo (FTA), cuyos puestos serán abolidos o cuyos contratos serán terminados o no renovados durante 2026.\n Nivel 1 (Tier 1): Otros funcionarios de UNDP/UNCDF/UNV con contratos permanentes (PA) y de plazo fijo (FTA).\n Nivel 2 (Tier 2): Personal de UNDP/UNCDF/UNV con contratos temporales (TA), personal con contratos PSA regulares, así como Voluntarios de la ONU en las categorías de Expertos y Especialistas.\n Nivel 3 (Tier 3) o sin nivel indicado: Todos los demás tipos de contrato de UNDP/UNCDF/UNV y de otras agencias, así como candidatos externos.\n Por favor, tome nota del(los) nivel(es) indicado(s) en el título de la vacante, si corresponde, y asegúrese de cumplir con los criterios de elegibilidad para postular.\n 2. Oficina/Unidad/Descripción del Proyecto \n Desde 2023, el Ministerio de Vivienda y Urbanismo (MINVU) y el Programa de las Naciones Unidas para el Desarrollo (PNUD) mantienen un acuerdo de colaboración orientado a fortalecer las capacidades institucionales para la adecuada implementación de las políticas habitacionales y urbanas, promoviendo una gestión pública más eficiente, oportuna y alineada con los desafíos territoriales del país.\n En este contexto, el Centro de Formación, Diálogo y Participación (CFDP) constituye un espacio estratégico para fortalecer la relación entre el Estado y la ciudadanía mediante procesos de formación, participación y construcción colaborativa en materias de vivienda, barrio, ciudad y territorio.\n El Centro desarrolla cursos, seminarios, rutas de aprendizaje y recursos educativos dirigidos a dirigentes sociales, organizaciones comunitarias, integrantes de consejos de la sociedad civil, equipos territoriales y ciudadanía en general, combinando modalidades presenciales, virtuales y e-learning. Durante los últimos años, ha ampliado significativamente su oferta formativa digital, incorporando cursos asincrónicos, recursos multimedia, cápsulas educativas y material para plataformas de aprendizaje en línea.\n Asimismo, enfrenta el desafío de contribuir al cumplimiento de la Ley N° 21.807 mediante acciones formativas sobre"
   },
   {
+   "id_unica": "unesco:1380770057",
+   "fuente": "UNESCO",
+   "vacante": "Project Officer (Natural Sciences)",
+   "empresa": "UNESCO",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.unesco.org/job/Brasilia-Project-Officer-%28Natural-Sciences%29/1380770057/",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Brasilia  · Brasilia Project Officer (Natural Sciences)",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-21",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-06",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "OVERVIEW OF THE FUNCTIONS OF THE POST \n Under the authority of the Director and Representative of UNESCO to Brazil, the direct supervision and technical guidance of the Sciencies Coordinator, the incumbent will be the focal point for one or more specific themes within the field related to the Sciences Programme regarding project execution, mobilizing partnerships and extrabudgetary resources, fostering collaboration with the government, academic institutions, civil society, and the private sector, developing and implementing projects and supporting the Programme Coordinator. In particular, the incumbent will be responsible for projects in the natural sciences, climate change, water, hard sciences, innovation and technology, amongst other themes in the Sciences domain makes proposals and coordinates technical cooperation agreements in accordance with priorities, guidelines and orientations established, by providing technical and operational inputs for the design, elaboration, implementation, monitoring and evaluation of extra-budgetary projects and activities, giving support and technical guidance to the actions and projects within the Sector. To this end, the successful candidate shall:\n MAIN TASKS AND SERVICES \n Provide support to the Sciences Programme Coordinator in mapping-out the development stage of topics under UNESCO's mandate in the sciences and the need for technical cooperation in Brazil with public, private or academic institutions;\n Provide contributions to the preparation of Brasilia Office’s framework and planning documents, including management tools;\n Act as project officer in the Sciences sector designing, managing and following-up the implementation of projects in all their phases: identifying needs, proposing actions, evaluating and monitoring technical and financial aspects, ascertaining problems and proposing corrective actions;\n Prepare project and revision proposal information; suggesting cross-cutting and intersectoral activities; identifying, proposing and developing South-South cooperation opportunities;\n Monitor project implementation, analyze and appraise products carried out within the projects under his/her responsibility;\n Add technical value to projects by providing technical and strategic solutions to project needs based on the UNESCO expertise under the Sciences programme;\n Organize and revise the contents of books and publications by drafting and structuring contents;\n Prepare and make technical presentations, speeches, "
+  },
+  {
    "id_unica": "oim:24519",
    "fuente": "OIM (IOM)",
    "vacante": "Educador en Salud (SMAPS)",
@@ -207,6 +330,36 @@
    "descripcion": "Consultoría: Médico/a especialista en medicina interna. \n Categoría de Consultoría: A \n Lugar de ejecución: San Cristóbal, Edo. Táchira, Venezuela \n Fecha de ingreso: A la brevedad posible \n Numero de vacantes: (1) \n Duración del contrato: 3 meses (con posibilidad de extensión )\n Introducción \n Fundada en 1951, la OIM es una Organización Asociada de las Naciones Unidas y la principal agencia de la ONU en el ámbito de la migración. Trabajando estrechamente con socios gubernamentales, intergubernamentales y no gubernamentales, la OIM promueve una migración humana y ordenada en beneficio de todas las personas. Salva vidas y protege a las personas en movimiento, impulsa soluciones frente al desplazamiento y facilita vías para la migración regular, al tiempo que brinda servicios y asesoramiento a gobiernos y migrantes.\n La OIM está comprometida con el fomento de un entorno laboral respetuoso, inclusivo y de apoyo, donde todo el personal pueda desarrollarse profesionalmente y sentirse valorado. Mediante la creación de este entorno, la OIM busca aprovechar mejor todo el potencial de la migración y fortalecer su apoyo a las personas en movimiento.\n La OIM invita a candidatos de diversos orígenes a postularse y proporciona ajustes razonables durante todo el proceso de selección cuando sea necesario. Obtenga más información sobre la cultura laboral de la OIM y sus valores: IOM workplace culture | International Organization for Migration\n Contexto \nDentro del marco de Proyecto de OIM de respuesta humanitaria integrada para salvar vidas, reducir los riesgos en materia de protección y mejorar el bienestar y las condiciones de vida de las personas desplazadas internamente, los repatriados, las personas en situación de desplazamiento y los miembros vulnerables de las comunidades de acogida en los municipios fronterizos y de tránsito prioritarios del estado Táchira, el o la consultor(a) ofrecerá asistencia primaria en salud para enfermedades no transmisibles siguiendo protocolos estandarizados, durante el desarrollo de jornadas móviles en comunidades vulnerables. Supervisión y mentoría para personal de salud comunitario para la implementación y funcionamiento adecuado del programa de enfermedades no transmisibles en contextos de emergencia; así como de las actividades de promoción de la salud y prevención de enfermedades.\n a) Proporcionar servicios de atención primaria de salud a personas en situación de vulnerabilidad, incluyendo personas desplazadas internas, retornadas"
   },
   {
+   "id_unica": "oim:24610",
+   "fuente": "OIM (IOM)",
+   "vacante": "SVN-EC033-2026-PAAP Project Associate",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24610",
+   "paises": [
+    "Ecuador"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Quito, Ecuador (EC) · General Service · Quito, Ecuador",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-21",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-28",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Introduction \n Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of all. It saves lives and protects people on the move, drives solutions to displacement, and facilitates pathways for regular migration, while providing services and advice to governments and migrants. \n IOM is committed to fostering a respectful, inclusive and supportive workplace where all employees can thrive professionally and feel valued. By creating such an environment, IOM aims to better harness the full potential of migration and strengthen its support to people on the move.\n IOM invites candidates from diverse backgrounds to apply and provides reasonable accommodation throughout the recruitment process when required. Learn more about IOM’s workplace culture at IOM workplace culture | International Organization for Migration \n Applications are welcome from internal and external candidates. For all IOM vacancies, applications from qualified and eligible first-tier candidates are considered before those of qualified and eligible second-tier candidates in the selection process. For the purpose of this vacancy, internal and internal-equivalent candidates are considered as first-tier candidates.\n Organizational Context and Scope \n Under the overall supervision of the Chief of Mission (CoM) in Ecuador and direct supervision of the Humanitarian Assistance and Protection Officer; and, in collaboration with relevant units, the project assistant will be responsible and accountable for implementing administrative and operational functions in the Unit.\n 1. Assist in the implementation and monitoring of project activities.\n2. Retrieve, compile, summarise, analyse, and present information/data on specific project topics.\n3. Monitor budget by verifying availability of funds, obtaining necessary approval and updating budget-related information.\n4. Act as focal point for administrative coordination of project implementation, involving extensive liaison with diverse organisational units and external parties to initiate requests, obtain necessary clearances, process and follow-up on administrative actions, etc.\n5. Draft status reports, identify shortfalls, bring them to the attention of the supervisor and suggest remedial actions to address delivery gaps.\n6. Draft correspondence on projec"
+  },
+  {
    "id_unica": "oim:24690",
    "fuente": "OIM (IOM)",
    "vacante": "Consultoría: Educador en Salud (SMAPS)",
@@ -235,6 +388,36 @@
    "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
    "pistas_modalidad": [],
    "descripcion": "Consultoría: Educador en Salud (SMAPS) \nCategoría de Consultoría: A \nLugar de ejecución: San Cristobal, Estado Tachira, Venezuela. \nFecha de ingreso: A la brevedad posible \nNumero de vacantes: (1) \nDuración del contrato: 3 meses (con posibilidad de extensión) \n Introducción \n Fundada en 1951, la OIM es una Organización Asociada de las Naciones Unidas y la principal agencia de la ONU en el ámbito de la migración. Trabajando estrechamente con socios gubernamentales, intergubernamentales y no gubernamentales, la OIM promueve una migración humana y ordenada en beneficio de todas las personas. Salva vidas y protege a las personas en movimiento, impulsa soluciones frente al desplazamiento y facilita vías para la migración regular, al tiempo que brinda servicios y asesoramiento a gobiernos y migrantes.\n La OIM está comprometida con el fomento de un entorno laboral respetuoso, inclusivo y de apoyo, donde todo el personal pueda desarrollarse profesionalmente y sentirse valorado. Mediante la creación de este entorno, la OIM busca aprovechar mejor todo el potencial de la migración y fortalecer su apoyo a las personas en movimiento.\n La OIM invita a candidatos de diversos orígenes a postularse y proporciona ajustes razonables durante todo el proceso de selección cuando sea necesario. Obtenga más información sobre la cultura laboral de la OIM y sus valores: IOM workplace culture | International Organization for Migration\n Contexto \n La consultoría se enmarca en Proyecto de OIM de respuesta humanitaria integrada para salvar vidas, reducir los riesgos en materia de protección y mejorar el bienestar y las condiciones de vida de las personas desplazadas internamente, los repatriados, las personas en situación de desplazamiento y los miembros vulnerables de las comunidades de acogida en los municipios fronterizos y de tránsito prioritarios del estado Zulia. La consultoría tiene como finalidad contribuir al acceso oportuno a información esencial en salud y salud mental para personas desplazadas internas, retornadas, en movilidad humana y comunidades de acogida en situación de vulnerabilidad, mediante la implementación de actividades educativas, fortalecimiento de capacidades comunitarias, acompañamiento a promotores comunitarios y apoyo a las estrategias de vigilancia epidemiológica comunitaria, de conformidad con los lineamientos técnicos de la OIM, las autoridades sanitarias nacionales y los estándares humanitarios.\n a) Implementar actividades de promoción de la salud y pr"
+  },
+  {
+   "id_unica": "oim:24691",
+   "fuente": "OIM (IOM)",
+   "vacante": "MIGRATION HEALTH PROGRAMME CONSULTANT",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24691",
+   "paises": [
+    "Venezuela"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Caracas, Bolivarian Republic of Venezuela (VE) · Consultant · Caracas, Bolivarian Republic of Venezuela",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-21",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-28",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Consultancy: Migration Health Programme Consultant \n Consultancy Category: Local Category A \n Duty Station: Caracas, Venezuela (with travel within Venezuela, as required) \n Start Date: As soon as possible \n Number of Vacancies: (1) \n Duration of Contract: 3 months (with possibility to extend) \n Introduction \n Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of all. It saves lives and protects people on the move, drives solutions to displacement, and facilitates pathways for regular migration, while providing services and advice to governments and migrants. \n IOM is committed to fostering a respectful, inclusive and supportive workplace where all employees can thrive professionally and feel valued. By creating such an environment, IOM aims to better harness the full potential of migration and strengthen its support to people on the move. \n IOM invites candidates from diverse backgrounds to apply and provides reasonable accommodation throughout the recruitment process when required. Learn more about IOM’s workplace culture at IOM workplace culture | International Organization for Migration \n Project Context and Scope \n The International Organization for Migration (IOM), the United Nations Migration Agency, works with governmental, intergovernmental and non-governmental partners to promote humane and orderly migration and to provide assistance to migrants, displaced persons and crisis-affected communities. In Venezuela, IOM implements humanitarian and development activities that are protection-sensitive and responsive to the needs of vulnerable populations. \n Within this mandate, the Migration Health Division provides the technical and strategic framework for health-related interventions. Programming seeks to be evidence-informed, aligned with public health standards and coordinated with national and local health authorities, United Nations entities, including PAHO/WHO, implementing partners and other relevant stakeholders. Temporary specialized capacity is required to support the implementation, monitoring and documentation of the health portfolio during the contract period. \n Support the detailed planning, coordination, implementation and monitoring of agreed migration health activities and workplans. \n Compile, clean, summarize and analyse p"
   },
   {
    "id_unica": "oim:24504",
@@ -297,7 +480,27 @@
    "descripcion": "Introducción \n Creada en 1951, la OIM – Organización Internacional para las Migraciones es la organización intergubernamental líder en el ámbito de la migración y trabaja en estrecha colaboración con asociados gubernamentales, intergubernamentales y no gubernamentales. La OIM está dedicada a promover la migración humana y ordenada para el beneficio de todos. Esto se hace mediante la prestación de servicios y asesoría a los gobiernos y los migrantes.\n La OIM se compromete a garantizar un entorno laboral donde todos los empleados puedan prosperar profesionalmente, Lea más sobre la cultura laboral de la OIM en IOM workplace culture | International Organization for Migration \n Se aceptan solicitudes de candidatos internos y externos. Para todas las vacantes de la OIM, las solicitudes de candidatos cualificados y elegibles de primer nivel se consideran antes que las de candidatos cualificados y elegibles de segundo nivel en el proceso de selección, más información interna and internal-equivalent candidates .\n Contexto y alcance organizativo \n La Organización Internacional para las Migraciones (OIM), la Agencia de las Naciones Unidas para las Migraciones, es la principal organización intergubernamental en el ámbito de la migración y trabaja estrechamente con socios gubernamentales, intergubernamentales y no gubernamentales. La OIM promueve la gestión ordenada y humana de la migración, impulsa la cooperación internacional en cuestiones migratorias, apoya soluciones prácticas a los desafíos emergentes y proporciona asistencia humanitaria a migrantes necesitados, incluidas las personas desplazadas internamente.\n Bajo la supervisión general del Coordinador de Contabilidad y Tesorería y la supervisión directa del Asociado Senior Financiero, el/la funcionario (a), será responsable de realizar registros en el sistema Wave (Oracle), verificando la pertinencia del gasto, que la documentación soporte sea válida, suficiente y competente para procesar los pagos en la plataforma bancaria, garantizando que no existan pagos dobles, dando cumplimiento a los tiempos establecidos para dar respuesta oportuna a los programas y a los donantes. Revisar reportes financieros de Socios lmplementadores. Deberá registrar, controlar y custodiar la Caja Menor de la Misión, así como los ingresos tanto en bancos, como en el sistema contable. Hacer la revisión, seguimiento y control oportuno de los pagos radicados en el área financiera que permita conocer el estado de cada uno de ellos, genera"
   }
  ],
- "paginas_con_cambios": [],
+ "paginas_con_cambios": [
+  {
+   "fuente": "Mongabay",
+   "prefijo": "mongabay",
+   "pagina": "https://mongabay.org/es/oportunidades-en-periodismo/empleos-y-becas/",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Naturaleza"
+   ],
+   "pais_sugerido": null,
+   "lineas_nuevas": [
+    "Oportunidades",
+    "Empleo & Becas",
+    "Oportunidades -> https://mongabay.org/es/oportunidades-en-periodismo/",
+    "Envía una propuesta de artículo a Mongabay -> https://mongabay.org/es/oportunidades-en-periodismo/envia-una-propuesta-periodistica-a-mongabay/",
+    "Empleo & Becas -> https://mongabay.org/es/oportunidades-en-periodismo/empleos-y-becas/",
+    "Formación -> https://mongabay.org/es/oportunidades-en-periodismo/formacion-y-eventos/",
+    "Ser una fuente -> https://mongabay.org/es/oportunidades-en-periodismo/conviertete-en-una-fuente/"
+   ]
+  }
+ ],
  "fuentes": [
   {
    "fuente": "Enveritas",
@@ -390,12 +593,12 @@
   {
    "fuente": "Oxfam LAC",
    "prefijo": "oxfam-lac",
-   "total": 0,
+   "total": 1,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -456,10 +659,10 @@
   {
    "fuente": "Pew Charitable Trusts",
    "prefijo": "pew",
-   "total": 27,
-   "error": null,
-   "fuera": 23,
-   "antiguas": 4,
+   "total": 0,
+   "error": "HTTP 429 (https://pewtrusts.wd5.myworkdayjobs.com/wday/cxs/pewtrusts/TrustsExternal/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -522,9 +725,9 @@
   {
    "fuente": "WRI – World Resources Institute",
    "prefijo": "wri",
-   "total": 20,
+   "total": 19,
    "error": null,
-   "fuera": 16,
+   "fuera": 15,
    "antiguas": 2,
    "duplicadas": 2,
    "candidatas": 0,
@@ -643,10 +846,10 @@
   {
    "fuente": "WWF (SmartRecruiters)",
    "prefijo": "wwf-smart",
-   "total": 49,
+   "total": 41,
    "error": null,
-   "fuera": 27,
-   "antiguas": 15,
+   "fuera": 26,
+   "antiguas": 8,
    "duplicadas": 7,
    "candidatas": 0,
    "cerradas": 0
@@ -852,20 +1055,20 @@
   {
    "fuente": "Open Society Foundations",
    "prefijo": "osf",
-   "total": 2,
-   "error": null,
+   "total": 0,
+   "error": "HTTP 429 (https://osfglobal.wd5.myworkdayjobs.com/wday/cxs/osfglobal/OSF/jobs)",
    "fuera": 0,
-   "antiguas": 1,
-   "duplicadas": 1,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Ford Foundation",
    "prefijo": "ford",
-   "total": 4,
-   "error": null,
-   "fuera": 4,
+   "total": 0,
+   "error": "HTTP 429 (https://fordfoundation.wd1.myworkdayjobs.com/wday/cxs/fordfoundation/FordFoundationCareerP)",
+   "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -973,9 +1176,9 @@
   {
    "fuente": "Watershed",
    "prefijo": "watershed",
-   "total": 40,
+   "total": 42,
    "error": null,
-   "fuera": 31,
+   "fuera": 33,
    "antiguas": 9,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1204,9 +1407,9 @@
   {
    "fuente": "Alliance Bioversity-CIAT",
    "prefijo": "ciat",
-   "total": 49,
+   "total": 50,
    "error": null,
-   "fuera": 29,
+   "fuera": 30,
    "antiguas": 20,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1402,21 +1605,21 @@
   {
    "fuente": "FHI 360",
    "prefijo": "fhi360",
-   "total": 34,
-   "error": null,
-   "fuera": 29,
-   "antiguas": 3,
-   "duplicadas": 2,
+   "total": 0,
+   "error": "HTTP 429 (https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Ipas",
    "prefijo": "ipas",
-   "total": 8,
-   "error": null,
-   "fuera": 7,
-   "antiguas": 1,
+   "total": 0,
+   "error": "HTTP 429 (https://ipas.wd5.myworkdayjobs.com/wday/cxs/ipas/Ipas/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1468,9 +1671,9 @@
   {
    "fuente": "Plan International",
    "prefijo": "plan",
-   "total": 58,
+   "total": 62,
    "error": null,
-   "fuera": 53,
+   "fuera": 57,
    "antiguas": 0,
    "duplicadas": 5,
    "candidatas": 0,
@@ -1479,9 +1682,9 @@
   {
    "fuente": "NRC – Consejo Noruego para Refugiados",
    "prefijo": "nrc",
-   "total": 52,
+   "total": 54,
    "error": null,
-   "fuera": 48,
+   "fuera": 50,
    "antiguas": 1,
    "duplicadas": 3,
    "candidatas": 0,
@@ -1490,9 +1693,9 @@
   {
    "fuente": "CICR – Comité Internacional de la Cruz Roja",
    "prefijo": "cicr",
-   "total": 81,
+   "total": 80,
    "error": null,
-   "fuera": 79,
+   "fuera": 78,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -1501,10 +1704,10 @@
   {
    "fuente": "PATH",
    "prefijo": "path",
-   "total": 53,
-   "error": null,
-   "fuera": 28,
-   "antiguas": 25,
+   "total": 0,
+   "error": "HTTP 429 (https://path.wd1.myworkdayjobs.com/wday/cxs/path/External/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1523,9 +1726,9 @@
   {
    "fuente": "MSF – Médicos Sin Fronteras",
    "prefijo": "msf",
-   "total": 6,
+   "total": 8,
    "error": null,
-   "fuera": 6,
+   "fuera": 8,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1556,9 +1759,9 @@
   {
    "fuente": "Save the Children",
    "prefijo": "stc",
-   "total": 83,
+   "total": 77,
    "error": null,
-   "fuera": 66,
+   "fuera": 60,
    "antiguas": 10,
    "duplicadas": 7,
    "candidatas": 0,
@@ -1578,12 +1781,12 @@
   {
    "fuente": "ONU (careers.un.org)",
    "prefijo": "onu",
-   "total": 460,
+   "total": 475,
    "error": null,
-   "fuera": 425,
+   "fuera": 434,
    "antiguas": 6,
-   "duplicadas": 27,
-   "candidatas": 2,
+   "duplicadas": 31,
+   "candidatas": 4,
    "cerradas": 0
   },
   {
@@ -1622,23 +1825,23 @@
   {
    "fuente": "UNESCO",
    "prefijo": "unesco",
-   "total": 77,
+   "total": 79,
    "error": null,
-   "fuera": 52,
+   "fuera": 53,
    "antiguas": 0,
    "duplicadas": 25,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
    "fuente": "OIM (IOM)",
    "prefijo": "oim",
-   "total": 171,
+   "total": 170,
    "error": null,
    "fuera": 152,
    "antiguas": 0,
-   "duplicadas": 14,
-   "candidatas": 5,
+   "duplicadas": 11,
+   "candidatas": 7,
    "cerradas": 0
   },
   {
@@ -1688,16 +1891,12 @@
  ],
  "paginas_con_error": [
   {
-   "fuente": "BFREE (Belize Foundation for Research & Environmental Education)",
-   "error": "TimeoutError: The read operation timed out (https://www.bfreebz.org/get-involved/)"
-  },
-  {
    "fuente": "Caribbean Biodiversity Fund (CBF)",
    "error": "HTTP 403 (https://caribbeanbiodiversityfund.org/join-our-team/)"
   }
  ],
  "calidad": {
-  "publicadas": 267,
+  "publicadas": 284,
   "sospechosas": [
    {
     "id_unica": "controlunion:7539750417786646530",
@@ -1718,27 +1917,27 @@
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
-    "extracto": "ControlUnionEcuador busca asistente para certificación orgánica en Guayaquil | Control Union Latinoamérica posted on the topic | LinkedIn \n Agree & Join LinkedIn\n By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\n Skip to main content\n LinkedIn \n Top Content\n People\n Learning\n Jobs\n Games\n Sign in\n Join now\nControlUnionEcuador busca asistente para certificación orgánica en Guayaquil\n This title was summarized by AI from the post below. \n Control Union Latinoamérica\n 28,620 followers\n 2d\n Report this post\n #ControlUnionEcuador \nNos encontramos en la búsqueda de un/a Asistente de Certificación para el Programa Orgánico.\nObjetivo del puesto:\n✅ Revisar y validar la información y documentación presentada por los productores en sus procesos de certificación orgánica, y brindarles asistencia hasta la etapa previa a la auditoría, conforme a los procedimientos y normativas vigentes.\nPrincipales responsabilidades:\n✅ Revisar la documentación de los productores en procesos de certificación inicial y de renovación.\n✅ Verificar que los productos, proveedores e insumos declarados cumplan con los requisitos de la producción orgán"
+    "extracto": "ControlUnionEcuador busca asistente para certificación orgánica en Guayaquil | Control Union Latinoamérica posted on the topic | LinkedIn \n Agree & Join LinkedIn\n By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\n Skip to main content\n LinkedIn \n Top Content\n People\n Learning\n Jobs\n Games\n Sign in\n Join now\nControlUnionEcuador busca asistente para certificación orgánica en Guayaquil\n This title was summarized by AI from the post below. \n Control Union Latinoamérica\n 28,630 followers\n 3d\n Report this post\n #ControlUnionEcuador \nNos encontramos en la búsqueda de un/a Asistente de Certificación para el Programa Orgánico.\nObjetivo del puesto:\n✅ Revisar y validar la información y documentación presentada por los productores en sus procesos de certificación orgánica, y brindarles asistencia hasta la etapa previa a la auditoría, conforme a los procedimientos y normativas vigentes.\nPrincipales responsabilidades:\n✅ Revisar la documentación de los productores en procesos de certificación inicial y de renovación.\n✅ Verificar que los productos, proveedores e insumos declarados cumplan con los requisitos de la producción orgán"
    },
    {
-    "id_unica": "onu:290662",
-    "vacante": "Administrative Assistant (TJO), G5",
-    "empresa": "Office of the High Commissioner for Human Rights",
-    "notion": "https://app.notion.com/p/Administrative-Assistant-TJO-G5-43a576618de081a0b682d377376fa0bf",
-    "link": "https://careers.un.org/jobSearchDescription/290662?language=en",
-    "estado": "Abierta",
-    "deadline": "2026-12-31",
+    "id_unica": "oim:24609",
+    "vacante": "Consultor de Operaciones (SMAPS) (Chiriquí y Colon)",
+    "empresa": "OIM (IOM)",
+    "notion": "https://app.notion.com/p/Consultor-de-Operaciones-SMAPS-Chiriqu-y-Colon-439576618de081879c52f1915c1f0f77",
+    "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24609",
+    "estado": "Cierra en 2 días",
+    "deadline": "2026-12-21",
     "paises": [
-     "Colombia"
+     "Panamá"
     ],
-    "notas": "Sede Bogotá.",
+    "notas": "",
     "motivos": [
      "desaparecio"
     ],
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
-    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
+    "extracto": "IOM"
    },
    {
     "id_unica": "oim:24606",
@@ -1761,15 +1960,15 @@
     "extracto": "IOM"
    },
    {
-    "id_unica": "onu:290532",
-    "vacante": "Local Consultant - Expert in Information Systems Development for the Monitoring and Tracking System of the Open Government Alliance Honduras (SIMAGAH)",
-    "empresa": "United Nations Office on Drugs and Crime",
-    "notion": "https://app.notion.com/p/Local-Consultant-Expert-in-Information-Systems-Development-for-the-Monitoring-and-Tracking-System--439576618de081c2aa1fc0544b1e58e8",
-    "link": "https://careers.un.org/jobSearchDescription/290532?language=en",
-    "estado": "Cierra en 7 días",
-    "deadline": "2026-12-27",
+    "id_unica": "oim:24633",
+    "vacante": "Consultoría de Evaluación y Análisis Basado en Rutas para las provincias de Chiriquí y Colón (DTM)",
+    "empresa": "OIM (IOM)",
+    "notion": "https://app.notion.com/p/Consultor-a-de-Evaluaci-n-y-An-lisis-Basado-en-Rutas-para-las-provincias-de-Chiriqu-y-Col-n-DTM-439576618de081bfa6a6c0f9f755cdcb",
+    "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24633",
+    "estado": "Cierra en 2 días",
+    "deadline": "2026-12-21",
     "paises": [
-     "Honduras"
+     "Panamá"
     ],
     "notas": "",
     "motivos": [
@@ -1778,7 +1977,27 @@
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
-    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
+    "extracto": "IOM"
+   },
+   {
+    "id_unica": "oim:24636",
+    "vacante": "Gestor de Casos - Provincia de Chiriquí y Colón",
+    "empresa": "OIM (IOM)",
+    "notion": "https://app.notion.com/p/Gestor-de-Casos-Provincia-de-Chiriqu-y-Col-n-439576618de081d6a949eea0fca8e792",
+    "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24636",
+    "estado": "Cierra en 2 días",
+    "deadline": "2026-12-21",
+    "paises": [
+     "Panamá"
+    ],
+    "notas": "",
+    "motivos": [
+     "desaparecio"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "IOM"
    },
    {
     "id_unica": "ci:2835",
@@ -1799,66 +2018,6 @@
     "cierre_en_pagina": null,
     "dice_cerrada": "no longer available",
     "extracto": "Career Center \n New Search\n Login Page\n This job has moved or is no longer available. Please search our current job openings ."
-   },
-   {
-    "id_unica": "onu:289971",
-    "vacante": "Partnerships and Financing for Development",
-    "empresa": "Sistema de Coordinadores Residentes de la ONU",
-    "notion": "https://app.notion.com/p/Partnerships-and-Financing-for-Development-438576618de081698c60c6420196698f",
-    "link": "https://careers.un.org/jobSearchDescription/289971?language=en",
-    "estado": "Abierta",
-    "deadline": "2027-01-10",
-    "paises": [
-     "El Salvador"
-    ],
-    "notas": "Consultoría de 6 meses desde feb 2027.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
-   },
-   {
-    "id_unica": "onu:289784",
-    "vacante": "Translator, English, P3",
-    "empresa": "CEPAL",
-    "notion": "https://app.notion.com/p/Translator-English-P3-438576618de081b09e6cda7352d57deb",
-    "link": "https://careers.un.org/jobSearchDescription/289784?language=en",
-    "estado": "Abierta",
-    "deadline": "2027-01-28",
-    "paises": [
-     "Chile"
-    ],
-    "notas": "",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
-   },
-   {
-    "id_unica": "onu:290169",
-    "vacante": "Evaluation Consultant, Terminal Evaluation of UNEP/GEF project on low-carbon electric mobility in Ecuador",
-    "empresa": "UNEP",
-    "notion": "https://app.notion.com/p/Evaluation-Consultant-Terminal-Evaluation-of-UNEP-GEF-project-on-low-carbon-electric-mobility-in-Ec-437576618de0815d99dee14c4a5d1d93",
-    "link": "https://careers.un.org/jobSearchDescription/290169?language=en",
-    "estado": "Abierta",
-    "deadline": "2027-01-07",
-    "paises": [
-     "Ecuador"
-    ],
-    "notas": "Home based con visitas de campo, tiempo parcial 6 meses.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
    },
    {
     "id_unica": "wwf-pe:402792",
@@ -2046,64 +2205,38 @@
     "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
    },
    {
-    "id_unica": "onu:290653",
-    "vacante": "Assistant Human Rights Officer (Ethnic Approach) TJO, NOA",
-    "empresa": "Office of the High Commissioner for Human Rights",
-    "notion": "https://app.notion.com/p/Assistant-Human-Rights-Officer-Ethnic-Approach-TJO-NOA-43a576618de0814a814bcfa72d9267b5",
-    "link": "https://careers.un.org/jobSearchDescription/290653?language=en",
-    "estado": "Abierta",
-    "deadline": "2026-12-31",
+    "id_unica": "irc:jr00006550",
+    "vacante": "Oficial Signpost",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Oficial-Signpost-43d576618de081358bfdf6f60c349acf",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Cucuta-Colombia/Oficial-Signpost_JR00006550",
+    "estado": "Nueva",
+    "deadline": null,
     "paises": [
      "Colombia"
     ],
-    "notas": "Sede Bogotá.",
+    "notas": "",
     "motivos": [
+     "sin_cierre",
      "repetida"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
+    ]
    },
    {
-    "id_unica": "onu:290657",
-    "vacante": "Assistant Human Rights Officer (Legal Affairs) TJO, NOA",
-    "empresa": "Office of the High Commissioner for Human Rights",
-    "notion": "https://app.notion.com/p/Assistant-Human-Rights-Officer-Legal-Affairs-TJO-NOA-43a576618de0815abadde362829104b1",
-    "link": "https://careers.un.org/jobSearchDescription/290657?language=en",
-    "estado": "Abierta",
-    "deadline": "2026-12-31",
+    "id_unica": "irc:jr00006440",
+    "vacante": "Oficial Signpost",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Oficial-Signpost-43d576618de081f9b720c494754a1b59",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Buenaventura-Colombia/Oficial-Signpost_JR00006440",
+    "estado": "Nueva",
+    "deadline": null,
     "paises": [
      "Colombia"
     ],
-    "notas": "Sede Bogotá.",
+    "notas": "",
     "motivos": [
+     "sin_cierre",
      "repetida"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
-   },
-   {
-    "id_unica": "onu:290660",
-    "vacante": "Assistant Human Rights Officer (Public Policy) TJO, NOA",
-    "empresa": "Office of the High Commissioner for Human Rights",
-    "notion": "https://app.notion.com/p/Assistant-Human-Rights-Officer-Public-Policy-TJO-NOA-43a576618de081dcbad2e051f505e1fc",
-    "link": "https://careers.un.org/jobSearchDescription/290660?language=en",
-    "estado": "Abierta",
-    "deadline": "2026-12-31",
-    "paises": [
-     "Colombia"
-    ],
-    "notas": "Sede Bogotá.",
-    "motivos": [
-     "repetida"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
+    ]
    },
    {
     "id_unica": "onu:289967",
@@ -2124,6 +2257,246 @@
     "cierre_en_pagina": null,
     "dice_cerrada": null,
     "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
+   },
+   {
+    "id_unica": "irc:jr00006422",
+    "vacante": "Gerente de Alianzas",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Gerente-de-Alianzas-43d576618de08106bb83f2d5409ba895",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Caracas-Venezuela/Gerente-de-Alianzas_JR00006422-1",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Venezuela"
+    ],
+    "notas": "Sin fecha de cierre en el aviso. Detalle no leído (portal con límite de consultas): lugar según el link.",
+    "motivos": [
+     "sin_cierre"
+    ]
+   },
+   {
+    "id_unica": "irc:jr00006537",
+    "vacante": "Oficial de Protección",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Oficial-de-Protecci-n-43d576618de08107804dc7b11a173429",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/San-Cristobal-Venezuela/Oficial-de-Proteccion_JR00006537",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Venezuela"
+    ],
+    "notas": "",
+    "motivos": [
+     "sin_cierre"
+    ]
+   },
+   {
+    "id_unica": "irc:jr00006540",
+    "vacante": "Asistente de Agua, Saneamiento e Higiene",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Asistente-de-Agua-Saneamiento-e-Higiene-43d576618de08133b5a3fe3273933530",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Caracas-Venezuela/Asistente-de-Agua--Saneamiento-e-Higiene_JR00006540",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Venezuela"
+    ],
+    "notas": "",
+    "motivos": [
+     "sin_cierre"
+    ]
+   },
+   {
+    "id_unica": "irc:jr00006535",
+    "vacante": "Enlace GAMI",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Enlace-GAMI-43d576618de081688075f90964fb9294",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/San-Salvador-El-Salvador/Enlace-GAMI_JR00006535",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "El Salvador"
+    ],
+    "notas": "",
+    "motivos": [
+     "sin_cierre"
+    ]
+   },
+   {
+    "id_unica": "irc:jr00006524",
+    "vacante": "Oficial ERD",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Oficial-ERD-43d576618de0817994f6ebef44c095cc",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Cucuta-Colombia/Oficial-ERD_JR00006524",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Colombia"
+    ],
+    "notas": "Sin fecha de cierre en el aviso. Detalle no leído (portal con límite de consultas): lugar según el link.",
+    "motivos": [
+     "sin_cierre"
+    ]
+   },
+   {
+    "id_unica": "irc:jr00006506",
+    "vacante": "Médico(a)",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/M-dico-a-43d576618de08186acaaddf121cde447",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Ipiales-Colombia/Medico-a-_JR00006506",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Colombia"
+    ],
+    "notas": "Sin fecha de cierre en el aviso. Detalle no leído (portal con límite de consultas): lugar según el link.",
+    "motivos": [
+     "sin_cierre"
+    ]
+   },
+   {
+    "id_unica": "irc:jr00006485",
+    "vacante": "Asistente de Seguridad Alimentaria y Medios de Vida-2",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Asistente-de-Seguridad-Alimentaria-y-Medios-de-Vida-2-43d576618de0819fb4dcea8501c97f9e",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/San-Cristobal-Venezuela/Asistente-de-Seguridad-Alimentaria-y-Medios-de-Vida-2_JR00006485",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Venezuela"
+    ],
+    "notas": "Sin fecha de cierre en el aviso. Detalle no leído (portal con límite de consultas): lugar según el link.",
+    "motivos": [
+     "sin_cierre"
+    ]
+   },
+   {
+    "id_unica": "irc:jr00006533",
+    "vacante": "Gestora WPE-1",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Gestora-WPE-1-43d576618de081a490b2ff10421ff644",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/San-Salvador-El-Salvador/Gestora-WPE-1_JR00006533",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "El Salvador"
+    ],
+    "notas": "",
+    "motivos": [
+     "sin_cierre"
+    ]
+   },
+   {
+    "id_unica": "irc:jr00006534",
+    "vacante": "Gestora WPE-2",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Gestora-WPE-2-43d576618de081ae8445e531f622bff6",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/San-Salvador-El-Salvador/Gestora-WPE-2_JR00006534",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "El Salvador"
+    ],
+    "notas": "",
+    "motivos": [
+     "sin_cierre"
+    ]
+   },
+   {
+    "id_unica": "irc:jr00006389",
+    "vacante": "Oficial Senior de Operaciones",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Oficial-Senior-de-Operaciones-43d576618de081b48333e0b27f4e7455",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Bogota-Colombia/Oficial-Senior-de-Operaciones_JR00006389",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Colombia"
+    ],
+    "notas": "Sin fecha de cierre en el aviso. Detalle no leído (portal con límite de consultas): lugar según el link.",
+    "motivos": [
+     "sin_cierre"
+    ]
+   },
+   {
+    "id_unica": "irc:jr00006421",
+    "vacante": "Gerente de Subvenciones",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Gerente-de-Subvenciones-43d576618de081bb92f8e2624f4cf183",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Caracas-Venezuela/Gerente-de-Subvenciones_JR00006421",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Venezuela"
+    ],
+    "notas": "Sin fecha de cierre en el aviso. Detalle no leído (portal con límite de consultas): lugar según el link.",
+    "motivos": [
+     "sin_cierre"
+    ]
+   },
+   {
+    "id_unica": "irc:jr00006529",
+    "vacante": "Oficial de Programas de Protección",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Oficial-de-Programas-de-Protecci-n-43d576618de081c282c6cec1ec941d5b",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Cucuta-Colombia/Oficial-de-Programas-de-Proteccin_JR00006529",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Colombia"
+    ],
+    "notas": "Sin fecha de cierre en el aviso. Detalle no leído (portal con límite de consultas): lugar según el link.",
+    "motivos": [
+     "sin_cierre"
+    ]
+   },
+   {
+    "id_unica": "irc:jr00006505",
+    "vacante": "Auxiliar de Salud",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Auxiliar-de-Salud-43d576618de081c48879f14569ada6db",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Ipiales-Colombia/Auxiliar-de-Salud_JR00006505",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Colombia"
+    ],
+    "notas": "Sin fecha de cierre en el aviso. Detalle no leído (portal con límite de consultas): lugar según el link.",
+    "motivos": [
+     "sin_cierre"
+    ]
+   },
+   {
+    "id_unica": "irc:jr00005938",
+    "vacante": "Asistente de Seguridad Alimentaria y Medios de Vida-1",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Asistente-de-Seguridad-Alimentaria-y-Medios-de-Vida-1-43d576618de081d2b139e87045ad092d",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/San-Cristobal-Venezuela/Asistente-de-Seguridad-Alimentaria-y-Medios-de-Vida-1_JR00005938",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Venezuela"
+    ],
+    "notas": "Sin fecha de cierre en el aviso. Detalle no leído (portal con límite de consultas): lugar según el link.",
+    "motivos": [
+     "sin_cierre"
+    ]
+   },
+   {
+    "id_unica": "irc:jr00006526",
+    "vacante": "Oficial Gestión de Casos Protección Niñez",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Oficial-Gesti-n-de-Casos-Protecci-n-Ni-ez-43d576618de081f69d26db6603f0c229",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Cucuta-Colombia/Oficial-Gestin-de-Casos-Proteccin-Niez_JR00006526",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Colombia"
+    ],
+    "notas": "Sin fecha de cierre en el aviso. Detalle no leído (portal con límite de consultas): lugar según el link.",
+    "motivos": [
+     "sin_cierre"
+    ]
    },
    {
     "id_unica": "hias:e2b83d8e",
@@ -2264,245 +2637,9 @@
     "cierre_en_pagina": null,
     "dice_cerrada": null,
     "extracto": ""
-   },
-   {
-    "id_unica": "hias:f9b646a9",
-    "vacante": "Oficial MERA - Maracaibo.",
-    "empresa": "HIAS",
-    "notion": "https://app.notion.com/p/Oficial-MERA-Maracaibo-43d576618de08169a9bce2a2d206c571",
-    "link": "https://hias.clearcompany.com/careers/jobs/f9b646a9-5629-2a50-f140-e57d2840ffaf",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Venezuela"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": ""
-   },
-   {
-    "id_unica": "hias:97894b6e",
-    "vacante": "Especialista de Programas",
-    "empresa": "HIAS",
-    "notion": "https://app.notion.com/p/Especialista-de-Programas-43d576618de08174a740cdcb9492c9be",
-    "link": "https://hias.clearcompany.com/careers/jobs/97894b6e-22ee-61cc-5884-8151a2d2f2d4",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Panamá"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": ""
-   },
-   {
-    "id_unica": "ciudaddelsaber:269",
-    "vacante": "Arquitecta/o de Gestión Inmobiliaria",
-    "empresa": "Fundación Ciudad del Saber",
-    "notion": "https://app.notion.com/p/Arquitecta-o-de-Gesti-n-Inmobiliaria-43d576618de08188802cf1c1d39effbe",
-    "link": "https://fcds.bamboohr.com/careers/269",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Panamá"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "BambooHR"
-   },
-   {
-    "id_unica": "matteria:3d41a7c0-7403-4cea-8857-76e1f34919ae",
-    "vacante": "Manager for Colombia Hub",
-    "empresa": "Social Finance International",
-    "notion": "https://app.notion.com/p/Manager-for-Colombia-Hub-43d576618de081b18a4be5275367b0c5",
-    "link": "https://jobs.matteria.co/jobs/763070-manager-for-colombia-hub-social-finance-international",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Colombia"
-    ],
-    "notas": "Híbrido 2–3 días en Bogotá.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Manager for Colombia Hub - Social Finance International - matteria\n Skip to main content \n This website uses cookies to ensure you get the best experience.\n matteria and our selected partners use cookies and similar technologies (together “cookies”) that are necessary to present this website, and to ensure you get the best experience of it.\n If you consent to it, we will also use cookies for analytics purposes.\n See our Cookie Policy to read more about the cookies we set.\n You can withdraw and manage your consent at any time, by clicking “Manage cookies” at the bottom of each website page.\n Accept all cookies \n Decline all non-necessary cookies \n Cookie preferences \n Select which cookies you accept\n On this site, we always set cookies that are strictly necessary, meaning they are necessary for the site to function properly.\n If you consent to it, we will also set other types of cookies. You can provide or withdraw your consent to the different types of cookies using the toggles below. You can change or withdraw your consent at any time, by clicking the link “Manage Cookies”, that is always available at the bottom of the site.\n To learn more about what the different types of cookies"
-   },
-   {
-    "id_unica": "hias:a04911a0",
-    "vacante": "Oficial de Proyecto - Santa Barbara del Zulia.",
-    "empresa": "HIAS",
-    "notion": "https://app.notion.com/p/Oficial-de-Proyecto-Santa-Barbara-del-Zulia-43d576618de081c688ffe52ae9c1ae3d",
-    "link": "https://hias.clearcompany.com/careers/jobs/a04911a0-b379-616b-1a15-5d1308a71959",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Venezuela"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": ""
-   },
-   {
-    "id_unica": "plan:1394119333",
-    "vacante": "Especialista de Alianzas (para el Financiamiento Local)",
-    "empresa": "Plan International",
-    "notion": "https://app.notion.com/p/Especialista-de-Alianzas-para-el-Financiamiento-Local-43d576618de081de8d1df7c4aab5bbb4",
-    "link": "https://jobs.plan-international.org/job/Santo-Domingo-Especialista-de-Alianzas-%28para-el-Financiamiento-Local%29/1394119333/",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "República Dominicana"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Especialista de Alianzas (para el Financiamiento Local) Detalles del puesto | Plan International \n Saltar al contenido principal \n PORTAL DE EMPLEO \n SOBRE NOSOTROS \n La Organización \n Nuestra Estrategia \n Nuestro Enfoque \n Nuestra Historia \n Nuestra Estructura \n Revisión Annual \n Finanzas y Contabilidad \n Donar \n OFERTAS DE EMPLEO PARA FUNCIÓN \n Ver todas las ofertas de trabajo \n Gestión del riesgo de desastres \n Apoyo y administración de empresa \n Supervisión, Evaluación e Investigación \n Programas \n Finanzas \n Influencia global y asociaciones \n informática \n Logística de adquisiciones \n Legal y Gobernabilidad \n Aseguramiento Global \n Recursos Humanos y Desarrollo Organizacional \n PREGUNTAS FRECUENTES \n Buscar por palabra clave \n PORTAL DE EMPLEO \n SOBRE NOSOTROS \n La Organización \n Nuestra Estrategia \n Nuestro Enfoque \n Nuestra Historia \n Nuestra Estructura \n Revisión Annual \n Finanzas y Contabilidad \n Donar \n OFERTAS DE EMPLEO PARA FUNCIÓN \n Ver todas las ofertas de trabajo \n Gestión del riesgo de desastres \n Apoyo y administración de empresa \n Supervisión, Evaluación e Investigación \n Programas \n Finanzas \n Influencia global y asociaciones \n informática \n Logística de adquisic"
-   },
-   {
-    "id_unica": "hias:cff12b20",
-    "vacante": "Oficial de Género - Darién",
-    "empresa": "HIAS",
-    "notion": "https://app.notion.com/p/Oficial-de-G-nero-Dari-n-43d576618de081e49c3bf606daf540a5",
-    "link": "https://hias.clearcompany.com/careers/jobs/cff12b20-22e7-2938-5b6f-cffbe71cc5d3",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Panamá"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": ""
-   },
-   {
-    "id_unica": "wikimedia:8357083",
-    "vacante": "Election Liaison (Contract)",
-    "empresa": "Wikimedia Foundation",
-    "notion": "https://app.notion.com/p/Election-Liaison-Contract-43a576618de081218ee8dbc8f481e17e",
-    "link": "https://job-boards.greenhouse.io/wikimedia/jobs/8357083",
-    "estado": "Abierta",
-    "deadline": null,
-    "paises": [],
-    "notas": "Contrato de 1 año, tiempo completo. Prefieren husos horarios UTC−8 a UTC+3 con 3 h de traslape con hora del Este de EE. UU.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "page_title tags.new Election Liaison (Contract)\n Remote Apply Summary \n The Wikimedia Foundation is looking for an Election Specialist. In this role, you will support the Election Working Group and help run several of the team's programs, from keeping the Elections Committee organised to supporting each stage of the elections cycle.\n This role is a good fit for someone who enjoys keeping many moving parts on track, communicates clearly, and is comfortable working in the open with volunteers and community members on the wikis.\n Note: This is a one-year, full-time (40 hours per week), remote contract position. We are primarily targeting candidates based in time zones between UTC−8 and UTC+3, with a minimum of three hours of overlap with US Eastern Time (ET) business hours, ideally four hours. \n Your Responsibilities \n Elections support \n Provide project support for the elections cycle, including scheduling and monitoring email and on-wiki communications to track responses.\n Post on-wiki when needed.\n Track tasks and follow up as needed.\n Coordinate the work of the Elections Committee and other volunteer bodies, including triaging email, scheduling calls, and providing other administr"
-   },
-   {
-    "id_unica": "wwf-pe:402850",
-    "vacante": "Consultoría: Evaluación de modalidades de conservación para áreas de anidación",
-    "empresa": "WWF Perú",
-    "notion": "https://app.notion.com/p/Consultor-a-Evaluaci-n-de-modalidades-de-conservaci-n-para-reas-de-anidaci-n-43a576618de08145974ee4688cd3bfa8",
-    "link": "https://www.wwf.org.pe/?402850/Consultoria-Evaluacion-de-modalidades-de-conservacion-para-areas-de-anidacion",
-    "estado": "Abierta",
-    "deadline": null,
-    "paises": [
-     "Perú"
-    ],
-    "notas": "Modalidad sugerida por el Radar (el aviso no dice dónde se trabaja con claridad). Postulación por correo.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Consultoría: “Evaluación de modalidades de conservación para áreas de anidación” | WWF \n Toggle navigation \n WWF\n Nuestra historia \n ¿Cómo trabajamos? \n Bolsa laboral \n Convocatoria consultorías \n Contáctanos \n Nuestro Equipo \n Mecanismo de quejas \n Nuestro Trabajo\n Estrategias de conservación \n Amazonía Norte \n Amazonía Sur \n Pacífico \n Infórmate\n Noticias \n Publicaciones \n Campañas \n Español \n Language \n English \n Español \n Donación\n Adopción\n Membresía\n English\n Spanish\n Donación \n Adopción \n Membresía \n WWF \n Nuestra historia \n ¿Cómo trabajamos? \n Bolsa laboral \n Convocatoria consultorías \n Contáctanos \n Nuestro Equipo \n Mecanismo de quejas \n Nuestro Trabajo \n Estrategias de conservación \n Amazonía Norte \n Amazonía Sur \n Pacífico \n Infórmate \n Noticias \n Publicaciones \n Campañas \n What would you like to search for?\n BUSCAR \n The WWF is run at a local level by the following offices...\n WWF Global \n Adria \n Argentina \n Armenia \n AsiaPacific \n Australia \n Austria \n Azerbaijan \n Belgium \n Bhutan \n Bolivia \n Borneo \n Brazil \n Bulgaria \n Cambodia \n Cameroon \n Canada \n Caucasus \n Central African Republic \n Central America \n Central Asia \n Chile \n China \n Colombia \n Croatia \n Democrati"
-   },
-   {
-    "id_unica": "enveritas:5512281008",
-    "vacante": "Product Manager, Data Platform",
-    "empresa": "Enveritas",
-    "notion": "https://app.notion.com/p/Product-Manager-Data-Platform-43a576618de081d580a7d76a9daac124",
-    "link": "https://job-boards.greenhouse.io/enveritas/jobs/5512281008",
-    "estado": "Abierta",
-    "deadline": null,
-    "paises": [],
-    "notas": "Ubicación: Global - Remote Work.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Job Application for Product Manager, Data Platform at Enveritas Back to jobs Product Manager, Data Platform\n Global - Remote Work Apply About the role\n Do you want to work for a mission-driven non-profit, building data products that improve the livelihoods of smallholder coffee farmers? Enveritas is a 501(c)(3) non-profit and Y Combinator-backed organization hiring a Data Platform Product Manager.\n Enveritas is a global non-profit of approximately 180 team members, with field operations across approximately 34 countries. You'll join a product management team of four, embedded within an engineering and data team of about 35.\n What you'll be doing\n Owning the product roadmap for the Data Platform team, shaped with Ops, Impact, fellow PMs and the Data team.\n Putting forward big-swing proposals for how Enveritas' data can be used and visualized for internal and external stakeholders.\n Crisply articulating problems and business value as ShapeUp pitches for what will often be quite technical features, then shaping solutions with engineers and data professionals.\n Weighing the Data team's internal needs against the organization's business needs, and deciding how much to invest in tooling "
-   },
-   {
-    "id_unica": "ccccc:vacancy-head-technical-services",
-    "vacante": "Vacancy: Head, Technical Services",
-    "empresa": "CCCCC (Caribbean Community Climate Change Centre)",
-    "notion": "https://app.notion.com/p/Vacancy-Head-Technical-Services-439576618de0811ebb0fc8ed994dcc29",
-    "link": "https://caribbeanclimate.org/blog/vacancy-head-technical-services/",
-    "estado": "Abierta",
-    "deadline": null,
-    "paises": [
-     "Belice"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Vacancy: Head, Technical Services - Caribbean Community Climate Change Centre \n -->\n Vacancy: Head, Technical Services – Caribbean Community Climate Change Centre \n Search \n Close \n Donate \n Home About About Overview Our Work Leadership Partner Institutions Strategic Publications and Policies Contact Projects Projects COP31 Tools Education Overview Climate Wise Kids Bio Energy Course Climate Change Information Opportunities Careers Procurement Projects Leaders Fellowship Call For Caribbean Climate Change Experts \n Media \n GCF \n Complaints \n MENU\n Home About About Overview Our Work Leadership Partner Institutions Strategic Publications and Policies Contact Projects Projects COP31 Tools Education Overview Climate Wise Kids Bio Energy Course Climate Change Information Opportunities Careers Procurement Projects Leaders Fellowship Call For Caribbean Climate Change Experts \n Media \n GCF \n Complaints \n Donate \n Careers \n Vacancy: Head, Technical Services \n Vacancy: Head, Technical Services \n A vacancy exists for a Head, Technical Services to be stationed at our Headquarters in Belmopan, Belize.\n Peruse the official TOR below for the full list of duties and further details.\n Download TOR \n"
-   },
-   {
-    "id_unica": "wwf-smart:r4810",
-    "vacante": "Oficial de Prácticas Productivas Resilientes al Clima y Medidas AbE – Norte",
-    "empresa": "WWF",
-    "notion": "https://app.notion.com/p/Oficial-de-Pr-cticas-Productivas-Resilientes-al-Clima-y-Medidas-AbE-Norte-439576618de08127a586e0a956df4e57",
-    "link": "https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000167732914",
-    "estado": "Abierta",
-    "deadline": null,
-    "paises": [
-     "Perú"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": "2027-01-03",
-    "dice_cerrada": null,
-    "extracto": "World Wildlife Fund, Inc. Oficial de Prácticas Productivas Resilientes al Clima y Medidas AbE – Norte | SmartRecruiters \n Google Chrome\n Microsoft Edge\n Apple Safari\n Mozilla Firefox\n Oficial de Prácticas Productivas Resilientes al Clima y Medidas AbE – Norte \n A jornada completa\n Paid Relocation: None\n Descripción de la empresa\n Imagina despertar cada mañana para iniciar un trabajo con propósito en una organización que está cambiando el mundo. Imagina construir tu carrera mientras proteges el futuro de la naturaleza para las generaciones futuras. En WWF, podrás marcar la diferencia todos los días, ya que trabajamos con pasión por lograr nuestra misión: Construir un futuro donde las personas vivan en armonía con la naturaleza.\n Sé parte de la organización de conservación líder en el mundo e impacta como siempre imaginaste, poniendo en práctica nuestros valores: integridad, respeto, colaboración y valentía.\n VALENTÍA \n Demostramos valentía a través de nuestras acciones, trabajamos por el cambio donde se necesita e inspiramos a las personas e instituciones para hacer frente a las mayores amenazas de la naturaleza y el futuro del planeta, que es nuestro hogar. \n COLABORACIÓN \n Produci"
    }
   ],
-  "total_sospechosas": 75,
+  "total_sospechosas": 87,
   "links_revisados": 0,
   "fuentes_sin_comparar": [
    "bid"

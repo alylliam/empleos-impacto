@@ -1,44 +1,33 @@
-# Corrida del Radar 2026-12-21 13:57
+# Corrida del Radar 2026-12-21 14:05
 
-- Fuentes revisadas: 126 · caídas: 8 · bloque ONU: procesado
+- Fuentes revisadas: 126 · caídas: 6 · bloque ONU: procesado
 - Vacantes ya conocidas en Notion: 2083
-- **Candidatas nuevas para revisar: 7**
-
-## Páginas vigiladas con novedades: 1
-
-- UICN – Unión Internacional para la Conservación de la Naturaleza (1 líneas nuevas)
+- **Candidatas nuevas para revisar: 9**
 
 ## Páginas vigiladas con error
 
+- BFREE (Belize Foundation for Research & Environmental Education): TimeoutError: The read operation timed out (https://www.bfreebz.org/get-involved/)
 - Caribbean Biodiversity Fund (CBF): HTTP 403 (https://caribbeanbiodiversityfund.org/join-our-team/)
 
-## Revisión de calidad: 83 sospechosas de 267 publicadas
+## Revisión de calidad: 75 sospechosas de 267 publicadas
 
 - Asistente de Certificación - Programa Orgánico (Control Union Ecuador): desaparecio, sin_cierre
-- IDB Invest - Senior Investment Associate - Corporates - Caribbean Region (BID Invest): desaparecio
 - Administrative Assistant (TJO), G5 (Office of the High Commissioner for Human Rights): desaparecio
-- IDB Invest - Risk Management Lead Officer - Infrastructure and Energy (BID Invest): desaparecio
 - Asociado/a de Reintegración Económica y Medios de Vida (OIM (IOM)): desaparecio
-- Equity Investments Consultant (BID (IDB)): desaparecio
+- Local Consultant - Expert in Information Systems Development for the Monitoring and Tracking System of the Open Government Alliance Honduras (SIMAGAH) (United Nations Office on Drugs and Crime): desaparecio
 - Project Lead (Conservation International): desaparecio
 - Partnerships and Financing for Development (Sistema de Coordinadores Residentes de la ONU): desaparecio
 - Translator, English, P3 (CEPAL): desaparecio
-- IDB Lab - Private Finance Operations Specialist (Ecosystem Building and Acceleration Division) (BID Lab): desaparecio
 - Evaluation Consultant, Terminal Evaluation of UNEP/GEF project on low-carbon electric mobility in Ecuador (UNEP): desaparecio
 - Consultoría: Diagramación de memoria técnica del primer congreso peruano de restauración de ecosistemas y tierras forestales con enfoque de paisaje (WWF Perú): desaparecio
-- PEC Consultant - Consultancy for strengthening procurement processes (BID (IDB)): desaparecio
-- IDB Invest - Financial Analyst Consultant - Infra & Energy - Southern Cone Region (BID Invest): desaparecio
-- PEC Consultant - Quality Improvement Consultant (BID (IDB)): desaparecio
-- IDB Invest - Investment Officer - Infra & Energy Sector - Paraguay (BID Invest): desaparecio
 - Oficial de Gestión del Cambio de Comportamiento del proyecto GEF Plásticos (WWF): desaparecio
 - Data Science Analyst (Analista de Ciências I) (The Nature Conservancy): desaparecio
-- Blended Finance & Structuring Solutions Consultant (BID (IDB Invest)): desaparecio
 - Consultoría para la elaboración de la Programación Sectorial de la NDC sobre desplazamiento interno por efectos del cambio climático (OIM (IOM)): desaparecio
-- Casual Labourer (Manœuvre) (UN Support Office in Haiti (UNSOH)): desaparecio
-- PEC Consultant – Políticas de Ciencia, Tecnología e Innovación (apoyo técnico al Estado de Amapá) (BID (IDB)): desaparecio
+- Casual Labourer (Manœuvre) (UN Support Office in Haiti (UNSOH)): desaparecio, operativo
 - Accounting manager (Watershed): desaparecio, sin_cierre
 - Director, Global Marketing Integration (The Nature Conservancy): desaparecio, sin_cierre
 - Economic Affairs Officer, P3 (CEPAL (Comisión Económica para América Latina y el Caribe)): desaparecio, repetida
+- Manœuvre/Casual Labourer (Oficina de Apoyo de la ONU en Haití (UNSOH)): operativo
 - Assistant Human Rights Officer (Ethnic Approach) TJO, NOA (Office of the High Commissioner for Human Rights): repetida
 - Assistant Human Rights Officer (Legal Affairs) TJO, NOA (Office of the High Commissioner for Human Rights): repetida
 - Assistant Human Rights Officer (Public Policy) TJO, NOA (Office of the High Commissioner for Human Rights): repetida
@@ -54,6 +43,14 @@
 - Especialista de Programas (HIAS): sin_cierre
 - Arquitecta/o de Gestión Inmobiliaria (Fundación Ciudad del Saber): sin_cierre
 - Manager for Colombia Hub (Social Finance International): sin_cierre
+- Oficial de Proyecto - Santa Barbara del Zulia. (HIAS): sin_cierre
+- Especialista de Alianzas (para el Financiamiento Local) (Plan International): sin_cierre
+- Oficial de Género - Darién (HIAS): sin_cierre
+- Election Liaison (Contract) (Wikimedia Foundation): sin_cierre
+- Consultoría: Evaluación de modalidades de conservación para áreas de anidación (WWF Perú): sin_cierre
+- Product Manager, Data Platform (Enveritas): sin_cierre
+- Vacancy: Head, Technical Services (CCCCC (Caribbean Community Climate Change Centre)): sin_cierre
+- Oficial de Prácticas Productivas Resilientes al Clima y Medidas AbE – Norte (WWF): sin_cierre
 
 ## Fuentes omitidas por su Estado en la ficha
 
@@ -65,9 +62,7 @@
 - WWF México: HTTP 403 (https://www.wwf.org.mx/el_panda/convocatorias_y_bolsa_de_trabajo/)
 - WWF Paraguay: HTTP 403 (https://www.wwf.org.py/informate/convocatorias/)
 - WWF Chile: HTTP 403 (https://www.wwf.cl/quienes_somos/trabaja_con_nosotros/)
-- FHI 360: HTTP 429 (https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs)
 - IRC – International Rescue Committee: HTTP 429 (https://theirc.wd1.myworkdayjobs.com/wday/cxs/theirc/External_Careers/jobs)
-- PATH: HTTP 429 (https://path.wd1.myworkdayjobs.com/wday/cxs/path/External/jobs)
 - PMA – Programa Mundial de Alimentos (WFP): HTTP 429 (https://wfp.wd3.myworkdayjobs.com/wday/cxs/wfp/job_openings/jobs)
 
 ## Fuentes con 0 avisos (normal en algunas; revisar si se repite)
@@ -93,8 +88,8 @@
 
 | Fuente | Total | Fuera de LATAM | Antiguas | Ya cargadas | Cerradas | Candidatas |
 |---|---|---|---|---|---|---|
-| OIM (IOM) | 172 | 155 | 0 | 14 | 0 | 3 |
-| ONU (careers.un.org) | 460 | 423 | 6 | 29 | 0 | 2 |
+| OIM (IOM) | 171 | 152 | 0 | 14 | 0 | 5 |
+| ONU (careers.un.org) | 460 | 425 | 6 | 27 | 0 | 2 |
 | PNUD (UNDP) | 132 | 102 | 1 | 27 | 0 | 2 |
 | Enveritas | 6 | 1 | 4 | 1 | 0 | 0 |
 | FSC International | 4 | 4 | 0 | 0 | 0 | 0 |
@@ -170,7 +165,7 @@
 | Instituto Humboldt | 0 | 0 | 0 | 0 | 0 | 0 |
 | Endeavor | 14 | 10 | 4 | 0 | 0 | 0 |
 | Fundación Ciudad del Saber | 4 | 1 | 1 | 2 | 0 | 0 |
-| matteria | 21 | 0 | 13 | 8 | 0 | 0 |
+| matteria | 20 | 0 | 12 | 8 | 0 | 0 |
 | Fairtrade International | 3 | 3 | 0 | 0 | 0 | 0 |
 | Volcafe | 6 | 5 | 1 | 0 | 0 | 0 |
 | Control Union Chile | 1 | 0 | 0 | 1 | 0 | 0 |
@@ -196,7 +191,7 @@
 | EEAS – Delegaciones de la Unión Europea en LATAM | 2 | 0 | 0 | 2 | 0 | 0 |
 | CATIE – Centro Agronómico Tropical de Investigación y Enseñanza | 20 | 0 | 19 | 1 | 0 | 0 |
 | CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR) | 100 | 83 | 12 | 5 | 0 | 0 |
-| FHI 360 | caída | 0 | 0 | 0 | 0 | 0 |
+| FHI 360 | 34 | 29 | 3 | 2 | 0 | 0 |
 | Ipas | 8 | 7 | 1 | 0 | 0 | 0 |
 | WUSC – World University Service of Canada | 19 | 17 | 2 | 0 | 0 | 0 |
 | Cuso International | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -205,13 +200,13 @@
 | Plan International | 58 | 53 | 0 | 5 | 0 | 0 |
 | NRC – Consejo Noruego para Refugiados | 52 | 48 | 1 | 3 | 0 | 0 |
 | CICR – Comité Internacional de la Cruz Roja | 81 | 79 | 0 | 1 | 1 | 0 |
-| PATH | caída | 0 | 0 | 0 | 0 | 0 |
+| PATH | 53 | 28 | 25 | 0 | 0 | 0 |
 | Habitat for Humanity International | 12 | 8 | 2 | 2 | 0 | 0 |
 | MSF – Médicos Sin Fronteras | 6 | 6 | 0 | 0 | 0 | 0 |
 | TECHO | 2 | 0 | 2 | 0 | 0 | 0 |
 | HIAS | 28 | 18 | 0 | 10 | 0 | 0 |
 | Save the Children | 83 | 66 | 10 | 7 | 0 | 0 |
-| CRS – Catholic Relief Services | 55 | 42 | 0 | 13 | 0 | 0 |
+| CRS – Catholic Relief Services | 54 | 41 | 0 | 13 | 0 | 0 |
 | UNICEF | 12 | 0 | 0 | 12 | 0 | 0 |
 | UN Women | 38 | 34 | 0 | 4 | 0 | 0 |
 | UNESCO | 77 | 52 | 0 | 25 | 0 | 0 |

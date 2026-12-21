@@ -1,18 +1,18 @@
 {
  "resumen": {
-  "fecha": "2026-12-21 13:57",
+  "fecha": "2026-12-21 14:05",
   "bloque_onu": "procesado",
   "fuentes_revisadas": 126,
-  "fuentes_caidas": 8,
+  "fuentes_caidas": 6,
   "conocidas_en_notion": 2083,
-  "candidatas": 7,
+  "candidatas": 9,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [
    "PADF – Fundación Panamericana para el Desarrollo (Por decidir)"
   ],
-  "paginas_con_cambios": 1,
-  "calidad_sospechosas": 83
+  "paginas_con_cambios": 0,
+  "calidad_sospechosas": 75
  },
  "candidatas": [
   {
@@ -177,6 +177,66 @@
    "descripcion": "Consultoría: Educador en Salud (SMAPS) \nCategoría de Consultoría: A \nLugar de ejecución: Maracaibo, Edo. Zulia \nFecha de ingreso: A la brevedad posible \nNumero de vacantes: (1) \nDuración del contrato: 3 meses (con posibilidad de extensión) \n Introducción \n Fundada en 1951, la OIM es una Organización Asociada de las Naciones Unidas y la principal agencia de la ONU en el ámbito de la migración. Trabajando estrechamente con socios gubernamentales, intergubernamentales y no gubernamentales, la OIM promueve una migración humana y ordenada en beneficio de todas las personas. Salva vidas y protege a las personas en movimiento, impulsa soluciones frente al desplazamiento y facilita vías para la migración regular, al tiempo que brinda servicios y asesoramiento a gobiernos y migrantes.\n La OIM está comprometida con el fomento de un entorno laboral respetuoso, inclusivo y de apoyo, donde todo el personal pueda desarrollarse profesionalmente y sentirse valorado. Mediante la creación de este entorno, la OIM busca aprovechar mejor todo el potencial de la migración y fortalecer su apoyo a las personas en movimiento.\n La OIM invita a candidatos de diversos orígenes a postularse y proporciona ajustes razonables durante todo el proceso de selección cuando sea necesario. Obtenga más información sobre la cultura laboral de la OIM y sus valores: IOM workplace culture | International Organization for Migration\n Contexto \n La consultoría se enmarca en Proyecto de OIM de respuesta humanitaria integrada para salvar vidas, reducir los riesgos en materia de protección y mejorar el bienestar y las condiciones de vida de las personas desplazadas internamente, los repatriados, las personas en situación de desplazamiento y los miembros vulnerables de las comunidades de acogida en los municipios fronterizos y de tránsito prioritarios del estado Zulia. La consultoría tiene como finalidad contribuir al acceso oportuno a información esencial en salud y salud mental para personas desplazadas internas, retornadas, en movilidad humana y comunidades de acogida en situación de vulnerabilidad, mediante la implementación de actividades educativas, fortalecimiento de capacidades comunitarias, acompañamiento a promotores comunitarios y apoyo a las estrategias de vigilancia epidemiológica comunitaria, de conformidad con los lineamientos técnicos de la OIM, las autoridades sanitarias nacionales y los estándares humanitarios.\n a) Implementar actividades de promoción de la salud y prevención de enfermed"
   },
   {
+   "id_unica": "oim:24529",
+   "fuente": "OIM (IOM)",
+   "vacante": "Médico Internista",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24529",
+   "paises": [
+    "Venezuela"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Caracas, Bolivarian Republic of Venezuela (VE) · Consultant · Caracas, Bolivarian Republic of Venezuela",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-21",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-04",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Consultoría: Médico/a especialista en medicina interna. \n Categoría de Consultoría: A \n Lugar de ejecución: San Cristóbal, Edo. Táchira, Venezuela \n Fecha de ingreso: A la brevedad posible \n Numero de vacantes: (1) \n Duración del contrato: 3 meses (con posibilidad de extensión )\n Introducción \n Fundada en 1951, la OIM es una Organización Asociada de las Naciones Unidas y la principal agencia de la ONU en el ámbito de la migración. Trabajando estrechamente con socios gubernamentales, intergubernamentales y no gubernamentales, la OIM promueve una migración humana y ordenada en beneficio de todas las personas. Salva vidas y protege a las personas en movimiento, impulsa soluciones frente al desplazamiento y facilita vías para la migración regular, al tiempo que brinda servicios y asesoramiento a gobiernos y migrantes.\n La OIM está comprometida con el fomento de un entorno laboral respetuoso, inclusivo y de apoyo, donde todo el personal pueda desarrollarse profesionalmente y sentirse valorado. Mediante la creación de este entorno, la OIM busca aprovechar mejor todo el potencial de la migración y fortalecer su apoyo a las personas en movimiento.\n La OIM invita a candidatos de diversos orígenes a postularse y proporciona ajustes razonables durante todo el proceso de selección cuando sea necesario. Obtenga más información sobre la cultura laboral de la OIM y sus valores: IOM workplace culture | International Organization for Migration\n Contexto \nDentro del marco de Proyecto de OIM de respuesta humanitaria integrada para salvar vidas, reducir los riesgos en materia de protección y mejorar el bienestar y las condiciones de vida de las personas desplazadas internamente, los repatriados, las personas en situación de desplazamiento y los miembros vulnerables de las comunidades de acogida en los municipios fronterizos y de tránsito prioritarios del estado Táchira, el o la consultor(a) ofrecerá asistencia primaria en salud para enfermedades no transmisibles siguiendo protocolos estandarizados, durante el desarrollo de jornadas móviles en comunidades vulnerables. Supervisión y mentoría para personal de salud comunitario para la implementación y funcionamiento adecuado del programa de enfermedades no transmisibles en contextos de emergencia; así como de las actividades de promoción de la salud y prevención de enfermedades.\n a) Proporcionar servicios de atención primaria de salud a personas en situación de vulnerabilidad, incluyendo personas desplazadas internas, retornadas"
+  },
+  {
+   "id_unica": "oim:24690",
+   "fuente": "OIM (IOM)",
+   "vacante": "Consultoría: Educador en Salud (SMAPS)",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24690",
+   "paises": [
+    "Venezuela"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "San Cristobal, Bolivarian Republic of Venezuela (VE) · Consultant · San Cristobal, Bolivarian Republic of Venezuela",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-21",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-04",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Consultoría: Educador en Salud (SMAPS) \nCategoría de Consultoría: A \nLugar de ejecución: San Cristobal, Estado Tachira, Venezuela. \nFecha de ingreso: A la brevedad posible \nNumero de vacantes: (1) \nDuración del contrato: 3 meses (con posibilidad de extensión) \n Introducción \n Fundada en 1951, la OIM es una Organización Asociada de las Naciones Unidas y la principal agencia de la ONU en el ámbito de la migración. Trabajando estrechamente con socios gubernamentales, intergubernamentales y no gubernamentales, la OIM promueve una migración humana y ordenada en beneficio de todas las personas. Salva vidas y protege a las personas en movimiento, impulsa soluciones frente al desplazamiento y facilita vías para la migración regular, al tiempo que brinda servicios y asesoramiento a gobiernos y migrantes.\n La OIM está comprometida con el fomento de un entorno laboral respetuoso, inclusivo y de apoyo, donde todo el personal pueda desarrollarse profesionalmente y sentirse valorado. Mediante la creación de este entorno, la OIM busca aprovechar mejor todo el potencial de la migración y fortalecer su apoyo a las personas en movimiento.\n La OIM invita a candidatos de diversos orígenes a postularse y proporciona ajustes razonables durante todo el proceso de selección cuando sea necesario. Obtenga más información sobre la cultura laboral de la OIM y sus valores: IOM workplace culture | International Organization for Migration\n Contexto \n La consultoría se enmarca en Proyecto de OIM de respuesta humanitaria integrada para salvar vidas, reducir los riesgos en materia de protección y mejorar el bienestar y las condiciones de vida de las personas desplazadas internamente, los repatriados, las personas en situación de desplazamiento y los miembros vulnerables de las comunidades de acogida en los municipios fronterizos y de tránsito prioritarios del estado Zulia. La consultoría tiene como finalidad contribuir al acceso oportuno a información esencial en salud y salud mental para personas desplazadas internas, retornadas, en movilidad humana y comunidades de acogida en situación de vulnerabilidad, mediante la implementación de actividades educativas, fortalecimiento de capacidades comunitarias, acompañamiento a promotores comunitarios y apoyo a las estrategias de vigilancia epidemiológica comunitaria, de conformidad con los lineamientos técnicos de la OIM, las autoridades sanitarias nacionales y los estándares humanitarios.\n a) Implementar actividades de promoción de la salud y pr"
+  },
+  {
    "id_unica": "oim:24504",
    "fuente": "OIM (IOM)",
    "vacante": "ASISTENTE DE COMPRAS - G4",
@@ -237,21 +297,7 @@
    "descripcion": "Introducción \n Creada en 1951, la OIM – Organización Internacional para las Migraciones es la organización intergubernamental líder en el ámbito de la migración y trabaja en estrecha colaboración con asociados gubernamentales, intergubernamentales y no gubernamentales. La OIM está dedicada a promover la migración humana y ordenada para el beneficio de todos. Esto se hace mediante la prestación de servicios y asesoría a los gobiernos y los migrantes.\n La OIM se compromete a garantizar un entorno laboral donde todos los empleados puedan prosperar profesionalmente, Lea más sobre la cultura laboral de la OIM en IOM workplace culture | International Organization for Migration \n Se aceptan solicitudes de candidatos internos y externos. Para todas las vacantes de la OIM, las solicitudes de candidatos cualificados y elegibles de primer nivel se consideran antes que las de candidatos cualificados y elegibles de segundo nivel en el proceso de selección, más información interna and internal-equivalent candidates .\n Contexto y alcance organizativo \n La Organización Internacional para las Migraciones (OIM), la Agencia de las Naciones Unidas para las Migraciones, es la principal organización intergubernamental en el ámbito de la migración y trabaja estrechamente con socios gubernamentales, intergubernamentales y no gubernamentales. La OIM promueve la gestión ordenada y humana de la migración, impulsa la cooperación internacional en cuestiones migratorias, apoya soluciones prácticas a los desafíos emergentes y proporciona asistencia humanitaria a migrantes necesitados, incluidas las personas desplazadas internamente.\n Bajo la supervisión general del Coordinador de Contabilidad y Tesorería y la supervisión directa del Asociado Senior Financiero, el/la funcionario (a), será responsable de realizar registros en el sistema Wave (Oracle), verificando la pertinencia del gasto, que la documentación soporte sea válida, suficiente y competente para procesar los pagos en la plataforma bancaria, garantizando que no existan pagos dobles, dando cumplimiento a los tiempos establecidos para dar respuesta oportuna a los programas y a los donantes. Revisar reportes financieros de Socios lmplementadores. Deberá registrar, controlar y custodiar la Caja Menor de la Misión, así como los ingresos tanto en bancos, como en el sistema contable. Hacer la revisión, seguimiento y control oportuno de los pagos radicados en el área financiera que permita conocer el estado de cada uno de ellos, genera"
   }
  ],
- "paginas_con_cambios": [
-  {
-   "fuente": "UICN – Unión Internacional para la Conservación de la Naturaleza",
-   "prefijo": "uicn",
-   "pagina": "https://www.iucn.org/involved/jobs/",
-   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
-   "vertical_sugerida": [
-    "Naturaleza"
-   ],
-   "pais_sugerido": null,
-   "lineas_nuevas": [
-    "Short-term Strategic Programme Management and Integration Adviser for CREATES -> /iresy/index.cfm?event=vac.offline.download&offline_vacancy_id=6912"
-   ]
-  }
- ],
+ "paginas_con_cambios": [],
  "fuentes": [
   {
    "fuente": "Enveritas",
@@ -1070,10 +1116,10 @@
   {
    "fuente": "matteria",
    "prefijo": "matteria",
-   "total": 21,
+   "total": 20,
    "error": null,
    "fuera": 0,
-   "antiguas": 13,
+   "antiguas": 12,
    "duplicadas": 8,
    "candidatas": 0,
    "cerradas": 0
@@ -1356,11 +1402,11 @@
   {
    "fuente": "FHI 360",
    "prefijo": "fhi360",
-   "total": 0,
-   "error": "HTTP 429 (https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
+   "total": 34,
+   "error": null,
+   "fuera": 29,
+   "antiguas": 3,
+   "duplicadas": 2,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1455,10 +1501,10 @@
   {
    "fuente": "PATH",
    "prefijo": "path",
-   "total": 0,
-   "error": "HTTP 429 (https://path.wd1.myworkdayjobs.com/wday/cxs/path/External/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 53,
+   "error": null,
+   "fuera": 28,
+   "antiguas": 25,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1521,9 +1567,9 @@
   {
    "fuente": "CRS – Catholic Relief Services",
    "prefijo": "crs",
-   "total": 55,
+   "total": 54,
    "error": null,
-   "fuera": 42,
+   "fuera": 41,
    "antiguas": 0,
    "duplicadas": 13,
    "candidatas": 0,
@@ -1534,9 +1580,9 @@
    "prefijo": "onu",
    "total": 460,
    "error": null,
-   "fuera": 423,
+   "fuera": 425,
    "antiguas": 6,
-   "duplicadas": 29,
+   "duplicadas": 27,
    "candidatas": 2,
    "cerradas": 0
   },
@@ -1587,12 +1633,12 @@
   {
    "fuente": "OIM (IOM)",
    "prefijo": "oim",
-   "total": 172,
+   "total": 171,
    "error": null,
-   "fuera": 155,
+   "fuera": 152,
    "antiguas": 0,
    "duplicadas": 14,
-   "candidatas": 3,
+   "candidatas": 5,
    "cerradas": 0
   },
   {
@@ -1642,6 +1688,10 @@
  ],
  "paginas_con_error": [
   {
+   "fuente": "BFREE (Belize Foundation for Research & Environmental Education)",
+   "error": "TimeoutError: The read operation timed out (https://www.bfreebz.org/get-involved/)"
+  },
+  {
    "fuente": "Caribbean Biodiversity Fund (CBF)",
    "error": "HTTP 403 (https://caribbeanbiodiversityfund.org/join-our-team/)"
   }
@@ -1671,26 +1721,6 @@
     "extracto": "ControlUnionEcuador busca asistente para certificación orgánica en Guayaquil | Control Union Latinoamérica posted on the topic | LinkedIn \n Agree & Join LinkedIn\n By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\n Skip to main content\n LinkedIn \n Top Content\n People\n Learning\n Jobs\n Games\n Sign in\n Join now\nControlUnionEcuador busca asistente para certificación orgánica en Guayaquil\n This title was summarized by AI from the post below. \n Control Union Latinoamérica\n 28,620 followers\n 2d\n Report this post\n #ControlUnionEcuador \nNos encontramos en la búsqueda de un/a Asistente de Certificación para el Programa Orgánico.\nObjetivo del puesto:\n✅ Revisar y validar la información y documentación presentada por los productores en sus procesos de certificación orgánica, y brindarles asistencia hasta la etapa previa a la auditoría, conforme a los procedimientos y normativas vigentes.\nPrincipales responsabilidades:\n✅ Revisar la documentación de los productores en procesos de certificación inicial y de renovación.\n✅ Verificar que los productos, proveedores e insumos declarados cumplan con los requisitos de la producción orgán"
    },
    {
-    "id_unica": "bid:3798",
-    "vacante": "IDB Invest - Senior Investment Associate - Corporates - Caribbean Region",
-    "empresa": "BID Invest",
-    "notion": "https://app.notion.com/p/IDB-Invest-Senior-Investment-Associate-Corporates-Caribbean-Region-43d576618de08171940ed9b1edac7e16",
-    "link": "https://jobs.iadb.org/job/Nassau-IDB-Invest-Senior-Investment-Associate-Corporates-Caribbean-Region/3798-en_US/",
-    "estado": "Nueva",
-    "deadline": "2026-12-31",
-    "paises": [
-     "Bahamas"
-    ],
-    "notas": "Presencial con teletrabajo ocasional.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "IDB Invest - Senior Investment Associate - Corporates - Caribbean Region Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Job Description \n Apply now\n Start ap"
-   },
-   {
     "id_unica": "onu:290662",
     "vacante": "Administrative Assistant (TJO), G5",
     "empresa": "Office of the High Commissioner for Human Rights",
@@ -1709,26 +1739,6 @@
     "cierre_en_pagina": null,
     "dice_cerrada": null,
     "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
-   },
-   {
-    "id_unica": "bid:3862",
-    "vacante": "IDB Invest - Risk Management Lead Officer - Infrastructure and Energy",
-    "empresa": "BID Invest",
-    "notion": "https://app.notion.com/p/IDB-Invest-Risk-Management-Lead-Officer-Infrastructure-and-Energy-439576618de0814c9cfff088fcd064e6",
-    "link": "https://jobs.iadb.org/job/Sao-Paulo-IDB-Invest-Risk-Management-Lead-Officer-Infrastructure-and-Energy/3862-en_US/",
-    "estado": "Abierta",
-    "deadline": "2027-01-01",
-    "paises": [
-     "Brasil"
-    ],
-    "notas": "",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "IDB Invest - Risk Management Lead Officer - Infrastructure and Energy Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Job Description \n Apply now\n Start apply"
    },
    {
     "id_unica": "oim:24606",
@@ -1751,15 +1761,15 @@
     "extracto": "IOM"
    },
    {
-    "id_unica": "bid:3867",
-    "vacante": "Equity Investments Consultant",
-    "empresa": "BID (IDB)",
-    "notion": "https://app.notion.com/p/Equity-Investments-Consultant-439576618de081c98635e4cae1153f4a",
-    "link": "https://jobs.iadb.org/job/La-Paz-Equity-Investments-Consultant-14973/3867-en_US/",
-    "estado": "Abierta",
-    "deadline": "2027-01-08",
+    "id_unica": "onu:290532",
+    "vacante": "Local Consultant - Expert in Information Systems Development for the Monitoring and Tracking System of the Open Government Alliance Honduras (SIMAGAH)",
+    "empresa": "United Nations Office on Drugs and Crime",
+    "notion": "https://app.notion.com/p/Local-Consultant-Expert-in-Information-Systems-Development-for-the-Monitoring-and-Tracking-System--439576618de081c2aa1fc0544b1e58e8",
+    "link": "https://careers.un.org/jobSearchDescription/290532?language=en",
+    "estado": "Cierra en 7 días",
+    "deadline": "2026-12-27",
     "paises": [
-     "Bolivia"
+     "Honduras"
     ],
     "notas": "",
     "motivos": [
@@ -1768,7 +1778,7 @@
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
-    "extracto": "Equity Investments Consultant Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Job Description \n Apply now\n Start applying with LinkedIn\n Apply Now\n Start \n Pl"
+    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
    },
    {
     "id_unica": "ci:2835",
@@ -1831,26 +1841,6 @@
     "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
    },
    {
-    "id_unica": "bid:3892",
-    "vacante": "IDB Lab - Private Finance Operations Specialist (Ecosystem Building and Acceleration Division)",
-    "empresa": "BID Lab",
-    "notion": "https://app.notion.com/p/IDB-Lab-Private-Finance-Operations-Specialist-Ecosystem-Building-and-Acceleration-Division-437576618de081598bd0e99bf211d29e",
-    "link": "https://jobs.iadb.org/job/Mexico-City-IDB-Lab-Private-Finance-Operations-Specialist-(Ecosystem-Building-and-Acceleration-Division)/3892-en_US/",
-    "estado": "Abierta",
-    "deadline": "2027-01-08",
-    "paises": [
-     "México"
-    ],
-    "notas": "Presencial con flexibilidad ocasional de teletrabajo.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "IDB Lab - Private Finance Operations Specialist (Ecosystem Building and Acceleration Division) Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Job Description"
-   },
-   {
     "id_unica": "onu:290169",
     "vacante": "Evaluation Consultant, Terminal Evaluation of UNEP/GEF project on low-carbon electric mobility in Ecuador",
     "empresa": "UNEP",
@@ -1889,86 +1879,6 @@
     "cierre_en_pagina": "2027-01-11",
     "dice_cerrada": null,
     "extracto": "Consultoría: “Diagramación de memoria técnica del primer congreso peruano de restauración de ecosistemas y tierras forestales con enfoque de paisaje” | WWF \n Toggle navigation \n WWF\n Nuestra historia \n ¿Cómo trabajamos? \n Bolsa laboral \n Convocatoria consultorías \n Contáctanos \n Nuestro Equipo \n Mecanismo de quejas \n Nuestro Trabajo\n Estrategias de conservación \n Amazonía Norte \n Amazonía Sur \n Pacífico \n Infórmate\n Noticias \n Publicaciones \n Campañas \n Español \n Language \n English \n Español \n Donación\n Adopción\n Membresía\n English\n Spanish\n Donación \n Adopción \n Membresía \n WWF \n Nuestra historia \n ¿Cómo trabajamos? \n Bolsa laboral \n Convocatoria consultorías \n Contáctanos \n Nuestro Equipo \n Mecanismo de quejas \n Nuestro Trabajo \n Estrategias de conservación \n Amazonía Norte \n Amazonía Sur \n Pacífico \n Infórmate \n Noticias \n Publicaciones \n Campañas \n What would you like to search for?\n BUSCAR \n The WWF is run at a local level by the following offices...\n WWF Global \n Adria \n Argentina \n Armenia \n AsiaPacific \n Australia \n Austria \n Azerbaijan \n Belgium \n Bhutan \n Bolivia \n Borneo \n Brazil \n Bulgaria \n Cambodia \n Cameroon \n Canada \n Caucasus \n Central African Republic \n Central Am"
-   },
-   {
-    "id_unica": "bid:3888",
-    "vacante": "PEC Consultant - Consultancy for strengthening procurement processes",
-    "empresa": "BID (IDB)",
-    "notion": "https://app.notion.com/p/PEC-Consultant-Consultancy-for-strengthening-procurement-processes-437576618de0815686d5e597cea964d7",
-    "link": "https://jobs.iadb.org/job/Belize-City-PEC-Consultant-Consultancy-for-strengthening-procurement-processes/3888-en_US/",
-    "estado": "Cierra en 2 días",
-    "deadline": "2026-12-21",
-    "paises": [
-     "Belice"
-    ],
-    "notas": "Consultoría de 90 días en 6 meses. Fecha de publicación aproximada.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "PEC Consultant - Consultancy for strengthening procurement processes Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Job Description \n Apply now\n Start applyi"
-   },
-   {
-    "id_unica": "bid:3855",
-    "vacante": "IDB Invest - Financial Analyst Consultant - Infra & Energy - Southern Cone Region",
-    "empresa": "BID Invest",
-    "notion": "https://app.notion.com/p/IDB-Invest-Financial-Analyst-Consultant-Infra-Energy-Southern-Cone-Region-437576618de0818fba83f9397660f8d8",
-    "link": "https://jobs.iadb.org/job/Santiago-IDB-Invest-Financial-Analyst-Consultant-Infra-&-Energy-Southern-Cone-Region/3855-en_US/",
-    "estado": "Cierra en 2 días",
-    "deadline": "2026-12-22",
-    "paises": [
-     "Chile"
-    ],
-    "notas": "Presencial con teletrabajo ocasional. Sedes: Santiago o Buenos Aires. Fecha de publicación aproximada.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "IDB Invest - Financial Analyst Consultant - Infra & Energy - Southern Cone Region Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Job Description \n Apply now\n"
-   },
-   {
-    "id_unica": "bid:3887",
-    "vacante": "PEC Consultant - Quality Improvement Consultant",
-    "empresa": "BID (IDB)",
-    "notion": "https://app.notion.com/p/PEC-Consultant-Quality-Improvement-Consultant-437576618de08191a53bca07379da3cb",
-    "link": "https://jobs.iadb.org/job/Belize-City-PEC-Consultant-Quality-Improvement-Consultant/3887-en_US/",
-    "estado": "Cierra en 2 días",
-    "deadline": "2026-12-21",
-    "paises": [
-     "Belice"
-    ],
-    "notas": "Consultoría en Belize City (vínculo con el Ministerio de Salud); el aviso no habla de remoto. Fecha de publicación aproximada.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "PEC Consultant - Quality Improvement Consultant Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Job Description \n Apply now\n Start applying with LinkedIn\n App"
-   },
-   {
-    "id_unica": "bid:3856",
-    "vacante": "IDB Invest - Investment Officer - Infra & Energy Sector - Paraguay",
-    "empresa": "BID Invest",
-    "notion": "https://app.notion.com/p/IDB-Invest-Investment-Officer-Infra-Energy-Sector-Paraguay-436576618de0819a9248cef85e61d5b4",
-    "link": "https://jobs.iadb.org/job/Asuncion-IDB-Invest-Investment-Officer-Infra-&-Energy-Sector-Paraguay/3856-en_US/",
-    "estado": "Cierra en 7 días",
-    "deadline": "2026-12-24",
-    "paises": [
-     "Paraguay"
-    ],
-    "notas": "Presencial en Asunción, con teletrabajo ocasional. Fecha de publicación aproximada.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "IDB Invest - Investment Officer - Infra & Energy Sector - Paraguay Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Job Description \n Apply now\n Start applying"
    },
    {
     "id_unica": "wwf-smart:r4378",
@@ -2011,28 +1921,6 @@
     "extracto": ""
    },
    {
-    "id_unica": "bid:2955",
-    "vacante": "Blended Finance & Structuring Solutions Consultant",
-    "empresa": "BID (IDB Invest)",
-    "notion": "https://app.notion.com/p/Blended-Finance-Structuring-Solutions-Consultant-431576618de081b0a5c1eae0ec59df41",
-    "link": "https://jobs.iadb.org/job/Kingston-Blended-Finance-&-Structuring-Solutions-Consultant/2955-en_US/",
-    "estado": "Cierra en 2 días",
-    "deadline": "2026-12-22",
-    "paises": [
-     "Jamaica",
-     "Trinidad y Tobago",
-     "Barbados"
-    ],
-    "notas": "Consultoría para países miembros del Caribe; ciudades: Kingston, Puerto España, Christ Church.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Blended Finance & Structuring Solutions Consultant Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Job Description \n Apply now\n Start applying with LinkedIn\n "
-   },
-   {
     "id_unica": "oim:24483",
     "vacante": "Consultoría para la elaboración de la Programación Sectorial de la NDC sobre desplazamiento interno por efectos del cambio climático",
     "empresa": "OIM (IOM)",
@@ -2065,32 +1953,13 @@
     ],
     "notas": "Contrato de hasta 9 meses en Puerto Príncipe. Trabajo manual.",
     "motivos": [
-     "desaparecio"
+     "desaparecio",
+     "operativo"
     ],
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
     "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
-   },
-   {
-    "id_unica": "bid:3864",
-    "vacante": "PEC Consultant – Políticas de Ciencia, Tecnología e Innovación (apoyo técnico al Estado de Amapá)",
-    "empresa": "BID (IDB)",
-    "notion": "https://app.notion.com/p/PEC-Consultant-Pol-ticas-de-Ciencia-Tecnolog-a-e-Innovaci-n-apoyo-t-cnico-al-Estado-de-Amap-42f576618de081148546d1a103841995",
-    "link": "https://jobs.iadb.org/job/Brasilia-PEC-Consultant-Pol%C3%ADticas-de-Ci%C3%AAncia,-Tecnologia-e-Inova%C3%A7%C3%A3o-para-apoio-t%C3%A9cnico-ao-Estado-do-Amap%C3%A1/3864-en_US/",
-    "estado": "Cierra en 2 días",
-    "deadline": "2026-12-21",
-    "paises": [
-     "Brasil"
-    ],
-    "notas": "Consultoría en Brasilia. Fecha de publicación aproximada.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "PEC Consultant - Políticas de Ciência, Tecnologia e Inovação para apoio técnico ao Estado do Amapá Job Details | interameri \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n Language \n English (United States) \n View Profile \n Staff/CNS Login \n Our Life and Culture \n Types of opportunities \n Internships \n How we hire \n All Jobs \n View Profile \n Staff/CNS Login \n Job Descrip"
    },
    {
     "id_unica": "watershed:e93b9fbb-ae51-4b81-b6b4-79ac01fe55a0",
@@ -2150,6 +2019,26 @@
     "motivos": [
      "desaparecio",
      "repetida"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
+   },
+   {
+    "id_unica": "onu:290442",
+    "vacante": "Manœuvre/Casual Labourer",
+    "empresa": "Oficina de Apoyo de la ONU en Haití (UNSOH)",
+    "notion": "https://app.notion.com/p/Man-uvre-Casual-Labourer-438576618de081bdb247dea999cb8be0",
+    "link": "https://careers.un.org/jobSearchDescription/290442?language=en",
+    "estado": "Abierta",
+    "deadline": "2027-06-30",
+    "paises": [
+     "Haití"
+    ],
+    "notas": "Puesto local en Puerto Príncipe.",
+    "motivos": [
+     "operativo"
     ],
     "http": 200,
     "cierre_en_pagina": null,
@@ -2455,9 +2344,168 @@
     "cierre_en_pagina": null,
     "dice_cerrada": null,
     "extracto": "Manager for Colombia Hub - Social Finance International - matteria\n Skip to main content \n This website uses cookies to ensure you get the best experience.\n matteria and our selected partners use cookies and similar technologies (together “cookies”) that are necessary to present this website, and to ensure you get the best experience of it.\n If you consent to it, we will also use cookies for analytics purposes.\n See our Cookie Policy to read more about the cookies we set.\n You can withdraw and manage your consent at any time, by clicking “Manage cookies” at the bottom of each website page.\n Accept all cookies \n Decline all non-necessary cookies \n Cookie preferences \n Select which cookies you accept\n On this site, we always set cookies that are strictly necessary, meaning they are necessary for the site to function properly.\n If you consent to it, we will also set other types of cookies. You can provide or withdraw your consent to the different types of cookies using the toggles below. You can change or withdraw your consent at any time, by clicking the link “Manage Cookies”, that is always available at the bottom of the site.\n To learn more about what the different types of cookies"
+   },
+   {
+    "id_unica": "hias:a04911a0",
+    "vacante": "Oficial de Proyecto - Santa Barbara del Zulia.",
+    "empresa": "HIAS",
+    "notion": "https://app.notion.com/p/Oficial-de-Proyecto-Santa-Barbara-del-Zulia-43d576618de081c688ffe52ae9c1ae3d",
+    "link": "https://hias.clearcompany.com/careers/jobs/a04911a0-b379-616b-1a15-5d1308a71959",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Venezuela"
+    ],
+    "notas": "",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": ""
+   },
+   {
+    "id_unica": "plan:1394119333",
+    "vacante": "Especialista de Alianzas (para el Financiamiento Local)",
+    "empresa": "Plan International",
+    "notion": "https://app.notion.com/p/Especialista-de-Alianzas-para-el-Financiamiento-Local-43d576618de081de8d1df7c4aab5bbb4",
+    "link": "https://jobs.plan-international.org/job/Santo-Domingo-Especialista-de-Alianzas-%28para-el-Financiamiento-Local%29/1394119333/",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "República Dominicana"
+    ],
+    "notas": "",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "Especialista de Alianzas (para el Financiamiento Local) Detalles del puesto | Plan International \n Saltar al contenido principal \n PORTAL DE EMPLEO \n SOBRE NOSOTROS \n La Organización \n Nuestra Estrategia \n Nuestro Enfoque \n Nuestra Historia \n Nuestra Estructura \n Revisión Annual \n Finanzas y Contabilidad \n Donar \n OFERTAS DE EMPLEO PARA FUNCIÓN \n Ver todas las ofertas de trabajo \n Gestión del riesgo de desastres \n Apoyo y administración de empresa \n Supervisión, Evaluación e Investigación \n Programas \n Finanzas \n Influencia global y asociaciones \n informática \n Logística de adquisiciones \n Legal y Gobernabilidad \n Aseguramiento Global \n Recursos Humanos y Desarrollo Organizacional \n PREGUNTAS FRECUENTES \n Buscar por palabra clave \n PORTAL DE EMPLEO \n SOBRE NOSOTROS \n La Organización \n Nuestra Estrategia \n Nuestro Enfoque \n Nuestra Historia \n Nuestra Estructura \n Revisión Annual \n Finanzas y Contabilidad \n Donar \n OFERTAS DE EMPLEO PARA FUNCIÓN \n Ver todas las ofertas de trabajo \n Gestión del riesgo de desastres \n Apoyo y administración de empresa \n Supervisión, Evaluación e Investigación \n Programas \n Finanzas \n Influencia global y asociaciones \n informática \n Logística de adquisic"
+   },
+   {
+    "id_unica": "hias:cff12b20",
+    "vacante": "Oficial de Género - Darién",
+    "empresa": "HIAS",
+    "notion": "https://app.notion.com/p/Oficial-de-G-nero-Dari-n-43d576618de081e49c3bf606daf540a5",
+    "link": "https://hias.clearcompany.com/careers/jobs/cff12b20-22e7-2938-5b6f-cffbe71cc5d3",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Panamá"
+    ],
+    "notas": "",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": ""
+   },
+   {
+    "id_unica": "wikimedia:8357083",
+    "vacante": "Election Liaison (Contract)",
+    "empresa": "Wikimedia Foundation",
+    "notion": "https://app.notion.com/p/Election-Liaison-Contract-43a576618de081218ee8dbc8f481e17e",
+    "link": "https://job-boards.greenhouse.io/wikimedia/jobs/8357083",
+    "estado": "Abierta",
+    "deadline": null,
+    "paises": [],
+    "notas": "Contrato de 1 año, tiempo completo. Prefieren husos horarios UTC−8 a UTC+3 con 3 h de traslape con hora del Este de EE. UU.",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "page_title tags.new Election Liaison (Contract)\n Remote Apply Summary \n The Wikimedia Foundation is looking for an Election Specialist. In this role, you will support the Election Working Group and help run several of the team's programs, from keeping the Elections Committee organised to supporting each stage of the elections cycle.\n This role is a good fit for someone who enjoys keeping many moving parts on track, communicates clearly, and is comfortable working in the open with volunteers and community members on the wikis.\n Note: This is a one-year, full-time (40 hours per week), remote contract position. We are primarily targeting candidates based in time zones between UTC−8 and UTC+3, with a minimum of three hours of overlap with US Eastern Time (ET) business hours, ideally four hours. \n Your Responsibilities \n Elections support \n Provide project support for the elections cycle, including scheduling and monitoring email and on-wiki communications to track responses.\n Post on-wiki when needed.\n Track tasks and follow up as needed.\n Coordinate the work of the Elections Committee and other volunteer bodies, including triaging email, scheduling calls, and providing other administr"
+   },
+   {
+    "id_unica": "wwf-pe:402850",
+    "vacante": "Consultoría: Evaluación de modalidades de conservación para áreas de anidación",
+    "empresa": "WWF Perú",
+    "notion": "https://app.notion.com/p/Consultor-a-Evaluaci-n-de-modalidades-de-conservaci-n-para-reas-de-anidaci-n-43a576618de08145974ee4688cd3bfa8",
+    "link": "https://www.wwf.org.pe/?402850/Consultoria-Evaluacion-de-modalidades-de-conservacion-para-areas-de-anidacion",
+    "estado": "Abierta",
+    "deadline": null,
+    "paises": [
+     "Perú"
+    ],
+    "notas": "Modalidad sugerida por el Radar (el aviso no dice dónde se trabaja con claridad). Postulación por correo.",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "Consultoría: “Evaluación de modalidades de conservación para áreas de anidación” | WWF \n Toggle navigation \n WWF\n Nuestra historia \n ¿Cómo trabajamos? \n Bolsa laboral \n Convocatoria consultorías \n Contáctanos \n Nuestro Equipo \n Mecanismo de quejas \n Nuestro Trabajo\n Estrategias de conservación \n Amazonía Norte \n Amazonía Sur \n Pacífico \n Infórmate\n Noticias \n Publicaciones \n Campañas \n Español \n Language \n English \n Español \n Donación\n Adopción\n Membresía\n English\n Spanish\n Donación \n Adopción \n Membresía \n WWF \n Nuestra historia \n ¿Cómo trabajamos? \n Bolsa laboral \n Convocatoria consultorías \n Contáctanos \n Nuestro Equipo \n Mecanismo de quejas \n Nuestro Trabajo \n Estrategias de conservación \n Amazonía Norte \n Amazonía Sur \n Pacífico \n Infórmate \n Noticias \n Publicaciones \n Campañas \n What would you like to search for?\n BUSCAR \n The WWF is run at a local level by the following offices...\n WWF Global \n Adria \n Argentina \n Armenia \n AsiaPacific \n Australia \n Austria \n Azerbaijan \n Belgium \n Bhutan \n Bolivia \n Borneo \n Brazil \n Bulgaria \n Cambodia \n Cameroon \n Canada \n Caucasus \n Central African Republic \n Central America \n Central Asia \n Chile \n China \n Colombia \n Croatia \n Democrati"
+   },
+   {
+    "id_unica": "enveritas:5512281008",
+    "vacante": "Product Manager, Data Platform",
+    "empresa": "Enveritas",
+    "notion": "https://app.notion.com/p/Product-Manager-Data-Platform-43a576618de081d580a7d76a9daac124",
+    "link": "https://job-boards.greenhouse.io/enveritas/jobs/5512281008",
+    "estado": "Abierta",
+    "deadline": null,
+    "paises": [],
+    "notas": "Ubicación: Global - Remote Work.",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "Job Application for Product Manager, Data Platform at Enveritas Back to jobs Product Manager, Data Platform\n Global - Remote Work Apply About the role\n Do you want to work for a mission-driven non-profit, building data products that improve the livelihoods of smallholder coffee farmers? Enveritas is a 501(c)(3) non-profit and Y Combinator-backed organization hiring a Data Platform Product Manager.\n Enveritas is a global non-profit of approximately 180 team members, with field operations across approximately 34 countries. You'll join a product management team of four, embedded within an engineering and data team of about 35.\n What you'll be doing\n Owning the product roadmap for the Data Platform team, shaped with Ops, Impact, fellow PMs and the Data team.\n Putting forward big-swing proposals for how Enveritas' data can be used and visualized for internal and external stakeholders.\n Crisply articulating problems and business value as ShapeUp pitches for what will often be quite technical features, then shaping solutions with engineers and data professionals.\n Weighing the Data team's internal needs against the organization's business needs, and deciding how much to invest in tooling "
+   },
+   {
+    "id_unica": "ccccc:vacancy-head-technical-services",
+    "vacante": "Vacancy: Head, Technical Services",
+    "empresa": "CCCCC (Caribbean Community Climate Change Centre)",
+    "notion": "https://app.notion.com/p/Vacancy-Head-Technical-Services-439576618de0811ebb0fc8ed994dcc29",
+    "link": "https://caribbeanclimate.org/blog/vacancy-head-technical-services/",
+    "estado": "Abierta",
+    "deadline": null,
+    "paises": [
+     "Belice"
+    ],
+    "notas": "",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "Vacancy: Head, Technical Services - Caribbean Community Climate Change Centre \n -->\n Vacancy: Head, Technical Services – Caribbean Community Climate Change Centre \n Search \n Close \n Donate \n Home About About Overview Our Work Leadership Partner Institutions Strategic Publications and Policies Contact Projects Projects COP31 Tools Education Overview Climate Wise Kids Bio Energy Course Climate Change Information Opportunities Careers Procurement Projects Leaders Fellowship Call For Caribbean Climate Change Experts \n Media \n GCF \n Complaints \n MENU\n Home About About Overview Our Work Leadership Partner Institutions Strategic Publications and Policies Contact Projects Projects COP31 Tools Education Overview Climate Wise Kids Bio Energy Course Climate Change Information Opportunities Careers Procurement Projects Leaders Fellowship Call For Caribbean Climate Change Experts \n Media \n GCF \n Complaints \n Donate \n Careers \n Vacancy: Head, Technical Services \n Vacancy: Head, Technical Services \n A vacancy exists for a Head, Technical Services to be stationed at our Headquarters in Belmopan, Belize.\n Peruse the official TOR below for the full list of duties and further details.\n Download TOR \n"
+   },
+   {
+    "id_unica": "wwf-smart:r4810",
+    "vacante": "Oficial de Prácticas Productivas Resilientes al Clima y Medidas AbE – Norte",
+    "empresa": "WWF",
+    "notion": "https://app.notion.com/p/Oficial-de-Pr-cticas-Productivas-Resilientes-al-Clima-y-Medidas-AbE-Norte-439576618de08127a586e0a956df4e57",
+    "link": "https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000167732914",
+    "estado": "Abierta",
+    "deadline": null,
+    "paises": [
+     "Perú"
+    ],
+    "notas": "",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": "2027-01-03",
+    "dice_cerrada": null,
+    "extracto": "World Wildlife Fund, Inc. Oficial de Prácticas Productivas Resilientes al Clima y Medidas AbE – Norte | SmartRecruiters \n Google Chrome\n Microsoft Edge\n Apple Safari\n Mozilla Firefox\n Oficial de Prácticas Productivas Resilientes al Clima y Medidas AbE – Norte \n A jornada completa\n Paid Relocation: None\n Descripción de la empresa\n Imagina despertar cada mañana para iniciar un trabajo con propósito en una organización que está cambiando el mundo. Imagina construir tu carrera mientras proteges el futuro de la naturaleza para las generaciones futuras. En WWF, podrás marcar la diferencia todos los días, ya que trabajamos con pasión por lograr nuestra misión: Construir un futuro donde las personas vivan en armonía con la naturaleza.\n Sé parte de la organización de conservación líder en el mundo e impacta como siempre imaginaste, poniendo en práctica nuestros valores: integridad, respeto, colaboración y valentía.\n VALENTÍA \n Demostramos valentía a través de nuestras acciones, trabajamos por el cambio donde se necesita e inspiramos a las personas e instituciones para hacer frente a las mayores amenazas de la naturaleza y el futuro del planeta, que es nuestro hogar. \n COLABORACIÓN \n Produci"
    }
   ],
-  "total_sospechosas": 83,
-  "links_revisados": 0
+  "total_sospechosas": 75,
+  "links_revisados": 0,
+  "fuentes_sin_comparar": [
+   "bid"
+  ]
  }
 }

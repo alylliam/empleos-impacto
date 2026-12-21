@@ -49,10 +49,16 @@ class Motivos(unittest.TestCase):
         self.assertIn("desaparecio", self.m(dict(v, notas="Calidad OK 2026-12-10: sigue abierta")))
 
     def test_repetidas(self):
-        a, b, c = vac(id_unica="a"), vac(id_unica="b"), vac(id_unica="c", paises=["Chile"])
+        a, b, c = vac(id_unica="a"), vac(id_unica="b", prefijo="idealist"), vac(id_unica="c", paises=["Chile"])
         self.assertEqual(calidad.repetidas_de([a, b, c]), {"a", "b"})
-        d, e = vac(id_unica="d", titulo="Officer (Legal Affairs)"), vac(id_unica="e", titulo="Officer (Public Policy)")
+        d, e = vac(id_unica="d", titulo="Officer (Legal Affairs)"), vac(id_unica="e", prefijo="idealist", titulo="Officer (Public Policy)")
         self.assertEqual(calidad.repetidas_de([d, e]), set())
+
+    def test_dos_avisos_de_la_misma_fuente_no_son_repetidas(self):
+        a = vac(id_unica="onu:289316", prefijo="onu", url_norm="careers.un.org/289316")
+        b = vac(id_unica="onu:290719", prefijo="onu", url_norm="careers.un.org/290719")
+        self.assertEqual(calidad.repetidas_de([a, b]), set())
+        self.assertEqual(calidad.repetidas_de([a, dict(b, url_norm=a["url_norm"])]), {"onu:289316", "onu:290719"})
 
     def test_repetidas_con_otros_nombres_y_otro_orden(self):
         ficha = [{"nombre": "Oficina de Apoyo de la ONU en Haití (UNSOH)", "publico": "", "estado": "En el radar",
@@ -60,7 +66,7 @@ class Motivos(unittest.TestCase):
                  {"nombre": "Otra", "publico": "", "estado": "Fuera", "otros": "HIAS"}]
         nombres = calidad.nombres_oficiales(ficha)
         a = vac(id_unica="a", titulo="Casual Labourer (Manœuvre)", empresa="UN Support Office in Haiti (UNSOH)")
-        b = vac(id_unica="b", titulo="Manœuvre/Casual Labourer", empresa="Oficina de Apoyo de la ONU en Haití (UNSOH)")
+        b = vac(id_unica="b", prefijo="unjobs", titulo="Manœuvre/Casual Labourer", empresa="Oficina de Apoyo de la ONU en Haití (UNSOH)")
         c = vac(id_unica="c", titulo="Casual Labourer (Manœuvre)", empresa="HIAS")
         self.assertEqual(calidad.repetidas_de([a, b, c], nombres), {"a", "b"})
         self.assertEqual(calidad.repetidas_de([a, b, c]), set())   # sin ficha, los nombres no se unen

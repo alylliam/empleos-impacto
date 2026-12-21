@@ -11,7 +11,9 @@ Qué mira en cada vacante publicada:
   - operativo:     el título es de un puesto operativo (lista EXCLUIR de radar.py)
   - sin_cierre:    no tiene Deadline
   - repetida:      mismo título, organización y país que otra publicada. Los distintos nombres de una organización
-                   ("Otros nombres" de la ficha técnica) cuentan como uno, y en el título no importa el orden de las palabras
+                   ("Otros nombres" de la ficha técnica) cuentan como uno, y en el título no importa el orden de las palabras.
+                   Dos avisos distintos de la misma fuente NO son repetidas: si la organización publica dos, van los dos
+                   (decisión de Lily, 21/12/2026: solo informamos)
 A cada sospechosa le suma lo que dice su página (código HTTP, fecha de cierre encontrada, aviso de cerrada y un extracto),
 porque Claude no abre páginas en la nube.
 """
@@ -87,7 +89,8 @@ def nombres_oficiales(ficha):
 
 
 def repetidas_de(publicadas, nombres=None):
-    """ID única de las publicadas que comparten título, organización y país con otra."""
+    """ID única de las publicadas que son el mismo aviso cargado dos veces: mismo título, organización y país, y además
+    llegaron por fuentes distintas o tienen el mismo link. Dos avisos de una misma fuente son dos vacantes."""
     nombres = nombres or {}
     grupos = {}
     for v in publicadas:
@@ -97,8 +100,15 @@ def repetidas_de(publicadas, nombres=None):
         empresa = v.get("empresa")
         k = (titulo, norm(nombres.get(_completo(empresa), empresa)), norm(" ".join(sorted(v.get("paises") or []))))
         if k[0]:
-            grupos.setdefault(k, []).append(v.get("id_unica"))
-    return {i for ids in grupos.values() if len(ids) > 1 for i in ids}
+            grupos.setdefault(k, []).append(v)
+    out = set()
+    for g in grupos.values():
+        for i, a in enumerate(g):
+            for b in g[i + 1:]:
+                mismo_link = a.get("url_norm") and a.get("url_norm") == b.get("url_norm")
+                if mismo_link or a.get("prefijo") != b.get("prefijo"):
+                    out |= {a.get("id_unica"), b.get("id_unica")}
+    return out
 
 
 def mirar_pagina(url):

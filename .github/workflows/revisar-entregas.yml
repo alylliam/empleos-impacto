@@ -8,11 +8,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          echo "== detalle de los correos de prueba de hoy"
-          for id in $(curl -s "https://api.brevo.com/v3/smtp/emails?startDate=2026-12-21&endDate=2026-12-21&limit=100&sort=desc" -H "api-key: $K" | jq -r '.transactionalEmails[]? | select(.subject|test("Prueba")) | .uuid'); do
-            curl -s "https://api.brevo.com/v3/smtp/emails/$id" -H "api-key: $K" | jq -c '{subject, date, events}'
-          done
-          echo "== cuenta (solo plan y estado)"
-          curl -s https://api.brevo.com/v3/account -H "api-key: $K" | jq -c '{plan, relay: .relay.enabled}' | sed -E 's/"[^"]*@[^"]*"/"(oculto)"/g'
+          curl -s "https://api.brevo.com/v3/smtp/statistics/events?days=3&limit=2500" -H "api-key: $K" | jq -r '.events[]? | select(.subject|test("Prueba|Recién")) | [.date,.event,.subject,(.reason//"")] | @tsv' | head -20
         env:
           K: ${{ secrets.BREVO_API_KEY }}

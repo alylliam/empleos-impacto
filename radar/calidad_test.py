@@ -37,6 +37,7 @@ class Motivos(unittest.TestCase):
 
     def test_operativo(self):
         self.assertIn("operativo", self.m(vac(titulo="Conductor(a) y Apoyo Logístico en Terreno")))
+        self.assertIn("operativo", self.m(vac(titulo="Casual Labourer (Manœuvre)")))
 
     def test_sin_cierre_y_marca_ok(self):
         self.assertIn("sin_cierre", self.m(vac(deadline=None)))
@@ -50,6 +51,16 @@ class Motivos(unittest.TestCase):
     def test_repetidas(self):
         a, b, c = vac(id_unica="a"), vac(id_unica="b"), vac(id_unica="c", paises=["Chile"])
         self.assertEqual(calidad.repetidas_de([a, b, c]), {"a", "b"})
+
+
+class SinComparar(unittest.TestCase):
+    def test_lista_que_no_calza_no_se_usa(self):
+        pubs = [vac(id_unica="bid:%d" % i, titulo="Cargo %d" % i, prefijo="bid", clave="bid:%d" % i, url="https://b.org/%d" % i, url_norm="b.org/%d" % i)
+                for i in range(4)]
+        leidas = {"bid": {"claves": {"bid:999"}, "urls": set()}}
+        r = calidad.revisar(pubs, leidas, excluido, HOY, manana=False, hilos=1)
+        self.assertEqual(r["fuentes_sin_comparar"], ["bid"])
+        self.assertEqual(r["total_sospechosas"], 0)
 
 
 class Pagina(unittest.TestCase):

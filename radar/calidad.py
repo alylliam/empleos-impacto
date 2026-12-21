@@ -4,7 +4,8 @@ La llama radar.py en cada corrida (10:00 y 16:00). Solo arma la lista de sospech
 Claude la revisa en el paso 4b de INSTRUCCIONES-CLAUDE.md y decide (corregir un dato claro o pasar a Por revisar).
 
 Qué mira en cada vacante publicada:
-  - desaparecio:   su fuente se leyó bien hoy y la vacante ya no está en la lista (puede haber cerrado)
+  - desaparecio:   su fuente se leyó bien hoy y la vacante ya no está en la lista. Es solo una pista: algunas listas traen
+                   una parte (la ONU) y una vacante abierta puede no estar; por eso Claude solo la cierra si la página lo confirma
   - link_muerto:   el link responde 404 o 410 (solo en la corrida de la mañana, para las que no se pueden mirar en su lista)
   - postulacion:   el link lleva al formulario para postular, no a la descripción
   - operativo:     el título es de un puesto operativo (lista EXCLUIR de radar.py)
@@ -103,6 +104,15 @@ def revisar(publicadas, leidas, excluido, hoy, manana, saltar_prefijos=(), hilos
     saltar_prefijos: fuentes que GitHub no puede abrir (se leen desde la Mac).
     """
     repetidas = repetidas_de(publicadas)
+    # Fuentes cuya lista no sirve para comparar: si menos de la mitad de sus publicadas aparece hoy en la lista,
+    # el lector usa otra clave o trae solo una parte (pasa con el BID). Ahí no se usa "desaparecio".
+    sin_comparar = []
+    for pre in list(leidas):
+        suyas = [v for v in publicadas if v.get("prefijo") == pre]
+        vistas = [v for v in suyas if v.get("clave") in leidas[pre]["claves"] or v.get("url_norm") in leidas[pre]["urls"]]
+        if len(suyas) >= 3 and len(vistas) < len(suyas) / 2:
+            sin_comparar.append(pre)
+    leidas = {k: v for k, v in leidas.items() if k not in sin_comparar}
     sospechosas = []
     for v in publicadas:
         m = motivos_de(v, leidas, excluido, repetidas, hoy)
@@ -136,4 +146,5 @@ def revisar(publicadas, leidas, excluido, hoy, manana, saltar_prefijos=(), hilos
                        "notion": s.get("page_url"), "link": s.get("url"), "estado": s.get("estado"),
                        "deadline": s.get("deadline"), "paises": s.get("paises"), "notas": s.get("notas"),
                        "motivos": s["motivos"], **p})
-    return {"publicadas": len(publicadas), "sospechosas": salida, "total_sospechosas": total, "links_revisados": revisados}
+    return {"publicadas": len(publicadas), "sospechosas": salida, "total_sospechosas": total, "links_revisados": revisados,
+            "fuentes_sin_comparar": sorted(sin_comparar)}

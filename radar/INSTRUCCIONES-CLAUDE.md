@@ -157,8 +157,10 @@ Cada sospechosa trae `motivos` y lo que dice su página: `http` (código), `cier
 Para cada una, una de cuatro (con notion-update-page sobre la fila de `notion`):
 1. **Corregir un dato claro:** si `cierre_en_pagina` trae una fecha futura y no hay Deadline, ponla en Deadline. Si la fecha ya pasó, Estado = Cerrada. Agrega a Notas "Calidad OK AAAA-MM-DD: fecha desde la página".
 2. **Cerrada:** si `http` es 404 o 410, o `dice_cerrada` trae una frase de cierre clara, Estado = Cerrada y Notas "Calidad AAAA-MM-DD: <motivo en pocas palabras>".
-3. **Por revisar:** si está mal pero no es un dato que se pueda corregir (puesto operativo, link solo de postulación, repetida, desapareció de la fuente sin que la página lo confirme, página que no abre). Estado = Por revisar (la web deja de mostrarla en la próxima publicación) y Notas que empiecen con tu recomendación: "Calidad AAAA-MM-DD. Recomiendo descartar: <motivo>." o "Calidad AAAA-MM-DD. Recomiendo publicar: <motivo>.". En las repetidas, solo una de las dos va a Por revisar (la más nueva).
+3. **Por revisar:** si está mal pero no es un dato que se pueda corregir (puesto operativo, link solo de postulación, repetida, o una página que responde otro error que no es 404/410). Estado = Por revisar (la web deja de mostrarla en la próxima publicación) y Notas que empiecen con tu recomendación: "Calidad AAAA-MM-DD. Recomiendo descartar: <motivo>." o "Calidad AAAA-MM-DD. Recomiendo publicar: <motivo>.". En las repetidas, solo una de las dos va a Por revisar (la más nueva).
 4. **Está bien:** si la página muestra que sigue abierta y los datos calzan (por ejemplo, `sin_cierre` y la página dice "open until filled" o no da fecha), no cambies el Estado: agrega a Notas "Calidad OK AAAA-MM-DD: <motivo>". Esa marca evita que vuelva a salir mañana.
+
+`desaparecio` es solo una pista: algunas listas traen una parte de los avisos (la ONU) y una vacante abierta puede no estar. Si es el único motivo y la página no confirma el cierre (404/410, `dice_cerrada` o una fecha de cierre pasada), va como "Está bien" (4) con "Calidad OK AAAA-MM-DD: no está en la lista, la página no confirma cierre". Nunca la pases a Por revisar solo por eso. Las fuentes de `fuentes_sin_comparar` no se comparan con su lista.
 
 Nunca borres filas ni cambies otros campos. Lo que agregues a Notas va al final de lo que ya hay.
 

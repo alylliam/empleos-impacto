@@ -118,7 +118,8 @@ EXCLUIR = ["general application", "future opportunities", "talent pool", "talent
            # aquí van solo los títulos obvios: el resto lo decide Claude con esa regla)
            "conductor", "conductora", "conductores", "chofer", "choferes", "driver", "drivers", "motorista", "motoristas", "condutor", "condutora",
            "guardia", "guardias", "vigilante", "vigilantes", "security guard", "personal de limpieza", "auxiliar de limpieza", "aseo", "cleaner",
-           "conserje", "cocinero", "cocinera", "jardinero", "jardinera", "mensajero", "mensajera", "operario", "operaria"]
+           "conserje", "cocinero", "cocinera", "jardinero", "jardinera", "mensajero", "mensajera", "operario", "operaria",
+           "labourer", "laborer", "manoeuvre", "obrero", "obrera"]
 # Solo se marcan para que Claude decida
 PALABRAS_FUERA = ["fellowship", "internship", "pasantia", "pasantias", "estagio", "practicas profesionales", "beca", "scholarship", "grant", "premio", "award", "licitacion", "request for proposal",
                   "call for proposals", "expression of interest", "reoi", "auditoria externa", "tender"]

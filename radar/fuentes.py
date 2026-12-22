@@ -171,6 +171,8 @@ FUENTES = [
     # Revisión de fuentes manuales y por revisar (21/12/2026, decisión de Lily)
     F("GOAL Honduras", "goal", "GOAL Honduras", ONG, [DS], lambda: _goal()),
     F("Hivos", "hivos", "Hivos", ONG, [DS], lambda: P.bamboohr("hivos")),
+    # Empleabilidad de adultos (22/12/2026, pedido de Lily)
+    F("Generation", "generation", "Generation", ONG, [DS], lambda: P.bamboohr("generation")),
     F("IWPR", "iwpr", "IWPR (Institute for War & Peace Reporting)", INV, [DS], lambda: _iwpr()),
     F("Humane World for Animals (ex Humane Society International)", "humaneworld", "Humane World for Animals", ONG, [AGRO], lambda: P.dayforce("humaneworld")),
     F("Oxfam Internacional (Secretariado)", "oxfam-int", "Oxfam Internacional", ONG, [DS], S.oxfam_int),

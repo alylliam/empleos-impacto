@@ -13,7 +13,7 @@ palabras), salario (solo si la vacante lo publica).
 
 Formatos:
   carrusel -> portada + una slide por vacante + slide final, en PDF y PNG, y el texto del post
-  lista    -> lista en slides (hasta 4 vacantes por slide, fondo navy, sin banderas) + slide final
+  lista    -> lista en slides (hasta 4 vacantes por slide, fondo pergamino, sin banderas) + slide final
               para que nos sigan, en PNG sueltos, y su texto (Lily, 18/12/2026)
   post     -> una imagen suelta por vacante con su texto (una carpeta por vacante)
   organizaciones -> "Organizaciones de la región que quizás no conoces": una slide por tema con la foto
@@ -23,9 +23,9 @@ Formatos:
               de una sola slide (Lily, 22/12/2026)
 Grupos (carrusel y lista):
   nuevas   -> portada y cierre en verde
-  cierran  -> portada y cierre en navy ("cierran esta semana")
+  cierran  -> portada y cierre en pergamino ("cierran esta semana")
 
-Diseño: fondos navy, verde y pergamino; títulos en IBM Plex Serif y datos en
+Diseño: fondos pergamino y verde (sin fondo navy desde el 22/12/2026, Lily); títulos en IBM Plex Serif y datos en
 Familjen Grotesk; el tema va en una pastilla de color y los datos toman ese
 color; la fecha de cierre resalta en navy.
 """
@@ -184,9 +184,8 @@ body{{font-family:'Familjen Grotesk',sans-serif}}
 .s{{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--bg);color:var(--fg);
    padding:92px 92px 84px;display:flex;flex-direction:column;page-break-after:always;break-after:page}}
 .s:last-child{{page-break-after:auto;break-after:auto}}
-.perg{{--bg:{PERG};--fg:{NAVY};--sub:#55607a;--chip:rgba(27,42,65,.08);--line:rgba(27,42,65,.25)}}
-.navy{{--bg:{NAVY};--fg:{PERG};--sub:#b9c0cc;--chip:rgba(255,255,255,.1);--line:rgba(255,255,255,.25)}}
-.verde{{--bg:{VERDE};--fg:{PERG};--sub:#bcd8cf;--chip:rgba(255,255,255,.1);--line:rgba(255,255,255,.25)}}
+.perg{{--bg:{PERG};--fg:{NAVY};--sub:#55607a;--line:rgba(27,42,65,.25)}}
+.verde{{--bg:{VERDE};--fg:{PERG};--sub:#bcd8cf;--line:rgba(255,255,255,.25)}}
 .top{{display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:500}}
 .marca{{display:flex;align-items:center;gap:16px}}
 .pill{{border-radius:40px;padding:10px 28px;font-size:28px;font-weight:600;color:{NAVY};background:var(--p)}}
@@ -200,6 +199,7 @@ h1 em{{font-style:italic;font-weight:400;color:var(--sub)}}
 .pie{{margin-top:60px;padding-top:30px;border-top:2px solid var(--line);display:flex;justify-content:space-between;font-size:28px}}
 .big{{font-size:150px;line-height:1;font-weight:600;letter-spacing:-.025em;margin-top:auto}}
 .big em{{font-style:italic;font-weight:400}}
+.perg .big em{{color:{VERDE}}}
 .bajada{{font-size:42px;line-height:1.3;margin-top:40px;max-width:840px;color:var(--sub)}}
 .url{{font-size:60px;font-weight:600;margin-top:40px}}
 .flag{{font-family:'Apple Color Emoji';font-size:.95em;margin-right:12px;vertical-align:-.06em}}
@@ -211,11 +211,6 @@ h1 em{{font-style:italic;font-weight:400;color:var(--sub)}}
 .s>.top{{position:relative;z-index:1}}
 .pills{{display:flex;flex-wrap:wrap;gap:12px;margin-top:56px}}
 .pills .pill{{font-size:30px}}
-.lista{{display:flex;flex-direction:column}}
-.item{{background:var(--chip);border-radius:18px}}
-.item h3{{line-height:1.15;font-weight:600}}
-.item .meta{{display:flex;align-items:center;flex-wrap:wrap;gap:14px;color:var(--sub)}}
-.item .pill{{padding:5px 16px}}
 .orgs{{padding:60px 80px 56px}}
 .franja{{position:relative;margin:36px -80px 0;height:330px;flex:none}}
 .franja img{{width:100%;height:100%;object-fit:cover;display:block}}
@@ -234,6 +229,7 @@ h1 em{{font-style:italic;font-weight:400;color:var(--sub)}}
 .orgs .pie{{margin-top:14px;padding-top:22px;font-size:26px}}
 .recien{{--k:1;padding-top:70px}}
 .recien .titulo{{font-size:80px;margin-top:36px}}
+.recien .titulo em{{white-space:nowrap}}
 .recien .sub{{font-size:32px}}
 .recien .cuerpo{{margin:auto 0}}
 .recien .fila{{position:relative;padding:calc(16px*var(--k)) 0 calc(18px*var(--k));gap:36px}}
@@ -259,7 +255,7 @@ def pagina(cuerpo):
 
 
 def cabeza(fondo, derecha=""):
-    fg, bg = (PERG, NAVY) if fondo == "perg" else ((NAVY if fondo == "navy" else VERDE), PERG)
+    fg, bg = (PERG, NAVY) if fondo == "perg" else (VERDE, PERG)
     return f'<div class="top"><div class="marca">{logo(fg, bg)}Empleos con Impacto LATAM</div>{derecha}</div>'
 
 
@@ -309,13 +305,13 @@ def portada(vs, grupo, fecha, lugar=None, tema_portada=None, foto=None, credito=
     if tema_portada:  # carrusel temático: "5 vacantes / remotas desde LATAM"
         titulo = f"{n} {vacantes}<br><em>{e(tema_portada)}</em>"
         bajada = fecha_txt(fecha, con_dia=True)
-        fondo = "navy" if grupo == "cierran" else "verde"
+        fondo = "perg" if grupo == "cierran" else "verde"
     elif lugar:
         lug = tr(lugar)
         prep = L("en", PREP_PT.get(lug, "em"))
         titulo = f"{n} {vacantes}<br><em>{prep} {e(lug)}</em>"
         bajada = fecha_txt(fecha, con_dia=True)
-        fondo = "navy" if grupo == "cierran" else "verde"
+        fondo = "perg" if grupo == "cierran" else "verde"
     elif grupo == "cierran":
         verbo = L("cierra" if uno else "cierran", "encerra" if uno else "encerram")
         titulo = f"{n} {vacantes}<br><em>{verbo} {L('esta semana', 'esta semana')}</em>"
@@ -326,7 +322,7 @@ def portada(vs, grupo, fecha, lugar=None, tema_portada=None, foto=None, credito=
             bajada = L(f"Del {fecha.day} al {fecha_txt(fin)}", f"De {fecha.day} a {fecha_txt(fin)}")
         else:
             bajada = L(f"Del {fecha_txt(fecha)} al {fecha_txt(fin)}", f"De {fecha_txt(fecha)} a {fecha_txt(fin)}")
-        fondo = "navy"
+        fondo = "perg"
     else:
         nuevas = L("nueva" if uno else "nuevas", "nova" if uno else "novas")
         titulo = f"{n} {vacantes}<br><em>{nuevas}</em>"
@@ -350,15 +346,16 @@ def final(grupo, contador, lugar=None, fondo=None):
     else:
         titulo = L("Encuentra<br><em>la tuya</em>", "Encontre<br><em>a sua</em>")
         bajada = siguenos  # sin la frase de los filtros en ningún carrusel (Lily, 9/12/2026)
-    fondo = fondo or ("navy" if grupo == "cierran" else "verde")  # la lista va siempre en navy
+    fondo = fondo or ("perg" if grupo == "cierran" else "verde")  # la lista va siempre en pergamino
     return (f'<div class="s {fondo}">{cabeza(fondo)}<div class="big">{titulo}</div>'
             f'<div class="url">empleosconimpacto.com</div><div class="bajada">{bajada}</div>'
             f'{pie(L("Todas las vacantes, en un solo lugar", "Todas as vagas, em um só lugar"), contador)}</div>')
 
 
 def lista(vs, grupo, fecha):
-    """Lista en slides (Lily, 18/12/2026): hasta 4 vacantes por slide, fondo navy, sin banderas,
-    vacantes centradas, y una slide final para que nos sigan. Devuelve la lista de slides."""
+    """Lista en slides (Lily, 18/12/2026): hasta 4 vacantes por slide, sin banderas, vacantes centradas,
+    y una slide final para que nos sigan. Desde el 22/12/2026, en pergamino y con las mismas filas de "Recién publicadas".
+    Devuelve la lista de slides."""
     n = len(vs)
     partes = -(-n // 4)  # 1 a 4 vacantes: 1 slide; 5 a 8: 2; 9 a 10: 3
     por = -(-n // partes)
@@ -374,44 +371,27 @@ def lista(vs, grupo, fecha):
         nuevas = L("nueva" if uno else "nuevas", "nova" if uno else "novas")
         primero = f"{n} {vac} <em>{nuevas}</em>"
         siguiente = L("Vacantes <em>nuevas</em>", "Vagas <em>novas</em>")
-    slides, k = [], 0
+    slides = []
     for idx, parte in enumerate(grupos, 1):
-        items = []
-        for v in parte:
-            k += 1
-            t = tema(v)
-            lugar = ", ".join(e(tr(p)) for p in (v.get("pais") or [])) or e(tr(v.get("region") or ""))
-            meta = [e(v["organizacion"]), lugar]
-            if v.get("cierre"):
-                meta.append(cierra_txt(dt.date.fromisoformat(v["cierre"]), fecha.year))
-            pastilla = f'<span class="pill" style="--p:{PASTILLA[t]};font-size:21px">{tr(t)}</span>' if t else ""
-            items.append(
-                '<div class="item" style="padding:22px 30px;display:flex;gap:26px;align-items:flex-start">'
-                f'<div style="font-family:\'IBM Plex Serif\',serif;font-size:38px;font-weight:600;opacity:.55;min-width:50px">{k:02d}</div><div>'
-                f'<h3 style="font-size:34px">{e(v["titulo"])}</h3>'
-                f'<div class="meta" style="font-size:23px;margin-top:12px">{pastilla}<span>{" · ".join(x for x in meta if x)}</span></div></div></div>')
         titulo = primero if idx == 1 else siguiente
         slides.append(
-            f'<div class="s navy">{cabeza("navy")}'
-            f'<div class="big" style="font-size:84px;margin-top:48px">{titulo}</div>'
-            f'<div class="bajada" style="font-size:34px;margin-top:16px">{fecha_txt(fecha, con_dia=True)}</div>'
-            f'<div class="lista" style="margin:auto 0;padding-top:36px;gap:16px">{"".join(items)}</div>'
-            f'{pie("empleosconimpacto.com", f"{idx} / {total}")}</div>')
-    slides.append(final(grupo, f"{total} / {total}", fondo="navy"))
+            f'<div class="s perg orgs recien" data-k="1.25">{cabeza("perg")}<div class="titulo">{titulo}</div>'
+            f'<div class="sub"><b>{fecha_txt(fecha, con_dia=True)}</b></div>'
+            f'<div class="cuerpo">{filas_vacantes(parte, fecha)}</div>'
+            f'{pie("empleosconimpacto.com", f"{idx} / {total}")}</div>{AJUSTE_RECIEN}')
+    slides.append(final(grupo, f"{total} / {total}", fondo="perg"))
     return slides
 
 
 # ---------- recién publicadas (Lily, 22/12/2026) ----------
 AJUSTE_RECIEN = """<script>
-document.fonts.ready.then(()=>{const s=document.querySelector(".recien"),f=s.querySelector(".cuerpo");let k=1;
+document.fonts.ready.then(()=>{const s=document.querySelector(".recien"),f=s.querySelector(".cuerpo");let k=+(s.dataset.k||1);s.style.setProperty("--k",k);
  while((s.scrollHeight>1350||f.offsetTop-s.querySelector(".sub").offsetTop<70)&&k>.6){k-=.02;s.style.setProperty("--k",k);}});
 </script>"""
 
 
-def recien(vs, fecha):
-    """La imagen del post diario: una sola slide en pergamino, con líneas finas, el tema escrito a la derecha y su color
-    en una franja lisa pegada al borde izquierdo. Sin pastillas, cuadros ni degradados (Lily: "se ve muy IA").
-    Si los títulos son largos, la letra de la lista se achica sola hasta que todo entre."""
+def filas_vacantes(vs, fecha):
+    """Una fila por vacante, con el tema a la derecha y su color en la franja izquierda ("Recién publicadas" y la lista)."""
     filas = []
     for v in vs:
         t = tema(v)
@@ -423,12 +403,19 @@ def recien(vs, fecha):
             f'<div class="fila"><div class="franja-tema" style="background:{PASTILLA.get(t, NEUTRA)}"></div>'
             f'<div><div class="nombre">{e(v["titulo"])}</div><div class="que"><b>{e(v["organizacion"])}</b><br>'
             f'{" · ".join(x for x in meta if x)}</div></div><div class="cuantas">{tr(t) if t else ""}</div></div>')
+    return "".join(filas)
+
+
+def recien(vs, fecha):
+    """La imagen del post diario: una sola slide en pergamino, con líneas finas, el tema escrito a la derecha y su color
+    en una franja lisa pegada al borde izquierdo. Sin pastillas, cuadros ni degradados (Lily: "se ve muy IA").
+    Si los títulos son largos, la letra de la lista se achica sola hasta que todo entre."""
     n = len(vs)
     cuantas = f'{n} {L("vacante" if n == 1 else "vacantes", "vaga" if n == 1 else "vagas")}'
     return (f'<div class="s perg orgs recien">{cabeza("perg")}'
             f'<div class="titulo">{L("Recién <em>publicadas</em>", "Recém <em>publicadas</em>")}</div>'
             f'<div class="sub"><b>{fecha_txt(fecha, con_dia=True)}</b> · {cuantas}</div>'
-            f'<div class="cuerpo">{"".join(filas)}</div>'
+            f'<div class="cuerpo">{filas_vacantes(vs, fecha)}</div>'
             f'{pie(L("Todas las vacantes, en un solo lugar", "Todas as vagas, em um só lugar"), "empleosconimpacto.com")}</div>{AJUSTE_RECIEN}')
 
 

@@ -10,15 +10,15 @@ Todo lo dibuja `generar.py` (en esta carpeta). La skill decide qué datos van y 
 
 ## Diseño (aprobado el 2/12/2026, ya fijado en generar.py)
 
-- Solo tres fondos: **navy** #1B2A41, **verde** #0E6655 y **pergamino** #F3ECDD.
+- Solo dos fondos: **pergamino** #F3ECDD y **verde** #0E6655. **Sin fondo navy** (Lily, 22/12/2026: ya no le gusta); el navy #1B2A41 queda solo como color de la letra, del logo y de la pastilla de la fecha de cierre.
 - Títulos en **IBM Plex Serif**; datos en **Familjen Grotesk**. El título se achica solo si es largo.
 - **El tema se escribe en una pastilla de color** arriba a la derecha. Los datos (ubicación, modalidad, idioma) usan el mismo color. La fecha de cierre resalta en navy. Los colores de cada tema no se escriben aquí ni en generar.py: generar.py los lee de `ESTILO_TEMA` en `site/index.html` (19/12/2026); para cambiar un color, se cambia solo en el sitio.
 
 - **Una pastilla por país** (desde el 2/12): si la vacante tiene varios países, cada uno va en su propia pastilla, nunca juntos separados por comas. Si no hay país, va la región en una sola pastilla.
 - Las slides de vacante siempre van en pergamino.
-- **Grupo "nuevas"**: portada y slide final en verde. **Grupo "cierran"** (cierran esta semana): portada y slide final en navy. La lista en slides va siempre en navy (ver abajo).
+- **Grupo "nuevas"**: portada y slide final en verde. **Grupo "cierran"** (cierran esta semana): portada y slide final en pergamino, con la segunda parte del título en verde. La lista en slides va siempre en pergamino (ver abajo).
 - El slide final nunca menciona los filtros del sitio (pedido de Lily, 9/12/2026).
-- **Lista en slides** (aprobada por Lily el 18/12/2026): en vez de una slide por vacante, hasta 4 vacantes por slide (1 a 4 vacantes: 1 slide; 5 a 8: 2; 9 a 10: 3), siempre en **navy** (nuevas y cierran), **sin banderas**, con las vacantes centradas entre el título y el pie, y una slide final para que nos sigan ("Encuentra la tuya" o "Aún estás a tiempo" + "Síguenos para no perderte ninguna vacante."). Sin PDF: PNG sueltos.
+- **Lista en slides** (aprobada por Lily el 18/12/2026): en vez de una slide por vacante, hasta 4 vacantes por slide (1 a 4 vacantes: 1 slide; 5 a 8: 2; 9 a 10: 3), siempre en **pergamino** (nuevas y cierran; desde el 22/12/2026, con las mismas filas de "Recién publicadas": líneas finas, tema en verde a la derecha y su color en la franja izquierda, sin números ni pastillas), **sin banderas**, con las vacantes centradas entre el título y el pie, y una slide final para que nos sigan ("Encuentra la tuya" o "Aún estás a tiempo" + "Síguenos para no perderte ninguna vacante."). Sin PDF: PNG sueltos.
 - Nunca guiones largos (– ni —): el generador los cambia por "-".
 
 ## Nunca ONU ni BID (única lista)

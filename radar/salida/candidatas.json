@@ -1,28 +1,584 @@
 {
  "resumen": {
-  "fecha": "2026-12-22 10:09",
-  "bloque_onu": "omitido (mañana)",
-  "fuentes_revisadas": 128,
-  "fuentes_caidas": 12,
-  "se_leen_desde_la_mac": 6,
-  "conocidas_en_notion": 2159,
-  "candidatas": 0,
+  "fecha": "2026-12-22 16:18",
+  "bloque_onu": "procesado",
+  "fuentes_revisadas": 139,
+  "fuentes_caidas": 1,
+  "se_leen_desde_la_mac": 12,
+  "conocidas_en_notion": 2169,
+  "candidatas": 17,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
-  "paginas_con_cambios": 0,
-  "calidad_sospechosas": 29
+  "paginas_con_cambios": 1,
+  "calidad_sospechosas": 9
  },
- "candidatas": [],
- "paginas_con_cambios": [],
+ "candidatas": [
+  {
+   "id_unica": "solidaridad:29466",
+   "fuente": "Solidaridad LATAM",
+   "vacante": "Vacante: Coordinador de Proyectos Café México",
+   "empresa": "Solidaridad LATAM",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Agro"
+   ],
+   "link": "https://solidaridadlatam.org/vacantes/vacante-coordinador-de-proyectos-cafe-mexico/",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "[vc_row content_placement=»middle» equal_height=»yes» mobile_bg_img_hidden=»no» tablet_bg_img_hidden=»no» woodmart_parallax=»0″ woodmart_gradient_switch=»no» row_reverse_mobile=»0″ row_reverse_tablet=»0″ woodmart_disable_overflow=»0″][vc_column][vc_single_image image=»29467″ img_size=»full» parallax",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-22",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "[vc_row content_placement=»middle» equal_height=»yes» mobile_bg_img_hidden=»no» tablet_bg_img_hidden=»no» woodmart_parallax=»0″ woodmart_gradient_switch=»no» row_reverse_mobile=»0″ row_reverse_tablet=»0″ woodmart_disable_overflow=»0″][vc_column][vc_single_image image=»29467″ img_size=»full» parallax_scroll=»no» woodmart_inline=»no»][vc_column_text text_larger=»no» woodmart_inline=»no»]\n ACERCA DE SOLIDARIDAD\n Solidaridad (www.solidaridadnetwork.org) es una organización internacional con más de 50 años de experiencia promoviendo el desarrollo de cadenas agrícolas y pecuarias responsables a nivel mundial. Solidaridad construye en conjunto con empresas, organizaciones de productores y entidades financieras soluciones colaborativas con el fin de mejorar el desempeño de los productores y trabajadores agrícolas. La organización tiene operaciones en más de 40 países a nivel global. En México, Solidaridad trabaja involucrando a los actores de las cadenas de valor de café, palma y caña de azúcar, y está comprometida en la búsqueda de soluciones innovadoras hacia una economía sostenible e inclusiva. \n Perfil de puesto: Coordinador de Proyectos Café \n País: México \n Departamento: Implementación de proyectos \n Reporta: Gerente de Programa Café \n Ubicación: Ciudad de México \n [/vc_column_text][vc_column_text text_larger=»no» woodmart_inline=»no»]\n OBJETIVO GENERAL\n El Coordinador de Proyectos coordina de manera integral todas las fases de los proyectos asignados dentro del programa de Café de Solidaridad México, desde la planificación hasta la presentación de informes finales, asegurando una ejecución eficaz y una alta satisfacción entre los donantes y los beneficiarios. [/vc_column_text][vc_column_text text_larger=»no» woodmart_inline=»no»]\n FUNCIONES PRINCIPALES\n Gestión de proyectos: \n Asistir en la planificación, implementación y seguimiento de las actividades del proyecto, asegurando el cumplimiento de los cronogramas, presupuestos, y estándares de calidad. \n Monitorear el progreso de entregables y metas de proyectos. \n Preparar informes narrativos y financieros, tanto para fines internos como para donantes y clientes. \n Control financiero y gestión: \n Gestionar la documentación del proyecto, incluyendo contratos, acuerdos y términos de referencia. \n Asistir en el seguimiento presupuestario, asegurando que los gastos se alineen con los planes del proyecto y los requisitos de financiamiento. \n Mantener ordenada la documentación relevante de los proyectos en el Driv"
+  },
+  {
+   "id_unica": "cicr:1468767833",
+   "fuente": "CICR – Comité Internacional de la Cruz Roja",
+   "vacante": "WeC Field Manager (800981)",
+   "empresa": "CICR (Comité Internacional de la Cruz Roja)",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.icrc.org/job/Bogota-%28BOG%29-WeC-Field-Manager-%28800981%29-34598/1468767833/",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Bogotá with regular trips to the Sub Delegations to support  · Bogota (BOG) WeC Field Manager (800981) 34598",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-22",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-17",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice presencial",
+   "pistas_modalidad": [
+    "tors, including those in field structures. Externally, at least weekly phone or in-person contact, negotiation and engagement with relevant stakeholders; regular contact with organisations"
+   ],
+   "descripcion": "WeC Field Manager (800981) Job Details | icrc \n We use cookies to enhance your website experience. Your preferences will be saved in your browser. You can accept or opt out of cookies anytime to improve site performance and tailor content. Note that declining some cookies may impact your experience.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities & Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities & Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Candidate log in \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities and Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Search by Keyword \n Show More Options \n Loading... \n Region\n All \n Country\n All \n Job location\n All \n Job category\n All \n Contract type\n All \n Clear \n Create a job alert: select how often (in days) to receive an alert: \n Create Alert \n × \n Create a job alert: select how often (in days) to receive an alert: \n Apply now » \n WeC Field Manager (800981)\n What we do \n The International Committee of the Red Cross (ICRC) works worldwide to provide protection and humanitarian assistance to people affected by conflict and armed violence. We take action in response to emergencies and, atthe same time, promote respect for international humanitarian law. We are an independent and neutral organization, and our mandate stems essentially from the Geneva Conventions of 1949. We work closely with National Red Cross and Red Crescent Societies and with their International Federation in order to ensure aconcerted, rational and rapid humanitarian response to the needs of the victims of armed conflict or any other situation of internal violence. We direct and coordinate the international activities conducted in these situations.\n Purpose \n The WeC Field Manager is a coordination-lev"
+  },
+  {
+   "id_unica": "generation:183",
+   "fuente": "Generation",
+   "vacante": "Global Digital Marketing Manager (Full-time/Remote)",
+   "empresa": "Generation",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://generation.bamboohr.com/careers/183",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Bogota, Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-17",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice que se trabaja desde casa",
+   "pistas_modalidad": [
+    "and will work with country teams spanning from APAC to the Americas. Location: Remote (ideally Africa, Americas or Europe). GMT +/- 5 hours ideally but it could work with 4 to 5 hours o"
+   ],
+   "descripcion": "About Generation \n At Generation, we believe in the power of employment to change lives. We are a global nonprofit network that supports adults to achieve economic mobility through employment. Generation trains and places adult learners of all ages into careers that are otherwise inaccessible, and we advocate to improve the workforce system for everyone. Launched in 2015, Generation comprises a global hub (Generation You Employed, or GYE) and a network of in-country affiliates that spans 17 countries. Since 2015, we have supported 165,000+ graduates who have now earned more than $3 billion in life-changing wages in 45+ professions, and we have worked with more than 28,000 employers, implementation partners, and funders.\n Job Objectives \n Reporting directly to the Global Head of Marketing you will work alongside the global team in supporting the marketing ecosystem, data, campaigns in a mission-driven organization where our impact is felt directly with those who need it the most.\n This is a key appointment for us in which you will work on the design, implementation, and management of our global marketing strategy as we continue to improve and to bridge the gap between education and employment. You will play a critical role within our growing marketing team. By owning delivery elements, leveraging data, operations, content, insight, and technology, you will help drive strategy, performance, and sustainable growth for and with the wider Generation team.\n A self-starter with a real “can-do” attitude, you will be part of the Global Marketing Team and will work with country teams spanning from APAC to the Americas.\n Location: Remote (ideally Africa, Americas or Europe). GMT +/- 5 hours ideally but it could work with 4 to 5 hours of overlap with 9 am - 5 pm GMT\n Key Accountabilities & Responsibilities \n We are looking for a collaborative innovator who can seamlessly work with our marketing, Partnerships, PDS (Program Delivery Support), and employer engagement teams. In this role, you will actively partner with multiple internal stakeholders while using technology wisely to drive creative, impactful solutions.\n Your part in our team counts as a critical and central piece of the marketing puzzle that attracts both Learners and Employers and will help us shape the path to change and improve the lives of many more people of all ages throughout our 17+ locations and growing.\n Your responsibilities will span both strategy and execution:\n Ownership in delivering marketi"
+  },
+  {
+   "id_unica": "generation:184",
+   "fuente": "Generation",
+   "vacante": "Global Marketing Operations Specialist (1-year Fixed-term/Remote)",
+   "empresa": "Generation",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://generation.bamboohr.com/careers/184",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Bogota, Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-19",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice que se trabaja desde casa",
+   "pistas_modalidad": [
+    "and will work with country teams spanning from APAC to the Americas. Location: Remote (ideally Africa, Americas or Europe). GMT +/- 5 hours ideally but it could work with 4 to 5 hours o"
+   ],
+   "descripcion": "About Generation \n At Generation, we believe in the power of employment to change lives. We are a global nonprofit network that supports adults to achieve economic mobility through employment. Generation trains and places adult learners of all ages into careers that are otherwise inaccessible, and we advocate to improve the workforce system for everyone. Launched in 2015, Generation comprises a global hub (Generation You Employed, or GYE) and a network of in-country affiliates that spans 17 countries. Since 2015, we have supported 165,000+ graduates who have now earned more than $3 billion in life-changing wages in 45+ professions, and we have worked with more than 28,000 employers, implementation partners, and funders.\n Job Objectives \n Reporting directly to the Global Marketing Operations Manager you will support the marketing operations ecosystem, automations, data, campaigns, etc., in a mission-driven organization where our impact is felt directly with those who need it the most.\n You will work with the global team on the operation of our global marketing activities as we continue to improve and to bridge the gap between education and employment. You will play an operational but critical role within our growing marketing team. By leveraging automations, data, operations, content, insight, and technology, you will help support the strategy, performance, and sustainable growth for and with the wider Generation team.\n A self-starter with a real “can-do” attitude, you will be part of the Global Marketing Team and will work with country teams spanning from APAC to the Americas.\n Location: Remote (ideally Africa, Americas or Europe). GMT +/- 5 hours ideally but it could work with 4 to 5 hours of overlap with 9 am - 5 pm GMT\n Key Accountabilities & Responsibilities \n We are looking for a collaborative innovator who can seamlessly support our marketing team. In this role, you will actively partner with multiple internal stakeholders while using technology wisely to increase adoption, improve performance and results.\n Your part in our team counts as a critical and central piece of the marketing puzzle that attracts both Learners and Employers and will help us shape the path to change and improve the lives of many more people of all ages throughout our 17+ locations and growing.\n You will focus on the execution of the following responsibilities:\n Heavy focus on marketing automation and campaigns (Insider)\n Automation and process improvement support for Generatio"
+  },
+  {
+   "id_unica": "generation:185",
+   "fuente": "Generation",
+   "vacante": "Consultor(a) en Empleabilidad | Generation Colombia",
+   "empresa": "Generation",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://generation.bamboohr.com/careers/185",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-17",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice que se trabaja desde casa",
+   "pistas_modalidad": [
+    "rvicios por 6 meses con posibilidad de renovación según resultados - Ubicación: Remoto, pero debe estar basado en Colombia"
+   ],
+   "descripcion": "SOBRE GENERATION \n En Generation, creemos en el poder del empleo para transformar vidas. Somos una organización sin ánimo de lucro a nivel global que apoya a adultos en su camino hacia la movilidad económica a través del empleo. Generation capacita y coloca a aprendices adultos de todas las edades en carreras que, de otro modo, serían inaccesibles, trabajando en alianza con gobiernos, empleadores y otros actores del ecosistema laboral. Además, realizamos investigaciones originales y compartimos información clave sobre tendencias y transiciones en el mercado laboral global para orientar la toma de decisiones de los actores del sistema de empleo.\n Desde nuestro lanzamiento en 2015, Generation está compuesto por un hub global (Generation You Employed - GYE) y una red de filiales en distintos países. Hasta la fecha, nuestra red cuenta con más de 117,000 graduados y más de 16,000 empleadores en 35 profesiones y 17 países.\n Cuando los participantes ingresan a Generation, el 90% está desempleado, y casi la mitad lleva mucho tiempo sin empleo. Sin embargo, tres meses después de completar el programa, el 30% consigue empleo, y a los seis meses la tasa de colocación alcanza el 82%. Además, los graduados duplican en promedio sus ingresos previos de manera inmediata.\n A largo plazo, entre dos y cinco años después de la graduación, el 84% de nuestros egresados logra cubrir sus necesidades financieras diarias y el 58% puede ahorrar para el futuro. Hasta la fecha, el 81% de los graduados de Generation siguen empleados.\n Nuestros graduados suelen tener formación secundaria, 53% son mujeres, 28% tienen dependientes, y la mayoría proviene de comunidades tradicionalmente subrepresentadas en sus países.\n QUÉ SON LOS MENTORES DE GENERATION \n Los mentores de Generation son catalizadores eficaces que facilitan el éxito de los participantes. Establecen relaciones de confianza con los participantes para asesorarlos y orientarlos a lo largo del proceso de aprendizaje.\n Los participantes en Generation son tanto recién titulados como profesionales a mitad de carrera que buscan fortalecer sus competencias e iniciar una carrera en un nuevo sector. Este proceso de transformación profesional, el acompañamiento cercano y estratégico es clave para su éxito. Aquí es donde entra los mentores de Generation. Impulsados por la pasión por el sector social, y habilitados por una mentalidad de crecimiento con responsabilidad personal, los Mentores de Generation son la imagen de la empatía, la comp"
+  },
+  {
+   "id_unica": "generation:186",
+   "fuente": "Generation",
+   "vacante": "Global Grants and Partnership Sr. Associate/ Manager (Full-time employee / Remote)",
+   "empresa": "Generation",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://generation.bamboohr.com/careers/186",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Bogota, Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-19",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice remoto",
+   "pistas_modalidad": [],
+   "descripcion": "About Generation \n At Generation, we believe in the power of employment to change lives. We are a global nonprofit network that supports adults to achieve economic mobility through employment. Generation trains and places adult learners of all ages into careers that are otherwise inaccessible, and we advocate to improve the workforce system for everyone. Launched in 2015, Generation comprises a global hub (Generation You Employed, or GYE) and a network of in-country affiliates that spans 17 countries. Since 2015, we have supported 165,000+ graduates who have now earned more than $3 billion in life-changing wages in 45+ professions, and we have worked with more than 28,000 employers, implementation partners, and funders.\n Job Objectives \n The Global Grants and Partnership Senior Associate (or Manager, depending on experience) will play a significant role in managing some of Generation's largest grants focused on equipping individuals across the Generation network with the skills and employment opportunities they need to secure sustainable livelihoods for themselves and their families. These grants place a strong emphasis on developing AI-resilient skills and expanding access to high-demand, living-wage employment; supporting sustained livelihoods and career growth; leveraging AI-driven efficiencies to optimize cost per learner; and demonstrating measurable returns on investment. These grants span multiple countries and involve numerous workstreams and global functions.\n S/he will be responsible for end-to-end account and grant management, including leading the coordination of inputs and engagement with country and functional teams, support tracking budgets, milestones, and compliance, ensuring accurate and timely reporting, and supporting in day-to-day communications with each funder. S/he will also capture learnings throughout the grant period and contribute to cultivating and expanding these partnerships over time. This role will also proactively identify and lead knowledge and/or capability-building efforts for the Global Partnerships team and Partnerships colleagues across Generation’s network of 17 countries.\n Key Accountabilities & Responsibilities \n Account Management and Reporting (60%): \n Support some large, multi-country grant partnerships, playing a pivotal role in nurturing and fostering their sustained growth and extension\n Act as a point of contact for functions, and country teams, addressing their needs in a timely manner\n Coordinate with cou"
+  },
+  {
+   "id_unica": "generation:189",
+   "fuente": "Generation",
+   "vacante": "IT Support Specialist INGLÉS - Assistant Instructor - Generation Colombia (Based in Colombia – Remote/Consultant)",
+   "empresa": "Generation",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://generation.bamboohr.com/careers/189",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Bogota, Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-21",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice remoto",
+   "pistas_modalidad": [
+    "rmation, visit generation.org About the contractor role: Location requirements: Remote (with reliable WiFi) Start date: January 2027 End date: May 2027 Type contract: 4-month contractor"
+   ],
+   "descripcion": "IT Support Specialist INGLÉS - Assistant Instructor - Colombia\n About Generation \n At Generation, we believe in the power of employment to change lives. We are a global nonprofit organization that supports adults to achieve economic mobility through employment. Generation trains and places adult learners of all ages into careers that are otherwise inaccessible, working in partnership with governments, employers, and other system actors. We also conduct original research and share data insights on high-priority global workforce transition topics to inform decision-making by workforce system stakeholders. For more information, visit generation.org \n About the contractor role: \n Location requirements: Remote (with reliable WiFi) \n Start date: January 2027 \n End date: May 2027 \n Type contract: 4-month contractor for online training. Instruction will be done both in Spanish and English \n What you’ll do \n 1. Support \"IT Support Specialist” online training facilitation based on existing content: \n Providing quality, effective, rigorous, relevant and adapted training to an adult audience based on the course of the Generation program for which training is provided \n Developing a training based on strong and trusting relationships with learners and knowledge of their strengths and challenges \n Being accessible to learners through mechanisms such as office hours and/or other strategic learning opportunities \n Respond to learners’ requests and contributions on Generation’s online training communication channels (MS Teams) \n Submit attendance reports in using Generation digital tools (Canvas LMS) at the agreed frequency, ensuring accurate records and flagging any attendance risks or trends. \n Conduct assessments and report data on our traceability tools and report progress regularly \n Provide feedback inputs to the Generation team and document the actions taken in response to recommendations, noting improvements implemented during the training period \n Produce organized digital folders, uploaded materials, or activity outputs using MS Teams and GDrive, ensuring all instructional tasks are completed according to the agreed expectations. \n 2. Supplementary Activities: \n Consultant will also provide supplementary activities in support of the training program as follows: \n Deliver periodic summaries that reflect insights gained from interactions with learners, including observations about their strengths and challenges, \n Assess and advise the Generation team about obstacl"
+  },
+  {
+   "id_unica": "onu:290758",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Humanitarian Affairs Officer, P3",
+   "empresa": "Office for the Coordination of Humanitarian Affairs",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290758?language=en",
+   "paises": [
+    "Panamá"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "PANAMA CITY",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-22",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-28",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Professional and Higher Categories · P-3",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting This position is located in the Crisis Response Division (CRD) in the Office for the Coordination of Humanitarian Affairs (OCHA). OCHA is part of the United Nations Secretariat responsible for bringing together humanitarian actors to ensure a coherent response to emergencies. OCHA also ensures there is a framework within which each actor can contribute to the overall response efforts. OCHA's mission is to mobilize and coordinate effective and principled humanitarian action in partnership with national and international actors to alleviate human suffering in disasters and emergencies; advocate the rights of people in need; promote preparedness and prevention and facilitate sustainable solutions. This temporary job opening is being advertised for the position of Humanitarian Affairs Officer in Panama City, Panama. Under the overall supervision of the Head of Office, OCHA ROLAC, the incumbent reports to Head of Coordination and Preparedness Unit. \n Responsibilities Within delegated authority, the Humanitarian Affairs Officer will be responsible for the following duties: • Conducts frequent (up to 50%) surge and response deployments in support of humanitarian operations in Venezuela, the Latin America and Caribbean region and beyond. Deploys rapidly and on short notice, as required, to provide emergency support and technical expertise in humanitarian settings. • Monitors, analyzes and reports on humanitarian developments, disaster relief/management or emergency situations in assigned country/area. • Organizes and prepares studies on humanitarian, emergency relief and related issues; organizes follow-up work, including interagency technical review meetings to support policy development work and decision-making on important issues. • Provides technical support to countries, UN Country Teams and humanitarian actors in the region on disaster preparedness, including operational readiness and/or contingency plans and response protocols and tools. • Participates in large, complex projects, to include disaster assessment or other missions; assists in the coordination of international humanitarian/emergency assistance for complex emergency/disaster situations and in ensuring the necessary support (e.g. staff, funding, specialized equipment, supplies, etc.); drafts situation reports to the international community, apprising of situation to date and specifying unmet requirements of stricken countries. • Partners with other humanitarian agencies"
+  },
+  {
+   "id_unica": "onu:290846",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Humanitarian Affairs Officer/Head of Humanitarian Adviser Team, P3",
+   "empresa": "Office for the Coordination of Humanitarian Affairs",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290846?language=en",
+   "paises": [
+    "Cuba"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "HAVANA",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-22",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-05",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Professional and Higher Categories · P-3",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting The position is located in the Crisis Response Division (CRD), Office for the Coordination of Humanitarian Affairs (OCHA). OCHA is the part of the United Nations Secretariat responsible for bringing together humanitarian actors to ensure a coherent response to emergencies. OCHA also ensures there is a framework within which each actor can contribute to the overall response efforts. OCHA's mission is to mobilize and coordinate effective and principled humanitarian action in partnership with national and international actors in order to alleviate human suffering in disasters and emergencies; advocate the rights of people in need; promote preparedness and prevention and facilitate sustainable solutions. This temporary job opening is being advertised for the position of Humanitarian Affairs Officer / Head of Humanitarian Adviser Team, in Havana, Cuba. Organizationally, the HAT is part of the OCHA’s Regional Office for Latin America and the Caribbean (ROLAC) and provides direct support to the UN Resident Coordinator, UN Country Team, Government and other partners in Cuba. As such, the Humanitarian Affairs Officer/Head of Humanitarian Adviser Team (HAT) will report to the Head of the Regional Office. \n Responsibilities Responsibilities: Within delegated authority, the Humanitarian Affairs Officer will be responsible for the following duties: • Act as Head of the HAT and provide day-to-day management of the HAT and support to the Resident Coordinator. • Monitors, analyzes and reports on humanitarian developments, disaster relief/management or emergency situations in Cuba. • Organizes and prepares analysis on humanitarian, emergency relief, operational constraints and related issues; organizes follow-up work, including interagency technical review meetings to support policy development work, collective advocacy and decision-making on important issues. • Participates in large, complex projects, to include disaster assessment or other missions; assists in the coordination of international humanitarian/emergency assistance for complex emergency/disaster situations and in ensuring the necessary support (e.g. staff, funding, specialized equipment, supplies, etc.); drafts situation reports to the international community, apprising of situation to date and specifying unmet requirements of stricken countries. • Partners with other humanitarian agencies to plan humanitarian and emergency assistance programmes and help ensure that latest findings,"
+  },
+  {
+   "id_unica": "onu:290864",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Humanitarian Affairs Officer/ Head of Humanitarian Adviser Team, P3",
+   "empresa": "Office for the Coordination of Humanitarian Affairs",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290864?language=en",
+   "paises": [
+    "Cuba"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "HAVANA",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-22",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-20",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Professional and Higher Categories · P-3",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting The position is located in the Crisis Response Division (CRD), Office for the Coordination of Humanitarian Affairs (OCHA). OCHA is the part of the United Nations Secretariat responsible for bringing together humanitarian actors to ensure a coherent response to emergencies. OCHA also ensures there is a framework within which each actor can contribute to the overall response efforts. OCHA's mission is to mobilize and coordinate effective and principled humanitarian action in partnership with national and international actors in order to alleviate human suffering in disasters and emergencies; advocate the rights of people in need; promote preparedness and prevention and facilitate sustainable solutions. This position-specific job opening is being advertised for the position of Humanitarian Affairs Officer / Head of Humanitarian Adviser Team, in Havana, Cuba. Organizationally, the HAT is part of the OCHA’s Regional Office for Latin America and the Caribbean (ROLAC) and provides direct support to the UN Resident Coordinator, UN Country Team, Government and other partners in Cuba. As such, the Humanitarian Affairs Officer/Head of Humanitarian Adviser Team (HAT) will report to the Head of the Regional Office. \n Responsibilities Responsibilities: Within delegated authority, the Humanitarian Affairs Officer will be responsible for the following duties: • Act as Head of the HAT and provide day-to-day management of the HAT and support to the Resident Coordinator. • Monitors, analyzes and reports on humanitarian developments, disaster relief/management or emergency situations in Cuba. • Organizes and prepares analysis on humanitarian, emergency relief, operational constraints and related issues; organizes follow-up work, including interagency technical review meetings to support policy development work, collective advocacy and decision-making on important issues. • Participates in large, complex projects, to include disaster assessment or other missions; assists in the coordination of international humanitarian/emergency assistance for complex emergency/disaster situations and in ensuring the necessary support (e.g. staff, funding, specialized equipment, supplies, etc.); drafts situation reports to the international community, apprising of situation to date and specifying unmet requirements of stricken countries. • Partners with other humanitarian agencies to plan humanitarian and emergency assistance programmes and help ensure that latest f"
+  },
+  {
+   "id_unica": "onu:290742",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Associate Administrative Officer, P2",
+   "empresa": "Office for the Coordination of Humanitarian Affairs",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290742?language=en",
+   "paises": [
+    "Panamá"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "PANAMA CITY",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-22",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-05",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Professional and Higher Categories · P-2",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting The position is located in the Crisis Response Division (CRD) Office for the Coordination of Humanitarian Affairs (OCHA). OCHA is part of the United Nations Secretariat, responsible for bringing together humanitarian actors to ensure a coherent response to emergencies. OCHA also ensures there is a framework within which each actor can contribute to the overall response efforts. OCHA's mission is to mobilize and coordinate effective and principled humanitarian action in partnership with national and international actors in order to alleviate human suffering in disasters and emergencies; advocate the rights of people in need; promote preparedness and prevention and facilitate sustainable solutions. This position-specific job opening is being advertised for the position of Associate Administrative Officer in Panama City, Panama. Under the overall supervision of the Head of Office, OCHA ROLAC, the incumbent reports to the Head of the Administration Unit. \n Responsibilities Within delegated authority, the Associate Administrative Officer will be responsible for the following duties: Procurement: • Supports procurement activities across the Regional and Country Offices, ensuring compliance with UN regulations, rules, and procedures. • Provides guidance on procurement planning and the preparation of specifications, terms of reference, and supporting documentation. • Coordinates and follows up with Headquarters and other delegated procurement authorities on procurement actions to ensure timely processing and delivery. Budget and Finance: • Assists in developing the unit’s work program and budget; analyses inputs and formulates resource allocations by work program, or business processes. • Monitors budget implementation and financial performance for the Regional Office, humanitarian pooled funds and related regional activities, providing analysis and follow-up to support effective resource utilization. • Supports the implementation of procedures and systems for implementing the appropriate financial database. • Contributes to the development of budgetary guidelines for own unit. General Administration: • Performs other related administrative duties, as required (e.g., supporting the management of Memoranda of Understanding (MoUs), coordinating logistics and inter-agency premises-related activities, liaising with UNDSS on security and business continuity matters, supporting the administration of decentralized and embedded personnel across "
+  },
+  {
+   "id_unica": "onu:290810",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Senior Technical Consultant for the Brazilian Emissions Trading System (SBCE): Sectoral Baseline Study for the Glass and Ceramics Sector",
+   "empresa": "United Nations Environment Programme",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290810?language=en",
+   "paises": [
+    "Panamá"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "PANAMA CITY",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-21",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-31",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice que se trabaja desde casa",
+   "pistas_modalidad": [
+    "le sectoral data and limited stakeholder inputs, where available. Work Location Home-based Expected duration 9 Months Duties and Responsibilities The United Nations Environment Programme (UN"
+   ],
+   "descripcion": "Result of Service UNEP requires the Senior Technical Consultant for the Glass and Ceramics Sector Baseline Study to lead the technical development of a Sectoral Baseline Study for the glass and ceramics manufacturing sector (CNAE C, division 23 — Manufacture of non-metallic mineral products) as a direct technical input to the Ministry of Finance of Brazil for the design of the sectoral regulations of the SBCE. The consultant will work in coordination with the Ministry of Finance of Brazil, the SBCE Permanent Technical Advisory Committee, the Working Groups in charge of providing technical support to the SBCE implementation process, the UNEP FI LAC Policy team and, where relevant, with the Senior Technical Consultants in charge of the parallel sectoral baseline studies (in particular the Chemicals baseline study), to ensure methodological consistency across UNEP FI's contributions to the SBCE. Institutional context — interlinkage between the SBCE and the Brazilian Sustainable Taxonomy (TSB) The Ministry of Finance of Brazil has requested UNEP FI's support not only in developing the Sectoral Baseline Studies for the SBCE, but also in articulating a concrete technical link between the SBCE and the Brazilian Sustainable Taxonomy (TSB). The Sectoral Baseline Studies developed under this consultancy are the methodological bridge between the two instruments. Accordingly, the methodology adopted under this consultancy must (i) take into account the decarbonization pathways and the technical screening criteria already developed for the glass and ceramics sector and its constituent activities under the TSB, and (ii) be designed so that the resulting baselines can also serve as reference benchmarks under the TSB. This principle of methodological consistency applies symmetrically across UNEP FI's broader engagement with Brazil: the Sectoral Baseline Studies for all SBCE-priority sectors (chemicals, glass and ceramics, and any others developed by UNEP FI or by other institutions in coordination with the Ministry of Finance) must consider the baselines and decarbonization pathways developed for the corresponding sectors under the TSB; and the TSB technical criteria for those sectors will, in turn, incorporate the benchmarks produced under the SBCE Sectoral Baseline Studies. Two-phase structure of the assignment Phase I — Sectoral Scoping, Regulatory Perimeter and Threshold Identification for the Glass and Ceramics Sector. A document containing a Report with a workplan a"
+  },
+  {
+   "id_unica": "onu:290931",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Dirección Académica y Coordinación de Implementación",
+   "empresa": "United Nations Human Settlements Programme",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290931?language=en",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "RIO DE JANEIRO",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-21",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-28",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice presencial",
+   "pistas_modalidad": [
+    ". 5. Una propuesta académica y metodológica para entre cuatro y seis encuentros presenciales integradores, con realización de actividades adicionales sujeta a recursos complementarios. 6. Un c",
+    "del programa dentro del MUVH. Work Location Asunción, Paraguay, con actividades presenciales en el interior del país y remotas según las necesidades del proyecto Expected duration Seven (7) mo",
+    "de los dos niveles virtuales —básico y avanzado—, complementados por encuentros presenciales integradores. Se prevé una participación de hasta 300 personas, procurando ampliar la representació",
+    "ilidades: a) Consolidar el programa académico de los niveles básico, avanzado y presencial, a partir de los materiales existentes, el diagnóstico curricular previo y las prioridades instituc",
+    "parar los paquetes metodológicos y herramientas de evaluación de los encuentros presenciales integradores, en coordinación con los equipos técnicos y logísticos correspondientes. j) Acompañar"
+   ],
+   "descripcion": "Result of Service La consultoría contribuirá a la implementación de una nueva cohorte del Programa «Capacitaciones a Municipios» y al fortalecimiento de las capacidades institucionales del MUVH para su gestión y continuidad. Se esperan los siguientes resultados verificables: 1. Un nivel básico virtual asincrónico, con los materiales y evaluaciones, preparado para iniciar entre el 1 y el 15 de marzo de 2027. 2. Un nivel avanzado virtual asincrónico con los materiales y evaluaciones preparados antes de su apertura. 3. Un proceso de selección académica documentado para una cohorte de hasta 300 participantes. 4. Un sistema de acompañamiento y seguimiento académico operativo desde el inicio de la formación. 5. Una propuesta académica y metodológica para entre cuatro y seis encuentros presenciales integradores, con realización de actividades adicionales sujeta a recursos complementarios. 6. Un conjunto de herramientas, procedimientos y recursos académicos documentados para apoyar la continuidad institucional del programa dentro del MUVH. \n Work Location Asunción, Paraguay, con actividades presenciales en el interior del país y remotas según las necesidades del proyecto \n Expected duration Seven (7) months \n Duties and Responsibilities Background El Programa de las Naciones Unidas para los Asentamientos Humanos (ONU-Hábitat) promueve el desarrollo urbano sostenible y el acceso a una vivienda adecuada para todas las personas, apoyando a los gobiernos y otros actores en la implementación de la Nueva Agenda Urbana y la Agenda 2030. En Paraguay, ONU-Hábitat implementa la segunda fase del Programa Nacional de Política Urbana (K-NUPP), orientada al fortalecimiento de las políticas urbanas nacionales y su implementación territorial, en cooperación con el Ministerio de Urbanismo, Vivienda y Hábitat (MUVH). En el marco de esta iniciativa, ONU-Hábitat y el MUVH impulsan el Proyecto Demostrativo 2, destinado a fortalecer e institucionalizar el programa «Capacitaciones a Municipios», mediante la implementación de una nueva cohorte formativa y la transferencia de herramientas y procedimientos que permitan su continuidad. La iniciativa aprovechará los contenidos, metodologías y aprendizajes de CAPAciudades 2025, desarrollada bajo el liderazgo del MUVH con apoyo del BID, PNUD Paraguay y Lincoln Institute of Land Policy. La nueva cohorte conservará la estructura académica de cinco módulos y 18 unidades temáticas en cada uno de los dos niveles virtuales —básico y avanzado—, compl"
+  },
+  {
+   "id_unica": "onu:290811",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Assistant Economic Affairs Officer, P1",
+   "empresa": "Economic Commission for Latin America and the Caribbean",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290811?language=en",
+   "paises": [
+    "Chile"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "SANTIAGO",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-21",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-27",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Professional and Higher Categories · P-1",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [
+    "rking hours, compressed work week, scheduled breaks for learning activities and telecommuting (maximum 80.5 Km from the duty station). Please wait until the final stage of the offer to ask more"
+   ],
+   "descripcion": "Org. Setting and Reporting This position is located in the Division of Production, Productivity and Management of the Economic Commission for Latin America and the Caribbean. The Assistant Economic Affairs Officer reports to the Chief of Division. The Assistant Economic Affairs Officer is responsible for assisting with the analysis, monitoring, and reporting of economic trends, with a particular focus on science, technology and innovation, technology extension, and entrepreneurship as drivers of sustainable development. The role involves conducting policy-oriented research, compiling and interpreting statistical data, and preparing analytical reports on relevant policy trends, institutional frameworks, and the contribution of science, technology and innovation to economic development. Working closely with more senior economic officers and other stakeholders, the Officer contributes to evidence-based analysis and the formulation of policy recommendations and strategies to strengthen innovation systems, promote technology development and diffusion, foster entrepreneurship, and address emerging economic and technological challenges. \n Responsibilities Within delegated authority, the Assistant Economic Affairs Officer will perform duties primarily in the following areas: Economic Analysis, Policy formulation and advisory: • Assist in providing analytical inputs on industrial and innovation clusters to support analysis related to regional growth, industry cooperation, and new technologies. Economic policy analysis and advisory • Assist in policy research on inclusive and sustainable development aligned with UN development frameworks and evolving national and regional priorities by preparing analytical inputs. • Assist in the preparation of technical reports, policy briefs and presentations by reviewing data from diverse sources, identifying relevant economic trends and providing inputs. Project and Programme Management: • Assist with the identification of gaps and issues for the planning and monitoring of regional, sub-regional and country development programmes and provide basic research and administrative support. Techncial Assistance and Capacity building: • Assist with research and data analysis to support the provision of expert advice to governments on competition and consumer policy, contributing to work on innovation, market efficiency, and consumer affordability. • Assist national capacity development efforts by conducting research, preparing knowledge"
+  },
+  {
+   "id_unica": "unwomen:38736",
+   "fuente": "UN Women",
+   "vacante": "ONU Mujeres - Guatemala: Consultoría asesoría técnica especializada al área de Gobernanza y Participación Política - Contrato Individual Retainer Internacional",
+   "empresa": "ONU Mujeres",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38736",
+   "paises": [
+    "Guatemala"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "Guatemala (GT) · International Consultancy (IC/SSA) · Part time · Guatemala",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-21",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-01",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": null,
+   "modalidad_razon": "el aviso habla de remoto y de presencial: leerlo",
+   "pistas_modalidad": [
+    "de las actividades descritas, las cuales se realizarán principalmente de forma remota desde su propio espacio de trabajo y se contemplan actividades presenciales puntuales, tales como r"
+   ],
+   "descripcion": "I. Marco general de la consultoría \n 1. Contexto organizacional\n ONU Mujeres trabaja para promover los derechos de las mujeres, la igualdad de género y el empoderamiento de todas las mujeres y las niñas.\n Como entidad líder de las Naciones Unidas en materia de igualdad de género y secretaría de la Comisión de la Condición Jurídica y Social de la Mujer, impulsamos cambios en las leyes, las instituciones, las normas sociales y los servicios para cerrar las brechas de género y construir un mundo más igualitario para todas las mujeres y las niñas. A través de nuestras alianzas con gobiernos, movimientos de mujeres y el sector privado, así como de nuestra labor de coordinación dentro del sistema de las Naciones Unidas, promovemos transformaciones sostenibles y duraderas. Nuestro trabajo se centra en cuatro ámbitos prioritarios: liderazgo, empoderamiento económico, erradicación de la violencia y paz, seguridad y acción humanitaria.\n ONU Mujeres sitúa los derechos de las mujeres y las niñas en el centro del progreso mundial, siempre y en todas partes.\n Porque la igualdad de género no es solo lo que hacemos. Es lo que somos.\n Como entidad líder de la ONU en materia de igualdad de género y secretaría de la Comisión de la Condición Jurídica y Social de la Mujer (CSW por sus siglas en inglés), impulsamos acciones que permitan cerrar la brecha de género y construir un mundo igualitario por y para todas las mujeres y niñas. Nuestras alianzas con gobiernos, movimientos de mujeres y el sector privado, junto con nuestra coordinación del sistema de las Naciones Unidas, traducen el progreso en cambios duraderos. Avanzamos en cuatro áreas:\n liderazgo,\n empoderamiento económico,\n erradicación de la violencia, y\n mujeres, paz y seguridad, así como acción humanitaria.\n Al colocar los derechos de las mujeres como el eje central de su labor, ONU Mujeres lidera y coordina los esfuerzos del Sistema de las Naciones Unidas para asegurar que los compromisos de igualdad y transversalidad de género se traduzcan en acciones en todo el mundo. Al mismo tiempo, ejerce un liderazgo sustantivo y coherente para apoyar las prioridades y los esfuerzos de los Estados Miembro, construyendo una asociación eficaz con el gobierno, la sociedad civil, así como con otros actores relevantes. \n El Plan Estratégico 2026–2030, ONU Mujeres tiene como objetivo asegurar que más mujeres y niñas, en toda su diversidad, disfruten plenamente de sus derechos humanos, participen en igualdad de condiciones en todos l"
+  },
+  {
+   "id_unica": "oim:22336",
+   "fuente": "OIM (IOM)",
+   "vacante": "Supply Chain Officer (P)",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/22336",
+   "paises": [
+    "Venezuela"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Caracas, Bolivarian Republic of Venezuela (VE) · Professional · Caracas, Bolivarian Republic of Venezuela",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-22",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-04",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Introduction \n Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of all. It saves lives and protects people on the move, drives solutions to displacement, and facilitates pathways for regular migration, while providing services and advice to governments and migrants. \n IOM is committed to fostering a respectful, inclusive and supportive workplace where all employees can thrive professionally and feel valued. By creating such an environment, IOM aims to better harness the full potential of migration and strengthen its support to people on the move.\n IOM invites candidates from diverse backgrounds to apply and provides reasonable accommodation throughout the recruitment process when required. Learn more about IOM’s workplace culture at IOM workplace culture | International Organization for Migration \n Applications are welcome from first- and second-tier candidates, particularly qualified female candidates as well as applications from the non-represented member countries of IOM. For all IOM vacancies, applications from qualified and eligible first-tier candidates are considered before those of qualified and eligible second-tier candidates in the selection process. \n For the purpose of this vacancy, the following are considered first-tier candidates:\n Internal candidates\n Candidates from the following IOM Member States that are not represented among staff members in the Professional and higher categories: Bahamas, Barbados, Comoros, Congo (the), Cook Islands, Dominica, Federated States of Micronesia, Grenada, Guinea-Bissau, Holy See, Iceland, Israel, Kiribati, Marshall Islands, Namibia, Nauru, Palau, Saint Kitts and Nevis, Saint Lucia, Samoa, Sao Tome and Principe, Seychelles, Solomon Islands, Suriname, Timor-Leste, Tonga, Trinidad and Tobago, Tuvalu, Vanuatu \n Second tier candidates include:\nAll external candidates, except candidates from non-represented member states of IOM.\n Organizational Context and Scope \n Under the overall supervision of the Chief of Mission (CoM) or Head of Office (HoO) and direct supervision of the Resources Management Officer (RMO), and in close collaboration with the Regional Office for Latin America and the Caribbean in Panama, and in coordination with the Supply Chain Division at Headquarters (HQ), the Supply Chain O"
+  },
+  {
+   "id_unica": "wmo:38741",
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "vacante": "CONSULTANCY: Global Ecosystems Atlas – Independent Final Evaluation Consultant (Phase 1) SSA-2026-GEO-8",
+   "empresa": "OMM (WMO)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Clima"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/38741",
+   "paises": [],
+   "region_sugerida": null,
+   "ubicacion_original": "Home Based (U2) · International Consultancy (IC/SSA) · Home Based",
+   "motivo_ubicacion": "remoto",
+   "publicacion": "2026-12-22",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-22",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el portal la marca como remota",
+   "pistas_modalidad": [
+    "Home Based (U2) · International Consultancy (IC/SSA) · Home Based",
+    ". Define sampling, evidence sources, stakeholder selection, a limited number of remotely conducted country and business case studies, technical-review approach, evidence cut-off, ethical s",
+    "and intended users, including private-sector users. Examine a limited number of remote country and independently corroborated business case studies. Review whether controls supporting te",
+    "eview of documented and applied technical controls; financial analysis; limited remote country and independently corroborated business case studies; sustainability, impact and contributi"
+   ],
+   "descripcion": "Background \n The Group on Earth Observations (GEO) is an intergovernmental partnership whose mission is to make Earth Intelligence a public good, ensuring that governments, businesses, and society have access to the data and insights required to support informed and impactful decisions for people, planet, and nature. \n The Global Ecosystems Atlas initiative is a collaborative effort to build the world’s most comprehensive, harmonised and shared resource on the distribution, condition and change of ecosystems. Convened by GEO with the Secretariat of the Convention on Biological Diversity (CBD) and the International Union for Conservation of Nature (IUCN), it is developed with countries and a global network of scientific and technical partners. As a digital public good, it supports national reporting, corporate disclosure, private investment, conservation and local action, while complementing existing initiatives. The GEO Secretariat manages and coordinates the initiative, and scientific and technical implementation is led by James Cook University’s Global Ecology Lab. \n Phase 1 focuses on mapping spatial ecosystem distribution, integrating and harmonising existing datasets to Level 3 of the IUCN Global Ecosystem Typology (110 ecosystem functional groups across terrestrial, freshwater, coastal and marine realms) and developing new datasets where gaps exist. Its core products are a global ecosystem-extent synthesis map, a curated ecosystem data catalogue and EcoTrain training and validation data, supported by the Global Ecosystems Atlas platform, open application programming interfaces, metadata, methods, guidance and capacity support. National mapping accelerators are parallel, separately funded activities. \n The purpose of this consultancy is to provide an independent final evaluation of Phase 1 (31 December 2024–30 June 2027), assessing delivery, results and lessons to support accountability to funders and partners and inform decisions on future development. Effectiveness, sustainability, and impact and contribution are the three equally important primary areas of focus. The evaluation will assess achievements against the approved results framework, examine implementation and resource use, assess prospects for sustained benefits and the foundation for longer-term benefits, and provide prioritised recommendations. \n The evaluation covers Phase 1 achievements at initiative level, including results enabled by funding and partnerships, with the original 2026 t"
+  }
+ ],
+ "paginas_con_cambios": [
+  {
+   "fuente": "Mongabay",
+   "prefijo": "mongabay",
+   "pagina": "https://mongabay.org/es/oportunidades-en-periodismo/empleos-y-becas/",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Naturaleza"
+   ],
+   "pais_sugerido": null,
+   "lineas_nuevas": [
+    "Oportunidades",
+    "Empleo & Becas",
+    "Oportunidades -> https://mongabay.org/es/oportunidades-en-periodismo/",
+    "Envía una propuesta de artículo a Mongabay -> https://mongabay.org/es/oportunidades-en-periodismo/envia-una-propuesta-periodistica-a-mongabay/",
+    "Empleo & Becas -> https://mongabay.org/es/oportunidades-en-periodismo/empleos-y-becas/",
+    "Formación -> https://mongabay.org/es/oportunidades-en-periodismo/formacion-y-eventos/",
+    "Ser una fuente -> https://mongabay.org/es/oportunidades-en-periodismo/conviertete-en-una-fuente/"
+   ]
+  }
+ ],
  "fuentes": [
   {
    "fuente": "Enveritas",
    "prefijo": "enveritas",
-   "total": 6,
+   "total": 5,
    "error": null,
    "fuera": 1,
-   "antiguas": 4,
+   "antiguas": 3,
    "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
@@ -30,9 +586,9 @@
   {
    "fuente": "FSC International",
    "prefijo": "fsc",
-   "total": 4,
+   "total": 3,
    "error": null,
-   "fuera": 4,
+   "fuera": 3,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -66,9 +622,9 @@
    "total": 30,
    "error": null,
    "fuera": 4,
-   "antiguas": 25,
+   "antiguas": 24,
    "duplicadas": 1,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -107,11 +663,11 @@
   {
    "fuente": "Oxfam LAC",
    "prefijo": "oxfam-lac",
-   "total": 0,
-   "error": "URLError: <urlopen error timed out> (https://lac.oxfam.org/wp-json/wp/v2/pages?slug=empleos)",
+   "total": 1,
+   "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 0,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -162,9 +718,9 @@
   {
    "fuente": "The Nature Conservancy",
    "prefijo": "tnc",
-   "total": 79,
+   "total": 81,
    "error": null,
-   "fuera": 68,
+   "fuera": 70,
    "antiguas": 5,
    "duplicadas": 6,
    "candidatas": 0,
@@ -206,9 +762,9 @@
   {
    "fuente": "Ashoka",
    "prefijo": "ashoka",
-   "total": 10,
+   "total": 11,
    "error": null,
-   "fuera": 10,
+   "fuera": 11,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -239,9 +795,9 @@
   {
    "fuente": "WRI – World Resources Institute",
    "prefijo": "wri",
-   "total": 17,
+   "total": 16,
    "error": null,
-   "fuera": 13,
+   "fuera": 12,
    "antiguas": 2,
    "duplicadas": 2,
    "candidatas": 0,
@@ -317,7 +873,7 @@
    "fuente": "Climate Tracker América Latina",
    "prefijo": "climatetracker",
    "total": 0,
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable> (https://climatetrackerlatam.org/wp-json/wp/v2/oportunidades?per_page=20)",
+   "error": "HTTP 403 (https://climatetrackerlatam.org/wp-json/wp/v2/oportunidades?per_page=20)",
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
@@ -338,11 +894,11 @@
   {
    "fuente": "CARDI",
    "prefijo": "cardi",
-   "total": 0,
-   "error": "respuesta no es JSON (https://www.cardi.org/wp-json/wp/v2/posts?categories=3&per_page=20)",
+   "total": 20,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
+   "antiguas": 19,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -360,9 +916,9 @@
   {
    "fuente": "WWF (SmartRecruiters)",
    "prefijo": "wwf-smart",
-   "total": 42,
+   "total": 41,
    "error": null,
-   "fuera": 27,
+   "fuera": 26,
    "antiguas": 8,
    "duplicadas": 7,
    "candidatas": 0,
@@ -382,9 +938,9 @@
   {
    "fuente": "Humanity & Inclusion",
    "prefijo": "hi",
-   "total": 79,
+   "total": 77,
    "error": null,
-   "fuera": 34,
+   "fuera": 32,
    "antiguas": 33,
    "duplicadas": 12,
    "candidatas": 0,
@@ -514,9 +1070,9 @@
   {
    "fuente": "DT Global",
    "prefijo": "dtglobal",
-   "total": 83,
+   "total": 82,
    "error": null,
-   "fuera": 82,
+   "fuera": 81,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -569,11 +1125,11 @@
   {
    "fuente": "Open Society Foundations",
    "prefijo": "osf",
-   "total": 2,
-   "error": null,
+   "total": 0,
+   "error": "HTTP 429 (https://osfglobal.wd5.myworkdayjobs.com/wday/cxs/osfglobal/OSF/jobs)",
    "fuera": 0,
-   "antiguas": 1,
-   "duplicadas": 1,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -602,11 +1158,11 @@
   {
    "fuente": "Fondo Acción",
    "prefijo": "fondoaccion",
-   "total": 0,
-   "error": "URLError: <urlopen error timed out> (https://fondoaccion.org/wp-json/wp/v2/posts?categories=20&per_page=30&_fields=id,date,link)",
+   "total": 30,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
+   "antiguas": 29,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -625,7 +1181,7 @@
    "fuente": "IDS – Instituto Democracia e Sustentabilidade",
    "prefijo": "idsbrasil",
    "total": 0,
-   "error": "HTTP 403 (https://www.idsbrasil.org/wp-json/wp/v2/vagas?per_page=20&_fields=id,date,link,title,conte)",
+   "error": null,
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
@@ -679,9 +1235,9 @@
   {
    "fuente": "Human Rights Watch",
    "prefijo": "hrw",
-   "total": 20,
+   "total": 19,
    "error": null,
-   "fuera": 19,
+   "fuera": 18,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -690,9 +1246,9 @@
   {
    "fuente": "Watershed",
    "prefijo": "watershed",
-   "total": 42,
+   "total": 41,
    "error": null,
-   "fuera": 33,
+   "fuera": 32,
    "antiguas": 9,
    "duplicadas": 0,
    "candidatas": 0,
@@ -734,21 +1290,21 @@
   {
    "fuente": "ISA – Instituto Socioambiental",
    "prefijo": "isa",
-   "total": 0,
+   "total": 5,
    "error": null,
-   "fuera": 0,
+   "fuera": 1,
    "antiguas": 0,
-   "duplicadas": 0,
+   "duplicadas": 4,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "ICV – Instituto Centro de Vida",
    "prefijo": "icv",
-   "total": 0,
-   "error": "respuesta no es JSON (https://www.icv.org.br/wp-json/wp/v2/posts?categories=1099&per_page=20)",
+   "total": 8,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
+   "antiguas": 8,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -767,21 +1323,21 @@
   {
    "fuente": "FCDS – Fundación para la Conservación y el Desarrollo Sostenible",
    "prefijo": "fcds",
-   "total": 0,
-   "error": "URLError: <urlopen error timed out> (https://fcds.org.co/wp-json/wp/v2/oportunidad?per_page=20&_fields=id,date,link,title)",
+   "total": 20,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
+   "antiguas": 19,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Fundación Natura Colombia",
    "prefijo": "naturacol",
-   "total": 0,
-   "error": "respuesta no es JSON (https://natura.org.co/wp-json/wp/v2/posts?categories=45&per_page=20)",
+   "total": 4,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
+   "antiguas": 4,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -789,10 +1345,10 @@
   {
    "fuente": "Fundación ProAves",
    "prefijo": "proaves",
-   "total": 0,
-   "error": "respuesta no es JSON (https://www.proaves.org/wp-json/wp/v2/posts?categories=1483&per_page=20)",
+   "total": 11,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
+   "antiguas": 11,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -910,11 +1466,11 @@
   {
    "fuente": "CIP – Centro Internacional de la Papa (CGIAR)",
    "prefijo": "cip",
-   "total": 15,
+   "total": 17,
    "error": null,
-   "fuera": 3,
+   "fuera": 4,
    "antiguas": 5,
-   "duplicadas": 7,
+   "duplicadas": 8,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -932,9 +1488,9 @@
   {
    "fuente": "IPA (Innovations for Poverty Action)",
    "prefijo": "ipa",
-   "total": 24,
+   "total": 25,
    "error": null,
-   "fuera": 22,
+   "fuera": 23,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -943,22 +1499,22 @@
   {
    "fuente": "SIG (Spatial Informatics Group)",
    "prefijo": "sig",
-   "total": 0,
-   "error": "URLError: <urlopen error timed out> (https://sig-gis.com/careers/)",
-   "fuera": 0,
+   "total": 14,
+   "error": null,
+   "fuera": 12,
    "antiguas": 0,
-   "duplicadas": 0,
+   "duplicadas": 2,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Cosecha Partners",
    "prefijo": "cosecha",
-   "total": 0,
+   "total": 8,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 0,
+   "duplicadas": 8,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -998,11 +1554,11 @@
   {
    "fuente": "CCCCC – Centro de Cambio Climático de la Comunidad del Caribe",
    "prefijo": "ccccc",
-   "total": 0,
-   "error": "error del lector: ParseError: not well-formed (invalid token): line 1, column 171",
+   "total": 1,
+   "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 0,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1020,10 +1576,10 @@
   {
    "fuente": "WWF México",
    "prefijo": "wwf-mx",
-   "total": 5,
-   "error": null,
+   "total": 0,
+   "error": "HTTP 403 (https://www.wwf.org.mx/el_panda/convocatorias_y_bolsa_de_trabajo/)",
    "fuera": 0,
-   "antiguas": 5,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1042,21 +1598,21 @@
   {
    "fuente": "WWF Paraguay",
    "prefijo": "wwf-py",
-   "total": 3,
-   "error": null,
+   "total": 0,
+   "error": "HTTP 403 (https://www.wwf.org.py/informate/convocatorias/)",
    "fuera": 0,
-   "antiguas": 2,
-   "duplicadas": 1,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "WWF Chile",
    "prefijo": "wwf-cl",
-   "total": 10,
-   "error": null,
-   "fuera": 1,
-   "antiguas": 9,
+   "total": 0,
+   "error": "HTTP 403 (https://www.wwf.cl/quienes_somos/trabaja_con_nosotros/)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1119,11 +1675,11 @@
   {
    "fuente": "FHI 360",
    "prefijo": "fhi360",
-   "total": 36,
-   "error": null,
-   "fuera": 31,
-   "antiguas": 3,
-   "duplicadas": 2,
+   "total": 0,
+   "error": "HTTP 429 (https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1153,7 +1709,7 @@
    "fuente": "Cuso International",
    "prefijo": "cuso",
    "total": 0,
-   "error": "HTTP 429 (https://apply.workable.com/api/v3/accounts/cuso-international/jobs)",
+   "error": null,
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
@@ -1196,9 +1752,9 @@
   {
    "fuente": "NRC – Consejo Noruego para Refugiados",
    "prefijo": "nrc",
-   "total": 54,
+   "total": 57,
    "error": null,
-   "fuera": 50,
+   "fuera": 53,
    "antiguas": 1,
    "duplicadas": 3,
    "candidatas": 0,
@@ -1207,12 +1763,12 @@
   {
    "fuente": "CICR – Comité Internacional de la Cruz Roja",
    "prefijo": "cicr",
-   "total": 85,
+   "total": 87,
    "error": null,
-   "fuera": 84,
+   "fuera": 85,
    "antiguas": 0,
    "duplicadas": 1,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -1240,9 +1796,9 @@
   {
    "fuente": "MSF – Médicos Sin Fronteras",
    "prefijo": "msf",
-   "total": 8,
+   "total": 10,
    "error": null,
-   "fuera": 8,
+   "fuera": 10,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1297,9 +1853,9 @@
    "prefijo": "hias",
    "total": 28,
    "error": null,
-   "fuera": 18,
+   "fuera": 19,
    "antiguas": 0,
-   "duplicadas": 10,
+   "duplicadas": 9,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1345,6 +1901,17 @@
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Generation",
+   "prefijo": "generation",
+   "total": 24,
+   "error": null,
+   "fuera": 16,
+   "antiguas": 3,
+   "duplicadas": 0,
+   "candidatas": 5,
    "cerradas": 0
   },
   {
@@ -1423,630 +1990,310 @@
    "duplicadas": 3,
    "candidatas": 0,
    "cerradas": 0
+  },
+  {
+   "fuente": "ONU (careers.un.org)",
+   "prefijo": "onu",
+   "total": 494,
+   "error": null,
+   "fuera": 449,
+   "antiguas": 6,
+   "duplicadas": 32,
+   "candidatas": 7,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNICEF",
+   "prefijo": "unicef",
+   "total": 12,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 12,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UN Women",
+   "prefijo": "unwomen",
+   "total": 41,
+   "error": null,
+   "fuera": 36,
+   "antiguas": 0,
+   "duplicadas": 4,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PNUD (UNDP)",
+   "prefijo": "pnud",
+   "total": 134,
+   "error": null,
+   "fuera": 109,
+   "antiguas": 0,
+   "duplicadas": 25,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNESCO",
+   "prefijo": "unesco",
+   "total": 83,
+   "error": null,
+   "fuera": 56,
+   "antiguas": 0,
+   "duplicadas": 27,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIM (IOM)",
+   "prefijo": "oim",
+   "total": 181,
+   "error": null,
+   "fuera": 163,
+   "antiguas": 0,
+   "duplicadas": 17,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "prefijo": "wmo",
+   "total": 5,
+   "error": null,
+   "fuera": 3,
+   "antiguas": 0,
+   "duplicadas": 1,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "FAO",
+   "prefijo": "fao",
+   "total": 65,
+   "error": null,
+   "fuera": 57,
+   "antiguas": 3,
+   "duplicadas": 5,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PMA – Programa Mundial de Alimentos (WFP)",
+   "prefijo": "pma",
+   "total": 0,
+   "error": "HTTP 429 (https://wfp.wd3.myworkdayjobs.com/wday/cxs/wfp/job_openings/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIT – Organización Internacional del Trabajo",
+   "prefijo": "oit",
+   "total": 39,
+   "error": null,
+   "fuera": 38,
+   "antiguas": 0,
+   "duplicadas": 1,
+   "candidatas": 0,
+   "cerradas": 0
   }
  ],
  "paginas_con_error": [
   {
-   "fuente": "BCRC-Caribe (Centro Regional del Convenio de Basilea)",
-   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
-  },
-  {
-   "fuente": "BFREE (Belize Foundation for Research & Environmental Education)",
-   "error": "URLError: <urlopen error timed out> (https://www.bfreebz.org/get-involved/)"
-  },
-  {
    "fuente": "Caribbean Biodiversity Fund (CBF)",
    "error": "HTTP 403 (https://caribbeanbiodiversityfund.org/join-our-team/)"
-  },
-  {
-   "fuente": "CCREEE – Centro Caribeño de Energía Renovable y Eficiencia Energética",
-   "error": "URLError: <urlopen error timed out> (https://www.ccreee.org/procurements/tor-me/)"
-  },
-  {
-   "fuente": "SOIL Haití",
-   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
-  },
-  {
-   "fuente": "VOICE Network",
-   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
-  },
-  {
-   "fuente": "Ya'axché Conservation Trust",
-   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
-  },
-  {
-   "fuente": "Forest Trends",
-   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
-  },
-  {
-   "fuente": "Aldeas Infantiles SOS Ecuador",
-   "error": "HTTP 403 (https://aldeasinfantiles.org.ec/aldeas-infantiles-ecuador/contactanos/bolsa-de-empleo/)"
   }
  ],
  "calidad": {
-  "publicadas": 310,
+  "publicadas": 319,
   "sospechosas": [
    {
-    "id_unica": "technoserve:espec005632",
-    "vacante": "Especialista en Desarrollo Comunitario, Mujeres y Juventud",
-    "empresa": "TechnoServe",
-    "notion": "https://app.notion.com/p/Especialista-en-Desarrollo-Comunitario-Mujeres-y-Juventud-43e576618de0810ab2aec3ad3b065442",
-    "link": "https://recruiting.ultipro.com/TEC1006TESER/JobBoard/18180d88-ced0-4361-bd09-d5eef66dab24/OpportunityDetail?opportunityId=d40d4198-789a-4b1d-8de8-7e02890e1803",
+    "id_unica": "pnud:38618",
+    "vacante": "Asistente de Fortalecimiento de Capacidades y Gestión Institucional",
+    "empresa": "PNUD (UNDP)",
+    "notion": "https://app.notion.com/p/Asistente-de-Fortalecimiento-de-Capacidades-y-Gesti-n-Institucional-437576618de0817894a7c24089798600",
+    "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38618",
+    "estado": "Cierra en 2 días",
+    "deadline": "2026-12-22",
+    "paises": [
+     "México"
+    ],
+    "notas": "",
+    "motivos": [
+     "desaparecio"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "UNDP"
+   },
+   {
+    "id_unica": "pnud:38617",
+    "vacante": "Auxiliar de Derechos Humanos, Transparencia y Asuntos Internacionales",
+    "empresa": "PNUD (UNDP)",
+    "notion": "https://app.notion.com/p/Auxiliar-de-Derechos-Humanos-Transparencia-y-Asuntos-Internacionales-437576618de081c6942cd7df688532e7",
+    "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38617",
+    "estado": "Cierra en 2 días",
+    "deadline": "2026-12-22",
+    "paises": [
+     "México"
+    ],
+    "notas": "",
+    "motivos": [
+     "desaparecio"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "UNDP"
+   },
+   {
+    "id_unica": "oim:24162",
+    "vacante": "Project Assistant (Field Operations)",
+    "empresa": "OIM (IOM)",
+    "notion": "https://app.notion.com/p/Project-Assistant-Field-Operations-431576618de081399f4be9b3c34532cc",
+    "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24162",
+    "estado": "Cierra en 2 días",
+    "deadline": "2026-12-22",
+    "paises": [
+     "Ecuador"
+    ],
+    "notas": "Ecuador. Servicios Generales; ref. VN-EC032-2026-PAFOD.",
+    "motivos": [
+     "desaparecio"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "IOM"
+   },
+   {
+    "id_unica": "childfund:VN3532",
+    "vacante": "Agente Local - Projeto Água é Vida",
+    "empresa": "ChildFund",
+    "notion": "https://app.notion.com/p/Agente-Local-Projeto-gua-Vida-43e576618de08107b72add29d5f42ddb",
+    "link": "https://weconnectchildfund.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN3532&portal=International",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Brasil"
+    ],
+    "notas": "Agregada a mano. São Desidério, Bahia; exige residir ahí o en un municipio vecino y licencia de conducir. En el portal figura como \"Assistant II, Project\".",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "Assistant II, Project | Job Details \n Great vacancy Assistant II, Project hiring now \n Current Vacancies \n Get Started \n Applicant Portal\n : Job Details: Assistant II, Project\n Full details of the job.\nVacancy Name Assistant II, Project \nEmployment Type Full Time (Open Ended) \nChildfund Work Location São Desidério, Bahia, Brazil \nChildfund Division Global Impact \nChildFund Department Country Management \nJob Details Título da Posição: Agente Local Localização: São Desidério - Bahia Escritório ChildFund: Brasil Cargo de Gerente/Supervisor : Gerente de Programas Tipo de posição: CLT Ambiente de trabalho: híbrido \n Sobre o ChildFund O ChildFund é uma organização internacional de desenvolvimento focada na criança que opera em 23 países para conectar as crianças com as pessoas, recursos e instituições de que necessitam para crescerem saudáveis, educadas, qualificadas e seguras, não importa onde estejam. \n Valores do ChildFund \n Desejamos que cada pessoa em nossa organização—participantes do programa, apoiadores, equipe e voluntários—se sinta livre, segura e confiante para ser ela mesma. Em nossa cultura de conexão, você terá ampla oportunidade de crescer, aprender e liderar enquanto cont"
+   },
+   {
+    "id_unica": "childfund:VN3496",
+    "vacante": "Oficial de Fundraising (Procuración de Fondos)",
+    "empresa": "ChildFund",
+    "notion": "https://app.notion.com/p/Oficial-de-Fundraising-Procuraci-n-de-Fondos-43e576618de0816fa738f83d7ce82995",
+    "link": "https://weconnectchildfund.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN3496&portal=International",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "México"
+    ],
+    "notas": "Agregada a mano. Ciudad de México. Inglés fluido (lectura y escritura). En el portal figura como \"Officer II, Fundraising\".",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "Officer II, Fundraising | Job Details \n Great vacancy Officer II, Fundraising hiring now \n Current Vacancies \n Get Started \n Applicant Portal\n : Job Details: Officer II, Fundraising\n Full details of the job.\nVacancy Name Officer II, Fundraising \nEmployment Type Full Time (Open Ended) \nChildfund Work Location Mexico City, Mexico \nChildfund Division Global Impact \nChildFund Department Country Management \nJob Details Titulo del Puesto: Oficial de Fundraising (Procuración de Fondos) Ubicación: Ciudad de México Oficina ChildFund: México. Cargo de Manager/Supervisor: Especialista Sr. en Procuración de fondos y Marketing . Tipo de puesto: De duración determinada a tiempo completo Tipo de Trabajo: Trabajo híbrido \n Acerca de ChildFund ChildFund es una organización internacional de desarrollo centrada en la infancia que conecta a los niños con las personas, los recursos y las instituciones que necesitan para crecer sanos, educados, capacitados y seguros, sin importar dónde se encuentren. Trabajamos directamente en 23 países y llegamos a 60 países a través de nuestra red de socios globales. \n Valores de ChildFund \n Aspiramos a que todas las personas de nuestra organización, participantes en "
+   },
+   {
+    "id_unica": "ruuts:7539767560007917568",
+    "vacante": "Senior Software Engineer",
+    "empresa": "Ruuts / Ovis 21",
+    "notion": "https://app.notion.com/p/Senior-Software-Engineer-43e576618de081758c8fc9e0c0694132",
+    "link": "https://www.linkedin.com/posts/senior-software-engineer-ugcPost-7539767560007917568-XC6d/",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Argentina"
+    ],
+    "notas": "Agregada a mano. El aviso no dice lugar (país según la sede de la empresa). Modalidad no indicada en el aviso. Se postula por formulario (pide cuenta de Google).",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "Ruuts y Ovis XXI busca Senior Software Engineer para impulsar agricultura regenerativa | Ruuts posted on the topic | LinkedIn \n Agree & Join LinkedIn\n By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\n Skip to main content\n LinkedIn \n Top Content\n People\n Learning\n Jobs\n Games\n Sign in\n Join now\nRuuts y Ovis XXI busca Senior Software Engineer para impulsar agricultura regenerativa\n This title was summarized by AI from the post below. \n Ruuts\n 6,799 followers\n 4d\n Edited\n Report this post\n 🌱 ¡Sumate a Ruuts y Ovis XXI para que la Ganadería y la Agricultura Regenerativa LATAM sea posible! 🌍\nTrabajamos para hacer posible una ganadería y agricultura regenerativa en Latinoamérica, combinando ciencia y tecnología para acompañar a los productores en la regeneración de sus tierras y reconocer su impacto positivo en el ambiente.\nHoy estamos buscando un/a Senior Software Engineer para sumarse a nuestro equipo. \nSi te motiva trabajar en un proyecto con propósito, generar impacto y ser parte de un equipo que impulsa una nueva forma de producir, ¡queremos conocerte!\n📌 Conocé la búsqueda y postulate acá: https://lnkd.in/daUqdu_"
+   },
+   {
+    "id_unica": "childfund:VN3522",
+    "vacante": "Especialista Incidencia y Protección",
+    "empresa": "ChildFund",
+    "notion": "https://app.notion.com/p/Especialista-Incidencia-y-Protecci-n-43e576618de0819ea8dae4ee8065a631",
+    "link": "https://weconnectchildfund.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN3522&portal=International",
     "estado": "Nueva",
     "deadline": null,
     "paises": [
      "Guatemala"
     ],
-    "notas": "",
+    "notas": "Agregada a mano. Ciudad de Guatemala. Inglés intermedio deseable. En el portal figura como \"Specialist II, Child Protection and Advocacy\".",
     "motivos": [
      "sin_cierre"
     ],
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
-    "extracto": "on\n :\n 0 -->\n 1 && showAllLocations() == false, text: $.t('Opportunity.Opportunities.MoreJobLocations', { count : Locations().length - 1 }), click: function(){showAllLocations(true)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(true)} : null}\"> \n 1 && showAllLocations() == true, text: $.t('Opportunity.Opportunities.LessJobLocations'), click: function(){showAllLocations(false)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(false)} : null}\"> \n :\n :\n :\n :\n #:\n :\n :\n .\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n Join us!\n You are using an unsupported browser.\n To use this site, please use a supported browser. \n Download Firefox\n Download Chrome\n Download Internet Explorer"
+    "extracto": "Specialist II, Child Protection and Advocacy | Job Details \n Great vacancy Specialist II, Child Protection and Advocacy hiring now \n Current Vacancies \n Get Started \n Applicant Portal\n : Job Details: Specialist II, Child Protection and Advocacy\n Full details of the job.\nVacancy Name Specialist II, Child Protection and Advocacy \nEmployment Type Full Time (Open Ended) \nChildfund Work Location Guatemala City, Guatemala \nChildfund Division Global Impact \nChildFund Department Country Management \nJob Details Titulo del Puesto: Especialista Incidencia y Protección Ubicación: Guatemala Oficina ChildFund: Centro América Cargo de Manager/Supervisor: Dirección de país Tipo de puesto: Indefinido a tiempo completo Tipo de Trabajo: Trabajo híbrido \n Acerca de ChildFund ChildFund es una organización internacional de desarrollo centrada en la infancia que conecta a los niños con las personas, los recursos y las instituciones que necesitan para crecer sanos, educados, capacitados y seguros, sin importar dónde se encuentren. Trabajamos directamente en 23 países y llegamos a 60 países a través de nuestra red de socios globales. \n Valores de ChildFund \n Aspiramos a que todas las personas de nuestra or"
    },
    {
-    "id_unica": "goal:8494959",
-    "vacante": "Técnico de Proyecto en Salud",
-    "empresa": "GOAL Honduras",
-    "notion": "https://app.notion.com/p/T-cnico-de-Proyecto-en-Salud-43e576618de0810eb893e72caea5f7be",
-    "link": "https://job-boards.greenhouse.io/goalhonduras/jobs/8494959",
+    "id_unica": "childfund:VN3520",
+    "vacante": "Analista de Captação de Recursos Corporativa",
+    "empresa": "ChildFund",
+    "notion": "https://app.notion.com/p/Analista-de-Capta-o-de-Recursos-Corporativa-43e576618de081d39647ca4111544249",
+    "link": "https://weconnectchildfund.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN3520&portal=International",
     "estado": "Nueva",
     "deadline": null,
     "paises": [
-     "Venezuela"
+     "Brasil"
     ],
-    "notas": "",
+    "notas": "Agregada a mano. Español deseable; exige licencia de conducir y disponibilidad para viajar. En el portal figura como \"Specialist II, Resource Mobilization and Fundraising\".",
     "motivos": [
      "sin_cierre"
     ],
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
-    "extracto": "Solicitud de empleo para Técnico de Proyecto en Salud en GOAL Honduras Volver a los puestos de trabajo Nuevo Técnico de Proyecto en Salud\n Venezuela Apply DATOS GENERALES \n Sede de Trabajo \n Caracas, Venezuela \n Mes de inicio \n Enero 2027 \n Plazas Disponibles \n 2 vacantes \n Reportará a \n Director de Proyecto \n DESCRIPCIÓN GENERAL DEL PROGRAMA: \n AFGHS-FHI 360, un proyecto global financiado por el Departamento de Estado (DOS), tiene como objetivo: garantizar la continuidad y la cobertura de los servicios sanitarios; aumentar la capacidad de los sistemas sanitarios nacionales para integrar y mantener de forma eficaz los servicios y las innovaciones técnicas; garantizar que las amenazas de enfermedades infecciosas se detecten a tiempo, se contengan y se evite que crucen las fronteras; aumentar la capacidad de los gobiernos nacionales y subnacionales para alcanzar la autosuficiencia programática y financiera; y mitigar el riesgo de transición.\n Años de crisis económica, social y política han aumentado la vulnerabilidad de América Latina y el Caribe (ALC)2 ante las enfermedades y han mermado su capacidad de respuesta. Durante el último año, el cambio de liderazgo en el país y dos terrem"
+    "extracto": "Specialist II, Resource Mobilization and Fundraising | Job Details \n Great vacancy Specialist II, Resource Mobilization and Fundraising hiring now \n Current Vacancies \n Get Started \n Applicant Portal\n : Job Details: Specialist II, Resource Mobilization and Fundraising\n Full details of the job.\nVacancy Name Specialist II, Resource Mobilization and Fundraising \nEmployment Type Full Time (Open Ended) \nChildfund Work Location Remote \nChildfund Division Global Impact \nChildFund Department Country Management \nJob Details \n Título da Posição: Analista de de Captação de Recursos Corporativa Localização: Remoto Escritório ChildFund: Brasil Cargo de Gerente/Supervisor: Gerente Sênior de Marketing, Comunicação e Captação Tipo de posição: Full-time regular \n Reporte funcional (dotted line): Especialista Sênior de Business Development \n Sobre o ChildFund O ChildFund é uma organização internacional de desenvolvimento infantil. Nosso propósito é conectar crianças às pessoas, recursos e instituições de que precisam para crescerem saudáveis, educadas, qualificadas e seguras, não importa onde estejam. Atuamos diretamente em 23 países, com alance estendido a mais de 60 países por meio de nossa rede g"
    },
    {
-    "id_unica": "aldeas-uy:6b23ed7219736cd47dc80a9b",
-    "vacante": "Educador/a Social - Las Piedras, Programa Canelones",
-    "empresa": "Aldeas Infantiles SOS Uruguay",
-    "notion": "https://app.notion.com/p/Educador-a-Social-Las-Piedras-Programa-Canelones-43e576618de08110853aedd37945a7ce",
-    "link": "https://aldeasinfantilesuy.hiringroom.com/jobs/get_vacancy/6b23ed7219736cd47dc80a9b",
+    "id_unica": "childfund:VN3533",
+    "vacante": "Supervisor de Captação de Recursos",
+    "empresa": "ChildFund",
+    "notion": "https://app.notion.com/p/Supervisor-de-Capta-o-de-Recursos-43e576618de081f19ed8e4d9509fed93",
+    "link": "https://weconnectchildfund.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN3533&portal=International",
     "estado": "Nueva",
     "deadline": null,
     "paises": [
-     "Uruguay"
+     "Brasil"
     ],
-    "notas": "",
+    "notas": "Agregada a mano. Captación con comunidades de fe; viajes frecuentes. Inglés y español deseables. En el portal figura como \"Officer II, Resource Mobilization\".",
     "motivos": [
      "sin_cierre"
     ],
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
-    "extracto": "Nuevas oportunidades de empleo: Educador/a Social - Las Piedras, Programa Canelones en Aldeas Infantiles SOS Uruguay \n Portal - Educador/a Social - Las Piedras, Programa Canelones\n Actualizar mi perfil\n Preguntas frecuentes\n Aldeas Infantiles SOS Uruguay\n Portal de empleo\n Actualizar mi perfil\n Preguntas frecuentes\n Compartir\n -->\n Educador/a Social - Las Piedras, Programa Canelones \n Canelones, Uruguay \n Educación, Docencia e Investigación/Educación/Docencia \n No especificado \n Presencial \n Senior \n NUEVO\n Hace 4 días \n Postularse \n NUEVO\n Hace 4 días \n Canelones, Uruguay \n Educación, Docencia e Investigación/Educación/Docencia \n No especificado \n Presencial \n Senior \n NUEVO\n Hace 4 días \n Postularse \n Descripción del puesto\n El cargo implica ser referente de los/as NNA, garantizando un cuidado personalizado, brindando contención y apoyo en un entorno protector y de desarrollo. Brindando atención idónea y/o técnica. Fortaleciendo las habilidades sociales y el aprendizaje de hábitos saludables de convivencia, potenciando su capacidad de autonomía, habilitando espacios de participación y de toma de decisiones en situaciones que conciernen a su vida y al proceso de desarrollo individ"
-   },
-   {
-    "id_unica": "goal:8473599",
-    "vacante": "Técnico Especialista Agropecuario en Medios de Vida y Seguridad Alimentaria",
-    "empresa": "GOAL Honduras",
-    "notion": "https://app.notion.com/p/T-cnico-Especialista-Agropecuario-en-Medios-de-Vida-y-Seguridad-Alimentaria-43e576618de0812fa7ebe881c1d26197",
-    "link": "https://job-boards.greenhouse.io/goalhonduras/jobs/8473599",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Honduras"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Job Application for Técnico Especialista Agropecuario en Medios de Vida y Seguridad Alimentaria at GOAL Honduras Volver a los puestos de trabajo Técnico Especialista Agropecuario en Medios de Vida y Seguridad Alimentaria\n La Paz, Honduras Apply DATOS GENERALES \n Zonas de Intervención: \n La Paz, Lauterique, San Juan, Mercedes de Oriente. \n Período de Contratación \n 5 meses \n Fecha de inicio \n Enero 2027 \n Plazas Disponibles \n 2 vacantes \n Reportará a \n Gerente de Proyecto \n Unidad a la que pertenecerá \n Programas \n DESCRIPCIÓN GENERAL DEL PROGRAMA: \n GOAL establecida en 1977, es una agencia internacional humanitaria y de desarrollo comprometida a trabajar con las comunidades para lograr una respuesta temprana sostenible e innovadora en situaciones de crisis y soluciones duraderas a la pobreza y la vulnerabilidad. GOAL ha trabajado en más de 60 países y ha respondido a casi todos los principales desastres humanitarios\n GOAL comenzó a operar en América Latina y el Caribe en 1998, cuando la organización respondió a la devastación causada por el huracán Mitch en Honduras, que dejó más de 10.000 personas muertas o desaparecidas, desplazó a cientos de miles y retrasó el desarrollo económi"
-   },
-   {
-    "id_unica": "technoserve:promo005650",
-    "vacante": "Promotor/Promotora de Piña",
-    "empresa": "TechnoServe",
-    "notion": "https://app.notion.com/p/Promotor-Promotora-de-Pi-a-43e576618de081408d59e1ce6de61b16",
-    "link": "https://recruiting.ultipro.com/TEC1006TESER/JobBoard/18180d88-ced0-4361-bd09-d5eef66dab24/OpportunityDetail?opportunityId=843e72ca-21bd-40b7-af01-f328fc266789",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "México"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "on\n :\n 0 -->\n 1 && showAllLocations() == false, text: $.t('Opportunity.Opportunities.MoreJobLocations', { count : Locations().length - 1 }), click: function(){showAllLocations(true)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(true)} : null}\"> \n 1 && showAllLocations() == true, text: $.t('Opportunity.Opportunities.LessJobLocations'), click: function(){showAllLocations(false)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(false)} : null}\"> \n :\n :\n :\n :\n #:\n :\n :\n .\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n Join us!\n You are using an unsupported browser.\n To use this site, please use a supported browser. \n Download Firefox\n Download Chrome\n Download Internet Explorer"
-   },
-   {
-    "id_unica": "goal:8487533",
-    "vacante": "Especialista en Salud y Nutrición Comunitaria",
-    "empresa": "GOAL Honduras",
-    "notion": "https://app.notion.com/p/Especialista-en-Salud-y-Nutrici-n-Comunitaria-43e576618de081429f62ce3aa0a125ea",
-    "link": "https://job-boards.greenhouse.io/goalhonduras/jobs/8487533",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Honduras"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Solicitud de empleo para Especialista en Salud y Nutrición Comunitaria en GOAL Honduras Volver a los puestos de trabajo Nuevo Especialista en Salud y Nutrición Comunitaria\n La Paz, Comayagua Apply DATOS GENERALES \n Zonas de Intervención: \n La Paz, Lauterique, San Juan, Mercedes de Oriente, Aguanqueterique, Guajiquiro, Comayagua, Villa de San Antonio. \n Período de Contratación \n 5 meses \n Modalidad de Contratación: \n Determinado \n Fecha de inicio \n Enero 2027 \n Plazas Disponibles \n 1 \n Reportará a \n Gerente de Proyecto \n Unidad a la que pertenecerá \n Programas \n DESCRIPCIÓN GENERAL DEL PROGRAMA: \n GOAL establecida en 1977, es una agencia internacional humanitaria y de desarrollo comprometida a trabajar con las comunidades para lograr una respuesta temprana sostenible e innovadora en situaciones de crisis y soluciones duraderas a la pobreza y la vulnerabilidad. GOAL ha trabajado en más de 60 países y ha respondido a casi todos los principales desastres humanitarios\n GOAL comenzó a operar en América Latina y el Caribe en 1998, cuando la organización respondió a la devastación causada por el huracán Mitch en Honduras, que dejó más de 10.000 personas muertas o desaparecidas, desplazó a "
-   },
-   {
-    "id_unica": "goal:8494946",
-    "vacante": "Gerente Financiero",
-    "empresa": "GOAL Honduras",
-    "notion": "https://app.notion.com/p/Gerente-Financiero-43e576618de0816080f4d5f4fd1dfbdb",
-    "link": "https://job-boards.greenhouse.io/goalhonduras/jobs/8494946",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Venezuela"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Solicitud de empleo para Gerente Financiero en GOAL Honduras Volver a los puestos de trabajo Nuevo Gerente Financiero\n Caracas, Venezuela Apply DATOS GENERALES \n Sede de Trabajo \n Caracas, Venezuela \n Mes de inicio \n Enero 2027 \n Plazas Disponibles \n 1 \n Reportará a \n Director de Proyecto \n DESCRIPCIÓN GENERAL DEL PROGRAMA: \n AFGHS-FHI 360, un proyecto global financiado por el Departamento de Estado (DOS), tiene como objetivo: garantizar la continuidad y la cobertura de los servicios sanitarios; aumentar la capacidad de los sistemas sanitarios nacionales para integrar y mantener de forma eficaz los servicios y las innovaciones técnicas; garantizar que las amenazas de enfermedades infecciosas se detecten a tiempo, se contengan y se evite que crucen las fronteras; aumentar la capacidad de los gobiernos nacionales y subnacionales para alcanzar la autosuficiencia programática y financiera; y mitigar el riesgo de transición.\n Años de crisis económica, social y política han aumentado la vulnerabilidad de América Latina y el Caribe (ALC)2 ante las enfermedades y han mermado su capacidad de respuesta. Durante el último año, el cambio de liderazgo en el país y dos terremotos devastadores ha"
-   },
-   {
-    "id_unica": "goal:8494910",
-    "vacante": "Coordinador en Monitoreo, Evaluación, Aprendizaje y Rendición de Cuentas",
-    "empresa": "GOAL Honduras",
-    "notion": "https://app.notion.com/p/Coordinador-en-Monitoreo-Evaluaci-n-Aprendizaje-y-Rendici-n-de-Cuentas-43e576618de0818aa20be84aaa731431",
-    "link": "https://job-boards.greenhouse.io/goalhonduras/jobs/8494910",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Venezuela"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Solicitud de empleo para Coordinador en Monitoreo, Evaluación, Aprendizaje y Rendición de Cuentas en GOAL Honduras Volver a los puestos de trabajo Nuevo Coordinador en Monitoreo, Evaluación, Aprendizaje y Rendición de Cuentas\n Caracas, Venezuela Apply DATOS GENERALES \n Sede de Trabajo \n Caracas, Venezuela \n Mes de inicio \n Enero 2027 \n Plazas Disponibles \n 1 \n Reportará a \n Director de Proyecto \n Unidad a la que pertenecerá \n MEAL \n DESCRIPCIÓN GENERAL DEL PROGRAMA: \n AFGHS-FHI 360, un proyecto global financiado por el Departamento de Estado (DOS), tiene como objetivo: garantizar la continuidad y la cobertura de los servicios sanitarios; aumentar la capacidad de los sistemas sanitarios nacionales para integrar y mantener de forma eficaz los servicios y las innovaciones técnicas; garantizar que las amenazas de enfermedades infecciosas se detecten a tiempo, se contengan y se evite que crucen las fronteras; aumentar la capacidad de los gobiernos nacionales y subnacionales para alcanzar la autosuficiencia programática y financiera; y mitigar el riesgo de transición.\n Años de crisis económica, social y política han aumentado la vulnerabilidad de América Latina y el Caribe (ALC)2 ante la"
-   },
-   {
-    "id_unica": "goal:8499111",
-    "vacante": "Oficial de Administración y Adquisiciones",
-    "empresa": "GOAL Honduras",
-    "notion": "https://app.notion.com/p/Oficial-de-Administraci-n-y-Adquisiciones-43e576618de0818db344dca99221e9f5",
-    "link": "https://job-boards.greenhouse.io/goalhonduras/jobs/8499111",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Honduras"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Solicitud de empleo para Oficial de Administración y Adquisiciones en GOAL Honduras Volver a los puestos de trabajo Nuevo Oficial de Administración y Adquisiciones \n Honduras Apply DATOS GENERALES \n Sede de Trabajo \n Honduras \n Mes de inicio \n Enero 2027 \n Plazas Disponibles \n 1 \n Reportará a \n Coordinador Administrativo y Logístico \n Unidad a la que pertenecerá \n Sistemas \n ANTECEDENTES DE LA ORGANIZACIÓN\n GOAL establecida en 1977, es una agencia internacional humanitaria y de desarrollo comprometida a trabajar con las comunidades para lograr una respuesta temprana sostenible e innovadora en situaciones de crisis y soluciones duraderas a la pobreza y la vulnerabilidad. GOAL ha trabajado en más de 60 países y ha respondido a casi todos los principales desastres humanitarios\n GOAL comenzó a operar en América Latina y el Caribe en 1998, cuando la organización respondió a la devastación causada por el huracán Mitch en Honduras, que dejó más de 10.000 personas muertas o desaparecidas, desplazó a cientos de miles y retrasó el desarrollo económico en la subregión por décadas. \n En los años que siguieron, GOAL implementó un importante programa de rescate y recuperación de emergencia centr"
-   },
-   {
-    "id_unica": "aldeas-uy:6b2401bc23ed4636303119ec",
-    "vacante": "Psicólogo/a GUAGUA - Pando (suplencia)",
-    "empresa": "Aldeas Infantiles SOS Uruguay",
-    "notion": "https://app.notion.com/p/Psic-logo-a-GUAGUA-Pando-suplencia-43e576618de08195a6a2c16553861a49",
-    "link": "https://aldeasinfantilesuy.hiringroom.com/jobs/get_vacancy/6b2401bc23ed4636303119ec",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Uruguay"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Nuevas oportunidades de empleo: Psicólogo/a GUAGUA - Pando (suplencia) en Aldeas Infantiles SOS Uruguay \n Portal - Psicólogo/a GUAGUA - Pando (suplencia)\n Actualizar mi perfil\n Preguntas frecuentes\n Aldeas Infantiles SOS Uruguay\n Portal de empleo\n Actualizar mi perfil\n Preguntas frecuentes\n Compartir\n -->\n Psicólogo/a GUAGUA - Pando (suplencia) \n Canelones, Uruguay \n Salud, Medicina y Farmacia/Psicología \n Presencial \n Semi Senior \n NUEVO\n Hace 4 días \n Postularse \n NUEVO\n Hace 4 días \n Canelones, Uruguay \n Salud, Medicina y Farmacia/Psicología \n Presencial \n Semi Senior \n NUEVO\n Hace 4 días \n Postularse \n Descripción del puesto\n Acompañamiento en el proceso singular de niños, niñas y adolescentes.\n Apoyo en el fortalecimiento de vínculos familiares.\n Elaboración de informes judiciales y/o a demanda de la coordinación.\n Asistencia a audiencias judiciales.\n Comunicaciones con actores interinstitucionales y trabajo en red.\n Zona: Pando\n Disponibilidad: 20hrs semanales.\n Requisitos\n Licenciado/a en Psicología con orientación social y comunitaria, trabajo con niños, niñas (Primera Infancia).\n Beneficios\n Se ofrece formar parte de una organización líder en el desarrollo de programas par"
-   },
-   {
-    "id_unica": "padf:proje001995",
-    "vacante": "Project Director, TRAILS 2.0, Colombia",
-    "empresa": "PADF (Fundación Panamericana para el Desarrollo)",
-    "notion": "https://app.notion.com/p/Project-Director-TRAILS-2-0-Colombia-43e576618de08196be96f1eeb056a7bf",
-    "link": "https://recruiting.ultipro.com/PAN1010PADF/JobBoard/6653db0e-77c4-4ff9-873d-4746a2327353/OpportunityDetail?opportunityId=0de3bc5d-1430-407f-839c-9d319a9c6aa1",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Colombia"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "on\n :\n 0 -->\n 1 && showAllLocations() == false, text: $.t('Opportunity.Opportunities.MoreJobLocations', { count : Locations().length - 1 }), click: function(){showAllLocations(true)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(true)} : null}\"> \n 1 && showAllLocations() == true, text: $.t('Opportunity.Opportunities.LessJobLocations'), click: function(){showAllLocations(false)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(false)} : null}\"> \n :\n :\n :\n :\n #:\n :\n :\n .\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n Who We Are\n You are using an unsupported browser.\n To use this site, please use a supported browser. \n Download Firefox\n Download Chrome\n Download Internet Explorer"
-   },
-   {
-    "id_unica": "technoserve:aseso005661",
-    "vacante": "Asesor Senior de Agronomía",
-    "empresa": "TechnoServe",
-    "notion": "https://app.notion.com/p/Asesor-Senior-de-Agronom-a-43e576618de0819e9556ccb0bd0d2594",
-    "link": "https://recruiting.ultipro.com/TEC1006TESER/JobBoard/18180d88-ced0-4361-bd09-d5eef66dab24/OpportunityDetail?opportunityId=ce8ed73d-553b-40fd-9323-71f363ff5681",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Guatemala"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "on\n :\n 0 -->\n 1 && showAllLocations() == false, text: $.t('Opportunity.Opportunities.MoreJobLocations', { count : Locations().length - 1 }), click: function(){showAllLocations(true)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(true)} : null}\"> \n 1 && showAllLocations() == true, text: $.t('Opportunity.Opportunities.LessJobLocations'), click: function(){showAllLocations(false)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(false)} : null}\"> \n :\n :\n :\n :\n #:\n :\n :\n .\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n Join us!\n You are using an unsupported browser.\n To use this site, please use a supported browser. \n Download Firefox\n Download Chrome\n Download Internet Explorer"
-   },
-   {
-    "id_unica": "wikimedia:8506527",
-    "vacante": "Data Scientist II, Community Growth",
-    "empresa": "Wikimedia Foundation",
-    "notion": "https://app.notion.com/p/Data-Scientist-II-Community-Growth-43e576618de081a2a065e75b2c09a791",
-    "link": "https://job-boards.greenhouse.io/wikimedia/jobs/8506527",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [],
-    "notas": "Contrato 6 meses. Remote-first; el aviso no limita países. Elegibilidad no explícita.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Job Application for Data Scientist II, Community Growth at Wikimedia Foundation New Data Scientist II, Community Growth\n Remote Apply Duration: Contract: 6-month contract, with potential for extension or conversion \n Summary \n The Community Growth team at the Wikimedia Foundation works to improve knowledge equity by supporting our global communities of volunteers through grantmaking, capacity development, and strategic partnership building. We are looking for a Data Scientist II to support the Community Impact & Analytics team with data management and analysis related to the Wikimedia movement's ecosystem. The initial focus of this contract will be preparing, organizing, validating, and maintaining data on movement affiliates' activity, outcomes, and organizational health. This work will help ensure that the Foundation has accurate, consistent, and accessible information to support movement affiliates.\n Depending on project needs and the possibility of extending the contract, the role may also support the development and maintenance of data processes for tracking affiliate outcomes. This would include connecting data from multiple sources, preparing and integrating datasets, and ma"
-   },
-   {
-    "id_unica": "hi:10a81b7ae7",
-    "vacante": "Oficial Regional Senior de Finanzas",
-    "empresa": "Humanity & Inclusion",
-    "notion": "https://app.notion.com/p/Oficial-Regional-Senior-de-Finanzas-43e576618de081a3878af77f90d12e39",
-    "link": "https://apply.workable.com/j/10A81B7AE7",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Colombia"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Oficial Regional Senior de Finanzas - Handicap International"
-   },
-   {
-    "id_unica": "cimmyt:265f8f87db",
-    "vacante": "Program Finance Operations Manager (Locally Recruited)",
-    "empresa": "CIMMYT (CGIAR)",
-    "notion": "https://app.notion.com/p/Program-Finance-Operations-Manager-Locally-Recruited-43e576618de081a7aeb1d80604558da9",
-    "link": "https://apply.workable.com/j/265F8F87DB",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "México"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "M26399 Program Finance Operations Manager (Locally Recruited) - CIMMYT"
-   },
-   {
-    "id_unica": "technoserve:promo005649",
-    "vacante": "Promotor/Promotora de Mango",
-    "empresa": "TechnoServe",
-    "notion": "https://app.notion.com/p/Promotor-Promotora-de-Mango-43e576618de081b2ad21fb323b3cdbca",
-    "link": "https://recruiting.ultipro.com/TEC1006TESER/JobBoard/18180d88-ced0-4361-bd09-d5eef66dab24/OpportunityDetail?opportunityId=9461b994-fdbe-4302-aac6-b8b556c25d1a",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "México"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "on\n :\n 0 -->\n 1 && showAllLocations() == false, text: $.t('Opportunity.Opportunities.MoreJobLocations', { count : Locations().length - 1 }), click: function(){showAllLocations(true)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(true)} : null}\"> \n 1 && showAllLocations() == true, text: $.t('Opportunity.Opportunities.LessJobLocations'), click: function(){showAllLocations(false)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(false)} : null}\"> \n :\n :\n :\n :\n #:\n :\n :\n .\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n Join us!\n You are using an unsupported browser.\n To use this site, please use a supported browser. \n Download Firefox\n Download Chrome\n Download Internet Explorer"
-   },
-   {
-    "id_unica": "technoserve:entre005645",
-    "vacante": "Entrenador/Entrenadora de calidad",
-    "empresa": "TechnoServe",
-    "notion": "https://app.notion.com/p/Entrenador-Entrenadora-de-calidad-43e576618de081b7ba7ad4a3e97f1318",
-    "link": "https://recruiting.ultipro.com/TEC1006TESER/JobBoard/18180d88-ced0-4361-bd09-d5eef66dab24/OpportunityDetail?opportunityId=f8f2f9f8-759a-4fac-adac-ac08e23c1bf6",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "México"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "on\n :\n 0 -->\n 1 && showAllLocations() == false, text: $.t('Opportunity.Opportunities.MoreJobLocations', { count : Locations().length - 1 }), click: function(){showAllLocations(true)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(true)} : null}\"> \n 1 && showAllLocations() == true, text: $.t('Opportunity.Opportunities.LessJobLocations'), click: function(){showAllLocations(false)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(false)} : null}\"> \n :\n :\n :\n :\n #:\n :\n :\n .\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n Join us!\n You are using an unsupported browser.\n To use this site, please use a supported browser. \n Download Firefox\n Download Chrome\n Download Internet Explorer"
-   },
-   {
-    "id_unica": "technoserve:aseso005648",
-    "vacante": "Asesor/a técnico/a de acuicultura",
-    "empresa": "TechnoServe",
-    "notion": "https://app.notion.com/p/Asesor-a-t-cnico-a-de-acuicultura-43e576618de081c5a115f3c4b6397da5",
-    "link": "https://recruiting.ultipro.com/TEC1006TESER/JobBoard/18180d88-ced0-4361-bd09-d5eef66dab24/OpportunityDetail?opportunityId=79023345-581a-46e6-b815-3c730b126b4c",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "México"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "on\n :\n 0 -->\n 1 && showAllLocations() == false, text: $.t('Opportunity.Opportunities.MoreJobLocations', { count : Locations().length - 1 }), click: function(){showAllLocations(true)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(true)} : null}\"> \n 1 && showAllLocations() == true, text: $.t('Opportunity.Opportunities.LessJobLocations'), click: function(){showAllLocations(false)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(false)} : null}\"> \n :\n :\n :\n :\n #:\n :\n :\n .\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n Join us!\n You are using an unsupported browser.\n To use this site, please use a supported browser. \n Download Firefox\n Download Chrome\n Download Internet Explorer"
-   },
-   {
-    "id_unica": "technoserve:entre005651",
-    "vacante": "Entrenador/Entrenadora Técnico/a de Naranja y/o Cítricos",
-    "empresa": "TechnoServe",
-    "notion": "https://app.notion.com/p/Entrenador-Entrenadora-T-cnico-a-de-Naranja-y-o-C-tricos-43e576618de081c792a9dd4879910ba1",
-    "link": "https://recruiting.ultipro.com/TEC1006TESER/JobBoard/18180d88-ced0-4361-bd09-d5eef66dab24/OpportunityDetail?opportunityId=63fc9d0d-0f9c-48c6-8ce8-dd73a5ff44be",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "México"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "on\n :\n 0 -->\n 1 && showAllLocations() == false, text: $.t('Opportunity.Opportunities.MoreJobLocations', { count : Locations().length - 1 }), click: function(){showAllLocations(true)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(true)} : null}\"> \n 1 && showAllLocations() == true, text: $.t('Opportunity.Opportunities.LessJobLocations'), click: function(){showAllLocations(false)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(false)} : null}\"> \n :\n :\n :\n :\n #:\n :\n :\n .\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n Join us!\n You are using an unsupported browser.\n To use this site, please use a supported browser. \n Download Firefox\n Download Chrome\n Download Internet Explorer"
-   },
-   {
-    "id_unica": "goal:8494931",
-    "vacante": "Coordinador Técnico de Proyecto",
-    "empresa": "GOAL Honduras",
-    "notion": "https://app.notion.com/p/Coordinador-T-cnico-de-Proyecto-43e576618de081cf9535e7733eda5284",
-    "link": "https://job-boards.greenhouse.io/goalhonduras/jobs/8494931",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Venezuela"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Solicitud de empleo para Coordinador Técnico de Proyecto en GOAL Honduras Volver a los puestos de trabajo Nuevo Coordinador Técnico de Proyecto \n Caracas, Venezuela Apply \n DATOS GENERALES \n Sede de Trabajo \n Caracas, Venezuela \n Mes de inicio \n Enero 2027 \n Plazas Disponibles \n 1 \n Reportará a \n Director de Proyecto \n DESCRIPCIÓN GENERAL DEL PROGRAMA: \n AFGHS-FHI 360, un proyecto global financiado por el Departamento de Estado (DOS), tiene como objetivo: garantizar la continuidad y la cobertura de los servicios sanitarios; aumentar la capacidad de los sistemas sanitarios nacionales para integrar y mantener de forma eficaz los servicios y las innovaciones técnicas; garantizar que las amenazas de enfermedades infecciosas se detecten a tiempo, se contengan y se evite que crucen las fronteras; aumentar la capacidad de los gobiernos nacionales y subnacionales para alcanzar la autosuficiencia programática y financiera; y mitigar el riesgo de transición.\n Años de crisis económica, social y política han aumentado la vulnerabilidad de América Latina y el Caribe (ALC)2 ante las enfermedades y han mermado su capacidad de respuesta. Durante el último año, el cambio de liderazgo en el país y d"
-   },
-   {
-    "id_unica": "padf:deput001996",
-    "vacante": "Deputy Country Director, Colombia",
-    "empresa": "PADF (Fundación Panamericana para el Desarrollo)",
-    "notion": "https://app.notion.com/p/Deputy-Country-Director-Colombia-43e576618de081d4a215e655a3b659d6",
-    "link": "https://recruiting.ultipro.com/PAN1010PADF/JobBoard/6653db0e-77c4-4ff9-873d-4746a2327353/OpportunityDetail?opportunityId=55a0272a-859c-49c0-b0ec-80dc5e800c9b",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Colombia"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "on\n :\n 0 -->\n 1 && showAllLocations() == false, text: $.t('Opportunity.Opportunities.MoreJobLocations', { count : Locations().length - 1 }), click: function(){showAllLocations(true)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(true)} : null}\"> \n 1 && showAllLocations() == true, text: $.t('Opportunity.Opportunities.LessJobLocations'), click: function(){showAllLocations(false)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(false)} : null}\"> \n :\n :\n :\n :\n #:\n :\n :\n .\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n Who We Are\n You are using an unsupported browser.\n To use this site, please use a supported browser. \n Download Firefox\n Download Chrome\n Download Internet Explorer"
-   },
-   {
-    "id_unica": "technoserve:entre005652",
-    "vacante": "Entrenador/Entrenadora Técnico/a de Sandia",
-    "empresa": "TechnoServe",
-    "notion": "https://app.notion.com/p/Entrenador-Entrenadora-T-cnico-a-de-Sandia-43e576618de081eba0bef2bdbf6e52a8",
-    "link": "https://recruiting.ultipro.com/TEC1006TESER/JobBoard/18180d88-ced0-4361-bd09-d5eef66dab24/OpportunityDetail?opportunityId=d4c936e4-36ff-4e5e-a839-8b4495dfe6fd",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "México"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "on\n :\n 0 -->\n 1 && showAllLocations() == false, text: $.t('Opportunity.Opportunities.MoreJobLocations', { count : Locations().length - 1 }), click: function(){showAllLocations(true)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(true)} : null}\"> \n 1 && showAllLocations() == true, text: $.t('Opportunity.Opportunities.LessJobLocations'), click: function(){showAllLocations(false)}, event: {keypress: function(data, e){if(e.keyCode === 13 || e.keyCode === 32){return true} else{return false}} ? function(){showAllLocations(false)} : null}\"> \n :\n :\n :\n :\n #:\n :\n :\n .\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n : \n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n 0\">\n Join us!\n You are using an unsupported browser.\n To use this site, please use a supported browser. \n Download Firefox\n Download Chrome\n Download Internet Explorer"
-   },
-   {
-    "id_unica": "cimmyt:1c4685913d",
-    "vacante": "Jr. Administrative Assistant (M26387)",
-    "empresa": "CIMMYT (CGIAR)",
-    "notion": "https://app.notion.com/p/Jr-Administrative-Assistant-M26387-430576618de08180a7c2e9ebbd3d995b",
-    "link": "https://apply.workable.com/j/1C4685913D",
-    "estado": "Abierta",
-    "deadline": null,
-    "paises": [
-     "México"
-    ],
-    "notas": "Texcoco. Reclutamiento local.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "M26387 Jr. Administrative Assistant (Locally recruited) - CIMMYT"
-   },
-   {
-    "id_unica": "wwf-smart:r4799",
-    "vacante": "Country Programme Coordinator SFL",
-    "empresa": "WWF",
-    "notion": "https://app.notion.com/p/Country-Programme-Coordinator-SFL-430576618de081df8eebf88845262136",
-    "link": "https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000165836494",
-    "estado": "Abierta",
-    "deadline": null,
-    "paises": [
-     "Suriname"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "World Wildlife Fund, Inc. Country Programme Coordinator SFL | SmartRecruiters \n Google Chrome\n Microsoft Edge\n Apple Safari\n Mozilla Firefox\n Country Programme Coordinator SFL \n Full-time\n Paid Relocation: None\n Company Description\n Through funding from the European Union (EU), WWF-Guianas has reached an agreement with the French Development Agency (AFD) to execute a Sustainable Forest Livelihoods for Communities of Guyana and Suriname (SFL) Programme. The Programme will strengthen local communities’ capacities for sustainable community development and integrated natural resource management and enhance knowledge and capacity for the sustainable use and supply of nature-based goods and services. The programme will also emphasize the improvement of sustainable value chains and support forest and nature-based enterprises.\n WWF-Guianas is seeking a Country Programme Coordinator Suriname, for the the SFL Programme in Suriname. \n Job Description\n The Country Programme Coordinator is responsible for coordination of the SFL programme in Suriname, ensuring positive relations with stakeholders, implementing safeguards, supervising activities, and delivering project results. Additionally, the"
-   },
-   {
-    "id_unica": "watershed:41cabfed-b596-4369-8d12-e069d19d74dd",
-    "vacante": "Recruiting operations and program manager",
-    "empresa": "Watershed",
-    "notion": "https://app.notion.com/p/Recruiting-operations-and-program-manager-42f576618de0812c8a2dcfe0e1e36ab8",
-    "link": "https://jobs.ashbyhq.com/Watershed/41cabfed-b596-4369-8d12-e069d19d74dd",
-    "estado": "Abierta",
-    "deadline": null,
-    "paises": [
-     "México"
-    ],
-    "notas": "El aviso indica 4 días/semana en oficina; revisar si aplica a Ciudad de México.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Recruiting operations and program manager @ Watershed \n You need to enable JavaScript to run this app."
-   },
-   {
-    "id_unica": "watershed:0e118db6-d5a4-47f8-8f17-5b3240039631",
-    "vacante": "Recruiting coordinator",
-    "empresa": "Watershed",
-    "notion": "https://app.notion.com/p/Recruiting-coordinator-42f576618de08198a619c3e661a7e8d2",
-    "link": "https://jobs.ashbyhq.com/Watershed/0e118db6-d5a4-47f8-8f17-5b3240039631",
-    "estado": "Abierta",
-    "deadline": null,
-    "paises": [
-     "México"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Recruiting coordinator @ Watershed \n You need to enable JavaScript to run this app."
-   },
-   {
-    "id_unica": "watershed:4c961d45-cc3b-4dd6-9b4a-59e793679ef7",
-    "vacante": "Senior accountant",
-    "empresa": "Watershed",
-    "notion": "https://app.notion.com/p/Senior-accountant-42f576618de081cbaf52e7e1b1728397",
-    "link": "https://jobs.ashbyhq.com/Watershed/4c961d45-cc3b-4dd6-9b4a-59e793679ef7",
-    "estado": "Abierta",
-    "deadline": null,
-    "paises": [
-     "México"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Senior accountant @ Watershed \n You need to enable JavaScript to run this app."
-   },
-   {
-    "id_unica": "cimmyt:5c8eb14c4c",
-    "vacante": "M26325- HQ Legal Counsel (Locally Recruited)",
-    "empresa": "CIMMYT (CGIAR)",
-    "notion": "https://app.notion.com/p/M26325-HQ-Legal-Counsel-Locally-Recruited-42f576618de0811f9de6f0ed809e4efc",
-    "link": "https://apply.workable.com/j/5C8EB14C4C",
-    "estado": "Abierta",
-    "deadline": null,
-    "paises": [
-     "México"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "M26325- HQ Legal Counsel (Locally Recruited) - CIMMYT"
-   },
-   {
-    "id_unica": "cimmyt:fe07df1bc8",
-    "vacante": "M26389 Donor Data and Analytics Specialist (Locally Recruited)",
-    "empresa": "CIMMYT (CGIAR)",
-    "notion": "https://app.notion.com/p/M26389-Donor-Data-and-Analytics-Specialist-Locally-Recruited-42f576618de081349e70f4868feda24f",
-    "link": "https://apply.workable.com/j/FE07DF1BC8",
-    "estado": "Abierta",
-    "deadline": null,
-    "paises": [
-     "México"
-    ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "M26389 Donor Data and Analytics Specialist (Locally Recruited) - CIMMYT"
+    "extracto": "Officer II, Resource Mobilization | Job Details \n Great vacancy Officer II, Resource Mobilization hiring now \n Current Vacancies \n Get Started \n Applicant Portal\n : Job Details: Officer II, Resource Mobilization\n Full details of the job.\nVacancy Name Officer II, Resource Mobilization \nEmployment Type Full Time (Open Ended) \nChildfund Work Location Remote \nChildfund Division Global Impact \nChildFund Department Country Management \nJob Details Título da Posição: Supervisor de Captação de Recursos Localização: Remoto Escritório ChildFund: Brasil Cargo de Gerente/Supervisor: Coordenador de Captação de Recursos Eclesiástico Tipo de posição: Full-time regular Ambiente de trabalho : Remoto \n Sobre o ChildFund O ChildFund é uma organização internacional de desenvolvimento focada na criança que atua em cerca de 70 países para conectar as crianças com as pessoas, recursos e instituições de que necessitam para crescerem saudáveis, educadas, qualificadas e seguras, não importa onde estejam. \n Valores do ChildFund \n Desejamos que cada pessoa em nossa organização—participantes do programa, apoiadores, equipe e voluntários—se sintam seguras e confiantes. Em nossa cultura de conexão, você terá ampl"
    }
   ],
-  "total_sospechosas": 29,
-  "links_revisados": 147,
+  "total_sospechosas": 9,
+  "links_revisados": 0,
   "fuentes_sin_comparar": [
    "bid"
   ]

@@ -9,12 +9,14 @@ from radar import excluido
 class PuestosOperativos(unittest.TestCase):
     def test_fuera(self):
         for t in ["Conductor(a) y Apoyo Logístico en Terreno - Zulia.", "Chofer", "Driver - Port-au-Prince",
-                  "Motorista", "Guardia de seguridad", "Security Guard", "Personal de limpieza", "Cocinera", "Operario de bodega"]:
+                  "Motorista", "Guardia de seguridad", "Security Guard", "Personal de limpieza", "Cocinera", "Operario de bodega",
+                  "Piloto Guatemala", "Piloto", "Piloto Mensajero", "Piloto/a - Quetzaltenango", "Oficial piloto automovilista"]:
             self.assertTrue(excluido(t), t)
 
     def test_quedan(self):
         for t in ["Asistente Técnico de Administración y Logística - Maracaibo.", "Oficial de Protección",
-                  "Asistente de Protección", "Especialista de Programas", "Coordinador de Logística"]:
+                  "Asistente de Protección", "Especialista de Programas", "Coordinador de Logística",
+                  "Coordinador de proyecto piloto", "Consultoría: programa piloto de agua", "Piloto de proyecto de carbono", "Piloto de dron"]:
             self.assertFalse(excluido(t), t)
 
 

@@ -120,15 +120,18 @@ EXCLUIR = ["general application", "future opportunities", "talent pool", "talent
            "guardia", "guardias", "vigilante", "vigilantes", "security guard", "personal de limpieza", "auxiliar de limpieza", "aseo", "cleaner",
            "conserje", "cocinero", "cocinera", "jardinero", "jardinera", "mensajero", "mensajera", "operario", "operaria",
            "labourer", "laborer", "manoeuvre", "obrero", "obrera"]
+# "Piloto" es chofer en Guatemala (decisión de Lily, 21/12/2026: "Piloto Guatemala" de CRS). Solo si el título empieza así:
+# "Coordinador de proyecto piloto", "Piloto de proyecto" o "Piloto de dron" no se descartan aquí (los decide Claude).
+_PILOTO = re.compile(r"^pilotos?(?! (?:de|del|para|proyecto|programa)\b)|\bpiloto (?:mensajero|automovilista|de vehiculos?|de camion)\b")
 # Solo se marcan para que Claude decida
 PALABRAS_FUERA = ["fellowship", "internship", "pasantia", "pasantias", "estagio", "practicas profesionales", "beca", "scholarship", "grant", "premio", "award", "licitacion", "request for proposal",
                   "call for proposals", "expression of interest", "reoi", "auditoria externa", "tender"]
 
 
 def excluido(titulo):
-    """True si el título trae una palabra de EXCLUIR (se descarta sin pasar a Claude)."""
+    """True si el título trae una palabra de EXCLUIR o es un piloto chofer (se descarta sin pasar a Claude)."""
     t = " " + norm(titulo) + " "
-    return any((" " + norm(x) + " ") in t for x in EXCLUIR)
+    return bool(_PILOTO.search(t.strip())) or any((" " + norm(x) + " ") in t for x in EXCLUIR)
 
 
 def tipo_dudoso(a):

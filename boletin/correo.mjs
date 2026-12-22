@@ -14,6 +14,7 @@ const e = s => String(s ?? '').replace(/\s*[–—]\s*/g, ' - ').replace(/[&<>"'
 const y = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' y ' + l.at(-1);
 const n = (k, s, p) => `${k} ${k === 1 ? s : p}`;
 
+// Fecha y título en SANS (Lily, 22/12/2026): Gmail no carga la letra de la marca y ponía Georgia, pesada y con números antiguos.
 function fila(v, hoy) {
   const temas = (v.v || []).filter(x => COL[x]).map(x => `<span style="white-space:nowrap;margin-right:12px"><span style="display:inline-block;width:10px;height:10px;background:${COL[x]};margin-right:6px"></span>${x}</span>`).join('');
   const ps = v.p || [];
@@ -22,9 +23,9 @@ function fila(v, hoy) {
   let f = '<div style="font-size:13px;line-height:1.35;padding-top:2px">Sin fecha<br>de cierre</div>';
   if (v.dl) {
     const [, me, d] = v.dl.split('-').map(Number), q = dias(v.dl, hoy);
-    f = `<div style="font-family:${SERIF};font-size:17px;line-height:1.28;font-weight:600;color:${cierraPronto(v.dl, hoy) ? ROJO : NAVY}">${d} ${MES[me - 1].slice(0, 3)}</div>` + (q < 2 ? `<div style="font-size:13px;color:${ROJO}">${q < 1 ? 'hoy' : 'mañana'}</div>` : '');
+    f = `<div style="font-family:${SANS};font-size:17px;line-height:1.28;font-weight:600;color:${cierraPronto(v.dl, hoy) ? ROJO : NAVY}">${d} ${MES[me - 1].slice(0, 3)}</div>` + (q < 2 ? `<div style="font-size:13px;color:${ROJO}">${q < 1 ? 'hoy' : 'mañana'}</div>` : '');
   }
-  return `<tr><td width="76" valign="top" style="width:76px;padding:13px 0 14px;border-top:1px solid ${FINA};font-family:${SANS};color:${SUAVE}">${f}</td><td valign="top" style="padding:13px 0 14px;border-top:1px solid ${FINA};font-family:${SANS};font-size:15px;line-height:1.4;color:${SUAVE}"><a href="${e(/^https?:/.test(v.u) ? v.u : '#')}" target="_blank" style="font-family:${SERIF};font-size:17px;line-height:1.28;font-weight:600;color:${NAVY};text-decoration:underline;text-decoration-color:${FINA};text-underline-offset:3px">${e(v.t)}</a><div style="margin-top:3px;color:${NAVY}">${e(v.o)}${lugar ? ', ' + e(lugar) : ''}.${mod ? ' ' + e(mod) + '.' : ''}</div><div style="margin-top:4px;font-size:13px">${temas}</div></td></tr>\n`;
+  return `<tr><td width="76" valign="top" style="width:76px;padding:13px 0 14px;border-top:1px solid ${FINA};font-family:${SANS};color:${SUAVE}">${f}</td><td valign="top" style="padding:13px 0 14px;border-top:1px solid ${FINA};font-family:${SANS};font-size:15px;line-height:1.4;color:${SUAVE}"><a href="${e(/^https?:/.test(v.u) ? v.u : '#')}" target="_blank" style="font-family:${SANS};font-size:17px;line-height:1.28;font-weight:600;color:${NAVY};text-decoration:underline;text-decoration-color:${FINA};text-underline-offset:3px">${e(v.t)}</a><div style="margin-top:3px;color:${NAVY}">${e(v.o)}${lugar ? ', ' + e(lugar) : ''}.${mod ? ' ' + e(mod) + '.' : ''}</div><div style="margin-top:4px;font-size:13px">${temas}</div></td></tr>\n`;
 }
 // resto = cuántas quedan fuera del correo ("Y N más en el sitio"); por defecto, las que pasan del tope.
 function seccion(titulo, color, l, tope, hoy, sitio, resto = l.length - tope) {

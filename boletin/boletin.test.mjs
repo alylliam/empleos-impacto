@@ -68,6 +68,7 @@ test('el correo', () => {
   const d = armar(P({ frecuencia: 'diaria' }), { pronto: [], nuevas: Array.from({ length: 20 }, () => V()), abiertas: 20 }, '2026-12-15', N);
   assert.ok(d.html.includes('Y 15 más en el sitio'));
   assert.equal(d.asunto, '20 vacantes nuevas para ti');
+  assert.ok(/<a [^>]*style="font-family:'Familjen Grotesk','Helvetica Neue'[^>]*font-size:17px/.test(d.html)); // título de vacante en Helvetica, no Georgia (Gmail)
   assert.ok(d.html.includes('Recibes este correo porque te suscribiste') && s.html.includes('Recibes este correo cada lunes porque'));
 });
 test('el enlace de la suscripción se lee igual en el sitio', () => {

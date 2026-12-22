@@ -59,7 +59,7 @@ test('el semanal sale el lunes y, si no se completó, sigue tocando', () => {
 test('sin vacantes no hay correo', () => assert.equal(armar(P(), { pronto: [], nuevas: [] }, '2026-12-14', N), null));
 test('el correo', () => {
   const c = armar(P({ regiones: ['Centroamérica'] }), { pronto: [V({ t: '<b>X</b> – Y' })], nuevas: Array.from({ length: 20 }, () => V()), abiertas: 30 }, '2026-12-14', N);
-  assert.equal(c.asunto, '21 vacantes en Centroamérica y remotas');
+  assert.equal(c.asunto, '21 vacantes en esta semana para ti');
   assert.ok(c.html.includes('Lunes 14 de diciembre de 2026') && c.html.includes('&lt;b&gt;X&lt;/b&gt; - Y') && c.html.includes('Y 13 más en el sitio'));
   assert.ok(!/[–—]/.test(c.html));
   // Topes: el semanal lleva hasta 5 que cierran pronto y 7 nuevas; el diario, hasta 5 nuevas.
@@ -67,6 +67,7 @@ test('el correo', () => {
   assert.ok(s.html.includes('Y 3 más en el sitio'));
   const d = armar(P({ frecuencia: 'diaria' }), { pronto: [], nuevas: Array.from({ length: 20 }, () => V()), abiertas: 20 }, '2026-12-15', N);
   assert.ok(d.html.includes('Y 15 más en el sitio'));
+  assert.equal(d.asunto, '20 vacantes nuevas para ti');
   assert.ok(d.html.includes('Recibes este correo porque te suscribiste') && s.html.includes('Recibes este correo cada lunes porque'));
 });
 test('el enlace de la suscripción se lee igual en el sitio', () => {

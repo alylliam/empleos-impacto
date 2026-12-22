@@ -60,11 +60,8 @@ export function armar(p, { pronto, nuevas, abiertas, desde }, hoy, enlaces, comp
   const total = pronto.length + nuevas.length, lunes = p.frecuencia !== 'diaria';
   const tope = TOPES[lunes ? 'semanal' : 'diaria'];
   if (!total) return null;
-  const lugares = [...p.regiones.map(x => x === 'Caribe' ? 'el Caribe' : x), ...p.paises], t = p.temas;
-  let titulo = lunes ? n(total, 'vacante', 'vacantes') : n(total, 'vacante nueva', 'vacantes nuevas');
-  if (!lugares.length && !t.length) titulo += ' en toda la región';
-  else if (lugares.length > 2 || t.length > 2) titulo += ' para ti';
-  else titulo += (t.length ? ' de ' + y(t) : '') + (lugares.length ? ' en ' + y(lugares) : '') + (lugares.length && (!p.modalidades.length || p.modalidades.includes('Remoto')) ? ' y remotas' : '');
+  // Asunto y título, cortos para el celular: temas y lugares van solo en "Pediste". Lily, 21/12/2026.
+  const titulo = lunes ? `${n(total, 'vacante', 'vacantes')} en esta semana para ti` : `${n(total, 'vacante nueva', 'vacantes nuevas')} para ti`;
   const campana = (lunes ? 'semanal-' : 'diario-') + hoy.slice(2);
   const sitio = enlaceSitio(p, campana, delCorreo({ desde, pronto, nuevas })), primera = pronto[0] || nuevas[0];
   const arriba = boton(sitio, lunes ? (total === 1 ? 'Ver la vacante de este correo' : `Ver las ${total} vacantes de este correo`) : `Ver mis vacantes nuevas (${total})`);

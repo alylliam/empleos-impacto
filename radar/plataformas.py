@@ -5,11 +5,13 @@ Cada lector devuelve una lista de avisos (dict) con estas llaves:
 y opcionalmente: paises (lista de nombres Notion), remoto (bool), empresa, detalle (función
 que completa el aviso con más datos; se llama solo para los avisos que pasan los filtros).
 """
+import http.cookiejar
 import json
 import re
+import urllib.request
 import xml.etree.ElementTree as ET
 
-from util import (LARGO, FalloFuente, bajar, bajar_json, fecha_iso, fecha_texto, texto, workday_fecha,
+from util import (LARGO, UA, FalloFuente, bajar, bajar_json, fecha_iso, fecha_texto, texto, workday_fecha,
                   ISO_A_PAIS, paises_en)
 
 
@@ -141,33 +143,84 @@ def recruitee(cuentas):
 
 
 def ultipro(base):
-    """UKG (UltiPro). OJO: el robots.txt de recruiting.ultipro.com prohíbe */JobBoardView (esta lista); no activar fuentes con este lector.
+    """UKG (UltiPro): lee solo las vacantes DESTACADAS, que vienen dentro de la página del tablero (decisión de Lily, 21/12/2026).
+    La lista completa está en */JobBoardView, que el robots.txt de recruiting.ultipro.com prohíbe: no usarla. */JobBoard/ sí lo permite.
     base: https://recruiting.ultipro.com/<EMPRESA>/JobBoard/<id>"""
-    out, skip = [], 0
-    while True:
-        d = bajar_json(base + "/JobBoardView/LoadSearchResults", metodo="POST", datos={"opportunitySearch": {
-            "Top": 50, "Skip": skip, "QueryString": "", "Filters": [],
-            "OrderBy": [{"Value": "postedDateDesc", "PropertyName": "PostedDate", "Ascending": False}]}})
-        ops = d.get("opportunities") or []
-        for o in ops:
-            lugares, paises = [], []
-            for l in o.get("Locations") or []:
-                ad = l.get("Address") or {}
-                pais = (ad.get("Country") or {}).get("Name") or ""
-                cod = (ad.get("Country") or {}).get("Code") or ""
-                lugares.append(", ".join(x for x in (ad.get("City") if ad.get("City") != "N/A" else None, pais) if x) or (l.get("LocalizedDescription") or ""))
-                if ISO_A_PAIS.get(cod):
-                    paises.append(ISO_A_PAIS[cod])
-            out.append({"id": o.get("RequisitionNumber") or o["Id"], "titulo": o.get("Title"),
-                        "url": base + "/OpportunityDetail?opportunityId=" + o["Id"],
-                        "ubicacion": " / ".join(lugares), "paises": paises,
-                        "remoto": o.get("JobLocationType") == 2,
-                        "publicado": fecha_iso(o.get("PostedDate")), "cierre": None,
-                        "descripcion": texto(o.get("BriefDescription"), LARGO)})
-        skip += 50
-        if len(ops) < 50 or skip >= d.get("totalCount", 0):
-            break
+    t = bajar(base + "/")
+    m = re.search(r"initialFeaturedOpportunities:\s*(?=\[)", t)
+    if not m:
+        raise FalloFuente("la página ya no trae las vacantes destacadas (%s)" % base[:90])
+    out = []
+    for o in json.JSONDecoder().raw_decode(t, m.end())[0]:
+        lugares, paises = [], []
+        for l in o.get("Locations") or []:
+            ad = l.get("Address") or {}
+            pais, cod = (ad.get("Country") or {}).get("Name") or "", (ad.get("Country") or {}).get("Code") or ""
+            lugares.append(", ".join(x for x in (ad.get("City") if ad.get("City") != "N/A" else None, pais) if x) or (l.get("LocalizedDescription") or ""))
+            if ISO_A_PAIS.get(cod) and ISO_A_PAIS[cod] not in paises:
+                paises.append(ISO_A_PAIS[cod])
+        url = base + "/OpportunityDetail?opportunityId=" + o["Id"]
+        out.append({"id": o.get("RequisitionNumber") or o["Id"], "titulo": (o.get("Title") or "").strip(), "url": url,
+                    "ubicacion": " / ".join(dict.fromkeys(lugares)), "paises": paises,
+                    "remoto": o.get("JobLocationType") == 2,
+                    "publicado": fecha_iso(o.get("PostedDate")), "cierre": None,
+                    "descripcion": texto(o.get("BriefDescription"), LARGO), "detalle": _ultipro_detalle(url)})
     return out
+
+
+def _ultipro_detalle(url):
+    def f(a):
+        t = bajar(url)
+        m = re.search(r"CandidateOpportunityDetail\((?=\{)", t)
+        if m:
+            a["descripcion"] = texto(json.JSONDecoder().raw_decode(t, m.end())[0].get("Description"), LARGO) or a["descripcion"]
+            a["cierre"] = cierre_en_texto(a["descripcion"], "MDY")
+    return f
+
+
+def _sesion():
+    """Descarga que recuerda las cookies, para portales que piden primero su propia página (Dayforce, Oxfam)."""
+    abrir = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar())).open
+
+    def pedir(url, datos=None, cabeceras=None):
+        try:
+            with abrir(urllib.request.Request(url, data=datos, headers=dict({"User-Agent": UA}, **(cabeceras or {}))), timeout=40) as r:
+                return r.read().decode("utf-8", "replace")
+        except Exception as e:
+            raise FalloFuente("%s (%s)" % (str(e)[:80], url[:90]))
+    return pedir
+
+
+def _json(t, url):
+    try:
+        return json.loads(t)
+    except ValueError:
+        raise FalloFuente("respuesta no es JSON (%s)" % url[:90])
+
+
+def dayforce(empresa, tablero="CANDIDATEPORTAL"):
+    """Dayforce: su buscador pide un token que entrega el mismo sitio. Trae de a 25 avisos."""
+    raiz, pedir = "https://jobs.dayforcehcm.com", _sesion()
+    token = _json(pedir(raiz + "/api/auth/csrf"), raiz).get("csrfToken") or ""
+    url, out, desde = "%s/api/geo/%s/jobposting/search" % (raiz, empresa), [], 0
+    while True:
+        d = _json(pedir(url, json.dumps({"clientNamespace": empresa, "jobBoardCode": tablero, "cultureCode": "en-US", "distanceUnit": 0,
+                                         "paginationStart": desde}).encode(), {"Content-Type": "application/json", "X-CSRF-TOKEN": token}), url)
+        if "jobPostings" not in d:
+            raise FalloFuente("Dayforce cambió su respuesta (%s)" % url)
+        for j in d["jobPostings"]:
+            locs = j.get("postingLocations") or []
+            paises = [ISO_A_PAIS[l["isoCountryCode"]] for l in locs if ISO_A_PAIS.get(l.get("isoCountryCode"))]
+            desc = texto(j.get("jobDescription"), LARGO)
+            out.append({"id": str(j["jobPostingId"]), "titulo": (j.get("jobTitle") or "").strip(),
+                        "url": "%s/en-US/%s/%s/jobs/%s" % (raiz, empresa, tablero, j["jobPostingId"]),
+                        "ubicacion": " / ".join(filter(None, (l.get("formattedAddress") for l in locs))), "paises": list(dict.fromkeys(paises)),
+                        "remoto": bool(j.get("hasVirtualLocation")), "publicado": fecha_iso(j.get("postingStartTimestampUTC")),
+                        "cierre": fecha_iso(j.get("postingExpiryTimestampUTC")) or cierre_en_texto(desc, "MDY"), "descripcion": desc})
+        desde += len(d["jobPostings"])
+        if not d["jobPostings"] or desde >= d.get("maxCount", 0):
+            return out
+
 
 def clearcompany(site_id):
     """ClearCompany: el site_id sale del data-site-id de su página de empleos."""

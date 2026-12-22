@@ -160,12 +160,24 @@ FUENTES = [
     F("Habitat for Humanity International", "habitat", "Habitat for Humanity", ONG, [DS], lambda: P.workday("habitat.wd12.myworkdayjobs.com", "habitat", "External")),
     F("MSF – Médicos Sin Fronteras", "msf", "Médicos Sin Fronteras (MSF)", ONG, [DS], lambda: P.recruitee(["msf", "medecinssansfrontiereswaca"])),
     F("TECHO", "techo", "TECHO", ONG, [DS], lambda: P.wordpress("https://techo.org/wp-json/wp/v2/talento-techo?per_page=20"), americas=True),
-    # PADF: PAUSADA en la ficha (Por decidir) el 19/12: P.ultipro usa */JobBoardView, que el robots.txt de UKG prohíbe.
+    # UKG: solo las vacantes destacadas (decisión de Lily, 21/12/2026; ver P.ultipro)
     F("PADF – Fundación Panamericana para el Desarrollo", "padf", "PADF (Fundación Panamericana para el Desarrollo)", ONG, [DS], lambda: P.ultipro("https://recruiting.ultipro.com/PAN1010PADF/JobBoard/6653db0e-77c4-4ff9-873d-4746a2327353"), americas=True),
+    F("TechnoServe", "technoserve", "TechnoServe", ONG, [AGRO, DS], lambda: P.ultipro("https://recruiting.ultipro.com/TEC1006TESER/JobBoard/18180d88-ced0-4361-bd09-d5eef66dab24")),
+    F("Rainforest Alliance", "rainforest", "Rainforest Alliance", ONG, [AGRO, NAT], lambda: P.ultipro("https://recruiting.ultipro.com/RAI1015FORES/JobBoard/82609d43-a7fe-4523-abd0-0237b1a37596")),
     F("HIAS", "hias", "HIAS", ONG, [DS], lambda: P.clearcompany("3fc09a8a-81c3-bc36-68b7-85c7db454e52")),
     # Su sitio bloquea robots (Cloudflare), pero publican en Oracle, que se lee directo (19/12/2026)
     F("Save the Children", "stc", "Save the Children", ONG, [DS], lambda: P.oracle_hcm("hcri.fa.em2.oraclecloud.com", "CX_1")),
     F("CRS – Catholic Relief Services", "crs", "CRS (Catholic Relief Services)", ONG, [DS, AGRO], lambda: P.oracle_hcm("eipn.fa.us2.oraclecloud.com", "CX_1")),
+    # Revisión de fuentes manuales y por revisar (21/12/2026, decisión de Lily)
+    F("GOAL Honduras", "goal", "GOAL Honduras", ONG, [DS], lambda: _goal()),
+    F("Hivos", "hivos", "Hivos", ONG, [DS], lambda: P.bamboohr("hivos")),
+    F("IWPR", "iwpr", "IWPR (Institute for War & Peace Reporting)", INV, [DS], lambda: _iwpr()),
+    F("Humane World for Animals (ex Humane Society International)", "humaneworld", "Humane World for Animals", ONG, [AGRO], lambda: P.dayforce("humaneworld")),
+    F("Oxfam Internacional (Secretariado)", "oxfam-int", "Oxfam Internacional", ONG, [DS], S.oxfam_int),
+    F("Compañeros en Salud (Partners In Health México)", "ces", "Compañeros en Salud", ONG, [DS], S.companeros_salud, pais="México"),
+    F("Aldeas Infantiles SOS Colombia", "aldeas-co", "Aldeas Infantiles SOS Colombia", ONG, [DS], S.aldeas_colombia, pais="Colombia"),
+    F("Aldeas Infantiles SOS México", "aldeas-mx", "Aldeas Infantiles SOS México", ONG, [DS], S.aldeas_mexico, pais="México"),
+    F("Aldeas Infantiles SOS Uruguay", "aldeas-uy", "Aldeas Infantiles SOS Uruguay", ONG, [DS], lambda: S.hiringroom("aldeasinfantilesuy", "Uruguay"), pais="Uruguay"),
 
     # --- C. ONU (solo en la tarde) ---
     F("ONU (careers.un.org)", "onu", "Naciones Unidas", ONU, [DS], S.onu, onu=True),
@@ -185,6 +197,25 @@ FUENTES = [
 def _itau():
     # La bolsa de Fundação Itaú trae a veces avisos de OCA (empresa de tarjetas del banco en Uruguay): no son de la fundación.
     return [a for a in S.gupy("fundacaoitau") + S.gupy("itausocial") if not (a["titulo"] or "").upper().startswith("OCA")]
+
+
+def _goal():
+    # GOAL Honduras también lleva los puestos de Venezuela. "La Paz" y "Valle" son departamentos de Honduras: sin esto salían como Bolivia.
+    import re
+    out = P.greenhouse("goalhonduras")
+    for a in out:
+        a["paises"] = ["Venezuela" if re.search(r"Venezuela|Caracas|Tucupita", a["ubicacion"] or "") else "Honduras"]
+    return out
+
+
+def _iwpr():
+    # Los avisos del equipo de México vienen sin lugar: son consultorías para medios de América Latina. "Test Job" es una prueba suya.
+    d = {str(j["id"]): j.get("departmentLabel") for j in P.bajar_json("https://iwpr.bamboohr.com/careers/list").get("result", [])}
+    out = [a for a in P.bamboohr("iwpr") if not (a["titulo"] or "").lower().startswith("test job")]
+    for a in out:
+        if not a["ubicacion"].strip() and d.get(a["id"]) == "Mexico":
+            a["ubicacion"] = "América Latina"
+    return out
 
 
 def _fairtrade():

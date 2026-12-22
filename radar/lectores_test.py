@@ -1,0 +1,91 @@
+"""Pruebas de los lectores sumados el 21/12/2026, sin conexión (se reemplaza la descarga por datos de ejemplo)."""
+import json
+import unittest
+from unittest import mock
+
+import fuentes
+import plataformas as P
+import sitios as S
+from util import FalloFuente
+
+UKG = ('<script>x({ initialFeaturedOpportunities: [{"Id":"abc","Title":"Gerente, Panamá","RequisitionNumber":"G1","PostedDate":"2026-12-21T21:54:22Z",'
+       '"BriefDescription":"Resumen","JobLocationType":1,"Locations":[{"Address":{"City":"N/A","Country":{"Code":"PAN","Name":"Panama"}}}]}],\n pageSize: 50 })</script>')
+
+
+class UltiproTest(unittest.TestCase):
+    def test_lee_las_destacadas_sin_usar_la_ruta_prohibida(self):
+        with mock.patch.object(P, "bajar", return_value=UKG) as b:
+            a = P.ultipro("https://recruiting.ultipro.com/X/JobBoard/1")[0]
+        self.assertEqual((a["id"], a["titulo"], a["ubicacion"]), ("G1", "Gerente, Panamá", "Panama"))
+        self.assertTrue(a["url"].endswith("/JobBoard/1/OpportunityDetail?opportunityId=abc"))
+        self.assertNotIn("JobBoardView", " ".join(str(c) for c in b.call_args_list) + a["url"])
+
+    def test_sin_destacadas_no_es_falla_y_un_cambio_de_diseno_si(self):
+        with mock.patch.object(P, "bajar", return_value="initialFeaturedOpportunities: [],"):
+            self.assertEqual(P.ultipro("https://x/1"), [])
+        with mock.patch.object(P, "bajar", return_value="<html></html>"), self.assertRaises(FalloFuente):
+            P.ultipro("https://x/1")
+
+
+class DayforceTest(unittest.TestCase):
+    def test_pide_todas_las_paginas(self):
+        def aviso(n):
+            return {"jobPostingId": n, "jobTitle": "Analista", "jobDescription": "Texto", "postingStartTimestampUTC": "2026-12-03T05:00:00+00:00",
+                    "postingLocations": [{"formattedAddress": "Costa Rica", "isoCountryCode": "CR"}]}
+        paginas = ['{"csrfToken":"t"}', json.dumps({"maxCount": 2, "jobPostings": [aviso(1)]}), json.dumps({"maxCount": 2, "jobPostings": [aviso(2)]})]
+        with mock.patch.object(P, "_sesion", return_value=mock.Mock(side_effect=paginas)):
+            out = P.dayforce("empresa")
+        self.assertEqual([a["id"] for a in out], ["1", "2"])
+        self.assertEqual(out[0]["paises"], ["Costa Rica"])
+
+
+class OxfamTest(unittest.TestCase):
+    PAGINA = ('<form id="formVacancySearch"><input name="__RequestVerificationToken" type="hidden" value="t" /></form>'
+              'InitialiseVacancySearch(true, 25,false,RootURL, cid, -118817);')
+
+    def leer(self, *respuestas):
+        with mock.patch.object(S, "_sesion", return_value=mock.Mock(side_effect=[self.PAGINA, *respuestas])):
+            return S.oxfam_int()
+
+    def test_lee_fechas_y_lugar_global(self):
+        a = self.leer('{"OK":true,"Count":1}', json.dumps({"OK": True, "Data": [{
+            "VacancyID": "9", "VacancyTitle": "PM", "ApplyLink": "https://x/9", "StartDate": "08/12/2026", "ExpiryDate": "22/12/2026",
+            "Location": "Any location where Oxfam International is registered", "JobDescription": "Texto"}]}))[0]
+        self.assertEqual((a["publicado"], a["cierre"], a["ubicacion"]), ("2026-12-08", "2026-12-22", "Global"))
+
+    def test_cero_vacantes_no_es_falla_y_un_error_si(self):
+        self.assertEqual(self.leer('{"OK":true,"Count":0}'), [])
+        with self.assertRaises(FalloFuente):
+            self.leer('{"OK":false}')
+
+
+class PaisTest(unittest.TestCase):
+    def test_goal_la_paz_es_honduras(self):
+        avisos = [{"ubicacion": u} for u in ("La Paz, Comayagua", "San Lorenzo, Valle", "Caracas, Venezuela ")]
+        with mock.patch.object(P, "greenhouse", return_value=avisos):
+            self.assertEqual([a["paises"] for a in fuentes._goal()], [["Honduras"], ["Honduras"], ["Venezuela"]])
+
+    def test_iwpr_deja_fuera_la_prueba_y_ubica_al_equipo_de_mexico(self):
+        with mock.patch.object(P, "bajar_json", return_value={"result": [{"id": 1, "departmentLabel": "Mexico"}, {"id": 2}]}), \
+                mock.patch.object(P, "bamboohr", return_value=[{"id": "1", "titulo": "Tutor", "ubicacion": ""}, {"id": "2", "titulo": "Test Job 1", "ubicacion": ""}]):
+            self.assertEqual([(a["id"], a["ubicacion"]) for a in fuentes._iwpr()], [("1", "América Latina")])
+
+
+class AldeasTest(unittest.TestCase):
+    ID = "e0a03a14-467b-439f-979b-3a0dd7a43350"
+
+    def test_colombia_trae_lugar_y_cierre(self):
+        h = ('<h2>Publicamos nuestras convocatorias activas en esta sección:</h2><h2>Facilitador(a)</h2><p>Lugar de trabajo:&nbsp;Medellín</p>'
+             '<p>Fecha límite de aplicación: jueves, 31 de diciembre de 2026.</p><a href="/getmedia/%s/a.pdf">aquí</a><h2>&nbsp;</h2>' % self.ID)
+        with mock.patch.object(S, "bajar", return_value=h):
+            out = S.aldeas_colombia()
+        self.assertEqual([(a["id"], a["ubicacion"], a["cierre"]) for a in out], [(self.ID, "Medellín, Colombia", "2026-12-31")])
+
+    def test_mexico_no_toma_otros_pdf_de_la_pagina(self):
+        h = '<h5>Vacantes disponibles</h5><ul><li><a href="/getmedia/%s/t.pdf">Consultoría</a></li></ul><a href="/getmedia/%s/aviso.pdf">Privacidad</a>' % (self.ID, self.ID)
+        with mock.patch.object(S, "bajar", return_value=h):
+            self.assertEqual([a["titulo"] for a in S.aldeas_mexico()], ["Consultoría"])
+
+
+if __name__ == "__main__":
+    unittest.main()

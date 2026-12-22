@@ -5,10 +5,11 @@ import re
 import threading
 import time
 import urllib.parse
+from datetime import timedelta
 import xml.etree.ElementTree as ET
 
 from util import (LARGO, FalloFuente, bajar, bajar_json, fecha_iso, fecha_texto, texto, paises_en, menciona_region, hoy)
-from plataformas import cierre_en_texto
+from plataformas import _json, _sesion, cierre_en_texto
 
 try:
     from zoneinfo import ZoneInfo
@@ -945,4 +946,102 @@ def eeas():
                  "publicado": None, "cierre": cierre, "descripcion": ""}
             a["detalle"] = _detalle_texto(url)
             out.append(a)
+    return out
+
+
+# ---------- Sumadas el 21/12/2026 (decisión de Lily) ----------
+
+def oxfam_int():
+    """Oxfam Internacional (Secretariado): su buscador responde solo si se le manda el mismo formulario que arma su página."""
+    raiz, pedir = "https://oxfam.current-vacancies.com", _sesion()
+    pagina = raiz + "/Careers/Oxfam-Vacancies-3360"
+    t = pedir(pagina)
+    m = re.search(r'id="formVacancySearch".*?name="__RequestVerificationToken"[^>]*value="([^"]+)"', t, re.S)
+    pag = re.search(r"InitialiseVacancySearch\([^)]*,\s*(-?\d+)\)", t)
+    if not m or not pag:
+        raise FalloFuente("Oxfam cambió su buscador")
+    criterio = {"ClientID": 3360, "OnboardingPageID": int(pag.group(1)), "DynamicFields": [], "SearchResultFields": [], "CurrentPage": 1,
+                "PageSearchResults": True, "SearchResultPageSize": 100, "keywords": "",
+                "Locations_All Locations": ["0"], "Salary_All Salaries": ["0"]}
+    datos = urllib.parse.urlencode({"__RequestVerificationToken": m.group(1), "data": json.dumps(criterio), "hdnNewWorld": "True"}).encode()
+    cab = {"X-Requested-With": "XMLHttpRequest", "__RequestVerificationToken": m.group(1), "Referer": pagina}
+    # Con 0 vacantes la lista responde OK: false, igual que ante un error: el conteo dice cuál de las dos es.
+    n = _json(pedir(raiz + "/Careers/SearchVacanciesCount", datos, cab), raiz)
+    if not n.get("OK"):
+        raise FalloFuente("Oxfam cambió su buscador (conteo sin OK)")
+    if not n.get("Count"):
+        return []
+    out = []
+    for j in _json(pedir(raiz + "/Careers/SearchVacancies", datos, cab), raiz).get("Data") or []:
+        lugar = (j.get("Location") or "").strip()
+        if re.match(r"(?i)any\b.*(location|country|oxfam)", lugar):
+            lugar = "Global"  # "Any location where Oxfam International is registered": lo decide Claude
+        out.append({"id": j["VacancyID"], "titulo": (j.get("VacancyTitle") or "").strip(), "url": j.get("ApplyLink"), "ubicacion": lugar,
+                    "publicado": fecha_texto(j.get("StartDate")), "cierre": fecha_texto(j.get("ExpiryDate")),
+                    "descripcion": texto(j.get("JobDescription"), LARGO)})
+    return out
+
+
+def companeros_salud():
+    """Compañeros en Salud (Chiapas, México; organización hermana de Partners In Health). Sin fechas de publicación."""
+    raiz = "https://companerosensalud.mx"
+    out = []
+    for m in re.finditer(r'<a class="arrow-link" href="([^"]+)"[^>]*>(.*?)</a>', bajar(raiz + "/es/vacantes"), re.S):
+        url = urllib.parse.urljoin(raiz, htmlmod.unescape(m.group(1)))
+        aviso = {"id": url.rstrip("/").rsplit("/", 1)[-1], "titulo": texto(m.group(2)).strip(), "url": url, "ubicacion": "México",
+                 "publicado": None, "cierre": None, "descripcion": "", "sin_fechas": True}
+        aviso["detalle"] = _detalle_texto(url)
+        out.append(aviso)
+    return out
+
+
+def aldeas_colombia():
+    """Aldeas Infantiles SOS Colombia: todos los avisos en una página, uno por <h2>, con su PDF de condiciones."""
+    pagina = "https://www.aldeasinfantiles.org.co/nosotros/convocatorias-laborales"
+    t = bajar(pagina)
+    if "convocatorias activas" not in t:
+        raise FalloFuente("la página de Aldeas Colombia cambió de diseño")
+    out = []
+    for bloque in re.split(r"<h2[^>]*>", t.split("convocatorias activas", 1)[1])[1:]:
+        titulo, _, cuerpo = bloque.partition("</h2>")
+        plano = " ".join(texto(cuerpo).split())
+        lugar = re.search(r"Lugar de trabajo:\s*(.{2,60}?)\s*(?:Fecha|Tipo|Salario|C[óo]mo)", plano)
+        pdf = re.search(r'href="(/getmedia/([0-9a-f-]{36})/[^"]+)"', cuerpo)
+        cierre = re.search(r"Fecha l[íi]mite de aplicaci[óo]n:\s*(.{0,60})", plano)
+        if not texto(titulo).strip() or not pdf or not cierre:
+            continue
+        out.append({"id": pdf.group(2), "titulo": texto(titulo).strip(), "url": urllib.parse.urljoin(pagina, htmlmod.unescape(pdf.group(1))),
+                    "ubicacion": (lugar.group(1) + ", " if lugar else "") + "Colombia", "publicado": None,
+                    "cierre": fecha_texto(cierre.group(1)), "descripcion": plano[:LARGO], "sin_fechas": True})
+    return out
+
+
+def aldeas_mexico():
+    """Aldeas Infantiles SOS México: lista corta de PDF bajo "Vacantes disponibles"."""
+    pagina = "https://www.aldeasinfantiles.org.mx/conocenos/bolsa-de-trabajo"
+    t = bajar(pagina)
+    if "Vacantes disponibles" not in t:
+        raise FalloFuente("la página de Aldeas México cambió de diseño")
+    lista = t.split("Vacantes disponibles", 1)[1].split("</ul>", 1)[0]
+    return [{"id": m.group(2), "titulo": " ".join(texto(m.group(3)).split()), "url": urllib.parse.urljoin(pagina, htmlmod.unescape(m.group(1))),
+             "ubicacion": "México", "publicado": None, "cierre": None, "descripcion": "", "sin_fechas": True}
+            for m in re.finditer(r'<a href="(/getmedia/([0-9a-f-]{36})/[^"]+)"[^>]*>(.*?)</a>', lista, re.S)]
+
+
+def hiringroom(empresa, pais):
+    """HiringRoom: lista en HTML con la antigüedad escrita ("Hace 4 días"), así que la fecha es aproximada."""
+    raiz = "https://%s.hiringroom.com" % empresa
+    out = []
+    for m in re.finditer(r'<a href="(/jobs/get_vacancy/([0-9a-f]{24}))"[^>]*>(.*?)</a>', bajar(raiz + "/jobs"), re.S):
+        titulo = re.search(r"name__vacancy[^>]*>(.*?)</h4>", m.group(3), re.S)
+        lugar = re.search(r"hr-Location-pin[^>]*></i>(.*?)</span>", m.group(3), re.S)
+        hace = re.search(r"Hace (\d+) (hora|d[íi]a|mes|año)", texto(m.group(3)))
+        dias = int(hace.group(1)) * {"h": 0, "d": 1, "m": 30, "a": 365}[hace.group(2)[0]] if hace else None
+        if not titulo:
+            continue
+        aviso = {"id": m.group(2), "titulo": " ".join(texto(titulo.group(1)).split()), "url": raiz + m.group(1),
+                 "ubicacion": " ".join(texto(lugar.group(1)).split()) if lugar else pais,
+                 "publicado": (hoy() - timedelta(days=dias)).isoformat() if hace else None, "cierre": None, "descripcion": ""}
+        aviso["detalle"] = _detalle_texto(raiz + m.group(1))
+        out.append(aviso)
     return out

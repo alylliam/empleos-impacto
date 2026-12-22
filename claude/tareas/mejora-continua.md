@@ -29,7 +29,7 @@ Carpeta del proyecto: /Users/lilliam/Documents/LYL/Claude-Job Board (el repo est
 - Caja fuerte (copia diaria de Notion, repo privado `alylliam/empleos-respaldo`, ver `EMERGENCIAS.md`): `~/.local/bin/gh run list -R alylliam/empleos-respaldo -L 7` y `~/.local/bin/gh api repos/alylliam/empleos-respaldo/contents/ULTIMA-COPIA.md -q .content | base64 -d`. Si la última copia tiene más de 2 días o alguna base dice FALLÓ, es "Revisar". Anota siempre "Última copia: <fecha>" en Qué está bien o en Qué revisar.
 
 **Números** (se leen de Métricas semanales y del sitio; no se copian a la fila de Mejora continua, salvo % ONU que no está en otro lado)
-- Suscriptores reales: última fila de "Métricas semanales" en Notion, menos los 3 correos de prueba de Lily. Meta: 100 al 31/1/2027. Mira también "Tasa de suscripción" y compárala con la semana anterior. En el mensaje di solo si cambió algo que importe.
+- Suscriptores reales: última fila de "Métricas semanales" en Notion, menos los 3 correos de prueba de Lily. Meta: 100 al 31/1/2027 y 300 al 31/3/2027 (después, las del plan: `plan-1-ano.md` de la carpeta local). Mira también "Tasa de suscripción" y compárala con la semana anterior. En el mensaje di solo si cambió algo que importe.
 - % ONU: baja `https://empleosconimpacto.com/vacantes.json` y cuenta (ONU = Tipo de organización "ONU"). Meta de enero: ONU menos de 40%.
 - Bandeja: cuántos links de la "Bandeja de vacantes" se cargaron esta semana y cuántos quedaron con dudas.
 

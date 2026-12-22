@@ -75,7 +75,7 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | `propuesta-organizaciones/` | Propuesta de la sección de organizaciones del sitio (9/12; se publicó el 10/12). Historial, no se edita |
 | `radar-mac/` | Salida de las fuentes leídas desde la Mac (se regenera sola) |
 | `archivo/` | Versiones viejas (historial, no se edita). Desde el 19/12 incluye `vista-previa/` (copia de ensayo del sitio y del boletín) y `explorador-prompt.md`; desde el 21/12, `revision-manual-semanal-propuesta.md` (propuesta del 4/12 que no se hizo) |
-| `plan-1-ano.md` | Plan a un año |
+| `plan-1-ano.md` | Plan GTM 2027-2029 (21/12; el nombre del archivo quedó del plan anterior, que está en `archivo/`). Tiene el mismo contenido que el documento de Claude "Empleos con Impacto LATAM: plan GTM 2027-2029": si cambia uno, cambiar el otro |
 | `datos-privados/` | Copia en la Mac del repo privado `empleos-respaldo` (la caja fuerte, ver sección 5) y, en `mercado/`, los datos de mercado que se juntan en privado. Nada de aquí va al repo público |
 | `revision-sitio-21-12/` | Dos capturas del sitio (temas y créditos) de la revisión del 21/12. Historial, no se edita |
 
@@ -158,6 +158,7 @@ Cómo se ve la página, de arriba a abajo, y de dónde saca cada parte lo que mu
 | Una foto del sitio | `site/fotos/`; `site/fotos/CREDITOS.md`; pies de foto (figcaption) en `site/index.html` si la foto los tiene; `ESTILO_TEMA` en `index.html` si es la foto de un tema |
 | Diseño o marca | `marca/`; `site/index.html` y `site/privacidad.html`; color de un tema: `ESTILO_TEMA` en `index.html` y `COL` en `boletin/correo.mjs`; letras en `site/fuentes/`; fecha y título de cada vacante en los correos: `fila` de `boletin/correo.mjs` (22/12: `SANS`, porque Gmail no carga la letra de la marca); `boletin/marca.mjs` (correos y página de la suscripción; con eso cambian solos la bienvenida, el diario, el semanal, la confirmación y la página de confirmar o darse de baja); skill post-vacante-linkedin; memoria. Una letra nueva: sumar su archivo a `site/fuentes/` y a `ARCHIVOS` en `marca.mjs` |
 | Datos de suscriptores (un campo nuevo en Brevo, otro plazo, otra herramienta que reciba datos) | `CAMPOS` en `suscripcion/brevo.js` (la única lista; `brevo()` no guarda campos que no estén ahí); `site/privacidad.html` (la prueba `suscripcion.test.mjs` exige que nombre cada campo); `README.md` si cambia una herramienta; memoria |
+| Metas o plan (suscriptores, trimestres, ventas) | `plan-1-ano.md` (carpeta local) y el documento de Claude con el mismo contenido; la meta de suscriptores en `claude/tareas/mejora-continua.md`; memoria (gtm-2027 y estado-actual) |
 | Cambio de etapa o pendiente resuelto (algo se abre, se cierra o se decide) | Memoria: `estado-actual.md` (la única "LEER PRIMERO"), HECHO en la nota de origen, HISTORIAL e índice `MEMORY.md` si una nota queda vieja; `README.md` si nombra la etapa; `CLAUDE.md` tiene la regla y `.claude/hooks/revisar-memoria.sh` avisa si se desordena |
 | Servicio o herramienta nueva | Workflows y secretos de GitHub; `README.md`; `EMERGENCIAS.md` (si puede fallar o vence); este mapa; memoria |
 | Base nueva de Notion (o se borra una) | `BASES` en `respaldo.py` del repo `empleos-respaldo` (si no, la caja fuerte no la copia; la integración "Empleos Impacto" debe estar conectada a la base); la lista de Notion de este mapa |

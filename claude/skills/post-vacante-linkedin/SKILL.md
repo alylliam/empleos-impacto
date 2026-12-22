@@ -17,6 +17,7 @@ Todo lo dibuja `generar.py` (en esta carpeta). La skill decide qué datos van y 
 - **Una pastilla por país** (desde el 2/12): si la vacante tiene varios países, cada uno va en su propia pastilla, nunca juntos separados por comas. Si no hay país, va la región en una sola pastilla.
 - Las slides de vacante siempre van en pergamino.
 - **Grupo "nuevas"**: portada y slide final en verde. **Grupo "cierran"** (cierran esta semana): portada y slide final en pergamino, con la segunda parte del título en verde. La lista en slides va siempre en pergamino (ver abajo).
+- **Pie fijo en todas las imágenes** (Lily, 22/12/2026): a la izquierda "Todas las vacantes en un solo lugar" y a la derecha "empleosconimpacto.com". Sale de `pie()` en generar.py; sin contador de slides ni "Desliza". Las piezas hechas aparte (boletín, números) usan la misma función.
 - El slide final nunca menciona los filtros del sitio (pedido de Lily, 9/12/2026).
 - **Lista en slides** (aprobada por Lily el 18/12/2026): en vez de una slide por vacante, hasta 4 vacantes por slide (1 a 4 vacantes: 1 slide; 5 a 8: 2; 9 a 10: 3), siempre en **pergamino** (nuevas y cierran; desde el 22/12/2026, con las mismas filas de "Recién publicadas": líneas finas, tema en verde a la derecha y su color en la franja izquierda, sin números ni pastillas), **sin banderas**, con las vacantes centradas entre el título y el pie, y una slide final para que nos sigan ("Encuentra la tuya" o "Aún estás a tiempo" + "Síguenos para no perderte ninguna vacante."). Sin PDF: PNG sueltos.
 - Nunca guiones largos (– ni —): el generador los cambia por "-".
@@ -44,7 +45,7 @@ Si pregunta "qué posts podemos hacer", "propuestas de posts" o algo parecido:
 4. **Generar** con `--formato organizaciones --fecha AAAA-MM-DD` y revisar imágenes y texto.
 5. **Armarlo el día anterior o el mismo día**: el del 22/12 se preparó el 18 y en tres días 3 de 8 organizaciones se quedaron sin vacantes. Si se armó antes, volver a revisar los números antes de publicar.
 
-Diseño fijo: pergamino; franja con la foto del tema (sale de `ESTILO_TEMA` en `site/index.html`; el crédito, de `site/fotos/CREDITOS.md`) y el crédito en blanco sobre una sombra suave; tema + "Contratando hoy"; líneas finas; número de vacantes en verde a la derecha; el sitio en el pie. **Sin** pastillas de tema, tarjetas, degradados de color, íconos ni números 01, 02 en la imagen (Lily: "muy IA"). El texto no lleva `[ESCRIBE AQUÍ TU FRASE]`: abre con "¿Cuántas de estas N organizaciones conoces?".
+Diseño fijo: pergamino; franja con la foto del tema (sale de `ESTILO_TEMA` en `site/index.html`; el crédito, de `site/fotos/CREDITOS.md`) y el crédito en blanco sobre una sombra suave; tema + "Contratando hoy"; líneas finas; número de vacantes en verde a la derecha; el pie fijo. **Sin** pastillas de tema, tarjetas, degradados de color, íconos ni números 01, 02 en la imagen (Lily: "muy IA"). El texto no lleva `[ESCRIBE AQUÍ TU FRASE]`: abre con "¿Cuántas de estas N organizaciones conoces?".
 
 ## Formatos
 

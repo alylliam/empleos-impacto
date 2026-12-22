@@ -259,8 +259,10 @@ def cabeza(fondo, derecha=""):
     return f'<div class="top"><div class="marca">{logo(fg, bg)}Empleos con Impacto LATAM</div>{derecha}</div>'
 
 
-def pie(a, b):
-    return f'<div class="pie"><span>{a}</span><span>{b}</span></div>'
+def pie():
+    """Pie fijo de todas las imágenes (Lily, 22/12/2026): la frase a la izquierda y el sitio a la derecha."""
+    frase = L("Todas las vacantes en un solo lugar", "Todas as vagas em um só lugar")
+    return f'<div class="pie"><span>{frase}</span><span>empleosconimpacto.com</span></div>'
 
 
 def pills(vs):
@@ -273,7 +275,7 @@ def pills(vs):
         f'<span class="pill" style="--p:{PASTILLA[t]}">{tr(t)}</span>' for t in temas) + "</div>"
 
 
-def slide_vacante(v, contador, anio):
+def slide_vacante(v, anio):
     t = tema(v)
     p = PASTILLA.get(t, NEUTRA)
     pastilla = f'<div class="pill">{tr(t)}</div>' if t else ""
@@ -290,7 +292,7 @@ def slide_vacante(v, contador, anio):
         chips += f'<b class="cierra">{cierra_txt(dt.date.fromisoformat(v["cierre"]), anio)}</b>'
     return (f'<div class="s perg" style="--p:{p}">{cabeza("perg", pastilla)}'
             f'<h1 class="fit">{h1}</h1><div class="org">{e(v["organizacion"])}</div>'
-            f'<div class="datos">{chips}</div>{pie("empleosconimpacto.com", contador)}</div>')
+            f'<div class="datos">{chips}</div>{pie()}</div>')
 
 
 def fin_semana(vs, fecha):
@@ -334,10 +336,10 @@ def portada(vs, grupo, fecha, lugar=None, tema_portada=None, foto=None, credito=
         flag = (f'<img class="foto" src="file://{html.escape(os.path.abspath(foto))}">'
                 + (f'<div class="credito">{L("Foto", "Foto")}: {e(credito)}</div>' if credito else "") + flag)
     return (f'<div class="s {fondo}">{cabeza(fondo)}{flag}<div class="big">{titulo}</div>'
-            f'<div class="bajada">{bajada}</div>{pills(vs)}{pie(L("Desliza →", "Deslize →"), "empleosconimpacto.com")}</div>')
+            f'<div class="bajada">{bajada}</div>{pills(vs)}{pie()}</div>')
 
 
-def final(grupo, contador, lugar=None, fondo=None):
+def final(grupo, fondo=None):
     # Lily, 12/12/2026: sin "Revisa la fecha de cierre..." y con "vacante" al final
     siguenos = L("Síguenos para no perderte ninguna vacante.", "Siga-nos para não perder nenhuma vaga.")
     if grupo == "cierran":
@@ -349,7 +351,7 @@ def final(grupo, contador, lugar=None, fondo=None):
     fondo = fondo or ("perg" if grupo == "cierran" else "verde")  # la lista va siempre en pergamino
     return (f'<div class="s {fondo}">{cabeza(fondo)}<div class="big">{titulo}</div>'
             f'<div class="url">empleosconimpacto.com</div><div class="bajada">{bajada}</div>'
-            f'{pie(L("Todas las vacantes, en un solo lugar", "Todas as vagas, em um só lugar"), contador)}</div>')
+            f'{pie()}</div>')
 
 
 def lista(vs, grupo, fecha):
@@ -360,7 +362,6 @@ def lista(vs, grupo, fecha):
     partes = -(-n // 4)  # 1 a 4 vacantes: 1 slide; 5 a 8: 2; 9 a 10: 3
     por = -(-n // partes)
     grupos = [vs[i:i + por] for i in range(0, n, por)]
-    total = len(grupos) + 1
     uno = n == 1
     vac = L("vacante" if uno else "vacantes", "vaga" if uno else "vagas")
     if grupo == "cierran":
@@ -378,8 +379,8 @@ def lista(vs, grupo, fecha):
             f'<div class="s perg orgs recien" data-k="1.25">{cabeza("perg")}<div class="titulo">{titulo}</div>'
             f'<div class="sub"><b>{fecha_txt(fecha, con_dia=True)}</b></div>'
             f'<div class="cuerpo">{filas_vacantes(parte, fecha)}</div>'
-            f'{pie("empleosconimpacto.com", f"{idx} / {total}")}</div>{AJUSTE_RECIEN}')
-    slides.append(final(grupo, f"{total} / {total}", fondo="perg"))
+            f'{pie()}</div>{AJUSTE_RECIEN}')
+    slides.append(final(grupo, fondo="perg"))
     return slides
 
 
@@ -416,7 +417,7 @@ def recien(vs, fecha):
             f'<div class="titulo">{L("Recién <em>publicadas</em>", "Recém <em>publicadas</em>")}</div>'
             f'<div class="sub"><b>{fecha_txt(fecha, con_dia=True)}</b> · {cuantas}</div>'
             f'<div class="cuerpo">{filas_vacantes(vs, fecha)}</div>'
-            f'{pie(L("Todas las vacantes, en un solo lugar", "Todas as vagas, em um só lugar"), "empleosconimpacto.com")}</div>{AJUSTE_RECIEN}')
+            f'{pie()}</div>{AJUSTE_RECIEN}')
 
 
 # ---------- organizaciones que quizás no conoces (Lily, 21/12/2026) ----------
@@ -465,8 +466,8 @@ def paises_org(xs):
 
 def organizaciones(vs):
     grupos = por_organizacion(vs)
-    total, slides = len(grupos) + 1, []
-    for i, (t, orgs) in enumerate(grupos, 1):
+    slides = []
+    for t, orgs in grupos:
         ruta, credito = foto_del_tema(t)
         filas = "".join(
             '<div class="fila"><div>'
@@ -478,11 +479,11 @@ def organizaciones(vs):
             f'style="object-position:{ENCUADRE.get(os.path.basename(ruta), "center")}"><div class="sombra">{e(credito)}</div></div>'
             '<div class="titulo">Organizaciones de la región<br><em>que quizás no conoces</em></div>'
             f'<div class="sub"><b>{e(t[0] + t[1:].lower())}</b> · Contratando hoy</div>'
-            f'<div class="filas">{filas}</div>{pie("empleosconimpacto.com", f"{i} / {total}")}</div>')
+            f'<div class="filas">{filas}</div>{pie()}</div>')
     slides.append(
         f'<div class="s verde">{cabeza("verde")}<div class="big">Todas sus vacantes <em>en un solo lugar</em></div>'
         '<div class="bajada">Síguenos para descubrir más organizaciones como estas.</div>'
-        f'{pie("empleosconimpacto.com", f"{total} / {total}")}</div>')
+        f'{pie()}</div>')
     return slides
 
 
@@ -682,7 +683,7 @@ def main():
                     a.salida or base,
                     re.sub(r"-+", "-", f"{fecha.isoformat()}-{slug(v['organizacion'], 20)}-{slug(v['titulo'])}"))
                 os.makedirs(salida, exist_ok=True)
-                png(slide_vacante(v, "", fecha.year), os.path.join(salida, "post.png"), tmp)
+                png(slide_vacante(v, fecha.year), os.path.join(salida, "post.png"), tmp)
                 open(os.path.join(salida, "texto.txt"), "w", encoding="utf-8").write(texto_post(v, fecha.year, fecha))
                 guardar_entrada([v], os.path.join(salida, "entrada.json"))
                 hechos.append(salida)
@@ -708,11 +709,10 @@ def main():
                     texto_grupo(vs, a.grupo, fecha, es_lista=True))
                 guardar_entrada(vs, os.path.join(salida, f"entrada-lista-{a.grupo}.json"))
             else:
-                total = len(vs) + 2
                 nombre = a.grupo + (f"-{slug(a.tema or a.lugar, 30)}" if (a.tema or a.lugar) else "")
                 slides = ([portada(vs, a.grupo, fecha, a.lugar, a.tema, a.foto, a.credito)]
-                          + [slide_vacante(v, f"{i} / {total}", fecha.year) for i, v in enumerate(vs, 2)]
-                          + [final(a.grupo, f"{total} / {total}", a.lugar)])
+                          + [slide_vacante(v, fecha.year) for v in vs]
+                          + [final(a.grupo)])
                 doc = os.path.join(tmp, "carrusel.html")
                 open(doc, "w", encoding="utf-8").write(pagina("".join(slides)))
                 chrome(["--no-pdf-header-footer",

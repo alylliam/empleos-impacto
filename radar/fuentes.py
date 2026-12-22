@@ -173,6 +173,8 @@ FUENTES = [
     F("Hivos", "hivos", "Hivos", ONG, [DS], lambda: P.bamboohr("hivos")),
     # Empleabilidad de adultos (22/12/2026, pedido de Lily)
     F("Generation", "generation", "Generation", ONG, [DS], lambda: P.bamboohr("generation")),
+    # Selva tropical y pueblos indígenas, oficinas en Perú (22/12/2026, pedido de Lily)
+    F("Cool Earth", "coolearth", "Cool Earth", ONG, [NAT, CLIMA], lambda: S.workable("cool-earth")),
     F("IWPR", "iwpr", "IWPR (Institute for War & Peace Reporting)", INV, [DS], lambda: _iwpr()),
     F("Humane World for Animals (ex Humane Society International)", "humaneworld", "Humane World for Animals", ONG, [AGRO], lambda: P.dayforce("humaneworld")),
     F("Oxfam Internacional (Secretariado)", "oxfam-int", "Oxfam Internacional", ONG, [DS], S.oxfam_int),

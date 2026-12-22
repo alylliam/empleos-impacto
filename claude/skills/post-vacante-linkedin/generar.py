@@ -2,7 +2,7 @@
 """Genera las piezas de LinkedIn de Empleos con Impacto LATAM (diseño aprobado el 2/12/2026).
 
 Uso:
-  python3 generar.py entrada.json --formato carrusel|lista|post [--grupo nuevas|cierran]
+  python3 generar.py entrada.json --formato carrusel|lista|post|organizaciones [--grupo nuevas|cierran]
                      [--fecha AAAA-MM-DD] [--salida carpeta] [--lugar "Brasil"] [--idioma es|pt]
 
 entrada.json es una lista de vacantes con los campos de Notion, copiados tal cual:
@@ -16,6 +16,9 @@ Formatos:
   lista    -> lista en slides (hasta 4 vacantes por slide, fondo navy, sin banderas) + slide final
               para que nos sigan, en PNG sueltos, y su texto (Lily, 18/12/2026)
   post     -> una imagen suelta por vacante con su texto (una carpeta por vacante)
+  organizaciones -> "Organizaciones de la región que quizás no conoces": una slide por tema con la foto
+              del tema en el sitio y hasta 4 organizaciones, + slide final, y su texto (Lily, 21/12/2026).
+              Cada vacante lleva además que_hace: qué hace la organización, en pocas palabras
 Grupos (carrusel y lista):
   nuevas   -> portada y cierre en verde
   cierran  -> portada y cierre en navy ("cierran esta semana")
@@ -209,6 +212,22 @@ h1 em{{font-style:italic;font-weight:400;color:var(--sub)}}
 .item h3{{line-height:1.15;font-weight:600}}
 .item .meta{{display:flex;align-items:center;flex-wrap:wrap;gap:14px;color:var(--sub)}}
 .item .pill{{padding:5px 16px}}
+.orgs{{padding:60px 80px 56px}}
+.franja{{position:relative;margin:36px -80px 0;height:330px;flex:none}}
+.franja img{{width:100%;height:100%;object-fit:cover;display:block}}
+.sombra{{position:absolute;bottom:0;right:0;width:620px;height:150px;display:flex;align-items:flex-end;justify-content:flex-end;
+   padding:0 24px 14px;color:#fff;font-size:21px;font-weight:500;text-shadow:0 1px 3px rgba(27,42,65,.6);
+   background:radial-gradient(ellipse 100% 100% at 100% 100%,rgba(27,42,65,.88) 0%,rgba(27,42,65,.74) 35%,rgba(27,42,65,.3) 70%,rgba(27,42,65,0) 100%)}}
+.orgs .titulo{{font-family:'IBM Plex Serif',serif;font-weight:600;font-size:62px;line-height:1.08;letter-spacing:-.02em;margin-top:34px}}
+.orgs .titulo em{{font-weight:400;color:{VERDE}}}
+.orgs .sub{{font-size:30px;margin-top:14px;color:var(--sub)}}
+.orgs .sub b{{font-weight:600;color:{NAVY}}}
+.orgs .filas{{margin-top:auto}}
+.orgs .fila{{border-top:2px solid rgba(27,42,65,.22);padding:15px 0 16px;display:flex;justify-content:space-between;gap:30px;align-items:baseline}}
+.orgs .nombre{{font-family:'IBM Plex Serif',serif;font-weight:600;font-size:34px;line-height:1.15}}
+.orgs .que{{font-size:26px;line-height:1.3;margin-top:5px;color:var(--sub)}}
+.orgs .cuantas{{font-size:27px;font-weight:600;color:{VERDE};white-space:nowrap}}
+.orgs .pie{{margin-top:14px;padding-top:22px;font-size:26px}}
 """
 
 FIT = """<script>
@@ -368,6 +387,73 @@ def lista(vs, grupo, fecha):
     return slides
 
 
+# ---------- organizaciones que quizás no conoces (Lily, 21/12/2026) ----------
+ENCUADRE = {"naturaleza-momoto.jpg": "center 35%", "uros.jpg": "center 55%"}  # qué franja de la foto se ve; si no está, el centro
+
+
+def foto_del_tema(t):
+    """(ruta, crédito) de la foto del tema. No hay copia aquí: la foto sale de ESTILO_TEMA y el crédito de CREDITOS.md."""
+    sitio = os.path.join(os.path.realpath(AQUI), "..", "..", "..", "site")
+    with open(os.path.join(sitio, "index.html"), encoding="utf-8") as f:
+        m = re.search(r"'" + re.escape(t) + r"':\s*\{[^}]*foto:\s*'([^']+)'", f.read())
+    if not m:
+        sys.exit(f"Error: el tema '{t}' no tiene foto en ESTILO_TEMA (site/index.html).")
+    ruta = os.path.abspath(os.path.join(sitio, m.group(1)))
+    with open(os.path.join(sitio, "fotos", "CREDITOS.md"), encoding="utf-8") as f:
+        for fila in f:
+            c = [x.strip() for x in fila.strip().strip("|").split("|")]
+            if len(c) == 4 and c[0] == os.path.basename(ruta):
+                return ruta, f"Foto: {c[2]}, {c[3].replace('Wikimedia Commons, ', '')}"
+    sys.exit(f"Error: {os.path.basename(ruta)} no tiene fila en site/fotos/CREDITOS.md.")
+
+
+def por_organizacion(vs):
+    """[(tema, [(organización, sus vacantes)])]: temas y organizaciones en el orden de entrada.json.
+    El tema de una organización es el de su primera vacante."""
+    orgs, temas = {}, {}
+    for v in vs:
+        orgs.setdefault(limpio(v["organizacion"]), []).append(v)
+    for o, xs in orgs.items():
+        t = tema(xs[0])
+        if not t:
+            sys.exit(f"Error: '{o}' no tiene un tema conocido en 'vertical'.")
+        if not xs[0].get("que_hace"):
+            sys.exit(f"Error: a '{o}' le falta 'que_hace' en su primera vacante.")
+        temas.setdefault(t, []).append((o, xs))
+    for t, lista_ in temas.items():
+        if len(lista_) > 4:
+            sys.exit(f"Error: {t} tiene {len(lista_)} organizaciones; caben hasta 4 por tema.")
+    return list(temas.items())
+
+
+def paises_org(xs):
+    ps = list(dict.fromkeys(tr(p) for v in xs for p in (v.get("pais") or [v.get("region")]) if p))
+    return ", ".join(ps[:3]) + (f" y {len(ps) - 3} más" if len(ps) > 3 else "")
+
+
+def organizaciones(vs):
+    grupos = por_organizacion(vs)
+    total, slides = len(grupos) + 1, []
+    for i, (t, orgs) in enumerate(grupos, 1):
+        ruta, credito = foto_del_tema(t)
+        filas = "".join(
+            '<div class="fila"><div>'
+            f'<div class="nombre">{e(o)}</div><div class="que">{e(paises_org(xs))} · {e(xs[0]["que_hace"])}</div></div>'
+            f'<div class="cuantas">{len(xs)} vacante{"s" if len(xs) != 1 else ""}</div></div>' for o, xs in orgs)
+        slides.append(
+            f'<div class="s perg orgs">{cabeza("perg")}'
+            f'<div class="franja" style="height:{330 + 105 * (4 - len(orgs))}px"><img src="file://{html.escape(ruta)}" '
+            f'style="object-position:{ENCUADRE.get(os.path.basename(ruta), "center")}"><div class="sombra">{e(credito)}</div></div>'
+            '<div class="titulo">Organizaciones de la región<br><em>que quizás no conoces</em></div>'
+            f'<div class="sub"><b>{e(t[0] + t[1:].lower())}</b> · Contratando hoy</div>'
+            f'<div class="filas">{filas}</div>{pie("empleosconimpacto.com", f"{i} / {total}")}</div>')
+    slides.append(
+        f'<div class="s verde">{cabeza("verde")}<div class="big">Todas sus vacantes <em>en un solo lugar</em></div>'
+        '<div class="bajada">Síguenos para descubrir más organizaciones como estas.</div>'
+        f'{pie("empleosconimpacto.com", f"{total} / {total}")}</div>')
+    return slides
+
+
 # ---------- textos ----------
 def hashtags(vs):
     tags = ["#EmpleosConImpacto", L("#TrabajoConPropósito", "#TrabalhoComPropósito"), "#LATAM"]
@@ -437,6 +523,22 @@ def texto_grupo(vs, grupo, fecha, es_lista=False, lugar=None, cabeza=None):
     return "\n".join(partes)
 
 
+def texto_organizaciones(vs, fecha):
+    grupos = por_organizacion(vs)
+    vs = [v for _, orgs in grupos for _, xs in orgs for v in xs]
+    orgs = [x for _, os_ in grupos for x in os_]
+    partes = [f"¿Cuántas de estas {len(orgs)} organizaciones conoces?", "",
+              "No siempre son las primeras que se nos ocurren cuando buscamos trabajo con impacto. Pero están en la región, "
+              "hacen un trabajo valioso y hoy tienen vacantes abiertas.", "",
+              f"Sus {len(vs)} vacantes, en un solo lugar: {web(campana(fecha, 'organizaciones'), vs)}", ""]
+    for i, (o, xs) in enumerate(orgs, 1):
+        partes += [f"{i:02d} · {o}", f"{paises_org(xs)} · {limpio(xs[0]['que_hace'])}", ""]
+    partes += ["¿Qué otra organización de la región debería conocer más gente? Cuéntanos en los comentarios.", "",
+               invitacion(len(vs)), "",
+               "Empleos con Impacto LATAM solo difunde estas vacantes, el proceso lo lleva cada organización.", "", hashtags(vs)]
+    return "\n".join(partes)
+
+
 def texto_post(v, anio, fecha=None):
     enlace = web(campana(fecha or dt.date.today(), "post-" + slug(v["organizacion"], 20)), [v])
     lugar = ubicacion(v)
@@ -503,7 +605,7 @@ def slug(t, n=40):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("entrada")
-    ap.add_argument("--formato", choices=["carrusel", "lista", "post", "recien"], default="carrusel",
+    ap.add_argument("--formato", choices=["carrusel", "lista", "post", "recien", "organizaciones"], default="carrusel",
                     help="recien: solo el texto del post diario 'Recién publicadas', sin imágenes")
     ap.add_argument("--grupo", choices=["nuevas", "cierran"], default="nuevas")
     ap.add_argument("--fecha", default=dt.date.today().isoformat())
@@ -551,7 +653,17 @@ def main():
         else:
             salida = a.salida or os.path.join(base, fecha.strftime("%y-%m-%d"))
             os.makedirs(salida, exist_ok=True)
-            if a.formato == "lista":
+            if a.formato == "organizaciones":
+                if IDIOMA != "es":
+                    sys.exit("Error: el formato organizaciones solo está en español.")
+                carpeta = os.path.join(salida, "slides-organizaciones")
+                slides = organizaciones(vs)
+                os.makedirs(carpeta, exist_ok=True)
+                for i, s_ in enumerate(slides, 1):
+                    png(s_, os.path.join(carpeta, f"organizaciones-{i:02d}.png"), tmp)
+                open(os.path.join(salida, "texto-organizaciones.txt"), "w", encoding="utf-8").write(texto_organizaciones(vs, fecha))
+                guardar_entrada(vs, os.path.join(salida, "entrada-organizaciones.json"))
+            elif a.formato == "lista":
                 carpeta = os.path.join(salida, f"slides-{a.grupo}-lista")
                 os.makedirs(carpeta, exist_ok=True)
                 for i, s_ in enumerate(lista(vs, a.grupo, fecha), 1):

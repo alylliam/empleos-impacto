@@ -1,6 +1,6 @@
 ---
 name: post-vacante-linkedin
-description: Arma las piezas de LinkedIn de Empleos con Impacto LATAM (carrusel de vacantes nuevas, carrusel de vacantes que cierran esta semana, lista en slides o post suelto de una vacante), con imágenes 1080x1350 y el texto listo para copiar. Úsala cuando Lily pegue una vacante, un link, una captura o una ficha de Notion, o nombre varias vacantes, y pida "post", "carrusel", "lista", "publicación para LinkedIn", "armar la imagen" o similar.
+description: Arma las piezas de LinkedIn de Empleos con Impacto LATAM (carrusel de vacantes nuevas, carrusel de vacantes que cierran esta semana, lista en slides, post suelto de una vacante o post mensual de organizaciones poco conocidas), con imágenes 1080x1350 y el texto listo para copiar. Úsala cuando Lily pegue una vacante, un link, una captura o una ficha de Notion, o nombre varias vacantes, y pida "post", "carrusel", "lista", "publicación para LinkedIn", "armar la imagen" o similar; cuando pida "post de organizaciones"; y cuando pregunte qué posts puede hacer o pida ideas o propuestas de posts.
 ---
 
 # Piezas de LinkedIn de Empleos con Impacto LATAM
@@ -28,6 +28,24 @@ Decisión de Lily (3/12/2026): en LinkedIn nunca van vacantes de la ONU ni del B
 - Excluye las vacantes con Tipo de organización "ONU" o "Multilateral / Banco de Desarrollo".
 - Por si el tipo viene vacío o mal puesto, excluye también las que en Empresa/Organización digan: ONU, UN, Naciones Unidas, United Nations, PNUD, UNDP, PNUMA, UNEP, UNICEF, UNESCO, OIM, IOM, OMM, WMO, FAO, PMA, WFP, OIT, ILO, OPS, PAHO, OMS, WHO, CEPAL, ECLAC, ONU Mujeres, UN Women, ITC, BID, IDB, BID Invest, BID Lab o IDB Lab.
 
+## Cuando Lily pide ideas de posts
+
+Si pregunta "qué posts podemos hacer", "propuestas de posts" o algo parecido:
+1. Mira primero qué hay ya preparado para esa fecha en `posts-linkedin/AA-MM-DD/` y revisa que sus vacantes sigan en el sitio.
+2. **Una vez al mes, incluye entre las ideas el post de organizaciones** (Lily, 21/12/2026). Toca si en `posts-linkedin/` ninguna carpeta del mes (`AA-MM-*`) tiene un `entrada-organizaciones*.json`. Si ya hay uno este mes, no lo propongas; si ella lo pide igual, hazlo. No hay tarea automática: solo se propone cuando Lily pregunta.
+
+## Post de organizaciones (mensual)
+
+"Organizaciones de la región que quizás no conoces", diseño aprobado por Lily el 21/12/2026. Una slide por tema (lo normal: 2 temas) con hasta 4 organizaciones cada una, y la slide final verde "Todas sus vacantes en un solo lugar".
+
+1. **Buscar candidatas** en `https://empleosconimpacto.com/vacantes.json` (lo publicado hoy): organizaciones de América Latina y el Caribe, poco conocidas, con vacantes abiertas. Fuera ONU y BID, las grandes internacionales que todos conocen (WWF, Conservation International, TNC, Save the Children…) y las que ya salieron (las de todos los `posts-linkedin/*/entrada-organizaciones*.json`). Fuera también las que cierran antes del día del post.
+2. **Mostrarle a Lily unas 12**, agrupadas por tema, con país, número de vacantes y el link de cada vacante. Ella elige 8 (4 por tema). Si no hay suficientes, decirlo; no rellenar con organizaciones conocidas.
+3. **`entrada.json`**: todas las vacantes abiertas de cada organización elegida, con los campos de siempre, más `que_hace` en la primera vacante de cada una: qué hace la organización en pocas palabras, en minúscula y sacado de su propia página (nunca de memoria). El primer tema de `vertical` decide en qué slide va. Temas y organizaciones salen en el orden del archivo.
+4. **Generar** con `--formato organizaciones --fecha AAAA-MM-DD` y revisar imágenes y texto.
+5. **Armarlo el día anterior o el mismo día**: el del 22/12 se preparó el 18 y en tres días 3 de 8 organizaciones se quedaron sin vacantes. Si se armó antes, volver a revisar los números antes de publicar.
+
+Diseño fijo: pergamino; franja con la foto del tema (sale de `ESTILO_TEMA` en `site/index.html`; el crédito, de `site/fotos/CREDITOS.md`) y el crédito en blanco sobre una sombra suave; tema + "Contratando hoy"; líneas finas; número de vacantes en verde a la derecha; el sitio en el pie. **Sin** pastillas de tema, tarjetas, degradados de color, íconos ni números 01, 02 en la imagen (Lily: "muy IA"). El texto no lleva `[ESCRIBE AQUÍ TU FRASE]`: abre con "¿Cuántas de estas N organizaciones conoces?".
+
 ## Formatos
 
 | Pedido de Lily | Comando | Sale |
@@ -35,6 +53,7 @@ Decisión de Lily (3/12/2026): en LinkedIn nunca van vacantes de la ONU ni del B
 | Carrusel de vacantes nuevas | `--formato carrusel --grupo nuevas` | carrusel-nuevas.pdf, slides-nuevas/, texto-carrusel-nuevas.txt |
 | Carrusel de las que cierran esta semana | `--formato carrusel --grupo cierran` | carrusel-cierran.pdf, slides-cierran/, texto-carrusel-cierran.txt |
 | Lista en slides (post aparte) | `--formato lista --grupo nuevas` o `cierran` | slides-<grupo>-lista/ (`<grupo>-01.png`…), texto-lista-<grupo>.txt |
+| Post mensual de organizaciones | `--formato organizaciones` | slides-organizaciones/ (`organizaciones-01.png`…), texto-organizaciones.txt |
 | Post de una sola vacante | `--formato post` | una carpeta por vacante con post.png y texto.txt |
 | Post diario "Recién publicadas" (solo texto) | `--formato recien` | el texto por la consola, sin imágenes |
 
@@ -74,6 +93,7 @@ Carrusel y lista van a `posts-linkedin/AA-MM-DD/`. Los posts sueltos van a `post
    | `cierre` | AAAA-MM-DD, o `null` si Notion no tiene fecha. Nunca inventes una. |
    | `link` | Link oficial (campo Fuente), idéntico: de ahí sale el código con que el sitio la reconoce. No aparece en el texto. |
    | `complemento` | Opcional: el final del título que va en cursiva, copiado igual ("(sede en Perú)", "en el marco del ProREST del SERFOR"). El script se detiene si no coincide con el final del título. |
+   | `que_hace` | Solo en el post de organizaciones: ver esa sección. |
    | `salario` | **No se usa** (decisión de Lily, 4/12/2026): nunca pongas el salario en las piezas de LinkedIn, aunque Notion lo tenga. |
 
    `ejemplo.json` muestra el formato.

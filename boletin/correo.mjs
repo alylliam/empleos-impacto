@@ -14,7 +14,7 @@ const e = s => String(s ?? '').replace(/\s*[–—]\s*/g, ' - ').replace(/[&<>"'
 const y = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' y ' + l.at(-1);
 const n = (k, s, p) => `${k} ${k === 1 ? s : p}`;
 
-// Fecha y título en SANS (Lily, 22/12/2026): Gmail no carga la letra de la marca y ponía Georgia, pesada y con números antiguos.
+// Fecha y título en SANS (Lily, 22/12/2026): Gmail no carga la letra con remates de la marca, y la de respaldo se veía pesada.
 function fila(v, hoy) {
   const temas = (v.v || []).filter(x => COL[x]).map(x => `<span style="white-space:nowrap;margin-right:12px"><span style="display:inline-block;width:10px;height:10px;background:${COL[x]};margin-right:6px"></span>${x}</span>`).join('');
   const ps = v.p || [];

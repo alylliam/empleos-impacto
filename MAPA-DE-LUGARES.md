@@ -71,10 +71,10 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | `.claude/launch.json` | Vistas previas locales (vacío desde el 19/12) |
 | `.claude/skills` | Acceso directo a `repo/claude/skills/` (desde el 19/12 las skills viven en GitHub). Ojo: la carpeta está en iCloud; si aparece "skills 2", renombrarla a "skills" |
 | `posts-linkedin/` | Posts ya hechos (historial) y propuestas de diseño |
-| `mapa-procesos/` | Mapa de procesos: la versión vigente es el artifact que nombra `LEEME.txt` (`index.html` es su copia local: si cambia el artifact, cambiarla igual; procesos en la sección 1 y skills en la 2); `revision-manual-semanal-propuesta.md` es una propuesta del 4/12 que no se hizo (las fuentes manuales quedaron en pausa), es historial |
+| `mapa-procesos/` | Mapa de procesos: la versión vigente es el artifact que nombra `LEEME.txt` (`index.html` es su copia local: si cambia el artifact, cambiarla igual; procesos en la sección 1 y skills en la 2) |
 | `propuesta-organizaciones/` | Propuesta de la sección de organizaciones del sitio (9/12; se publicó el 10/12). Historial, no se edita |
 | `radar-mac/` | Salida de las fuentes leídas desde la Mac (se regenera sola) |
-| `archivo/` | Versiones viejas (historial, no se edita). Desde el 19/12 incluye `vista-previa/` (copia de ensayo del sitio y del boletín) y `explorador-prompt.md` |
+| `archivo/` | Versiones viejas (historial, no se edita). Desde el 19/12 incluye `vista-previa/` (copia de ensayo del sitio y del boletín) y `explorador-prompt.md`; desde el 21/12, `revision-manual-semanal-propuesta.md` (propuesta del 4/12 que no se hizo) |
 | `plan-1-ano.md` | Plan a un año |
 
 ### 4. Tareas que corren solas

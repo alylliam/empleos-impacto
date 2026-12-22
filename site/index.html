@@ -940,7 +940,9 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
 
   const conFiltros = leerURL();
   pintar();
-  if (conFiltros) irVacantes();
+  // Al cargar las vacantes, el formulario baja y Safari no corrige la posición: se vuelve a él (22/12/2026).
+  if (location.hash === '#suscripcion') $('suscripcion').scrollIntoView();
+  else if (conFiltros) irVacantes();
 })();
 </script>
 

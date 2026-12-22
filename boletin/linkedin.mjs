@@ -72,12 +72,12 @@ async function main() {
   if (!Array.isArray(datos.vacantes) || datos.vacantes.length < 20) salir('El sitio tiene muy pocas vacantes: no se arma el post.', true);
   const pub = leerActualizado(datos.actualizado);
   if (!prueba && (!pub || pub.dia !== hoy || pub.hora < 10)) salir('El Radar de la mañana todavía no publica el sitio.');
-  if (!prueba && hora >= 19) salir('Fuera del horario: el post de hoy no salió.', true);
 
   const gh = conGithub(GITHUB_TOKEN, REPO, 'linkedin');
   const guardado = await leerArchivo(gh, ARCHIVO);
   const estado = guardado?.datos || { ultimo: '', propuestas: {} };
   if (!prueba && estado.ultimo === hoy) salir('El post de hoy ya salió.');
+  if (!prueba && hora >= 19) salir('Fuera del horario: el post de hoy no salió.', true);
 
   const onu = nuncaOnuNiBid(readFileSync(join(SKILL, 'SKILL.md'), 'utf8'));
   const candidatas = recienPublicadas(datos.vacantes, hoy, v => onu(v) || !!estado.propuestas[v.u]);

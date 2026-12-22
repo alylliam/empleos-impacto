@@ -455,6 +455,24 @@ def wordpress(url, campo_titulo="title"):
 _PAL_CIERRE = r"(deadline|closing date|closing at|close[sd]? on|apply by|applications? (?:will )?close|fecha l[ií]mite|fecha m[aá]xima|plazo|cierre|hasta el|prazo|data limite|date limite|until)"
 
 
+_IDEALIST = re.compile(r"""href=["']\s*(https?://(?:ideali\.st/\w+|(?:www\.)?idealist\.org/[^"'\s]*(?:ong-empleo|nonprofit-job)/[^"'\s]+))""", re.I)
+
+
+def aviso_idealist(html_txt):
+    """Si el botón de postular lleva a un aviso de Idealist, mira ahí si sigue activo y cuándo cierra. Solo para comprobar:
+    el link de Idealist nunca se publica (decisión de Lily, 22/12/2026).
+    Devuelve None si la página no lleva a un solo aviso, o {"activa": True, False o None (no se pudo leer), "cierre": fecha o None}."""
+    links = set(_IDEALIST.findall(html_txt or ""))
+    if len(links) != 1:
+        return None
+    try:
+        t = bajar(links.pop().replace("&amp;", "&"))
+    except FalloFuente as e:
+        return {"activa": False if re.match(r"HTTP (404|410)\b", str(e)) else None, "cierre": None}
+    m = re.search(r'"validThrough"\s*:\s*"(\d{4}-\d{2}-\d{2})', t)
+    return {"activa": True if m or '"JobPosting"' in t else None, "cierre": m.group(1) if m else None}
+
+
 def _cierre_en_texto(t, formato_num="DMY"):
     if not t:
         return None

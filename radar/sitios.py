@@ -9,7 +9,7 @@ from datetime import timedelta
 import xml.etree.ElementTree as ET
 
 from util import (LARGO, FalloFuente, bajar, bajar_json, fecha_iso, fecha_texto, texto, paises_en, menciona_region, hoy)
-from plataformas import _json, _sesion, cierre_en_texto
+from plataformas import _json, _sesion, aviso_idealist, cierre_en_texto
 
 try:
     from zoneinfo import ZoneInfo
@@ -983,13 +983,23 @@ def oxfam_int():
 
 
 def companeros_salud():
-    """Compañeros en Salud (Chiapas, México; organización hermana de Partners In Health). Sin fechas de publicación."""
+    """Compañeros en Salud (Chiapas, México; organización hermana de Partners In Health). Sin fechas de publicación.
+    Su página deja puestos ya cerrados: el cierre y si sigue activo se comprueban en Idealist, donde lleva el botón de postular."""
     raiz = "https://companerosensalud.mx"
     out = []
     for m in re.finditer(r'<a class="arrow-link" href="([^"]+)"[^>]*>(.*?)</a>', bajar(raiz + "/es/vacantes"), re.S):
         url = urllib.parse.urljoin(raiz, htmlmod.unescape(m.group(1)))
         aviso = {"id": url.rstrip("/").rsplit("/", 1)[-1], "titulo": texto(m.group(2)).strip(), "url": url, "ubicacion": "México",
                  "publicado": None, "cierre": None, "descripcion": "", "sin_fechas": True}
+        try:
+            idealist = aviso_idealist(bajar(url)) or {"activa": None, "cierre": None}
+        except FalloFuente:
+            idealist = {"activa": None, "cierre": None}
+        if idealist["activa"] is False:
+            continue
+        aviso["cierre"] = idealist["cierre"]
+        if idealist["activa"] is None:
+            aviso["nota_radar"] = "No se pudo comprobar en Idealist si sigue activa ni cuándo cierra."
         aviso["detalle"] = _detalle_texto(url)
         out.append(aviso)
     return out

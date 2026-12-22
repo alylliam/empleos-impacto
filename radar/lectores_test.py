@@ -3,6 +3,7 @@ import json
 import unittest
 from unittest import mock
 
+import calidad
 import fuentes
 import plataformas as P
 import sitios as S
@@ -69,6 +70,36 @@ class PaisTest(unittest.TestCase):
         with mock.patch.object(P, "bajar_json", return_value={"result": [{"id": 1, "departmentLabel": "Mexico"}, {"id": 2}]}), \
                 mock.patch.object(P, "bamboohr", return_value=[{"id": "1", "titulo": "Tutor", "ubicacion": ""}, {"id": "2", "titulo": "Test Job 1", "ubicacion": ""}]):
             self.assertEqual([(a["id"], a["ubicacion"]) for a in fuentes._iwpr()], [("1", "América Latina")])
+
+
+class IdealistTest(unittest.TestCase):
+    """Compañeros en Salud: Idealist solo sirve para comprobar; su link nunca se publica (Lily, 22/12/2026)."""
+    RAIZ = "https://companerosensalud.mx"
+
+    def bajar(self, url, **_):
+        if url.endswith("/es/vacantes"):
+            return "".join('<a class="arrow-link" href="/es/%s">Cargo %s</a>' % (x, x) for x in ("activa", "cerrada", "bloqueada"))
+        if url.startswith(self.RAIZ):
+            return '<p>Texto</p><a href=" https://ideali.st/%s\xa0">Postular</a>' % url.rsplit("/", 1)[1]
+        if url.endswith("activa"):
+            return '<script>{"@type": "JobPosting", "validThrough": "2027-01-06"}</script>'
+        raise FalloFuente("HTTP %s (%s)" % (404 if url.endswith("cerrada") else 403, url))
+
+    def test_copia_el_cierre_deja_fuera_la_cerrada_y_avisa_si_no_pudo(self):
+        with mock.patch.object(P, "bajar", self.bajar), mock.patch.object(S, "bajar", self.bajar):
+            out = S.companeros_salud()
+        self.assertEqual([(a["id"], a["cierre"], bool(a.get("nota_radar"))) for a in out], [("activa", "2027-01-06", False), ("bloqueada", None, True)])
+        self.assertTrue(all(a["url"].startswith(self.RAIZ) for a in out))
+
+    def test_la_revision_diaria_ve_la_publicada_que_ya_cerro(self):
+        with mock.patch.object(P, "bajar", self.bajar), mock.patch.object(calidad, "bajar", self.bajar), mock.patch.object(calidad, "estado_http", return_value=200):
+            a, c = (calidad.mirar_pagina(self.RAIZ + "/es/" + x) for x in ("activa", "cerrada"))
+        self.assertEqual((a["cierre_en_pagina"], a["dice_cerrada"]), ("2027-01-06", None))
+        self.assertIn("ya no existe", c["dice_cerrada"])
+
+    def test_sin_boton_o_con_varios_avisos_no_dice_nada(self):
+        self.assertIsNone(P.aviso_idealist('<a href="https://www.idealist.org/es/ong/x">Idealist</a>'))
+        self.assertIsNone(P.aviso_idealist('<a href="https://ideali.st/a">1</a><a href="https://ideali.st/b">2</a>'))
 
 
 class AldeasTest(unittest.TestCase):

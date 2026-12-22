@@ -79,3 +79,12 @@ for nombre, url in (("AECID", "https://www.aecid.gob.es/activos"),):
         print("certific.  %-13s OK: %d caracteres (%ds)" % (nombre, len(bajar(url)), time.time() - t), flush=True)
     except FalloFuente as e:
         print("certific.  %-13s FALLA: %s" % (nombre, str(e)[:80]), flush=True)
+
+# Idealist: el Radar lo abre solo para comprobar los avisos de Compañeros en Salud (plataformas.aviso_idealist).
+t = time.time()
+try:
+    avisos = next(f for f in fuentes.FUENTES if f["prefijo"] == "ces")["leer"]()
+    print("idealist   %-13s %d activos, %d sin poder comprobar (%ds)" % (
+        "ces", len(avisos), sum(1 for a in avisos if a.get("nota_radar")), time.time() - t), flush=True)
+except FalloFuente as e:
+    print("idealist   %-13s FALLA: %s" % ("ces", str(e)[:80]), flush=True)

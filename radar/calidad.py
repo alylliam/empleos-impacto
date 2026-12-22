@@ -21,7 +21,7 @@ import re
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 
-from plataformas import cierre_en_texto
+from plataformas import aviso_idealist, cierre_en_texto
 from util import bajar, estado_http, norm, texto
 
 PUBLICADAS = {"Nueva", "Abierta", "Cierra en 7 días", "Cierra en 2 días"}
@@ -118,13 +118,19 @@ def mirar_pagina(url):
     if codigo != 200:
         return info
     try:
-        t = texto(bajar(url, tiempo=30, intentos=1))
+        pagina = bajar(url, tiempo=30, intentos=1)
+        t = texto(pagina)
     except Exception as e:  # noqa: BLE001
         info["extracto"] = "No pude leer la página: %s" % str(e)[:100]
         return info
     info["cierre_en_pagina"] = cierre_en_texto(t[:20000])
     m = _CERRADA.search(t)
     info["dice_cerrada"] = m.group(0) if m else None
+    idealist = aviso_idealist(pagina)  # la página puede seguir en línea aunque el aviso donde se postula ya no exista
+    if idealist:
+        info["cierre_en_pagina"] = idealist["cierre"] or info["cierre_en_pagina"]
+        if idealist["activa"] is False:
+            info["dice_cerrada"] = "el botón de postular lleva a un aviso que ya no existe"
     info["extracto"] = t[:1200]
     return info
 

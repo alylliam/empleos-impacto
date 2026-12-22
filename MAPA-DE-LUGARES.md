@@ -76,6 +76,8 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | `radar-mac/` | Salida de las fuentes leídas desde la Mac (se regenera sola) |
 | `archivo/` | Versiones viejas (historial, no se edita). Desde el 19/12 incluye `vista-previa/` (copia de ensayo del sitio y del boletín) y `explorador-prompt.md`; desde el 21/12, `revision-manual-semanal-propuesta.md` (propuesta del 4/12 que no se hizo) |
 | `plan-1-ano.md` | Plan a un año |
+| `datos-privados/` | Copia en la Mac del repo privado `empleos-respaldo` (la caja fuerte, ver sección 5) y, en `mercado/`, los datos de mercado que se juntan en privado. Nada de aquí va al repo público |
+| `revision-sitio-21-12/` | Dos capturas del sitio (temas y créditos) de la revisión del 21/12. Historial, no se edita |
 
 ### 4. Tareas que corren solas
 
@@ -84,11 +86,12 @@ No se cambia el historial: corridas pasadas del Radar, vacantes ya cerradas o de
 | Radar de empleos (nuevo), `trig_012Kmt4CcsMkCjKXE87kVEbk` | Nube, lunes a viernes 10:00 y 16:00 | `radar/INSTRUCCIONES-CLAUDE.md` desde el repo |
 | Explorador de organizaciones, `trig_01YMtv6z8Rp78g9Y1DWZaDyU` | Nube, ARCHIVADA el 19/12 (no servía; desde el 20/12 las tandas se hacen con Lily con la skill `buscar-organizaciones`). No se reactiva | Su prompt quedó en `archivo/explorador-prompt.md` (carpeta local) |
 | bandeja-de-vacantes | Mac, lunes a viernes 15:00 (1 h antes del Radar de las 16:00; la de las 9:00 se quitó el 21/12) | `repo/claude/tareas/bandeja-de-vacantes.md` (baja lo último antes; tiene adentro la receta de carga a mano, única copia) |
-| fuentes-desde-la-mac | Mac, lunes y jueves | `repo/claude/tareas/fuentes-desde-la-mac.md`, `radar/bloqueadas.py` e INSTRUCCIONES-CLAUDE.md |
-| carruseles-del-lunes | Mac, viernes | `repo/claude/tareas/carruseles-del-lunes.md` y skill post-vacante-linkedin |
+| fuentes-desde-la-mac | Mac, lunes y jueves 14:00 Chile | `repo/claude/tareas/fuentes-desde-la-mac.md`, `radar/bloqueadas.py` e INSTRUCCIONES-CLAUDE.md |
+| carruseles-del-lunes | Mac, viernes 12:00 Chile | `repo/claude/tareas/carruseles-del-lunes.md` y skill post-vacante-linkedin |
 | mejora-continua | Mac, viernes 16:30 Chile (13:30 hora de la Mac); el primer viernes del mes suma la revisión del mes | `repo/claude/tareas/mejora-continua.md`, `claude/unicos.json`, este mapa; escribe en la base Mejora continua |
 | lista-cierran-28-12 | Mac, una vez: mié 23/12 17:00 Chile (post del lun 28/12, feriado de Lily) | Skill post-vacante-linkedin |
-| revisar-fuentes-pendientes-21-12 | Mac, una vez: lun 21/12 17:00 hora de la Mac. HECHA: Lily decidió todo ese día | Ficha técnica, Organizaciones propuestas, `radar/fuentes.py`, `radar/vigilancia.py` y sus lectores (`radar/lectores_test.py`) |
+| revision-boletin-28-12 | Mac, una vez: lun 28/12 11:00 Chile (8:00 hora de la Mac). Pregunta a Lily si sigue aprobando la muestra del boletín | Su texto vive en la tarea de la Mac; `REVISAR_HASTA` en `boletin.yml` |
+| dmarc-cuarentena-07-02 | Mac, una vez: lun 8/2/2027 9:00 Chile (6:00 hora de la Mac). Recuerda a Lily pasar DMARC a cuarentena y pide su OK | Su texto vive en la tarea de la Mac; DNS en Cloudflare |
 | LinkedIn - Recién publicadas (`linkedin.yml`) | GitHub, lunes a viernes tras la publicación de la mañana (respaldo 12:30 Chile) | `boletin/linkedin.mjs`, `vacantes.json` del sitio, lista "Nunca ONU ni BID" de la skill y `generar.py --formato recien`; deja `recien/AA-MM-DD.txt` en la rama `boletin-estado` |
 | Recordatorio "Subir Recién publicadas a LinkedIn" (Google Calendar de Lily, no es tarea de Claude) | Lunes a viernes 12:45 Chile, aviso en el celular y la Mac | Evento repetido con el link a la carpeta LinkedIn de Drive. Si cambia la hora del post, cambiar también este evento |
 | recien-a-drive (launchd, no es tarea de Claude) | Mac, lunes a viernes 11:30, 12:30, 14:00 y 17:00 Chile (si dormía, al despertar) | `scripts/recien-a-drive.sh`: baja el texto del día y lo deja en Drive, LinkedIn/AA-MM-DD/recien-publicadas.txt, y avisa en la pantalla con un botón "Abrir el post" (si no hay post, solo una notificación). macOS no deja a launchd leer Documentos: corre una **copia** en `~/Library/Application Support/empleos-impacto/`; si cambias el script, vuelve a copiarlo. Horario en `~/Library/LaunchAgents/com.empleosconimpacto.recien-a-drive.plist`; registro en `~/Library/Logs/recien-a-drive.log` |

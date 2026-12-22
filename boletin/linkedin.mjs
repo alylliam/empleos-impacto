@@ -9,7 +9,7 @@
 //   4. Arma el texto con generar.py --formato recien y lo deja en recien/AA-MM-DD.txt de la rama boletin-estado.
 //      Con las mismas vacantes dibuja la imagen (Lily, 22/12/2026) y la deja en recien/AA-MM-DD.png. Si la imagen falla,
 //      el texto sale igual, lo dice al final y la corrida termina en error para que llegue el aviso.
-//      La Mac copia los dos a Drive (scripts/recien-a-drive.sh): LinkedIn/AA-MM-DD/recien-publicadas.txt y .png.
+//      La Mac copia los dos a Drive (scripts/recien-a-drive.sh): LinkedIn/AA-MM-DD/recien-publicadas/recien-publicadas.txt y .png.
 //   MODO=auto   → lo normal. MODO=prueba → arma el texto igual, aunque ya haya salido hoy, y no marca nada como propuesto.
 import { spawnSync } from 'node:child_process';
 import { existsSync, readFileSync, writeFileSync, mkdtempSync } from 'node:fs';

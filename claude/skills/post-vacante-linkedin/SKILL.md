@@ -57,7 +57,7 @@ Diseño fijo: pergamino; franja con la foto del tema (sale de `ESTILO_TEMA` en `
 | Post de una sola vacante | `--formato post` | una carpeta por vacante con post.png y texto.txt |
 | Post diario "Recién publicadas" | `--formato recien --imagen <ruta>.png` | el texto por la consola y la imagen de una slide en esa ruta (sin `--imagen`, solo el texto) |
 
-**"Recién publicadas"** (21/12/2026): post diario con texto y una imagen de una sola slide (la imagen, desde el 22/12/2026), sin frase de Lily (la primera línea es "Recién publicadas · fecha"). No se arma a mano: cada mañana GitHub lo arma (`boletin/linkedin.mjs`, que lee la lista "Nunca ONU ni BID" de esta skill) y la Mac lo deja en Drive (LinkedIn/AA-MM-DD/recien-publicadas.txt y recien-publicadas.png) para que Lily lo suba.
+**"Recién publicadas"** (21/12/2026): post diario con texto y una imagen de una sola slide (la imagen, desde el 22/12/2026), sin frase de Lily (la primera línea es "Recién publicadas · fecha"). No se arma a mano: cada mañana GitHub lo arma (`boletin/linkedin.mjs`, que lee la lista "Nunca ONU ni BID" de esta skill) y la Mac lo deja en Drive (LinkedIn/AA-MM-DD/recien-publicadas/recien-publicadas.txt y recien-publicadas.png) para que Lily lo suba.
 
 Diseño de la imagen (aprobado por Lily el 22/12/2026): pergamino, líneas finas, el tema escrito en verde a la derecha y su color en una franja lisa pegada al borde izquierdo; cada vacante lleva organización, lugar, modalidad y cierre. **Sin** foto, pastillas, cuadros ni degradados (Lily: "se ve muy IA"). Si los títulos son largos, la letra se achica sola.
 

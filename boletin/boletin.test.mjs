@@ -196,6 +196,18 @@ test('Recién publicadas: lee la lista "Nunca ONU ni BID" de la skill y revisa l
   assert.ok(problema({ http: '200', dice_cerrada: 'no longer accepting' }, h));
   assert.ok(problema({ http: '200', cierre_en_pagina: '2026-12-20' }, h) && !problema({ http: '200', cierre_en_pagina: '2026-12-21' }, h));
 });
+test('imagen de Recién publicadas: lleva cada vacante, su modalidad y el color de su tema', async () => {
+  const { spawnSync } = await import('node:child_process');
+  const py = `import sys, datetime as dt
+sys.path.insert(0, sys.argv[1])
+import generar as g
+v = dict(titulo='Cargo <1>', organizacion='Org', pais=['Perú'], modalidad='Híbrido', vertical=['Agro'], cierre=None, link='x')
+print(g.PASTILLA['Agro']); print(g.recien([v, {**v, 'vertical': [], 'modalidad': None}], dt.date(2026, 12, 22)))`;
+  const r = spawnSync('python3', ['-B', '-c', py, new URL('../claude/skills/post-vacante-linkedin', import.meta.url).pathname], { encoding: 'utf8' });
+  assert.equal(r.status, 0, r.stderr);
+  const [color, ...html] = r.stdout.split('\n'), h = html.join('\n');
+  assert.ok(h.includes('Cargo &lt;1&gt;') && h.includes('Perú · Híbrido') && h.includes('2 vacantes') && h.includes('background:' + color));
+});
 test('link de los posts de LinkedIn: generar.py y el sitio reconocen las mismas vacantes', async () => {
   const { spawnSync } = await import('node:child_process');
   const { mkdtempSync, writeFileSync } = await import('node:fs');

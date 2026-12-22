@@ -55,9 +55,13 @@ Diseño fijo: pergamino; franja con la foto del tema (sale de `ESTILO_TEMA` en `
 | Lista en slides (post aparte) | `--formato lista --grupo nuevas` o `cierran` | slides-<grupo>-lista/ (`<grupo>-01.png`…), texto-lista-<grupo>.txt |
 | Post mensual de organizaciones | `--formato organizaciones` | slides-organizaciones/ (`organizaciones-01.png`…), texto-organizaciones.txt |
 | Post de una sola vacante | `--formato post` | una carpeta por vacante con post.png y texto.txt |
-| Post diario "Recién publicadas" (solo texto) | `--formato recien` | el texto por la consola, sin imágenes |
+| Post diario "Recién publicadas" | `--formato recien --imagen <ruta>.png` | el texto por la consola y la imagen de una slide en esa ruta (sin `--imagen`, solo el texto) |
 
-**"Recién publicadas"** (21/12/2026): post diario solo de texto, sin frase de Lily (la primera línea es "Recién publicadas · fecha"). No se arma a mano: cada mañana GitHub lo arma (`boletin/linkedin.mjs`, que lee la lista "Nunca ONU ni BID" de esta skill) y la Mac lo deja en Drive (LinkedIn/AA-MM-DD/recien-publicadas.txt) para que Lily lo copie.
+**"Recién publicadas"** (21/12/2026): post diario con texto y una imagen de una sola slide (la imagen, desde el 22/12/2026), sin frase de Lily (la primera línea es "Recién publicadas · fecha"). No se arma a mano: cada mañana GitHub lo arma (`boletin/linkedin.mjs`, que lee la lista "Nunca ONU ni BID" de esta skill) y la Mac lo deja en Drive (LinkedIn/AA-MM-DD/recien-publicadas.txt y recien-publicadas.png) para que Lily lo suba.
+
+Diseño de la imagen (aprobado por Lily el 22/12/2026): pergamino, líneas finas, el tema escrito en verde a la derecha y su color en una franja lisa pegada al borde izquierdo; cada vacante lleva organización, lugar, modalidad y cierre. **Sin** foto, pastillas, cuadros ni degradados (Lily: "se ve muy IA"). Si los títulos son largos, la letra se achica sola.
+
+Si Lily pide cambiar una vacante del post del día: corregir el texto y la imagen en Drive y sumar el link de la nueva a `propuestas` en `estado-linkedin.json` (rama `boletin-estado`), para que no se repita.
 
 Opciones extra (8/12/2026):
 - `--lugar "México"`: carrusel por país o región. La portada dice "N vacantes en México", los archivos llevan el lugar en el nombre (`slides-nuevas-mexico/`). La línea del link dice "Las N vacantes en México, en un solo lugar" y, cuando ya no quede ninguna, el sitio muestra primero las de México.

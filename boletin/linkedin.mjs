@@ -7,10 +7,12 @@
 //   2. Saca ONU y BID (la lista vive solo en la skill post-vacante-linkedin) y las que ya se propusieron otro día.
 //   3. Abre cada link en el momento (radar/calidad.py: mirar_pagina) y deja fuera las que no abren o dicen cerrada.
 //   4. Arma el texto con generar.py --formato recien y lo deja en recien/AA-MM-DD.txt de la rama boletin-estado.
-//      La Mac lo copia sola a Drive (scripts/recien-a-drive.sh): LinkedIn/AA-MM-DD/recien-publicadas.txt (Lily, 21/12/2026).
+//      Con las mismas vacantes dibuja la imagen (Lily, 22/12/2026) y la deja en recien/AA-MM-DD.png. Si la imagen falla,
+//      el texto sale igual, lo dice al final y la corrida termina en error para que llegue el aviso.
+//      La Mac copia los dos a Drive (scripts/recien-a-drive.sh): LinkedIn/AA-MM-DD/recien-publicadas.txt y .png.
 //   MODO=auto   → lo normal. MODO=prueba → arma el texto igual, aunque ya haya salido hoy, y no marca nada como propuesto.
 import { spawnSync } from 'node:child_process';
-import { readFileSync, writeFileSync, mkdtempSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -89,30 +91,37 @@ async function main() {
     });
   }
 
-  let cuerpo;
+  let cuerpo, imagen = null;
   if (!elegidas.length) {
     cuerpo = `Hoy no hay vacantes recién publicadas que pasen la revisión (sin ONU ni BID, publicadas hace 2 días o menos y con el link abierto).`;
   } else {
-    const dir = mkdtempSync(join(tmpdir(), 'recien-')), entrada = join(dir, 'entrada.json');
+    const dir = mkdtempSync(join(tmpdir(), 'recien-')), entrada = join(dir, 'entrada.json'), png = join(dir, 'recien.png');
     writeFileSync(entrada, JSON.stringify(elegidas.map(comoEntrada)));
     const r = spawnSync('python3', [join(SKILL, 'generar.py'), entrada, '--formato', 'recien', '--fecha', hoy], { encoding: 'utf8' });
     if (r.status !== 0) salir('generar.py falló: ' + r.stderr, true);
+    const d = spawnSync('python3', [join(SKILL, 'generar.py'), entrada, '--formato', 'recien', '--fecha', hoy, '--imagen', png], { encoding: 'utf8', timeout: 180000 });
+    if (d.status === 0 && existsSync(png)) imagen = readFileSync(png);
+    else console.error('La imagen no salió: ' + (d.stderr || d.error || ''));
     cuerpo = 'Copia desde la línea "Recién publicadas" hasta los hashtags y súbelo a LinkedIn.\n\n' + r.stdout.trim()
       + '\n\n---\nPara que las revises (no va en el post), el aviso de cada una:\n' + elegidas.map(v => `- ${v.t} - ${v.o}: ${v.u}`).join('\n');
   }
   if (fuera.length) cuerpo += '\n\n---\nQuedaron fuera porque el link ya no sirve (revísalas en Notion):\n' + fuera.map(x => '- ' + x).join('\n');
   if (sinMirar.length) cuerpo += '\n\n---\nQuedaron fuera porque su sitio no dejó revisarlas hoy (no es un error, no hay que hacer nada):\n' + sinMirar.map(x => '- ' + x).join('\n');
-  const archivo = `recien/${hoy.slice(2)}.txt`;
+  const sinImagen = elegidas.length > 0 && !imagen;
+  if (sinImagen) cuerpo += '\n\n---\nLa imagen de hoy no salió. El texto sí sirve; pídele a Claude la imagen.';
+  // La imagen va primero: cuando la Mac encuentra el texto, la imagen ya está.
+  const archivo = `recien/${hoy.slice(2)}.txt`, archivoPng = `recien/${hoy.slice(2)}.png`;
+  if (imagen) await guardarArchivo(gh, archivoPng, imagen, await shaDe(gh, archivoPng), 'Recién publicadas (imagen) ' + hoy);
   await guardarArchivo(gh, archivo, cuerpo + '\n', await shaDe(gh, archivo), 'Recién publicadas ' + hoy);
   console.log(cuerpo);
-  if (prueba) salir(`Prueba: texto guardado en ${archivo}, no se marcó nada como propuesto.`);
+  if (prueba) salir(`Prueba: texto ${imagen ? 'e imagen guardados' : 'guardado (sin imagen)'} en ${archivo}, no se marcó nada como propuesto.`, sinImagen);
 
   estado.ultimo = hoy;
   for (const v of elegidas) estado.propuestas[v.u] = hoy;
   const viejo = restar(hoy, 30);
   for (const u in estado.propuestas) if (estado.propuestas[u] < viejo) delete estado.propuestas[u];
   await guardarArchivo(gh, ARCHIVO, estado, guardado?.sha, 'Recién publicadas ' + hoy);
-  salir(`Texto guardado en ${archivo} con ${elegidas.length} vacantes.`);
+  salir(`Texto ${imagen ? 'e imagen guardados' : 'guardado (sin imagen)'} en ${archivo} con ${elegidas.length} vacantes.`, sinImagen);
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) await main();

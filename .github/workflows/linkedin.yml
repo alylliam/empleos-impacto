@@ -1,6 +1,7 @@
 name: LinkedIn - Recién publicadas
-# Post diario de LinkedIn "Recién publicadas" (pedido de Lily, 21/12/2026): deja el texto en recien/AA-MM-DD.txt de la rama
-# boletin-estado y la Mac lo copia a Drive (scripts/recien-a-drive.sh). Lily lo copia y lo sube.
+# Post diario de LinkedIn "Recién publicadas" (pedido de Lily, 21/12/2026): deja el texto y la imagen en recien/AA-MM-DD.txt y .png
+# de la rama boletin-estado y la Mac los copia a Drive (scripts/recien-a-drive.sh). Lily los sube.
+# La imagen se dibuja con el Google Chrome que ya trae ubuntu-latest.
 # Lo arranca actualizar.yml al terminar de publicar; boletin/linkedin.mjs decide si toca (lunes a viernes, una vez al día,
 # después de la publicación del Radar de la mañana). La corrida de las 12:30 es por si GitHub no lo arrancó.
 on:
@@ -35,7 +36,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
       - if: failure() && inputs.modo != 'prueba'
         run: |
-          t="LinkedIn: no salió Recién publicadas"
+          t="LinkedIn: no salió completo Recién publicadas"
           [ -n "$(gh issue list --state open --search "\"$t\" in:title" --json number -q '.[].number')" ] || gh issue create --title "$t" --assignee alylliam --body "Revisa el registro: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
         env:
           GH_TOKEN: ${{ github.token }}

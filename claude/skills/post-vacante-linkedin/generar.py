@@ -19,6 +19,8 @@ Formatos:
   organizaciones -> "Organizaciones de la región que quizás no conoces": una slide por tema con la foto
               del tema en el sitio y hasta 4 organizaciones, + slide final, y su texto (Lily, 21/12/2026).
               Cada vacante lleva además que_hace: qué hace la organización, en pocas palabras
+  recien   -> post diario "Recién publicadas": el texto por la consola y, con --imagen ruta.png, su imagen
+              de una sola slide (Lily, 22/12/2026)
 Grupos (carrusel y lista):
   nuevas   -> portada y cierre en verde
   cierran  -> portada y cierre en navy ("cierran esta semana")
@@ -27,10 +29,12 @@ Diseño: fondos navy, verde y pergamino; títulos en IBM Plex Serif y datos en
 Familjen Grotesk; el tema va en una pastilla de color y los datos toman ese
 color; la fecha de cierre resalta en navy.
 """
-import argparse, datetime as dt, html, json, os, re, subprocess, sys, tempfile, unicodedata
+import argparse, datetime as dt, html, json, os, re, shutil, subprocess, sys, tempfile, unicodedata
 from urllib.parse import quote
 
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+if not os.path.exists(CHROME):  # en GitHub (Linux), donde se dibuja la imagen diaria de "Recién publicadas"
+    CHROME = shutil.which("google-chrome") or shutil.which("chromium") or CHROME
 AQUI = os.path.dirname(os.path.abspath(__file__))
 # generar.py vive en repo/claude/skills/post-vacante-linkedin (GitHub); el proyecto es la carpeta que contiene repo/.
 PROYECTO = os.path.abspath(os.path.join(os.path.realpath(AQUI), "..", "..", "..", ".."))
@@ -228,6 +232,16 @@ h1 em{{font-style:italic;font-weight:400;color:var(--sub)}}
 .orgs .que{{font-size:26px;line-height:1.3;margin-top:5px;color:var(--sub)}}
 .orgs .cuantas{{font-size:27px;font-weight:600;color:{VERDE};white-space:nowrap}}
 .orgs .pie{{margin-top:14px;padding-top:22px;font-size:26px}}
+.recien{{--k:1;padding-top:70px}}
+.recien .titulo{{font-size:80px;margin-top:36px}}
+.recien .sub{{font-size:32px}}
+.recien .cuerpo{{margin:auto 0}}
+.recien .fila{{position:relative;padding:calc(16px*var(--k)) 0 calc(18px*var(--k));gap:36px}}
+.recien .franja-tema{{position:absolute;left:-80px;top:0;bottom:0;width:44px}}
+.recien .nombre{{font-size:calc(34px*var(--k));text-wrap:balance}}
+.recien .que{{font-size:calc(25px*var(--k))}}
+.recien .que b{{font-weight:600;color:{NAVY}}}
+.recien .cuantas{{font-size:25px}}
 """
 
 FIT = """<script>
@@ -385,6 +399,37 @@ def lista(vs, grupo, fecha):
             f'{pie("empleosconimpacto.com", f"{idx} / {total}")}</div>')
     slides.append(final(grupo, f"{total} / {total}", fondo="navy"))
     return slides
+
+
+# ---------- recién publicadas (Lily, 22/12/2026) ----------
+AJUSTE_RECIEN = """<script>
+document.fonts.ready.then(()=>{const s=document.querySelector(".recien"),f=s.querySelector(".cuerpo");let k=1;
+ while((s.scrollHeight>1350||f.offsetTop-s.querySelector(".sub").offsetTop<70)&&k>.6){k-=.02;s.style.setProperty("--k",k);}});
+</script>"""
+
+
+def recien(vs, fecha):
+    """La imagen del post diario: una sola slide en pergamino, con líneas finas, el tema escrito a la derecha y su color
+    en una franja lisa pegada al borde izquierdo. Sin pastillas, cuadros ni degradados (Lily: "se ve muy IA").
+    Si los títulos son largos, la letra de la lista se achica sola hasta que todo entre."""
+    filas = []
+    for v in vs:
+        t = tema(v)
+        lugar = ", ".join(e(tr(p)) for p in (v.get("pais") or [])) or e(tr(v.get("region") or ""))
+        meta = [lugar, e(tr(v.get("modalidad") or ""))]
+        if v.get("cierre"):
+            meta.append(cierra_txt(dt.date.fromisoformat(v["cierre"]), fecha.year))
+        filas.append(
+            f'<div class="fila"><div class="franja-tema" style="background:{PASTILLA.get(t, NEUTRA)}"></div>'
+            f'<div><div class="nombre">{e(v["titulo"])}</div><div class="que"><b>{e(v["organizacion"])}</b><br>'
+            f'{" · ".join(x for x in meta if x)}</div></div><div class="cuantas">{tr(t) if t else ""}</div></div>')
+    n = len(vs)
+    cuantas = f'{n} {L("vacante" if n == 1 else "vacantes", "vaga" if n == 1 else "vagas")}'
+    return (f'<div class="s perg orgs recien">{cabeza("perg")}'
+            f'<div class="titulo">{L("Recién <em>publicadas</em>", "Recém <em>publicadas</em>")}</div>'
+            f'<div class="sub"><b>{fecha_txt(fecha, con_dia=True)}</b> · {cuantas}</div>'
+            f'<div class="cuerpo">{"".join(filas)}</div>'
+            f'{pie(L("Todas las vacantes, en un solo lugar", "Todas as vagas, em um só lugar"), "empleosconimpacto.com")}</div>{AJUSTE_RECIEN}')
 
 
 # ---------- organizaciones que quizás no conoces (Lily, 21/12/2026) ----------
@@ -606,7 +651,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("entrada")
     ap.add_argument("--formato", choices=["carrusel", "lista", "post", "recien", "organizaciones"], default="carrusel",
-                    help="recien: solo el texto del post diario 'Recién publicadas', sin imágenes")
+                    help="recien: el texto del post diario 'Recién publicadas' y, con --imagen, su imagen")
+    ap.add_argument("--imagen", help="Solo con --formato recien: ruta del PNG de la imagen diaria")
     ap.add_argument("--grupo", choices=["nuevas", "cierran"], default="nuevas")
     ap.add_argument("--fecha", default=dt.date.today().isoformat())
     ap.add_argument("--salida")
@@ -634,8 +680,11 @@ def main():
             print(f"Aviso: '{limpio(v['titulo'])}' ya cerró ({v['cierre']}).", file=sys.stderr)
     base = os.path.join(PROYECTO, "posts-linkedin")
     hechos = []
-    if a.formato == "recien":  # 21/12/2026: lo arma GitHub cada mañana (boletin/linkedin.mjs); sin imágenes ni Chrome
-        print(texto_grupo(vs, "recien", fecha, cabeza="Recién publicadas"))
+    if a.formato == "recien":  # 21/12/2026: lo arma GitHub cada mañana (boletin/linkedin.mjs). Con --imagen dibuja también el PNG (22/12/2026)
+        print(texto_grupo(vs, "recien", fecha, cabeza="Recién publicadas"), flush=True)
+        if a.imagen:
+            with tempfile.TemporaryDirectory() as tmp:
+                png(recien(vs, fecha), os.path.abspath(a.imagen), tmp)
         return
 
     avisar_si_no_esta(vs)

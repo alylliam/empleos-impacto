@@ -648,7 +648,7 @@ form.busca select,.toolbar select,.pager select{background-image:url("data:image
     nums.forEach(p => { if (p - prev > 1) bot += '<span aria-hidden="true">…</span>'; bot += `<button type="button" class="pg${p === pagina ? ' on' : ''}" data-p="${p}" aria-label="Página ${p}"${p === pagina ? ' aria-current="page"' : ''}>${p}</button>`; prev = p; });
     const titulo = correo ? `${l.length === 1 ? '1 vacante' : l.length + ' vacantes'}${correo.pronto.length ? ': nuevas desde el ' + corta(correo.desde) + ' y las que cierran pronto' : (l.length === 1 ? ' nueva' : ' nuevas') + ' desde el ' + corta(correo.desde)}`
       : sinPost ? (post.codigos.length === 1 ? 'La vacante ya no está disponible' : 'Las vacantes ya no están disponibles')
-      : postVivo() ? `${l.length === 1 ? '1 vacante' : l.length + ' vacantes'} de nuestro post de LinkedIn`
+      : postVivo() ? (post.codigos.length === 1 ? 'La vacante de nuestro post' : 'Las vacantes de nuestro post') // sin número: las vacantes se cierran y el post no cambia (Lily, 22/12/2026)
       : `${l.length === 1 ? '1 vacante' : l.length + ' vacantes'}${sus ? ' según tu suscripción' : ''}`;
     // Del correo: si alguna ya no está (cerró, se descartó o cambió en Notion), se dice sin adivinar por qué; y un enlace a todas las abiertas que calzan con la suscripción.
     let nota = '';

@@ -37,5 +37,35 @@ class UnicefLista(unittest.TestCase):
         self.assertEqual([(a["id"], a["cierre"]) for a in avisos], [("00137317", "2027-01-05"), ("00139977", "2027-01-10")])
 
 
+class CierreConHora(unittest.TestCase):
+    """23/12/2026: Oracle y Dayforce dan la hora en UTC; de madrugada en Chile, el último día es el anterior."""
+
+    def test_el_salvador_en_el_lector_de_oracle(self):
+        import plataformas
+        original = plataformas.bajar_json
+        plataformas.bajar_json = lambda url, **k: {"items": [{"ExternalPostedEndDate": "2027-01-01T05:55:00+00:00"}]}
+        try:
+            aviso = {"ubicacion": "San Salvador (SV)", "publicado": "2026-12-20"}
+            plataformas._oracle_detalle("https://x/", "CX_1", "18468")(aviso)
+        finally:
+            plataformas.bajar_json = original
+        self.assertEqual((aviso["cierre"], aviso["publicado"]), ("2026-12-31", "2026-12-20"))
+
+    def test_horas_de_cierre(self):
+        from util import cierre_iso
+        for valor, dia in (("2027-01-02T04:59:00+00:00", "2027-01-01"),   # PNUD: 23:59 de Nueva York
+                           ("2027-01-09T06:00:00+00:00", "2027-01-08"),   # medianoche de Costa Rica
+                           ("2027-01-01T00:00:00+00:00", "2026-12-31"),   # 21:00 en Chile del 31
+                           ("2027-07-02T05:59:00Z", "2027-07-01"),        # invierno en Chile
+                           ("2027-01-06T23:00:00+00:00", "2027-01-06"),   # de día o de noche: el mismo día
+                           ("2027-01-31T13:26:00+00:00", "2027-01-31"),
+                           ("2027-01-06", "2027-01-06"), (None, None)):
+            self.assertEqual(cierre_iso(valor), dia, valor)
+
+    def test_la_publicacion_no_cambia(self):
+        from util import fecha_iso
+        self.assertEqual(fecha_iso("2027-01-01T05:55:00+00:00"), "2027-01-01")
+
+
 if __name__ == "__main__":
     unittest.main()

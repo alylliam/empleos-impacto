@@ -11,7 +11,7 @@ import re
 import urllib.request
 import xml.etree.ElementTree as ET
 
-from util import (LARGO, UA, FalloFuente, bajar, bajar_json, fecha_iso, fecha_texto, texto, workday_fecha,
+from util import (LARGO, UA, FalloFuente, bajar, bajar_json, cierre_iso, fecha_iso, fecha_texto, texto, workday_fecha,
                   ISO_A_PAIS, paises_en)
 
 
@@ -216,7 +216,7 @@ def dayforce(empresa, tablero="CANDIDATEPORTAL"):
                         "url": "%s/en-US/%s/%s/jobs/%s" % (raiz, empresa, tablero, j["jobPostingId"]),
                         "ubicacion": " / ".join(filter(None, (l.get("formattedAddress") for l in locs))), "paises": list(dict.fromkeys(paises)),
                         "remoto": bool(j.get("hasVirtualLocation")), "publicado": fecha_iso(j.get("postingStartTimestampUTC")),
-                        "cierre": fecha_iso(j.get("postingExpiryTimestampUTC")) or cierre_en_texto(desc, "MDY"), "descripcion": desc})
+                        "cierre": cierre_iso(j.get("postingExpiryTimestampUTC")) or cierre_en_texto(desc, "MDY"), "descripcion": desc})
         desde += len(d["jobPostings"])
         if not d["jobPostings"] or desde >= d.get("maxCount", 0):
             return out
@@ -414,7 +414,7 @@ def oracle_hcm(servidor, sitio):
                 "ubicacion": "%s (%s)" % (r.get("PrimaryLocation") or "", iso),
                 "paises": [ISO_A_PAIS[iso]] if iso in ISO_A_PAIS else None,
                 "remoto": iso == "U2" or "home" in (r.get("PrimaryLocation") or "").lower(),
-                "publicado": fecha_iso(r.get("PostedDate")), "cierre": fecha_iso(r.get("PostingEndDate")),
+                "publicado": fecha_iso(r.get("PostedDate")), "cierre": cierre_iso(r.get("PostingEndDate")),
                 "descripcion": texto(r.get("ShortDescriptionStr"), 800),
             }
             aviso["detalle"] = _oracle_detalle(base, sitio, r["Id"])
@@ -430,7 +430,7 @@ def _oracle_detalle(base, sitio, id_):
         url = (base + 'recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%%22%s%%22,siteNumber=%s' % (id_, sitio))
         d = bajar_json(url)
         it = (d.get("items") or [{}])[0]
-        a["cierre"] = fecha_iso(it.get("ExternalPostedEndDate")) or a.get("cierre")
+        a["cierre"] = cierre_iso(it.get("ExternalPostedEndDate")) or a.get("cierre")
         partes = [it.get(k) or "" for k in ("ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr")]
         a["descripcion"] = texto(" ".join(partes), LARGO)
         a["lugar"] = it.get("PrimaryLocation") or a["ubicacion"]

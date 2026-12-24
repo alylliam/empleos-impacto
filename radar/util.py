@@ -215,6 +215,17 @@ def fecha_iso(valor, zona=None):
     return fecha_texto(v)
 
 
+def cierre_iso(valor):
+    """Último día para postular, cuando la fuente da la hora exacta del cierre en UTC (Oracle, Dayforce).
+    Muchos avisos cierran a las 23:59 de Nueva York o de Centroamérica, que en Chile ya es la madrugada
+    siguiente: si cierra entre las 00:00 y las 05:59 de Chile, el último día es el anterior (23/12/2026)."""
+    m = re.match(r"^(\d{4}-\d{2}-\d{2})[T ](\d{2}:\d{2})(?::\d{2})?(?:\.\d+)?\s*(?:Z|\+00:?00)$", str(valor or "").strip())
+    if not m:
+        return fecha_iso(valor)
+    dt = datetime.strptime(" ".join(m.groups()), "%Y-%m-%d %H:%M").replace(tzinfo=timezone.utc).astimezone(CHILE)
+    return (dt.date() - timedelta(days=1 if dt.hour < 6 else 0)).isoformat()
+
+
 def fecha_texto(s, formato_num="DMY"):
     """Busca una fecha escrita en un texto: '5 de diciembre de 2026', 'December 5, 2026',
     '05/12/2026' (DMY o MDY según formato_num)."""

@@ -420,7 +420,8 @@ def lista(vs, grupo, fecha):
     los días que abarca y cada vacante lleva su fecha. Al final, una slide de cierre. Devuelve la lista de slides."""
     uno = len(vs) == 1
     if grupo == "cierran":
-        titulo = L("Cierra" if uno else "Cierran", "Encerra" if uno else "Encerram") + "<br><em>esta semana</em>"
+        titulo = L("Vacante que<br><em>cierra esta semana</em>" if uno else "Vacantes que<br><em>cierran esta semana</em>",
+                   "Vaga que<br><em>encerra esta semana</em>" if uno else "Vagas que<br><em>encerram esta semana</em>")
         ultimo = L("Aún estás<br><em>a tiempo</em>", "Ainda dá<br><em>tempo</em>")
     else:
         titulo = L("Vacante<br><em>nueva</em>" if uno else "Vacantes<br><em>nuevas</em>", "Vaga<br><em>nova</em>" if uno else "Vagas<br><em>novas</em>")

@@ -114,7 +114,8 @@ Carrusel y lista van a `posts-linkedin/AA-MM-DD/`. Los posts sueltos van a `post
 5. **Revisar las imágenes** con Read: que el título se lea completo, que nada choque y que los datos coincidan con Notion. Si algo falla, corrige el JSON y genera de nuevo.
 
 6. **Revisar el texto.** El generador ya lo escribe:
-   - Carrusel y lista: la primera línea es `[ESCRIBE AQUÍ TU FRASE] · fecha` y Lily la reemplaza. Luego la línea "en un solo lugar" con el único link, cada vacante numerada (sin link), la invitación a recibirlas por correo y el aviso de que el proceso lo lleva cada organización.
+   - Lista en slides, texto corto (Lily, 23/12/2026): `[ESCRIBE AQUÍ TU FRASE] · fecha`, una línea con cuántas vacantes y en qué países ("6 vacantes que cierran esta semana en Honduras, Bolivia y Perú, y una remota."), "Revísalas en un solo lugar" con el único link, la invitación al correo, el aviso y los hashtags. No repite las vacantes: ya van en las imágenes.
+   - Carrusel: la primera línea es `[ESCRIBE AQUÍ TU FRASE] · fecha` y Lily la reemplaza. Luego la línea "en un solo lugar" con el único link, cada vacante numerada (sin link), la invitación a recibirlas por correo y el aviso de que el proceso lo lleva cada organización.
    - Post suelto: "[Organización] busca [cargo]…", los datos, la línea "en un solo lugar" con el link a nuestro sitio, la invitación al correo y el cierre fijo.
    - Sin emojis, sin íconos y sin descripción del puesto.
 

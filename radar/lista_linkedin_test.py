@@ -29,6 +29,14 @@ class Lista(unittest.TestCase):
         self.assertEqual(g.dias_de_cierre(vs("2026-12-29", "2026-12-31")), "Del martes 29 al jueves 31 de diciembre")
         self.assertEqual(g.dias_de_cierre(vs("2026-12-31", "2027-01-03")), "Del jueves 31 de diciembre al domingo 3 de enero")
 
+    def test_texto_corto(self):
+        v = [dict(x, pais=p, modalidad=m, region="LATAM") for x, p, m in zip(
+            vs("2026-12-31", "2026-12-31", "2027-01-03"), (["Honduras"], ["Perú"], []), ("Presencial", "Híbrido", "Remoto"))]
+        self.assertEqual(g.resumen_lista(v, "cierran"), "3 vacantes que cierran esta semana en Honduras y Perú, y una remota.")
+        self.assertEqual(g.resumen_lista(v[:1], "cierran"), "Una vacante que cierra esta semana en Honduras.")
+        self.assertEqual(g.resumen_lista(v[2:] * 2, "nuevas"), "2 vacantes remotas nuevas.")
+        self.assertNotIn("Cargo", g.texto_lista(v, "cierran", g.dt.date(2026, 12, 28)))
+
 
 if __name__ == "__main__":
     unittest.main()

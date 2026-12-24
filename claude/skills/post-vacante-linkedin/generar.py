@@ -594,9 +594,56 @@ def invitacion(n):
               "Quer receber vagas como esta no seu e-mail? Inscreva-se grátis no mesmo link."))
 
 
-def texto_grupo(vs, grupo, fecha, es_lista=False, lugar=None, cabeza=None):
+def aviso_proceso():
+    return L("Empleos con Impacto LATAM solo difunde estas vacantes, el proceso lo lleva cada organización.",
+             "Empleos con Impacto LATAM apenas divulga estas vagas, o processo seletivo é conduzido por cada organização.")
+
+
+def unir(xs):
+    return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + L(" y ", " e ") + xs[-1]
+
+
+def resumen_lista(vs, grupo):
+    """"6 vacantes que cierran esta semana en Honduras, Bolivia y Perú, y una remota." Con más de 6 países, solo cuántos son."""
+    n, uno = len(vs), len(vs) == 1
+    sin_pais = [v for v in vs if not v.get("pais")]
+    remotas = [v for v in sin_pais if v.get("modalidad") == "Remoto"]
+    paises = list(dict.fromkeys(p for v in vs for p in v.get("pais") or []))
+    regiones = list(dict.fromkeys(v["region"] for v in sin_pais if v not in remotas and v.get("region") not in (None, "Global")))
+    todas_remotas = len(remotas) == n
+    que = L("vacante" if uno else "vacantes", "vaga" if uno else "vagas")
+    if todas_remotas:
+        que += L(" remota" if uno else " remotas", " remota" if uno else " remotas")
+    if grupo == "cierran":
+        que += L(" que cierra esta semana" if uno else " que cierran esta semana", " que encerra esta semana" if uno else " que encerram esta semana")
+    else:
+        que += L(" nueva" if uno else " nuevas", " nova" if uno else " novas")
+    frase = f"{L('Una', 'Uma') if uno else n} {que}"
+    if len(paises) > 6:
+        lugares = [f"{len(paises)} países"]
+    else:
+        lugares = [tr(p) for p in paises]
+    articulo = {"Caribe": "el Caribe", "Américas": "las Américas"}
+    lugares += [L(articulo.get(r, r), tr(r)) for r in regiones]
+    if lugares:
+        frase += L(" en " + unir(lugares), " " + unir([f"{PREP_PT.get(x, 'em')} {x}" for x in lugares]))
+        if remotas:
+            frase += L(", y ", ", e ") + (L("una remota", "uma remota") if len(remotas) == 1 else f"{len(remotas)} remotas")
+    return frase + "."
+
+
+def texto_lista(vs, grupo, fecha):
+    """Texto corto de la lista en slides (Lily, 23/12/2026): las vacantes ya van en las imágenes, no se repiten aquí."""
+    return "\n\n".join([
+        f"{L('[ESCRIBE AQUÍ TU FRASE]', '[ESCRIBE AQUÍ TU FRASE EN PORTUGUÉS]')} · {fecha_txt(fecha, con_dia=True).lower()}",
+        resumen_lista(vs, grupo),
+        L("Revísalas" if len(vs) > 1 else "Revísala", "Veja" ) + L(" en un solo lugar: ", " em um só lugar: ") + web(campana(fecha, grupo + "-lista"), vs),
+        invitacion(len(vs)), aviso_proceso(), hashtags(vs)])
+
+
+def texto_grupo(vs, grupo, fecha, lugar=None, cabeza=None):
     """cabeza: primera línea fija en vez de la frase de Lily (post diario "Recién publicadas", 21/12/2026)."""
-    enlace = web(campana(fecha, grupo + ("-lista" if es_lista else "") + (f"-{lugar}" if lugar else "")), vs, lugar)
+    enlace = web(campana(fecha, grupo + (f"-{lugar}" if lugar else "")), vs, lugar)
     n, lug = len(vs), tr(lugar) if lugar else ""
     en = L(f" en {lugar}", f" {PREP_PT.get(lug, 'em')} {lug}") if lugar else ""
     lema = (L(f"Las {n} vacantes{en}, en un solo lugar: ", f"As {n} vagas{en}, em um só lugar: ") if n > 1 else
@@ -611,9 +658,7 @@ def texto_grupo(vs, grupo, fecha, es_lista=False, lugar=None, cabeza=None):
         partes.append(" · ".join(x for x in linea if x))
         partes.append("")
     partes += [invitacion(n), ""]
-    partes.append(L("Empleos con Impacto LATAM solo difunde estas vacantes, el proceso lo lleva cada organización.",
-                    "Empleos con Impacto LATAM apenas divulga estas vagas, o processo seletivo é conduzido por cada organização."))
-    partes.append("")
+    partes += [aviso_proceso(), ""]
     partes.append(hashtags(vs))
     return "\n".join(partes)
 
@@ -768,7 +813,7 @@ def main():
                 for i, s_ in enumerate(lista(vs, a.grupo, fecha), 1):
                     png(s_, os.path.join(carpeta, f"{a.grupo}-{i:02d}.png"), tmp)
                 open(os.path.join(salida, f"texto-lista-{a.grupo}.txt"), "w", encoding="utf-8").write(
-                    texto_grupo(vs, a.grupo, fecha, es_lista=True))
+                    texto_lista(vs, a.grupo, fecha))
                 guardar_entrada(vs, os.path.join(salida, f"entrada-lista-{a.grupo}.json"))
             else:
                 nombre = a.grupo + (f"-{slug(a.tema or a.lugar, 30)}" if (a.tema or a.lugar) else "")

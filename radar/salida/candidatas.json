@@ -1,681 +1,34 @@
 {
  "resumen": {
-  "fecha": "2026-12-23 16:08",
-  "bloque_onu": "procesado",
-  "fuentes_revisadas": 140,
+  "fecha": "2026-12-24 10:08",
+  "bloque_onu": "omitido (mañana)",
+  "fuentes_revisadas": 130,
   "fuentes_caidas": 1,
-  "se_leen_desde_la_mac": 11,
-  "conocidas_en_notion": 2195,
-  "candidatas": 24,
+  "se_leen_desde_la_mac": 7,
+  "conocidas_en_notion": 2220,
+  "candidatas": 4,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
   "paginas_con_cambios": 1,
-  "calidad_sospechosas": 5
+  "calidad_sospechosas": 3
  },
  "candidatas": [
   {
-   "id_unica": "hi:d6b8213d73",
-   "fuente": "Humanity & Inclusion",
-   "vacante": "OFICIAL DE APROVISIONAMIENTO - CARACAS / LA GUAIRA, VENEZUELA",
-   "empresa": "Humanity & Inclusion",
-   "tipo_organizacion": "ONG / sin fines de lucro",
+   "id_unica": "gggi:4010729201",
+   "fuente": "GGGI – Global Green Growth Institute",
+   "vacante": "Gender and Climate Associate",
+   "empresa": "GGGI",
+   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
    "vertical_sugerida": [
-    "Desarrollo Social"
+    "Clima"
    ],
-   "link": "https://apply.workable.com/j/D6B8213D73",
+   "link": "https://job-boards.anz.greenhouse.io/globalgreengrowthinstitute/jobs/4010729201",
    "paises": [
-    "Venezuela"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Caracas Venezuela, Bolivarian Republic of",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-27",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Quiénes somos \n Humanity & Inclusion (en adelante HI) es una organización no gubernamental reconocida en más de 60 países por su trayectoria en la prevención de la discapacidad y en proporcionar apoyo y respaldo a las personas que se encuentran en dicha condición.\n HI vela por la autonomía y la integración de las personas con discapacidad promoviendo el mejoramiento de sus condiciones de vida, el respeto por su dignidad, sus derechos fundamentales y su independencia.\n HI posee una valiosa práctica y conocimiento en la rehabilitación física, la inserción social de las personas con discapacidad, la prevención de accidentes de tránsito, la defensa y protección de Derechos Humanos y la atención a personas afectadas por desastres naturales.\n HI tiene presencia en América Latina desde 1998 y su trabajo se basa actualmente en tres pilares estratégicos: \n 1) Mejorar el acceso a servicios de salud y rehabilitación; \n 2) Crear capacidad de resiliencia y entornos protectores;\n 3) Promover medios de vida sostenibles. Nuestras acciones incluyen: \n A) procesos de incidencia y participación de víctimas y personas con discapacidad en donde se desarrollan actividades de salud mental, rehabilitación e inclusión socioeconómica (proyectos productivos);\n B) una acción integral contra las minas, incluida la asistencia a las víctimas, la liberación de tierras de artefactos explosivos por medio de desminado humanitario y la educación al riesgo de minas; \n C) Protección de personas vulnerables en zonas afectadas por el conflicto, especialmente mujeres y niñas; \n 4) Servicios de salud (salud mental y de rehabilitación) para personas migrantes venezolanas y colombianos retornados, excluidos del sistema de salud; \n 5) Apoyo a la gestión inclusiva de riesgos de desastres naturales. Todo esto, desde un enfoque de acción humanitaria inclusiva y de reducción de la violencia armada.\n HI interviene de manera directa e indirecta en seis países en la Región: Colombia, Cuba, Ecuador, Honduras, Perú y Venezuela.\n Misión general \n Reportando a la Gerencia LOG Venezuela, el/la Oficial de Aprovisionamiento tiene como misión gestionar los procesos de compra y contratación del programa, siguiendo los procedimientos de logística de HI y velando por la optimización de los recursos de la organización, en el marco de la respuesta a la emergencia.\n Misión 1: Implementación operacional — asegurar el alcance medible de los objetivos establecidos para los proyectos bajo responsabilidad de Venezuela, dentro"
-  },
-  {
-   "id_unica": "fondoaccion:33333",
-   "fuente": "Fondo Acción",
-   "vacante": "Convocatoria Oficial de enlace región Caribe",
-   "empresa": "Fondo Acción",
-   "tipo_organizacion": "Fundación / fondo filantrópico",
-   "vertical_sugerida": [
-    "Naturaleza",
-    "Desarrollo Social"
-   ],
-   "link": "https://fondoaccion.org/2026/12/23/conv-enlace-caribe/",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-08",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Convocatoria\nConvocatoria Oficial de enlace región Caribe\n Formulación del proyecto: Construyendo sistemas agroalimentarios sostenibles, resilientes y sensibles al género en Colombia.\n Convocatoria abierta\n Conozca los documentos de la convocatoria aquí \n Objeto \n Prestar los servicios profesionales como Oficial de Enlace Regional para la Región Caribe para liderar la articulación operativa, institucional y comunitaria en los departamentos de Atlántico y Bolívar, coordinando las misiones técnicas de campo, las consultas territoriales y la consolidación de evidencias para la Propuesta de Financiación del GCF.\n Formación Académica \n Formación formal o no formal en áreas de Ciencias Agropecuarias, Ciencias Sociales, Ciencias Ambientales, Gestión Territorial, Desarrollo Rural.\n Experiencia específica \n Mínimo dos (2) años de experiencia específica en al menos tres (3) de las siguientes actividades:\n 1. Experiencia de trabajo de campo directo con comunidades rurales, organizaciones de pequeños productores o entidades públicas en los departamentos de Atlántico y/o Bolívar.\n 2. Experiencia demostrada en la organización logística de talleres comunitarios, convocatoria de actores locales y levantamiento de información en territorio.\n 3. Conocimiento de la dinámica socioeconómica y ambiental del Caribe seco.\n Es deseable que el/la aspirante tenga:\n 1. Experiencia de trabajo de campo directo con comunidades rurales, organizaciones de pequeños productores o entidades públicas en los departamentos de Atlántico y/o Bolívar.\n 2. Conocimientos en gestión operativa, participación comunitaria y trabajo de campo en la región Caribe de Colombia.\n Competencias relevantes que requieren los colaboradores de Fondo Acción\n Poder de Pensamiento: \n • Toma de decisiones.\n • Conocimiento y experiencia.\n Poder de Equipo: \n • Construcción de relaciones.\n • Comunicación y conversaciones efectivas.\n Poder de Acción: \n • Acción oportuna.\n • Autonomía.\n • Innovación.\n Manifestación de interés y plazo para presentarse \n La persona invitada deberá remitir la siguiente información vía correo electrónico a convocatoriasdesarrollorural@fondoaccion.org , preferiblemente a más tardar el día ocho (8) de enero de 2027 antes de las 11:00 a.m. hora local (COT). \n 1. Expresión de interés en formato libre, puede ser en el mismo cuerpo del correo en donde envíen el resto de documentación. Si llegare a modificar su expresión de interés, por favor indicar que está dando alcance, ajustando o modificando ínt"
-  },
-  {
-   "id_unica": "fondoaccion:33328",
-   "fuente": "Fondo Acción",
-   "vacante": "Convocatoria Oficial de enlace región Pacífico",
-   "empresa": "Fondo Acción",
-   "tipo_organizacion": "Fundación / fondo filantrópico",
-   "vertical_sugerida": [
-    "Naturaleza",
-    "Desarrollo Social"
-   ],
-   "link": "https://fondoaccion.org/2026/12/23/conv-enlace-pacifico/",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-08",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Convocatoria\nConvocatoria Oficial de enlace región Pacífico\n Formulación del proyecto: Construyendo sistemas agroalimentarios sostenibles, resilientes y sensibles al género en Colombia.\n Convocatoria abierta\n Conozca los documentos de la convocatoria aquí \n Objeto \n Prestar los servicios profesionales como Oficial de Enlace Regional para la Región Pacífico para liderar la articulación operativa, comunitaria e intercultural en los departamentos de Cauca y Valle del Cauca, coordinando las misiones técnicas de campo, las consultas con grupos étnicos y campesinos y la consolidación de evidencias para la Propuesta de Financiación del GCF.\n Formación Académica \n Formación formal o no formal en áreas de Ciencias Agropecuarias, Ciencias Sociales, Ciencias Ambientales, Gestión Territorial, Desarrollo Rural.\n Experiencia específica \n Mínimo dos (2) años de experiencia específica en al menos tres (3) de las siguientes actividades:\n 1. Experiencia de trabajo de campo directo con comunidades rurales, organizaciones de pequeños productores o entidades públicas en los departamentos de Cauca y Valle del Cauca.\n 2. Experiencia demostrada en la organización logística de talleres comunitarios, convocatoria de actores locales y levantamiento de información en territorio.\n 3. Conocimiento de la dinámica socioeconómica y ambiental del Pacífico.\n Es deseable que el/la aspirante tenga:\n 1. Experiencia de trabajo de campo directo con comunidades rurales, organizaciones de pequeños productores o entidades públicas en los departamentos de Cauca y Valle del Cauca. \n 2. Conocimientos en gestión operativa, participación comunitaria y trabajo de campo en la región Pacífica de Colombia.\n Competencias relevantes que requieren los colaboradores de Fondo Acción\n Poder de Pensamiento: \n • Toma de decisiones.\n • Conocimiento y experiencia.\n Poder de Equipo: \n • Construcción de relaciones.\n • Comunicación y conversaciones efectivas.\n Poder de Acción: \n • Acción oportuna.\n • Autonomía.\n • Innovación.\n Manifestación de interés y plazo para presentarse \n La persona invitada deberá remitir la siguiente información vía correo electrónico a convocatoriasdesarrollorural@fondoaccion.org , preferiblemente a más tardar el día ocho (8) de enero de 2027 antes de las 11:00 a.m. hora local (COT). \n 1. Expresión de interés en formato libre, puede ser en el mismo cuerpo del correo en donde envíen el resto de documentación. Si llegare a modificar su expresión de interés, por favor indicar que está dando alcanc"
-  },
-  {
-   "id_unica": "fondoaccion:33323",
-   "fuente": "Fondo Acción",
-   "vacante": "Convocatoria Oficial de enlace región Orinoquia",
-   "empresa": "Fondo Acción",
-   "tipo_organizacion": "Fundación / fondo filantrópico",
-   "vertical_sugerida": [
-    "Naturaleza",
-    "Desarrollo Social"
-   ],
-   "link": "https://fondoaccion.org/2026/12/23/conv-enlace-orinoquia/",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-08",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Convocatoria\nConvocatoria Oficial de enlace región Orinoquia\n Formulación del proyecto: Construyendo sistemas agroalimentarios sostenibles, resilientes y sensibles al género en Colombia.\n Convocatoria abierta\n Conozca los documentos de la convocatoria aquí \n Objeto \n Prestar los servicios profesionales como Oficial de Enlace Regional para la Región Orinoquía para liderar la articulación operativa, comunitaria e institucional en los territorios priorizados de la Orinoquía, coordinando las misiones técnicas de campo, los talleres participativos y la consolidación de evidencias para la Propuesta de Financiación del GCF.\n Formación Académica \n Formación formal o no formal en áreas de Ciencias Agropecuarias, Ciencias Sociales, Ciencias Ambientales, Gestión Territorial, Desarrollo Rural.\n Experiencia específica \n Mínimo dos (2) años de experiencia específica en al menos tres (3) de las siguientes actividades:\n 1. Experiencia de trabajo de campo directo con comunidades rurales, organizaciones de pequeños productores o entidades públicas en el departamento de Vichada.\n 2. Experiencia demostrada en la organización logística de talleres comunitarios, convocatoria de actores locales y levantamiento de información en territorio.\n 3. Elaborar los reportes mensuales de avance territorial y estructurar el expediente probatorio de la Orinoquía.\n Es deseable que el/la aspirante tenga:\n 1. Experiencia de trabajo de campo directo con comunidades rurales, organizaciones de pequeños productores o entidades públicas en el departamento de Vichada. \n 2. Conocimientos en gestión operativa, participación comunitaria y trabajo de campo en la región Orionoquia de Colombia.\n Competencias relevantes que requieren los colaboradores de Fondo Acción\n Poder de Pensamiento: \n • Toma de decisiones.\n • Conocimiento y experiencia.\n Poder de Equipo: \n • Construcción de relaciones.\n • Comunicación y conversaciones efectivas.\n Poder de Acción: \n • Acción oportuna.\n • Autonomía.\n • Innovación.\n Manifestación de interés y plazo para presentarse \n La persona invitada deberá remitir la siguiente información vía correo electrónico a convocatoriasdesarrollorural@fondoaccion.org , preferiblemente a más tardar el día ocho (8) de enero de 2027 antes de las 11:00 a.m. hora local (COT). \n 1. Expresión de interés en formato libre, puede ser en el mismo cuerpo del correo en donde envíen el resto de documentación. Si llegare a modificar su expresión de interés, por favor indicar que está dando alcance, ajustan"
-  },
-  {
-   "id_unica": "fondoaccion:33318",
-   "fuente": "Fondo Acción",
-   "vacante": "Convocatoria Experto/a en Género e Inclusión Social",
-   "empresa": "Fondo Acción",
-   "tipo_organizacion": "Fundación / fondo filantrópico",
-   "vertical_sugerida": [
-    "Naturaleza",
-    "Desarrollo Social"
-   ],
-   "link": "https://fondoaccion.org/2026/12/23/conv-experto-genero/",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-08",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Convocatoria\nExperto/a en Género e Inclusión Social\n Formulación del proyecto: Construyendo sistemas agroalimentarios sostenibles, resilientes y sensibles al género en Colombia.\n Convocatoria abierta\n Conozca los documentos de la convocatoria aquí \n Objeto \n Prestar los servicios profesionales como Experto/a en Género e Inclusión Social (GESI Expert) para liderar la formulación integral de la Evaluación de Género (Gender Assessment) y el Plan de Acción de Género (Gender Action Plan – GAP) del proyecto, garantizando la transversalización del enfoque de género y de inclusión social en todos los componentes técnicos, en los criterios de asignación de la Facilidad de Subvenciones y en el Marco Lógico, de conformidad con la Política de Género del GCF y los estándares de Fondo Acción.\n Formación Académica \n Título profesional en Sociología, Antropología, Trabajo Social, Ciencia Política, Economía, Psicología, Desarrollo Rural, Estudios de Género o disciplinas afines de las ciencias sociales. Título de Postgrado en Estudios de Género, Género y Desarrollo, Políticas Públicas, Desarrollo Rural, Derechos Humanos o Ciencias Sociales con énfasis demostrado en género.\n Experiencia específica \n Mínimo cuatro (4) años de experiencia específica en al menos tres (3) de las siguientes actividades:\n 1. Elaboración de Evaluaciones de Género (Gender Assessments) y Planes de Acción de Género (Gender Action Plans – GAP) para proyectos de financiamiento climático internacional, con conocimiento riguroso de la Política de Género del GCF o estándares multilaterales equivalentes (e.g. GEF, Banco Mundial, BID, agencias ONU).\n 2. Integración de la perspectiva de género en sistemas agroalimentarios, cadenas de valor rurales, agricultura familiar o gestión comunitaria del agua.\n 3. Diseño de mecanismos de inclusión financiera, fondos concursables o subsidios rurales con enfoque de género y priorización afirmativa de mujeres rurales.\n 4. Formulación de indicadores de género desagregados por sexo alineados con marcos lógicos y sistemas de monitoreo orientados a resultados (IRMF del GCF).\n 5. Trabajo de campo participativo con organizaciones de mujeres campesinas, afrodescendientes e indígenas en el territorio colombiano.\n Es deseable que el/la aspirante tenga:\n 1. Experiencia en evaluaciones de Género (Gender Assessments) y Planes de Acción de Género (Gender Action Plans – GAP) bajo estandares de la Política de Género del GCF.\n 2. Conocimientos en:\n • Política de Género del GCF o estándar"
-  },
-  {
-   "id_unica": "fondoaccion:33313",
-   "fuente": "Fondo Acción",
-   "vacante": "Convocatoria Experto/a en Diseño de Mecanismos de Financiamiento",
-   "empresa": "Fondo Acción",
-   "tipo_organizacion": "Fundación / fondo filantrópico",
-   "vertical_sugerida": [
-    "Naturaleza",
-    "Desarrollo Social"
-   ],
-   "link": "https://fondoaccion.org/2026/12/23/conv-experto-dis-mecanismos-fin/",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-08",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Convocatoria\nExperto/a en Diseño de Mecanismos de Financiamiento\n Formulación del proyecto: Construyendo sistemas agroalimentarios sostenibles, resilientes y sensibles al género en Colombia.\n Convocatoria abierta\n Conozca los documentos de la convocatoria aquí \n Objeto \n Prestar los servicios profesionales como Experto en Diseño de Mecanismos de Financiamiento para diseñar la estructura operativa, fiduciaria, legal y financiera del mecanismo de subvenciones comunitarias del proyecto, elaborando el Manual de Operaciones definitivo (Anexo 13 de la Propuesta de Financiación) y garantizando la alineación con los estándares del Fondo Verde para el Clima (GCF) y de Fondo Acción.\n Formación Académica \n Título profesional universitario en Economía, Finanzas, Administración de Empresas, Ingeniería Financiera, Ingeniería Industrial o carreras afines. Título de posgrado (Especialización o Maestría) en Finanzas, Finanzas del Desarrollo, Gestión Pública, Economía Aplicada o Gerencia de Proyectos.\n Experiencia específica \n Mínimo cuatro (4) años de experiencia específica en al menos dos (2) de las siguientes actividades:\n 1. Diseño operativo, legal o fiduciario de mecanismos de subvenciones concursables (subgrants), fondos rotatorios o facilidades de microfinanciamiento rural.\n 2. Experiencia comprobada en el diseño de manuales operativos bajo estándares de organismos multilaterales (e.g. GCF, Banco Mundial, BID, GEF o agencias de Naciones Unidas).\n 3. Conocimiento práctico de esquemas de inclusión financiera y bancarización para pequeños productores rurales y asociaciones de mujeres.\n 4. Experiencia de trabajo interinstitucional con entidades del sector financiero cooperativo o solidario en Colombia.\n Es deseable que el/la aspirante tenga:\n 1. Experiencia comprobada en el diseño de manuales operativos bajo estándares de organismos multilaterales.\n 2. Conocimientos en:\n • Análisis fiduciario, estructuración financiera, gestión de fondos y diseño de flujogramas de procesos.\n • Estándares de organismos multilaterales (GCF, Banco Mundial, BID, GEF, ONU) y formulación del Anexo 13 en formato multilateral.\n • Inclusión financiera rural, bancarización de pequeños productores y asociaciones de mujeres, y sector financiero cooperativo/solidario en Colombia.\n • Dominio completo del español y excelente nivel de inglés técnico (C1).\n Competencias relevantes que requieren los colaboradores de Fondo Acción\n Poder de Pensamiento: \n • Toma de decisiones.\n • Conocimiento y experiencia."
-  },
-  {
-   "id_unica": "fondoaccion:33308",
-   "fuente": "Fondo Acción",
-   "vacante": "Convocatoria Análisis de riesgos ambientales y sociales – Especialista en salvaguardas ambientales y sociales",
-   "empresa": "Fondo Acción",
-   "tipo_organizacion": "Fundación / fondo filantrópico",
-   "vertical_sugerida": [
-    "Naturaleza",
-    "Desarrollo Social"
-   ],
-   "link": "https://fondoaccion.org/2026/12/23/conv-especialista-sgas/",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-08",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Convocatoria\nAnálisis de riesgos ambientales y sociales - Especialista en salvaguardas ambientales y sociales\n Formulación del proyecto: Construyendo sistemas agroalimentarios sostenibles, resilientes y sensibles al género en Colombia.\n Convocatoria abierta\n Conozca los documentos de la convocatoria aquí \n Objeto \n Prestar los servicios profesionales como Especialista en Salvaguardas Ambientales y Sociales (ESS Specialist) para liderar la debida diligencia socioambiental, el análisis de riesgos y la elaboración de los instrumentos de salvaguardas requeridos para la propuesta completa de financiación (Funding Proposal), asegurando la elegibilidad del proyecto y de la Facilidad de Subvenciones bajo la Categoría C del SAP, formulando el Marco de Gestión Ambiental y Social (ESM), el protocolo SEAH, el Marco de Planificación para Pueblos Indígenas (IPPF, si aplica), el Mecanismo de Atención de Quejas y Reclamos (GRM) a nivel de proyecto y la Matriz de Gestión de Riesgos en estricto cumplimiento de las políticas del GCF y de Fondo Acción.\n Formación Académica \n Título Profesional Universitario en Ciencias Ambientales, Ingeniería, Ecología, Sociología, Antropología, Derecho, Trabajo Social, Desarrollo Rural o disciplinas afines. Con título de Posgrado en Gestión Ambiental, Evaluación de Impacto Ambiental y Social, Salvaguardas Socioambientales, Derecho Ambiental, Estudios del Desarrollo o Políticas Públicas.\n Experiencia específica \n Mínimo cinco (5) años de experiencia específica en al menos tres (3) de las siguientes actividades:\n 1. Elaboración y estructuración de instrumentos de salvaguardas (ESMF, ESMP, ESAP, IPPF y GRM) para proyectos financiados por fondos climáticos internacionales (GCF, GEF, Banco Mundial, BID o agencias de Naciones Unidas).\n 2. Conocimiento exhaustivo de la Política Ambiental y Social del GCF, las normas de desempeño del IFC, los estándares de Categorización de Riesgo del SAP (Categoría C) y la Política de Pueblos Indígenas del GCF.\n 3. Experiencia acreditada en el diseño de herramientas de análisis (screening) socioambiental para mecanismos de subvenciones en cascada (subgrants o facilidades financieras rurales).\n 4. Formulación de evaluaciones de riesgo de Explotación, Abuso y Acoso Sexual (SEAH) y protocolos de sensibilidad al conflicto en áreas rurales.\n 5. Conocimiento del contexto socioambiental e institucional de Colombia, con experiencia de trabajo en zonas rurales de las regiones Caribe, Pacífico y Orninoquia.\n Es deseable que "
-  },
-  {
-   "id_unica": "fondoaccion:33303",
-   "fuente": "Fondo Acción",
-   "vacante": "Convocatoria Especialista en Participación de Partes Interesadas y Consulta",
-   "empresa": "Fondo Acción",
-   "tipo_organizacion": "Fundación / fondo filantrópico",
-   "vertical_sugerida": [
-    "Naturaleza",
-    "Desarrollo Social"
-   ],
-   "link": "https://fondoaccion.org/2026/12/23/esp-participacion-partes/",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-08",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": null,
-   "modalidad_razon": "consultoría y el aviso no dice dónde se trabaja: decidir por los entregables",
-   "pistas_modalidad": [],
-   "descripcion": "Convocatoria\nEspecialista en Participación de Partes Interesadas y Consulta\n Formulación del proyecto: Construyendo sistemas agroalimentarios sostenibles, resilientes y sensibles al género en Colombia.\n Convocatoria abierta\n Conozca los documentos de la convocatoria aquí \n Objeto \n Prestar los servicios profesionales como Especialista en Participación de Partes Interesadas y Consulta para liderar el proceso participativo, el mapeo de actores, las consultas territoriales y la formulación del Plan de Participación de Partes Interesadas (SEP) y el dossier probatorio de consultas (insumos para Anexos de la Propuesta de Financiación) bajo estándares del GCF.\n Formación Académica \n Profesional universitario en Sociología, Antropología, Trabajo Social, Ciencia Política, Derecho, Psicología Social, Desarrollo Rural o carreras afines. Título de posgrado (Especialización o Maestría) en Gestión Social, Derechos Humanos, Resolución de Conflictos, Consulta Previa, Desarrollo Territorial o Políticas Públicas.\n Experiencia específica \n Mínimo cinco (5) años de experiencia específica en al menos dos (2) de las siguientes actividades:\n 1. Conducción de procesos de consulta previa o Consentimiento Libre, Previo e Informado (CLPI/FPIC) con comunidades étnicas y campesinas en Colombia.\n 2. Experiencia comprobada en la formulación de Planes de Participación de Partes Interesadas (SEP) bajo directrices del GCF, Banco Mundial (ESS10), BID o agencias de Naciones Unidas.\n 3. Habilidades sobresalientes en resolución de conflictos, metodologías participativas y pedagogía popular en el sector rural.\n 4. Experiencia acreditada de trabajo directo en territorio en las regiones Caribe, Pacífico y Orinoquia.\n Es deseable que el/la aspirante tenga:\n 1. Experiencia comprobada en la formulación de Planes de Participación de Partes Interesadas (SEP) bajo directrices del GCF, Banco Mundial (ESS10), BID o agencias de Naciones Unidas.\n 2. Conocimientos en:\n • Consulta previa y Consentimiento Libre, Previo e Informado (CLPI/FPIC), mapeo de actores, matrices de influencia y protocolos GRM.\n • Directrices de participación de partes interesadas del GCF, Banco Mundial (ESS10), BID y agencias de Naciones Unidas.\n • Resolución de conflictos, metodologías participativas, pedagogía popular rural y facilitación intercultural.\n • Redacción documental probatoria en español y síntesis en inglés técnico para la elaboración del SEP oficial.\n Competencias relevantes que requieren los colaboradores de Fondo Acci"
-  },
-  {
-   "id_unica": "cicr:1469073633",
-   "fuente": "CICR – Comité Internacional de la Cruz Roja",
-   "vacante": "Protection Field Officer 2_Medellín",
-   "empresa": "CICR (Comité Internacional de la Cruz Roja)",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.icrc.org/job/Medellin-%28MEE%29-Protection-Field-Officer-2_Medell%C3%ADn-34594/1469073633/",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Medellin (MEE) · Medellin (MEE) Protection Field Officer 2_Medellín 34594",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Protection Field Officer 2_Medellín Job Details | icrc \n We use cookies to enhance your website experience. Your preferences will be saved in your browser. You can accept or opt out of cookies anytime to improve site performance and tailor content. Note that declining some cookies may impact your experience.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities & Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities & Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Candidate log in \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities and Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Search by Keyword \n Show More Options \n Loading... \n Region\n All \n Country\n All \n Job location\n All \n Job category\n All \n Contract type\n All \n Clear \n Create a job alert: select how often (in days) to receive an alert: \n Create Alert \n × \n Create a job alert: select how often (in days) to receive an alert: \n Apply now » \n Protection Field Officer 2_Medellín\n Quiénes Somos \n El Comité Internacional de la Cruz Roja (CICR) trabaja en todo el mundo para proporcionar asistencia humanitaria a las personas afectadas por conflictos y violencia armada. Tomamos medidas en respuesta a emergencias y al mismo tiempo promovemos el respeto del derecho internacional humanitario. Somos una organización independiente y neutral, y nuestro mandato se deriva esencialmente de los Convenios de Ginebra de 1949. Trabajamos en estrecha colaboración con las Sociedades Nacionales de la Cruz Roja y de la Media Luna Roja y con su Federación Internacional para garantizar una respuesta humanitaria concertada, racional y rápida a las necesidades de las víctimas de conflictos armados o cualquier otra situación de violencia interna.\n El CICR está firmemente comprometido con la diversid"
-  },
-  {
-   "id_unica": "cicr:1469074333",
-   "fuente": "CICR – Comité Internacional de la Cruz Roja",
-   "vacante": "Protection Field Officer 2_Popayán",
-   "empresa": "CICR (Comité Internacional de la Cruz Roja)",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.icrc.org/job/Popayan-%28POP%29-Protection-Field-Officer-2_Popay%C3%A1n-34596/1469074333/",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Popayan (POP) · Popayan (POP) Protection Field Officer 2_Popayán 34596",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Protection Field Officer 2_Popayán Job Details | icrc \n We use cookies to enhance your website experience. Your preferences will be saved in your browser. You can accept or opt out of cookies anytime to improve site performance and tailor content. Note that declining some cookies may impact your experience.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities & Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities & Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Candidate log in \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities and Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Search by Keyword \n Show More Options \n Loading... \n Region\n All \n Country\n All \n Job location\n All \n Job category\n All \n Contract type\n All \n Clear \n Create a job alert: select how often (in days) to receive an alert: \n Create Alert \n × \n Create a job alert: select how often (in days) to receive an alert: \n Apply now » \n Protection Field Officer 2_Popayán\n Quiénes Somos \n El Comité Internacional de la Cruz Roja (CICR) trabaja en todo el mundo para proporcionar asistencia humanitaria a las personas afectadas por conflictos y violencia armada. Tomamos medidas en respuesta a emergencias y al mismo tiempo promovemos el respeto del derecho internacional humanitario. Somos una organización independiente y neutral, y nuestro mandato se deriva esencialmente de los Convenios de Ginebra de 1949. Trabajamos en estrecha colaboración con las Sociedades Nacionales de la Cruz Roja y de la Media Luna Roja y con su Federación Internacional para garantizar una respuesta humanitaria concertada, racional y rápida a las necesidades de las víctimas de conflictos armados o cualquier otra situación de violencia interna.\n El CICR está firmemente comprometido con la diversidad"
-  },
-  {
-   "id_unica": "generation:200",
-   "fuente": "Generation",
-   "vacante": "Global Curriculum Professions Researcher (12-month Fixed-term/Remote)",
-   "empresa": "Generation",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://generation.bamboohr.com/careers/200",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Bogota, Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": null,
-   "modalidad_razon": "el aviso habla de remoto y de presencial: leerlo",
-   "pistas_modalidad": [
-    "encourages applications from people of all backgrounds. LOCATION: This role is remote with preference given to candidates located in North American, LatAm, South America, Ghana, Kenya,",
-    "ks to timelines, scope or quality early. Travel internationally when needed for in-person research. Relationships and Collaboration (15%) Build and maintain good working relationships with",
-    "t / growth of the programme without guidance A self-starter who works well in a remote environment. Excited by a fast-moving global environment. ***Please apply with your English resume,"
-   ],
-   "descripcion": "ABOUT GENERATION: \n At Generation, we believe in the power of employment to change lives. We are a global nonprofit network that supports adults to achieve economic mobility through employment. Generation trains and places adult learners of all ages into careers that are otherwise inaccessible, and we advocate to improve the workforce system for everyone. Launched in 2015, Generation comprises a global hub (Generation You Employed, or GYE) and a network of in-country affiliates that spans 17 countries. Since 2015, we have supported 165,000+ graduates who have now earned more than $3 billion in life-changing wages in 45+ professions, and we have worked with more than 28,000 employers, implementation partners, and funders.\n POSITION OVERVIEW: \n Under the guidance of the Global C&I Lead, Professions Research and Validation, you will carry out the hands-on professions research that keeps Generation's curriculum aligned with what employers need today. You will find out how each profession is actually practiced. You will do this through desk research, employer and SME engagement, and activity mapping (interviews, shadowing, focus groups). You will then turn what you learn into clear, accurate insights that curriculum, program and country teams can act on.\n You will work closely with affiliate teams to reach employer networks, and you will make every employer interaction valuable for the employer. You will also help refresh research assets over time and suggest improvements to our research methods.\n This role suits a curious, rigorous researcher who enjoys talking with practitioners, working across cultures and time zones, and seeing their findings shape training programs.\n Generation is an equal opportunity employer and actively encourages applications from people of all backgrounds. \n LOCATION: \n This role is remote with preference given to candidates located in North American, LatAm, South America, Ghana, Kenya, and India.\n KEY ACCOUNTABILITIES & RESPONSIBILITIES: \n Professions Research and Activity Mapping (75%) \n Conduct desk research on assigned professions: roles, tasks, skills, tools, labor market trends and the effect of AI on entry-level work.\n Plan and run activity mapping with practitioners and employers (interviews, job shadowing, focus groups) to document the tasks and activities of each profession.\n Identify and recruit SMEs and employer contacts, working through affiliate colleagues in each country.\n Prepare research instruments, such as interview"
-  },
-  {
-   "id_unica": "onu:289882",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "GEF-9 SCCF Project Development Consultant – Bahamas",
-   "empresa": "United Nations Environment Programme",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/289882?language=en",
-   "paises": [
-    "Bahamas"
+    "República Dominicana"
    ],
    "region_sugerida": "Caribe",
-   "ubicacion_original": "NAIROBI",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-22",
-   "publicacion_aproximada": false,
-   "deadline": "2026-12-31",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
-   "modalidad_sugerida": "Remoto",
-   "modalidad_razon": "el aviso dice que se trabaja desde casa",
-   "pistas_modalidad": [
-    "package based on the comments received from the GEF Secretariat. Work Location Home-based Expected duration 4 Months part time Duties and Responsibilities UN Environment is the leading glob",
-    "ultations and one for validation. The rest of the work will be carried out in a hybrid manner. The individual consultant will work under the direct supervision of the Regional Adaptation"
-   ],
-   "descripcion": "Result of Service • Development and agreement of the project idea, aligned with the adaptation priorities of the NDC; • Draft PIF package, validated with national stakeholders and the OFP; • Final PIF package, together with the UNEP CAG form, for submission to the GEF Secretariat by end of March 2027. • Review and revision of the PIF package based on the comments received from the GEF Secretariat. \n Work Location Home-based \n Expected duration 4 Months part time \n Duties and Responsibilities UN Environment is the leading global environmental authority that sets the global environmental agenda, promotes the coherent implementation of the environmental dimension of sustainable development within the United Nations system and serves as an authoritative advocate for the global environment. Its mandate is to coordinate the development of environmental policy consensus by keeping the global environment under review and bringing emerging issues to the attention of governments and the international community for action. This post is located within UNEP's Climate Change Adaptation Unit (CCAU) in the Adaptation and Resilience Branch in the Climate Change Division. The overall objective of UNEP's Climate Change Division is to deliver effective strategic guidance and high-impact action in support of the transition towards climate stability. Its work is guided by ambition, innovation, credible science, and alignment to global climate goals and needs of individual countries. The Climate Change Division works with Members States and Partners to accelerate and support a just transition by addressing climate change mitigation and adaptation through enhancing implementation capacity, provision of data information and knowledge, access to finance and technology, and building resilience. It promotes sustainable development and effective policies for climate stability; supports action so that countries progress on decarbonization, dematerialization, and resilience pathways in line with their climate commitments, aspirations, and needs; and fosters transparency in reporting. The Bahamas is highly vulnerable to climate change. It is an archipelago of over 700 islands and cays spread across 100,000 square miles of ocean, with 80% of its land less than 1.5 metres above sea level, making it vulnerable to floods caused by sea level rise and hurricane storm surges; most of its infrastructure and settlements are located along or near the coast. The economy depends heavily on tourism, "
-  },
-  {
-   "id_unica": "onu:290759",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "Humanitarian Affairs Officer / Head of Strategy and Coordination, P4",
-   "empresa": "Office for the Coordination of Humanitarian Affairs",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/290759?language=en",
-   "paises": [
-    "Haití"
-   ],
-   "region_sugerida": "Caribe",
-   "ubicacion_original": "PORT-AU-PRINCE",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-22",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-05",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Professional and Higher Categories · P-4",
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Org. Setting and Reporting This position is located in the Crisis Response Division (CRD), Office for the Coordination of Humanitarian Affairs (OCHA). OCHA is the part of the United Nations Secretariat responsible for bringing together humanitarian actors to ensure a coherent response to emergencies. OCHA also ensures there is a framework within which each actor can contribute to the overall response efforts. OCHA's mission is to mobilize and coordinate effective and principled humanitarian action in partnership with national and international actors in order to alleviate human suffering in disasters and emergencies; advocate the rights of people in need; promote preparedness and prevention and facilitate sustainable solutions. This position-specific job opening is being advertised for the position of Humanitarian Affairs Officer / Head of Strategy and Coordination in Port-au-Prince, Haiti. Under the overall supervision of the Head of Office, the incumbent reports to the Deputy Head of Office, OCHA Haiti. \n Responsibilities Within delegated authority, the Humanitarian Affairs Officer / Head of Strategy and Coordination will be responsible for the following duties: • Serves as a senior policy officer; advises on overall policy direction on specific issues related to humanitarian coordination, access and civil-military coordination; and, more generally, reviews and provides advice on a diverse range of policy and operational issues related to safeguarding humanitarian principles and ensuring the effective delivery of humanitarian assistance and the linkages with other related areas (e.g. human rights). • Prepares policy position papers for review. • Monitors, analyzes and reports on humanitarian developments, disaster relief/management programmes or emergency situations. • Leads and/or participates in large, complex projects, to include disaster assessment or other missions; coordinates international humanitarian/emergency assistance for complex emergency/disaster situations; ensures necessary support (e.g. staff, funding, specialized equipment, supplies, etc.); prepares situation reports to the international community, apprising of situation to date and specifying unmet requirements. • Assists in the production of appeals for international assistance; ensures the proper use and spending of donor contributions channeled through OCHA. • Encourages and facilitates the development of frameworks of engagement of humanitarian actors with relevant security stakeho"
-  },
-  {
-   "id_unica": "onu:290998",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "Consultor Analista de Programa (Conjunto de Finanzas Locales para la Aceleración de los ODS en Costa Rica)",
-   "empresa": "United Nations Human Settlements Programme",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/290998?language=en",
-   "paises": [
-    "Costa Rica"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "SAN JOSE",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-22",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-06",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Result of Service Actividades de ONU-Habitat en el Programa Conjunto implementadas de manera coordinada en los 12 cantones, con canales de comunicación activos entre las municipalidades y la Oficina; actividades territoriales organizadas conforme al plan de trabajo; acuerdos, avances y necesidades registrados y comunicados oportunamente; procesos administrativos a cargo de ONU-Habitat al día, e insumos para la coordinación y el reporte del Programa entregados al PNUD en tiempo y forma. \n Work Location San José, Costa Rica \n Expected duration 6 meses \n Duties and Responsibilities El Programa Conjunto «Finanzas locales para la aceleración de los ODS en Costa Rica: fortalecimiento de 12 gobiernos locales para fomentar la innovación y un desarrollo verde transformador en materia de género» es una iniciativa del Sistema de las Naciones Unidas en Costa Rica, financiada por el Fondo Conjunto para los ODS (Joint SDG Fund) e implementada por el Programa de las Naciones Unidas para el Desarrollo (PNUD), como agencia líder, ONU Mujeres y el Programa de las Naciones Unidas para los Asentamientos Humanos (ONU-Habitat). Su objetivo es fortalecer a 12 gobiernos locales ubicados fuera de la Gran Área Metropolitana como impulsores de un desarrollo cantonal inclusivo, mediante más opciones de financiamiento para proyectos públicos y privados, mejores instrumentos de planificación y espacios más sólidos de coordinación interinstitucional y multinivel. El Programa se desarrollará en colaboración con el IFAM, el MICITT y el INDER, y con las municipalidades de Atenas, Palmares, Sarchí y Naranjo (Alajuela Occidental), Guatuso, Liberia, Cañas, Santa Cruz y Nicoya (Guanacaste), y Dota, Tarrazú y León Cortés (Los Santos). Su Fase I tiene una duración de 18 meses (agosto de 2026 a febrero de 2028) e incluye el diagnóstico de los ingresos propios de los 12 municipios, el diseño de un modelo de crédito por resultados del IFAM articulado con fondos no reembolsables del INDER y la puesta en marcha de 12 Plataformas Cantonales de Financiamiento Innovador, con énfasis en las empresas lideradas por mujeres y en la economía verde. Por su mandato en desarrollo territorial y finanzas municipales, ONU-Habitat lidera dentro del Programa la aplicación de la metodología ROSRA (Rapid Own-Source Revenue Analysis) en los 12 municipios y la elaboración de estrategias para fortalecer sus ingresos propios, y participa en el fortalecimiento de capacidades municipales, en las plataformas cantonales y en "
-  },
-  {
-   "id_unica": "onu:290747",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "Associate Humanitarian Affairs Officer (Access and Civil-Military Coordination), P2",
-   "empresa": "Office for the Coordination of Humanitarian Affairs",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/290747?language=en",
-   "paises": [
-    "Haití"
-   ],
-   "region_sugerida": "Caribe",
-   "ubicacion_original": "PORT-AU-PRINCE",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-22",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-05",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Professional and Higher Categories · P-2",
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Org. Setting and Reporting The position is located in the Crisis Response Division (CRD), Office for the Coordination of Humanitarian Affairs (OCHA). OCHA is the part of the United Nations Secretariat responsible for bringing together humanitarian actors to ensure a coherent response to emergencies. OCHA also ensures there is a framework within which each actor can contribute to the overall response efforts. OCHA's mission is to mobilize and coordinate effective and principled humanitarian action in partnership with national and international actors in order to alleviate human suffering in disasters and emergencies; advocate the rights of people in need; promote preparedness and prevention and facilitate sustainable solutions. This position-specific job opening is being advertised for the position of Associate Humanitarian Affairs Officer (Access and Civil-Military Coordination) in Port-au-Prince, Haiti. Under the overall supervision of the Deputy Head of Office (DHoO), the incumbent reports to the Humanitarian Affairs Officer (Coordination and Strategy). \n Responsibilities Within delegated authority, the Within delegated authority, the Associate Humanitarian Affairs Officer (Access and Civil-Military Coordination) will be responsible for the following duties: • In consultation with office management, assists in the design and preparation of studies on humanitarian, disaster, emergency relief and related issues and in various follow-up activities related to humanitarian access and civil-military coordination. • Researches, analyzes and presents information gathered from diverse sources on assigned topics/issues. • Contributes to the Office’s work on humanitarian access and civil-military coordination through coordinating with external and internal stakeholders and supporting the various forums facilitated by the Office. • Contributes to the preparation of various written documents, e.g. drafts sections of studies, background papers, policy guidelines, parliamentary documents etc. • Develops and maintains reference/resource information on specific topics or policy-related issues; responds to various inquiries and information requests internally and externally. • Assists in the production of appeals for international assistance; ensures the proper use and spending of donor contributions channeled through OCHA. • Assists in the organization of meetings, seminars, conferences, workshops, etc. with other agencies and partners to facilitate exchanges of professi"
-  },
-  {
-   "id_unica": "onu:290756",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "Humanitarian Affairs Officer / Head of Sub-Office, P3",
-   "empresa": "Office for the Coordination of Humanitarian Affairs",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/290756?language=en",
-   "paises": [
-    "Venezuela"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "CARACAS",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-22",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-05",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Professional and Higher Categories · P-3",
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Org. Setting and Reporting The position is located in the Crisis and Response Division, (CRD), Office for the Coordination of Humanitarian Affairs (OCHA). OCHA is the part of the United Nations Secretariat responsible for bringing together humanitarian actors to ensure a coherent response to emergencies. OCHA also ensures there is a framework within which each actor can contribute to the overall response efforts. OCHA's mission is to mobilize and coordinate effective and principled humanitarian action in partnership with national and international actors in order to alleviate human suffering in disasters and emergencies; advocate the rights of people in need; promote preparedness and prevention and facilitate sustainable solutions. This position-specific job opening is being advertised for the position of Humanitarian Affairs Officer / Head of Sub-Office in Caracas, Venezuela to lead La Guaira Sub office. Under the overall supervision of Head of Office, OCHA Venezuela, the incumbent reports to the Head of Coordination Unit. \n Responsibilities Within delegated authority, the Humanitarian Affairs Officer / Head of Sub-Office will be responsible for the following duties: • Monitors, analyzes and reports on humanitarian developments, disaster relief/management or emergency situations in assigned country/area. • Organizes and prepares studies on humanitarian, emergency relief and related issues; organizes follow-up work, including interagency technical review meetings to support policy development work and decision-making on important issues. • Drafts and prepares regular situation papers/reports highlighting relevant operational factors affecting the humanitarian situation and response efforts. • Participates in large, complex projects, to include needs assessment or other missions; assists in the coordination of international humanitarian/emergency assistance for complex emergency/disaster situations and in ensuring the necessary support (e.g. staff, funding, specialized equipment, supplies, etc.); • Partners with other humanitarian agencies to plan and evaluate humanitarian and emergency assistance programmes and help ensure that latest findings, lessons learned, policy guidelines, etc. are incorporated into these activities, including gender-related considerations. • Establishes and maintains contacts with government officials, other UN agencies, non-governmental organizations, diplomatic missions, media, etc. • Undertakes and provides support to technical "
-  },
-  {
-   "id_unica": "unicef:construction-officer-no-1-ft-139156-managua-nicaragua-lacr-nicaragua",
-   "fuente": "UNICEF",
-   "vacante": "Construction Officer (NO-1), FT, #139156, Managua – Nicaragua, LACR",
-   "empresa": "UNICEF",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://jobs.unicef.org/jobs/construction-officer-no-1-ft-139156-managua-nicaragua-lacr-nicaragua",
-   "paises": [
-    "Nicaragua"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "construction officer no 1 ft 139156 managua nicaragua lacr nicaragua · Nicaragua, NI",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-06",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice presencial",
-   "pistas_modalidad": [
-    "s planning, support to procurement, as well as monitoring of construction works on site. The incumbent collaborates closely with UNICEF Programme/ Operations in defining construction inte"
-   ],
-   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to Opportunity \n For more than 70 years, the United Nations Children's Fund (UNICEF) has been mandated by the United Nations General Assembly to promote and ensure the realization of the rights of children and adolescents worldwide. Since 1979, UNICEF has been working in Nicaragua in collaboration with the government, social organizations, and community-based organizations to ensure that every child and adolescent has the necessary conditions for their full development. However, it was not until 1991 that UNICEF established a fully operational country office in Nicaragua.\n How can you make a difference? \n The Construction Officer reports to the Deputy Representative as per the Country Office (CO) set-up and is responsible for providing technical support to construction activities of the country office. The technical support on construction projects includes planning, support to procurement, as well as monitoring of construction works on site. The incumbent collaborates closely with UNICEF Programme/ Operations in defining construction interventions to meet programmatic needs and achieve results for children.\n Key functions and responsibilities: \n Preparation of the annual construction workplan \n Collaboration with UNICEF Programmes/Operations and coordination with Government counterparts at technical level \n Preparation of design and technical documents \n Support the procurement process \n Monitoring of construction projects \n If you would like to know more about this position, please review the complete Job Description here: Job Description Construction Officer, NO-1, Managua-Nicaragua.pdf \n To qualify as an advocate for every child you will have… \n Mini"
-  },
-  {
-   "id_unica": "unwomen:38760",
-   "fuente": "UN Women",
-   "vacante": "UN Women: Analista de Monitoreo y Evaluación, Tegucigalpa- Honduras NPSA8",
-   "empresa": "ONU Mujeres",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38760",
-   "paises": [
-    "Honduras"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Tegucigalpa, Honduras (HN) · National PSA- Regular · Full time · Tegucigalpa, Honduras",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-22",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-01",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "I. Contexto organizativo \n ONU Mujeres trabaja para promover los derechos de las mujeres, la igualdad de género y el empoderamiento de todas las mujeres y las niñas.\n Como entidad líder de las Naciones Unidas en materia de igualdad de género y secretaría de la Comisión de la Condición Jurídica y Social de la Mujer, impulsamos cambios en las leyes, las instituciones, las normas sociales y los servicios para cerrar las brechas de género y construir un mundo más igualitario para todas las mujeres y las niñas. A través de nuestras alianzas con gobiernos, movimientos de mujeres y el sector privado, así como de nuestra labor de coordinación dentro del sistema de las Naciones Unidas, promovemos transformaciones sostenibles y duraderas. Nuestro trabajo se centra en cuatro ámbitos prioritarios: liderazgo, empoderamiento económico, erradicación de la violencia y paz, seguridad y acción humanitaria.\n ONU Mujeres sitúa los derechos de las mujeres y las niñas en el centro del progreso mundial, siempre y en todas partes.\n Porque la igualdad de género no es solo lo que hacemos. Es lo que somos.\n La Oficina de ONU Mujeres en Honduras desarrolla intervenciones para promover la igualdad de género y el empoderamiento de las mujeres, mediante sus áreas programáticas de Mujeres, Paz, Seguridad y Respuesta Humanitaria; Empoderamiento Económico de las Mujeres; Liderazgo y Participación Política de las Mujeres; y Eliminación de la Violencia contra las Mujeres y las Niñas. La planificación, el monitoreo y la evaluación transversales permiten contar con información consistente y verificable sobre avances, resultados y aprendizajes, y fortalecer la gestión basada en resultados y la rendición de cuentas.\n Reportando a la Supervisión de la Coordinación de Programa de País, el/la Analista de Monitoreo y Evaluación proporciona apoyo técnico especializado y trasversal a las áreas programáticas de la Oficina de ONU Mujeres en Honduras. El/la Analista de Monitoreo y Evaluación contribuirá al diseño, y fortalecimiento de marcos de resultados, mecanismos de seguimiento, análisis de indicadores, procesos de evaluación, informes y gestión del conocimiento, en coordinación con los equipos de programas, operaciones y socios pertinentes. El puesto no implica supervisión jerárquica de los equipos programáticos\n II. Ámbito de trabajo \n 1. Proporcionar aportes técnicos a la planificación y a los sistemas de monitoreo y evaluación de la Oficina \n Contribuir al diseño, actualización e implementación d"
-  },
-  {
-   "id_unica": "pnud:38588",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "Transportation Support",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38588",
-   "paises": [
-    "Belice"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Belmopan, Belize (BZ) · National PSA- Regular · Full time · Belmopan, Belize",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-05",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Tiered Approach \n In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby:\n Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed during 2026.\n Tier 1 : Other UNDP/UNCDF/UNV staff holding permanent (PA) and fixed-term (FTA) appointments\n Tier 2 : UNDP/UNCDF/UNV staff holding temporary appointments (TA), personnel on regular PSA contracts, and Expert and Specialist UN Volunteers\n Tier 3 or no tier indicated : All other contract types from UNDP/UNCDF/UNV and other agencies, and other external candidates\n Please make note of the Tier(s) indicated in the vacancy title, if any, and ensure that you satisfy the eligibility to apply.\n Background \n The United Nations Development Programme (UNDP) is the UN’s global development network, advocating for change and connecting countries to knowledge, experience and resources to help people build a better life. We are on the ground in 170 countries and territories, working with governments and people on their own solutions to global and national development challenges to help empower lives and build resilient nations.\n Under the guidance and supervision of the Operations Manager, the Driver will provide reliable and safe driving services to UNDP CO activities and other high-ranking UN Officials and visitors ensuring highest standards of discretion and integrity, high sense of responsibility, excellent knowledge of protocol and security issues. The Driver will demonstrate a client-oriented approach, courtesy, tact and the ability to work with people of different national and cultural backgrounds. \n Duties and Responsibilities \n Under the direct supervision of the Operations Manager, the Driver will be responsible for the following functions and tasks:\n 1. Provision of reliable and secure driving of office vehicles for the transport of UNDP DRR, other high-ranking officials, visitors and other authorized personnel and delivery and collection of mail, documents and other items. \n a. Meeting official personnel and visitors at the airport, visa and customs formalities arrangement when required. \n b. Ensures that all immediate actions required by rules and regulations are taken in case of involvement in accidents. \n 2. Proper use of vehicle focusing on ensuring cost-savings t"
-  },
-  {
-   "id_unica": "pnud:38797",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "Associado(a) Produtor(a) Editorial e de Conteúdo (2 vagas) (Home Based) - [Open to internal and external applicants]",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38797",
-   "paises": [
-    "Brasil"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Brasilia, Brazil (BR) · National PSA- Regular · Full time · Brasilia, Brazil",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-07",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Remoto",
-   "modalidad_razon": "el aviso dice remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Tiered Approach \n In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby:\n Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed during 2026.\n Tier 1 : Other UNDP/UNCDF/UNV staff holding permanent (PA) and fixed-term (FTA) appointments\n Tier 2 : UNDP/UNCDF/UNV staff holding temporary appointments (TA), personnel on regular PSA contracts, and Expert and Specialist UN Volunteers\n Tier 3 or no tier indicated : All other contract types from UNDP/UNCDF/UNV and other agencies, and other external candidates\n Please make note of the Tier(s) indicated in the vacancy title, if any, and ensure that you satisfy the eligibility to apply.\n Background \n O Programa Justiça Plural é fruto de uma parceria entre o Conselho Nacional de Justiça e o Programa das Nações Unidas para o Desenvolvimento, que tem o objetivo de desenvolver estratégias e subsídios para o fortalecimento das capacidades do Poder Judiciário brasileiro na promoção de direitos humanos, proteção dos direitos socioambientais e fortalecimento do acesso à Justiça, com foco no atendimento das necessidades de populações estruturalmente vulnerabilizadas, sistematizando os alicerces ambiental, social e de governança da Agenda 2030 no Poder Judiciário. \n Considerando as especificidades dos diferentes grupos populacionais em situação de vulnerabilidade, o programa inclui ações distintas para atender as necessidades de crianças e adolescentes em situação de abrigamento, de mulheres, pessoas LGBTQIA+, bem como de populações indígenas e demais povos e comunidades tradicionais, pessoas em situação de rua, idosos e pessoas com deficiência (PcD), famílias de pessoas desaparecidas, assim como aqueles vulnerabilizados por questões socioambientais. \n Para o alcance desses objetivos, o Programa está dividido nos seguintes eixos temáticos:\n 1. Estratégia para desenvolvimento de política judiciária de promoção de direitos humanos com foco na garantia do pleno acesso à Justiça; \n 2. Estratégia de aperfeiçoamento da prestação jurisdicional com foco na garantia de direitos de crianças e adolescentes em situação de abrigamento ou vulnerabilidade; \n 3. Estratégia de aperfeiçoamento da prestação jurisdicional com foco na garantia de direitos de mulheres e pessoas LGBTQIA+, mediante"
-  },
-  {
-   "id_unica": "pnud:38758",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "Analista administrativo de proyectos con instituciones electorales (En Oficina) (Abierto a candidatos internos y externos)",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38758",
-   "paises": [
-    "México"
-   ],
-   "region_sugerida": "México",
-   "ubicacion_original": "Mexico (MX) · National PSA- Regular · Full time · Mexico",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-22",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-06",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Descripción del Proyecto \n El proyecto Impulso a la Participación Política de las Mujeres del PNUD en México, está adscrito a la Unidad de Gobernanza Efectiva y Democracia. Se encuentra en el marco del Acuerdo para la Prestación de Servicios de Desarrollo, firmado con el Instituto Nacional Electoral (INE) para acompañar y fortalecer el Programa Nacional de Impulso a la Participación Política de las Mujeres a través de Organizaciones de la Sociedad Civil (PNIPPM), que el INE implementa desde 2008.\n El PNUD trabaja en cerca de 170 países y territorios, ayudando a reducir la pobreza, las desigualdades y la exclusión. Apoya a los países a desarrollar políticas, capacidades de liderazgo, de asociación y a fortalecer sus instituciones, además de crear resiliencia con el fin de obtener resultados concretos en materia de desarrollo. El PNUD fomenta una gobernanza democrática inclusiva y efectiva utilizando su experiencia para fortalecer instituciones, promover y asesorar espacios imparciales para el diálogo y lograr consensos. En México, sus principales áreas de trabajo en la Unidad de Gobernanza Efectiva y Democracia son anticorrupción y transparencia, temas electorales, igualdad de género y participación ciudadana.\n El proyecto Impulso a la Participación Política de las Mujeres tiene como propósito contribuir a fortalecer la igualdad sustantiva y la eliminación de brechas de género por medio del apoyo a proyectos operados por OSC que promuevan la incidencia ciudadana en el espacio público y contribuyan a la construcción de una democracia paritaria. Mediante este proyecto, el PNUD propone una estrategia sustentada en dos pilares, una oferta de formación para las OSC y un seguimiento cercano a la implementación de los proyectos que permita ajustes oportunos para lograr los objetivos. Además de las actividades vinculadas al PNIPPM, el área también acompaña otras iniciativas electorales principalmente de educación cívica y participación ciudadana.\n Alcance del Trabajo \n Gestionar y dar seguimiento de manera efectiva y eficiente a todas las actividades administrativas del proyecto. \n Gestión de personal: altas y bajas, control de evaluaciones de desempeño, renovación de contratos, elaboración de expedientes, así como acompañamiento normativo y administrativo al personal del proyecto.\n Gestión de adquisiciones y contratación de consultorías, asegurando que las mismas se realicen en tiempos óptimos y conforme a los procedimientos de adquisiciones del PNUD. Elaboración "
-  },
-  {
-   "id_unica": "unesco:1380959957",
-   "fuente": "UNESCO",
-   "vacante": "Consultoría senior para la revisión y análisis  del currículum escolar de Haití",
-   "empresa": "UNESCO",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.unesco.org/job/Santiago-Consultor%C3%ADa-senior-para-la-revisi%C3%B3n-y-an%C3%A1lisis-del-curr%C3%ADculum-escolar-de-Hait%C3%AD/1380959957/",
-   "paises": [
-    "Chile",
-    "Haití"
-   ],
-   "region_sugerida": "LATAM",
-   "ubicacion_original": "Santiago  · Santiago Consultoría senior para la revisión y análisis del currículum escolar de Haití",
+   "ubicacion_original": "Dominican Republic",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-23",
    "publicacion_aproximada": false,
@@ -686,66 +39,60 @@
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "modalidad_sugerida": "Remoto",
-   "modalidad_razon": "el aviso dice que se trabaja desde casa",
-   "pistas_modalidad": [
-    "dle Hiring Unit : Education Sector (ED) Duty Station : Santiago Work location : Remote Duration of contract : 11 months Hiring open to : External candidates Application deadline (Midnigh",
-    "entrará en los elementos técnicos. Esta consultoría se puede realizar de manera remota, por lo cual no es un requisito residir en Santiago, Chile. De las propuestas que se consideren ade"
-   ],
-   "descripcion": "Consultoría senior para la revisión y análisis del currículum escolar de Haití Job Details | UNESCO \n We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n CAREERS| \n Working at UNESCO \n View All Jobs \n HR Partnerships \n News & Events \n Language \n English \n Español \n Français \n Sign in / View Profile \n Home \n Search by Keyword \n Show More Options \n Loading... \n Location\n All \n Type of Contract\n All \n Job Family\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n × \n Select how often (in days) to receive an alert: \n Apply now » \n Consultoría senior para la revisión y análisis del currículum escolar de Haití\n JOB DETAILS \n Type of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : Education Sector (ED) \n Duty Station : Santiago \n Work location : Remote \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC−4 Time) : 13/01/2027 \n UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism \n REQUISITOS PARA APLICAR \n La Oficina Regional de la UNESCO en Santiago y de Coordinación con las Naciones Unidas para América Latina y el Caribe le invita a presentar por escrito propuestas de consultoría para la asignación de trabajo descrita en el siguiente apartado. Para la preparación de esta propuesta, abajo se detallan los elementos a considerar. Además de completar la aplicación en línea (obligatoria), deberá enviar:\n Una propuesta técnica consistente en el enfoque y metodología para la realización de las tareas y comentarios sobre los Términos de referencia, si los hubiere (brevemente). Extensión máxima de 3000 palabras.\n Una propuesta fina"
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "<div class=\"content-intro\"><h1>INTRODUCTION TO GGGI</h1>\n<p>The Global Green Growth Institute (GGGI) is a treaty-based international, inter-governmental organization dedicated to supporting and promoting strong, inclusive and sustainable economic growth in developing countries and emerging economies. To learn more please visit <a href=\"https://gggi.org/about/\" target=\"_blank\">about GGGI</a> web page. </p>\n<p> </p>\n<p><em><strong>Application Deadline: </strong>Shown in the bottom of the page. All applications must be submitted by 10:00 PM (KST) on the closing date.</em></p>\n<p> </p></div><p><strong>Position Grade: </strong><span style=\"color: rgb(22, 145, 121);\">G6</span></p>\n<p><strong>Position Scale:</strong> <span style=\"color: rgb(22, 145, 121);\">Country Scale</span></p>\n<p><span style=\"color: rgb(22, 145, 121);\"><strong><span style=\"color: rgb(0, 0, 0);\">End date of appointment:</span></strong> 01/12/2029</span></p>\n<p><span style=\"color: rgb(0, 0, 0);\"><strong>Salary:</strong> <span style=\"color: rgb(22, 145, 121);\">Starting from USD $22,095</span></span></p>\n<p> </p>\n<p><strong>Context </strong></p>\n<p>The Ministry of the Environment and Natural Resources (MMARN) of the Dominican Republic, in coordination with the Global Green Growth Institute (GGGI), and with the support of the United Nations Environment Programme (UNEP) and the Global Environment Facility (GEF), is implementing the project “Strengthening the Dominican Republic’s Capacity to Generate Climate Information and Knowledge within the Framework of the Paris Agreement,” as part of the global Capacity-Building Initiative for Transparency (CBIT), with funding from the Global Environment Facility (GEF).</p>\n<p>This initiative corresponds to the second phase of CBIT support in the country (CBIT 2), with a duration of 36 months, and aims to consolidate and expand national capacities for the generation, management, and reporting of climate information by developing a fully operational National Transparency System, expanding modules on risk/vulnerability and climate finance, and integrating them into national planning and reporting processes. This will ensure sustainability, compliance with MRT requirements, and long-term capacity for climate transparency.</p>\n<p>In this context, the project seeks to strengthen the Dominican Republic’s technical and institutional capacity to produce high-quality climate information, improve inter-institutional coordination, and promote knowledge generation that co"
   },
   {
-   "id_unica": "oim:24765",
-   "fuente": "OIM (IOM)",
-   "vacante": "Consultoría A: Procesos de Formación Lingüística.",
-   "empresa": "OIM (IOM)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24765",
+   "id_unica": "pegas:765534",
+   "fuente": "Pegas con Sentido",
+   "vacante": "Psicólogo/a PRM La Florida - RM",
+   "empresa": "Fundación Hogar Esperanza",
+   "tipo_organizacion": null,
+   "vertical_sugerida": [],
+   "link": "https://www.pegasconsentido.cl/ofertas-laborales/765534-psicologo-a-prm-la-florida-rm",
    "paises": [
-    "Costa Rica"
+    "Chile"
    ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "San Jose, Costa Rica (CR) · Consultant · San Jose, Costa Rica",
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Chile",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
+   "publicacion": "2026-12-24",
    "publicacion_aproximada": false,
-   "deadline": "2027-01-09",
+   "deadline": null,
    "posible_no_empleo": null,
    "sin_link_propio": false,
-   "agregador": false,
+   "agregador": true,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "modalidad_sugerida": "Híbrido",
-   "modalidad_razon": "el aviso dice híbrido",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice presencial",
    "pistas_modalidad": [
-    "a. Asimismo, serán responsables de facilitar procesos formativos en modalidades presencial, virtual e híbrida, así como de generar herramientas metodológicas, mecanismos de seguimiento e ins",
-    "iferentes. La persona consultora deberá brindar las clases mediante modalidades presenciales, virtuales e híbridas, con un enfoque flexible y adaptado a sus edades, niveles de dominio del idio"
+    "ad laboral, jornada de 40 hrs y 18 casos por dupla psicosocial. tiempo completo presencial"
    ],
-   "descripcion": "Introduction \n Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of all. It saves lives and protects people on the move, drives solutions to displacement, and facilitates pathways for regular migration, while providing services and advice to governments and migrants. \n IOM is committed to fostering a respectful, inclusive and supportive workplace where all employees can thrive professionally and feel valued. By creating such an environment, IOM aims to better harness the full potential of migration and strengthen its support to people on the move.\n IOM invites candidates from diverse backgrounds to apply and provides reasonable accommodation throughout the recruitment process when required. Learn more about IOM’s workplace culture at IOM workplace culture | International Organization for Migration \n CONSULTORÍA: Profesional en Procesos de Formación Lingüística \n Lugar de destino de la consultoría: San José, Costa Rica \n Duración de la consultoría: 3 meses \n Naturaleza de la consultoría: Consultoría tipo A para la prestación de servicios profesionales de diseño metodológico, implementación y seguimiento de procesos de formación lingüística, con énfasis en enseñanza del español como segunda lengua para población migrante no hispanohablante. \n Contexto y alcance del proyecto: \n La Organización Internacional para las Migraciones (OIM), creada en 1951, es la agencia de las Naciones Unidas para la Migración y trabaja en estrecha colaboración con asociados gubernamentales, intergubernamentales y no gubernamentales. La OIM está consagrada a promover la migración humana y ordenada para beneficio de todos. En ese quehacer, ofrece servicios y asesoramiento a gobiernos, migrantes y las comunidades que les acogen. \n La OIM Costa Rica apoya a personas migrantes que permanecen en el país mediante acciones orientadas a fortalecer su acceso a derechos, servicios y oportunidades. Dentro de las acciones realizadas, se brinda apoyo para el acceso a una identidad legal y a un estatus migratorio regular de largo plazo, a través de las categorías definidas por el Gobierno de Costa Rica, así como para el acceso a servicios básicos y oportunidades que contribuyan a mejorar sus condiciones de vida y su participación en las comunidades de acogida. \n Entre las actividad"
+   "descripcion": "psicologo/a prm la florida - rm fundacion hogar esperanza el centro para la ninez y familia de fundacion hogar esperanza busca profesionales comprometidos y ofrece estabilidad laboral, jornada de 40 hrs y 18 casos por dupla psicosocial.  tiempo completo presencial"
   },
   {
-   "id_unica": "oim:24764",
-   "fuente": "OIM (IOM)",
-   "vacante": "Senior Mental Health and Psychosocial Support (MHPSS) Associate",
-   "empresa": "OIM (IOM)",
-   "tipo_organizacion": "ONU",
+   "id_unica": "nrc:22369",
+   "fuente": "NRC – Consejo Noruego para Refugiados",
+   "vacante": "Líder de Equipo Medios de Vida y Seguridad Alimentaria (Cali, Colombia) Solo Nacionales",
+   "empresa": "Consejo Noruego para Refugiados (NRC)",
+   "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
     "Desarrollo Social"
    ],
-   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24764",
+   "link": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22369",
    "paises": [
-    "Jamaica"
+    "Colombia"
    ],
-   "region_sugerida": "Caribe",
-   "ubicacion_original": "Kingston, Jamaica (JM) · General Service · Kingston, Jamaica",
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Cali, Colombia (CO) · Profesional · Tiempo completo · Cali, Colombia",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-22",
+   "publicacion": "2026-12-24",
    "publicacion_aproximada": false,
-   "deadline": "2026-12-29",
+   "deadline": "2027-01-06",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
@@ -755,25 +102,52 @@
    "modalidad_sugerida": "Presencial",
    "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
    "pistas_modalidad": [],
-   "descripcion": "Introduction \n Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of all. It saves lives and protects people on the move, drives solutions to displacement, and facilitates pathways for regular migration, while providing services and advice to governments and migrants. \n IOM is committed to fostering a respectful, inclusive and supportive workplace where all employees can thrive professionally and feel valued. By creating such an environment, IOM aims to better harness the full potential of migration and strengthen its support to people on the move.\n IOM invites candidates from diverse backgrounds to apply and provides reasonable accommodation throughout the recruitment process when required. Learn more about IOM’s workplace culture at IOM workplace culture | International Organization for Migration \n Applications are welcome from internal and external candidates. For all IOM vacancies, applications from qualified and eligible first-tier candidates are considered before those of qualified and eligible second-tier candidates in the selection process. For the purpose of this vacancy, internal and internal-equivalent candidates are considered as first-tier candidates.\n Organizational Context and Scope \n Under the overall supervision of the Head of Office and the direct supervision of the Programme Coordinator, and the technical supervision of the GAVR MHPSS Response Officer, the Senior MHPSS Associate will support the implementation and coordination of Mental Health and Psychosocial Support (MHPSS) activities for migrants, returnees, and vulnerable individuals in Kingston, Jamaica. \n The incumbent will support the delivery of MHPSS programme activities, contribute to case and referral tracking processes, assist with the organization of psychosocial support activities, maintain programme documentation and records, and provide procedural support to MHPSS staff and partners in accordance with established guidelines and standards . \n SECTION 3 \n Responsibilities and Accountabilities \n Support the implementation and day-to-day coordination of MHPSS activities for migrants, returnees, and vulnerable individuals in transit centres, hotels and community settings . \n Assist with the identification and registration of individuals who may require additional "
+   "descripcion": "El propósito del cargo de Líder de Equipo de Medios de Vida y Seguridad Alimentaria es coordinar y supervisar técnicamente la calidad programática de las intervenciones en medios de vida, asistencia alimentaria e inclusión a mercados, en el marco de los programas que incluyan acciones de medios de vida; contribuyendo con sus competencias técnicas, operativas y administrativas a la ejecución de proyectos y gestión de los equipos del área, atendiendo a los lineamientos de la competencia y la organización y observando el abordaje de desarrollo de sistemas de mercado y la estrategia de soluciones duraderas. \n Responsabilidades genéricas: \n Supervisar y gestionar la acción coordinada de actores en el marco del proyecto a cargo. \n Implementar el plan de acción dentro del ciclo del proyecto (actividades, presupuesto y documentación). \n Efectuar el seguimiento diario del progreso de la implementación del proyecto. \n Asegurar el cumplimiento de las políticas, herramientas, manuales y directrices del NRC y criterios mínimos programáticos del ciclo del proyecto. \n Asegurar que los proyectos se dirijan a los beneficiarios seleccionados de acuerdo a los criterios definidos en cada proyecto, y explorar y evaluar nuevas y mejores formas de intervención motivadas bajo un enfoque de soluciones duraderas. \n Promover y compartir ideas para la mejora técnica de la intervención y así fortalecer su sostenibilidad. \n Preparar informes de progreso periódicos y otros documentos. \n Asegurar el desarrollo de capacidades técnicas del personal del proyecto y transferir habilidades clave. \n Vincular y colaborar con actores y socios potenciales interesados y pertinentes. \n Promover los derechos de los desplazados internos / repatriados y otras poblaciones en condición de vulnerabilidad, de acuerdo con los criterios de priorización de cada proyecto y su estrategia de promoción \n Apoyar la implementación de actividades PSI incluidas en el Plan de Acción de la oficina país relevantes para su unidad/equipo. \n Asistir a los módulos de capacitación relevantes del Paquete Básico PSI (organizados a nivel país, regional o global), incluidos, entre otros, los obligatorios sobre: Conceptos básicos PSI, PEAAS, Salvaguardia y Protección de datos. \n Apoyar la integración y monitorear la adopción efectiva de acciones de desarrollo de sistemas de mercado y soluciones duraderas en las actividades de medios de vida que se desarrollen en el marco de los programas. \n Responsabilidades específicas: \n Apoyar"
+  },
+  {
+   "id_unica": "nrc:22367",
+   "fuente": "NRC – Consejo Noruego para Refugiados",
+   "vacante": "Asistente Técnico de Educación (Guapi, Cauca, Colombia) Solo Nacionales",
+   "empresa": "Consejo Noruego para Refugiados (NRC)",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22367",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Guapi, Colombia (CO) · Profesional · Tiempo completo · Guapi, Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-23",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-06",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "El propósito del cargo de Asistente Técnico de Educación es contribuir a la implementación de las actividades de Educación en Emergencias de acuerdo con la estrategia programática de NRC en Colombia, dinamizando las metodologías en el o los proyectos implementados en las comunidades en situación de movilidad que les permitan sensibilizarse sobre los riesgos a los cuales se ven expuestos durante el proceso de migración . \n Responsabilidades genéricas: \n Asegurar la adherencia con las políticas, herramientas, manuales y directrices de NRC. \n Apoyar con la implementación del portafolio del proyecto Educación de acuerdo al plan de acción. \n Implementar   procedimientos y actividades indistintamente dentro de la propia función o competencia Educación según sea delegado.   \n Desarrollar y mantener el conocimiento de la competencia Educación, en el área   de trabajo   en la que se presta asistencia   y apoyo, para ser más efectivo. \n Organizar y ejecutar las tareas de acuerdo con las   prioridades   y estándares propios a su rol.   \n Contar con iniciativa en la resolución de problemas cotidianos de acuerdo con los procedimientos acordados, prioridades y estándares para el área de trabajo.   \n Preparar y desarrollar reportes requeridos por la Coordinación, o la gerencia Educación. \n Asegurar el archivo adecuado de los documentos. \n Promover y compartir ideas para fortalecer las funciones de apoyo.    \n Responsabilidades específicas: \n Contribuir con la priorización de las zonas para la búsqueda activa y la identificación de niños, niñas y adolescentes para participar en los programas de educación en emergencias de NRC. \n Contribuir al análisis de educación sensible al conflicto y su aplicación en las intervenciones que realiza NRC y sus socios. \n Apoyar la implementación de actividades PSI incluidas en el Plan de Acción de la oficina país relevantes para su unidad/equipo. \n Acompañar el diseño   y la planificación   de   estrategias,   protocolos o rutas para   la respuesta de educación en emergencia dada por NRC.   \n Desarrollar talleres o proceso de formación y de acompañamiento para los participantes designados (docentes, tutores o agentes educativos comunitarios, niño/as, jóvenes) según las actividades de Educación coordinadas en la planificación de los proyectos. \n Facilitar la entrega de información, habilidades y formación a participantes sobre comportamientos seguros y otras estrategias en EeE (Educación en Riesgo de minas/ Modelos Educativos Flexibles/ Pr"
   }
  ],
  "paginas_con_cambios": [
   {
-   "fuente": "OTS – Organization for Tropical Studies",
-   "prefijo": "ots",
-   "pagina": "https://tropicalstudies.org/wp_off/careers.php",
-   "tipo_organizacion": "Investigación / universidad",
+   "fuente": "UICN – Unión Internacional para la Conservación de la Naturaleza",
+   "prefijo": "uicn",
+   "pagina": "https://www.iucn.org/involved/jobs/",
+   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
    "vertical_sugerida": [
     "Naturaleza"
    ],
-   "pais_sugerido": "Costa Rica",
+   "pais_sugerido": null,
    "lineas_nuevas": [
-    "Job Opportunities 2",
-    "Perform the migration of Active Directory, DNS, and DHCP from Windows Server 2019/2022 drivers to two new Windows Server 2025 servers",
-    "Professional Specialized Advisory Services in Advocacy, Political Dialogue, and Intersectoral Coordination",
-    "BTR 09-122326\n Perform the migration of Active Directory, DNS, and DHCP from Windows Server 2019/2022 drivers to two new Windows Server 2025 servers\n - -> javascript: void(0)",
-    "GSR 11-231226\n Professional Specialized Advisory Services in Advocacy, Political Dialogue, and Intersectoral Coordination\n - -> javascript: void(0)"
+    "Finance and Administration Officer",
+    "Finance and Administration Officer -> /iresy/index.cfm?event=vac.show&vacId=11849&lang=en"
    ]
   }
  ],
@@ -880,9 +254,9 @@
   {
    "fuente": "EcoVadis",
    "prefijo": "ecovadis",
-   "total": 32,
+   "total": 30,
    "error": null,
-   "fuera": 32,
+   "fuera": 30,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -924,10 +298,10 @@
   {
    "fuente": "The Nature Conservancy",
    "prefijo": "tnc",
-   "total": 79,
+   "total": 78,
    "error": null,
-   "fuera": 68,
-   "antiguas": 6,
+   "fuera": 66,
+   "antiguas": 7,
    "duplicadas": 5,
    "candidatas": 0,
    "cerradas": 0
@@ -935,10 +309,10 @@
   {
    "fuente": "Pew Charitable Trusts",
    "prefijo": "pew",
-   "total": 25,
-   "error": null,
-   "fuera": 21,
-   "antiguas": 4,
+   "total": 0,
+   "error": "HTTP 429 (https://pewtrusts.wd5.myworkdayjobs.com/wday/cxs/pewtrusts/TrustsExternal/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -946,12 +320,12 @@
   {
    "fuente": "GGGI – Global Green Growth Institute",
    "prefijo": "gggi",
-   "total": 23,
+   "total": 22,
    "error": null,
-   "fuera": 19,
-   "antiguas": 1,
-   "duplicadas": 3,
-   "candidatas": 0,
+   "fuera": 17,
+   "antiguas": 2,
+   "duplicadas": 2,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -1122,9 +496,9 @@
   {
    "fuente": "WWF (SmartRecruiters)",
    "prefijo": "wwf-smart",
-   "total": 42,
+   "total": 43,
    "error": null,
-   "fuera": 26,
+   "fuera": 27,
    "antiguas": 9,
    "duplicadas": 7,
    "candidatas": 0,
@@ -1148,8 +522,8 @@
    "error": null,
    "fuera": 36,
    "antiguas": 33,
-   "duplicadas": 12,
-   "candidatas": 1,
+   "duplicadas": 13,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1177,9 +551,9 @@
   {
    "fuente": "Heifer International",
    "prefijo": "heifer",
-   "total": 22,
+   "total": 21,
    "error": null,
-   "fuera": 21,
+   "fuera": 20,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -1276,9 +650,9 @@
   {
    "fuente": "DT Global",
    "prefijo": "dtglobal",
-   "total": 81,
+   "total": 89,
    "error": null,
-   "fuera": 80,
+   "fuera": 88,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -1342,9 +716,9 @@
   {
    "fuente": "Ford Foundation",
    "prefijo": "ford",
-   "total": 0,
-   "error": "HTTP 429 (https://fordfoundation.wd1.myworkdayjobs.com/wday/cxs/fordfoundation/FordFoundationCareerP)",
-   "fuera": 0,
+   "total": 4,
+   "error": null,
+   "fuera": 4,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1368,8 +742,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 20,
-   "duplicadas": 3,
-   "candidatas": 7,
+   "duplicadas": 10,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1562,11 +936,11 @@
   {
    "fuente": "Instituto Humboldt",
    "prefijo": "humboldt",
-   "total": 0,
+   "total": 1,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 0,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1595,11 +969,11 @@
   {
    "fuente": "matteria",
    "prefijo": "matteria",
-   "total": 20,
+   "total": 18,
    "error": null,
    "fuera": 0,
-   "antiguas": 12,
-   "duplicadas": 8,
+   "antiguas": 11,
+   "duplicadas": 7,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1639,12 +1013,12 @@
   {
    "fuente": "Pegas con Sentido",
    "prefijo": "pegas",
-   "total": 18,
+   "total": 19,
    "error": null,
    "fuera": 1,
    "antiguas": 15,
    "duplicadas": 2,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -1837,9 +1211,9 @@
   {
    "fuente": "J-PAL LAC",
    "prefijo": "jpal",
-   "total": 55,
+   "total": 57,
    "error": null,
-   "fuera": 54,
+   "fuera": 56,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -1873,29 +1247,29 @@
    "total": 118,
    "error": null,
    "fuera": 100,
-   "antiguas": 12,
-   "duplicadas": 6,
+   "antiguas": 15,
+   "duplicadas": 3,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "FHI 360",
    "prefijo": "fhi360",
-   "total": 0,
-   "error": "HTTP 429 (https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
+   "total": 36,
+   "error": null,
+   "fuera": 32,
+   "antiguas": 2,
+   "duplicadas": 2,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Ipas",
    "prefijo": "ipas",
-   "total": 0,
-   "error": "HTTP 429 (https://ipas.wd5.myworkdayjobs.com/wday/cxs/ipas/Ipas/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 8,
+   "error": null,
+   "fuera": 7,
+   "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1947,9 +1321,9 @@
   {
    "fuente": "Plan International",
    "prefijo": "plan",
-   "total": 65,
+   "total": 58,
    "error": null,
-   "fuera": 61,
+   "fuera": 54,
    "antiguas": 0,
    "duplicadas": 4,
    "candidatas": 0,
@@ -1958,32 +1332,32 @@
   {
    "fuente": "NRC – Consejo Noruego para Refugiados",
    "prefijo": "nrc",
-   "total": 65,
+   "total": 69,
    "error": null,
-   "fuera": 61,
+   "fuera": 63,
    "antiguas": 1,
-   "duplicadas": 3,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "CICR – Comité Internacional de la Cruz Roja",
-   "prefijo": "cicr",
-   "total": 97,
-   "error": null,
-   "fuera": 92,
-   "antiguas": 0,
    "duplicadas": 3,
    "candidatas": 2,
    "cerradas": 0
   },
   {
+   "fuente": "CICR – Comité Internacional de la Cruz Roja",
+   "prefijo": "cicr",
+   "total": 99,
+   "error": null,
+   "fuera": 94,
+   "antiguas": 0,
+   "duplicadas": 5,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
    "fuente": "PATH",
    "prefijo": "path",
-   "total": 0,
-   "error": "HTTP 429 (https://path.wd1.myworkdayjobs.com/wday/cxs/path/External/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 52,
+   "error": null,
+   "fuera": 27,
+   "antiguas": 25,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -2068,9 +1442,9 @@
   {
    "fuente": "Save the Children",
    "prefijo": "stc",
-   "total": 91,
+   "total": 95,
    "error": null,
-   "fuera": 74,
+   "fuera": 78,
    "antiguas": 10,
    "duplicadas": 7,
    "candidatas": 0,
@@ -2116,8 +1490,8 @@
    "error": null,
    "fuera": 17,
    "antiguas": 3,
-   "duplicadas": 4,
-   "candidatas": 1,
+   "duplicadas": 5,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -2207,116 +1581,6 @@
    "duplicadas": 3,
    "candidatas": 0,
    "cerradas": 0
-  },
-  {
-   "fuente": "ONU (careers.un.org)",
-   "prefijo": "onu",
-   "total": 519,
-   "error": null,
-   "fuera": 464,
-   "antiguas": 6,
-   "duplicadas": 44,
-   "candidatas": 5,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UNICEF",
-   "prefijo": "unicef",
-   "total": 13,
-   "error": null,
-   "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 12,
-   "candidatas": 1,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UN Women",
-   "prefijo": "unwomen",
-   "total": 42,
-   "error": null,
-   "fuera": 36,
-   "antiguas": 1,
-   "duplicadas": 4,
-   "candidatas": 1,
-   "cerradas": 0
-  },
-  {
-   "fuente": "PNUD (UNDP)",
-   "prefijo": "pnud",
-   "total": 143,
-   "error": null,
-   "fuera": 115,
-   "antiguas": 0,
-   "duplicadas": 25,
-   "candidatas": 3,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UNESCO",
-   "prefijo": "unesco",
-   "total": 89,
-   "error": null,
-   "fuera": 61,
-   "antiguas": 0,
-   "duplicadas": 27,
-   "candidatas": 1,
-   "cerradas": 0
-  },
-  {
-   "fuente": "OIM (IOM)",
-   "prefijo": "oim",
-   "total": 187,
-   "error": null,
-   "fuera": 171,
-   "antiguas": 0,
-   "duplicadas": 14,
-   "candidatas": 2,
-   "cerradas": 0
-  },
-  {
-   "fuente": "WMO – Organización Meteorológica Mundial",
-   "prefijo": "wmo",
-   "total": 5,
-   "error": null,
-   "fuera": 3,
-   "antiguas": 0,
-   "duplicadas": 2,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "FAO",
-   "prefijo": "fao",
-   "total": 60,
-   "error": null,
-   "fuera": 53,
-   "antiguas": 3,
-   "duplicadas": 4,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "PMA – Programa Mundial de Alimentos (WFP)",
-   "prefijo": "pma",
-   "total": 0,
-   "error": "HTTP 429 (https://wfp.wd3.myworkdayjobs.com/wday/cxs/wfp/job_openings/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "OIT – Organización Internacional del Trabajo",
-   "prefijo": "oit",
-   "total": 37,
-   "error": null,
-   "fuera": 37,
-   "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 0,
-   "cerradas": 0
   }
  ],
  "paginas_con_error": [
@@ -2326,116 +1590,69 @@
   }
  ],
  "calidad": {
-  "publicadas": 326,
+  "publicadas": 335,
   "sospechosas": [
    {
-    "id_unica": "tnc:jr104603",
-    "vacante": "Senior Finance Analyst",
-    "empresa": "The Nature Conservancy",
-    "notion": "https://app.notion.com/p/Senior-Finance-Analyst-437576618de0811b987cefd4a284a77e",
-    "link": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remote-Peru/Senior-Finance-Analyst_JR104603",
-    "estado": "Cierra en 7 días",
-    "deadline": "2026-12-29",
+    "id_unica": "cicr:1469073633",
+    "vacante": "Protection Field Officer 2 – Medellín",
+    "empresa": "CICR (Comité Internacional de la Cruz Roja)",
+    "notion": "https://app.notion.com/p/Protection-Field-Officer-2-Medell-n-43f576618de08112aa39cc90cb91efbf",
+    "link": "https://careers.icrc.org/job/Medellin-%28MEE%29-Protection-Field-Officer-2_Medell%C3%ADn-34594/1469073633/",
+    "estado": "Nueva",
+    "deadline": null,
     "paises": [
-     "Perú",
-     "Chile",
-     "México",
-     "Colombia",
-     "Guatemala",
-     "Belice",
-     "Argentina",
-     "Brasil"
+     "Colombia"
     ],
     "notas": "",
     "motivos": [
-     "desaparecio"
+     "sin_cierre"
     ],
     "http": 200,
-    "cierre_en_pagina": null,
+    "cierre_en_pagina": "2027-01-17",
     "dice_cerrada": null,
-    "extracto": ""
+    "extracto": "Protection Field Officer 2_Medellín Job Details | icrc \n We use cookies to enhance your website experience. Your preferences will be saved in your browser. You can accept or opt out of cookies anytime to improve site performance and tailor content. Note that declining some cookies may impact your experience.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities & Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities & Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Candidate log in \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities and Benefit"
    },
    {
-    "id_unica": "unicef:00118604",
-    "vacante": "Emergency Specialist, (P-3), Fixed Term, #00118604, Panama City – Panama, LACRO",
-    "empresa": "UNICEF",
-    "notion": "https://app.notion.com/p/Emergency-Specialist-P-3-Fixed-Term-00118604-Panama-City-Panama-LACRO-433576618de081a68e47f6c3e5b4833c",
-    "link": "https://jobs.unicef.org/jobs/emergency-specialist-p-3-fixed-term-00118604-panama-city-panama-lacro-panama-panama",
-    "estado": "Abierta",
-    "deadline": "2027-01-04",
+    "id_unica": "cicr:1469074333",
+    "vacante": "Protection Field Officer 2 – Popayán",
+    "empresa": "CICR (Comité Internacional de la Cruz Roja)",
+    "notion": "https://app.notion.com/p/Protection-Field-Officer-2-Popay-n-43f576618de0811e972cc783b55dd811",
+    "link": "https://careers.icrc.org/job/Popayan-%28POP%29-Protection-Field-Officer-2_Popay%C3%A1n-34596/1469074333/",
+    "estado": "Nueva",
+    "deadline": null,
     "paises": [
-     "Panamá"
+     "Colombia"
     ],
     "notas": "",
     "motivos": [
-     "desaparecio"
+     "sin_cierre"
     ],
     "http": 200,
-    "cierre_en_pagina": "2027-01-04",
+    "cierre_en_pagina": "2027-01-17",
     "dice_cerrada": null,
-    "extracto": "Emergency Specialist, (P-3), Fixed Term, #00118604, Panama City – Panama, LACRO - Panama, Panamá \n Skip to main content \n Explore UNICEF \n Search jobs \n Candidate login \n Kiosk mode \n Emergency Specialist, (P-3), Fixed Term, #00118604, Panama City – Panama, LACRO\n 597523\n Panama, Panamá\n Fixed Term Appointment\n Closing at: 4 Jan 2027 - 23:55 EST\n P-3\n UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to Help \n Latin America and "
+    "extracto": "Protection Field Officer 2_Popayán Job Details | icrc \n We use cookies to enhance your website experience. Your preferences will be saved in your browser. You can accept or opt out of cookies anytime to improve site performance and tailor content. Note that declining some cookies may impact your experience.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities & Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities & Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Candidate log in \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities and Benefits"
    },
    {
-    "id_unica": "pnud:38507",
-    "vacante": "Asociado/a del Programa de Pequeñas Donaciones",
-    "empresa": "PNUD (UNDP)",
-    "notion": "https://app.notion.com/p/Asociado-a-del-Programa-de-Peque-as-Donaciones-431576618de08194befbc0aa8cc81fe1",
-    "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38507",
-    "estado": "Cierra en 2 días",
-    "deadline": "2026-12-23",
-    "paises": [
-     "Bolivia"
-    ],
-    "notas": "La Paz, Bolivia. PSA nacional.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "UNDP"
-   },
-   {
-    "id_unica": "wikimedia:8501766",
-    "vacante": "Committee Support Specialist, Affiliations Committee (Contract)",
-    "empresa": "Wikimedia Foundation",
-    "notion": "https://app.notion.com/p/Committee-Support-Specialist-Affiliations-Committee-Contract-43f576618de08167a2f7c83451e182ad",
-    "link": "https://job-boards.greenhouse.io/wikimedia/jobs/8501766",
+    "id_unica": "generation:200",
+    "vacante": "Global Curriculum Professions Researcher (12-month Fixed-term / Remote)",
+    "empresa": "Generation",
+    "notion": "https://app.notion.com/p/Global-Curriculum-Professions-Researcher-12-month-Fixed-term-Remote-43f576618de081c1bf7ed747c58f620d",
+    "link": "https://generation.bamboohr.com/careers/200",
     "estado": "Nueva",
     "deadline": null,
     "paises": [],
-    "notas": "Remoto, desde una ubicación que pueda atender US/LAC/Europa/África subsahariana (incluye LAC). Contrato.",
+    "notas": "Remoto con preferencia por candidatos de Norteamérica, LatAm, Sudamérica, Ghana, Kenia e India. Cierre no indicado.",
     "motivos": [
      "sin_cierre"
     ],
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
-    "extracto": "Job Application for Committee Support Specialist, Affiliations Committee (Contract) at Wikimedia Foundation New Committee Support Specialist, Affiliations Committee (Contract)\n Remote Apply Summary \n The Wikimedia movement aims to ensure everyone, everywhere has access to free knowledge. In order to better support the growth of a thriving, inclusive free knowledge movement, the Wikimedia Foundation is focused on building strong and diverse communities of knowledge contributors around the world. Our goal of ‘knowledge equity’ includes a particular emphasis on traditionally excluded groups (e.g., women, people of color, minority or marginalized groups, ‘the global south,’ indigenous communities). As an organization we are committed to providing safe spaces for the global, robust, diverse community of volunteers we serve and equitable processes for all participants.\n One of the ways we support this goal is through a healthy ecosystem of Wikimedia movement affiliates. The Affiliations Committee (AffCom) supports the overall health of that ecosystem and advises the Wikimedia Foundation Board of Trustees on matters related to affiliate recognition and the affiliate ecosystem.\n This role,"
-   },
-   {
-    "id_unica": "wwf-smart:r4826",
-    "vacante": "Officer Junior Safeguards for the PFP Project",
-    "empresa": "WWF",
-    "notion": "https://app.notion.com/p/Officer-Junior-Safeguards-for-the-PFP-Project-43f576618de0817abed0d043ea849961",
-    "link": "https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000168719580",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Bolivia"
-    ],
-    "notas": "Santa Cruz, Bolivia. Salvaguardas ambientales y sociales del Proyecto de Financiamiento para la Permanencia (PFP).",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "World Wildlife Fund, Inc. Officer Junior Safeguards for the PFP Project | SmartRecruiters \n Google Chrome\n Microsoft Edge\n Apple Safari\n Mozilla Firefox\n Officer Junior Safeguards for the PFP Project \n A jornada completa\n Paid Relocation: None\n Descripción del empleo\n Función Principal \n Apoyar el diseño metodológico, la planificación e implementación de los procesos de participación, socialización, consulta y devolución de resultados de la fase de planificación del Proyecto de Financiamiento para la Permanencia (PFP) en Bolivia, así como el diseño y desarrollo de sus herramientas e instrumentos de salvaguardas ambientales y sociales.\n El puesto tendrá como responsabilidad central desarrollar metodologías diferenciadas según el tipo de proceso y las características de los distintos grupos de actores involucrados, incluyendo instituciones del nivel central y subnacional, Comités de Gestión, pueblos indígenas, comunidades locales, organizaciones sociales, actores productivos, academia y sector privado. Estos procesos deberán contemplar enfoques de derechos humanos, interculturalidad, género, inclusión y sensibilidad al conflicto, garantizando condiciones adecuadas de información, par"
+    "extracto": "BambooHR"
    }
   ],
-  "total_sospechosas": 5,
-  "links_revisados": 0,
+  "total_sospechosas": 3,
+  "links_revisados": 154,
   "fuentes_sin_comparar": [
    "bid"
   ]

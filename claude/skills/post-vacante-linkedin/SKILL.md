@@ -11,15 +11,17 @@ Todo lo dibuja `generar.py` (en esta carpeta). La skill decide qué datos van y 
 ## Diseño (aprobado el 2/12/2026, ya fijado en generar.py)
 
 - Solo dos fondos: **pergamino** #F3ECDD y **verde** #0E6655. **Sin fondo navy** (Lily, 22/12/2026: ya no le gusta); el navy #1B2A41 queda solo como color de la letra, del logo y de la pastilla de la fecha de cierre.
-- Títulos en **IBM Plex Serif**; datos en **Familjen Grotesk**. El título se achica solo si es largo.
+- Títulos en **IBM Plex Serif**; datos en **Familjen Grotesk** (menos la lista en slides, ver abajo). El título se achica solo si es largo.
 - **El tema se escribe en una pastilla de color** arriba a la derecha. Los datos (ubicación, modalidad, idioma) usan el mismo color. La fecha de cierre resalta en navy. Los colores de cada tema no se escriben aquí ni en generar.py: generar.py los lee de `ESTILO_TEMA` en `site/index.html` (19/12/2026); para cambiar un color, se cambia solo en el sitio.
 
 - **Una pastilla por país** (desde el 2/12): si la vacante tiene varios países, cada uno va en su propia pastilla, nunca juntos separados por comas. Si no hay país, va la región en una sola pastilla.
 - Las slides de vacante siempre van en pergamino.
-- **Grupo "nuevas"**: portada y slide final en verde. **Grupo "cierran"** (cierran esta semana): portada y slide final en pergamino, con la segunda parte del título en verde. La lista en slides va siempre en pergamino (ver abajo).
+- **Grupo "nuevas"**: portada y slide final en verde. **Grupo "cierran"** (cierran esta semana): portada y slide final en pergamino, con la segunda parte del título en verde. La lista en slides tiene su propio diseño (ver abajo).
 - **Pie fijo en todas las imágenes** (Lily, 22/12/2026): a la izquierda "Todas las vacantes en un solo lugar" y a la derecha "empleosconimpacto.com". Sale de `pie()` en generar.py; sin contador de slides ni "Desliza". Las piezas hechas aparte (boletín, números) usan la misma función.
 - El slide final nunca menciona los filtros del sitio (pedido de Lily, 9/12/2026).
-- **Lista en slides** (aprobada por Lily el 18/12/2026): en vez de una slide por vacante, hasta 4 vacantes por slide (1 a 4 vacantes: 1 slide; 5 a 8: 2; 9 a 10: 3), siempre en **pergamino** (nuevas y cierran; desde el 22/12/2026, con las mismas filas de "Recién publicadas": líneas finas, tema en verde a la derecha y su color en la franja izquierda, sin números ni pastillas), **sin banderas**, con las vacantes centradas entre el título y el pie, y una slide final para que nos sigan ("Encuentra la tuya" o "Aún estás a tiempo" + "Síguenos para no perderte ninguna vacante."). Sin PDF: PNG sueltos.
+- **Lista en slides** (18/12/2026; diseño liviano aprobado por Lily el 23/12/2026): en vez de una slide por vacante, hasta 4 por slide, siempre en **pergamino** (nuevas y cierran), sin banderas, líneas ni nombre del tema. Letra como se ve el boletín en Gmail: Georgia en el título y Helvetica en lo demás. Cada vacante lleva el cargo y una línea con organización, lugar y modalidad; a la izquierda, una franja **continua** con el color del tema de cada una. Slide final: "Aún estás a tiempo" o "Encuentra la tuya", con la franja de los 5 colores y **sin** "Síguenos". Sin PDF: PNG sueltos.
+  - **Fechas en "cierran"**: el título es "Cierran esta semana" en todas. Si todas las de una slide cierran el mismo día, la fecha va una sola vez arriba ("Hasta el jueves 31 de diciembre"). Si cierran en días distintos, arriba va el rango ("Del martes 29 al jueves 31 de diciembre") y cada vacante lleva su fecha.
+  - **Nunca una slide por día** (Lily, 23/12/2026): el número de slides depende solo de cuántas vacantes hay (1 a 4: 1; 5 a 8: 2; 9 a 10: 3). `generar.py` las reparte solo y, si puede, junta las del mismo día.
 - Nunca guiones largos (– ni —): el generador los cambia por "-".
 
 ## Nunca ONU ni BID (única lista)

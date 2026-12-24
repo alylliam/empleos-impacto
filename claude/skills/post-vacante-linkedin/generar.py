@@ -29,7 +29,7 @@ Diseño: fondos pergamino y verde (sin fondo navy desde el 22/12/2026, Lily); t�
 Familjen Grotesk; el tema va en una pastilla de color y los datos toman ese
 color; la fecha de cierre resalta en navy.
 """
-import argparse, datetime as dt, html, json, os, re, shutil, subprocess, sys, tempfile, unicodedata
+import argparse, datetime as dt, html, itertools, json, os, re, shutil, subprocess, sys, tempfile, unicodedata
 from urllib.parse import quote
 
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
@@ -238,6 +238,17 @@ h1 em{{font-style:italic;font-weight:400;color:var(--sub)}}
 .recien .que{{font-size:calc(25px*var(--k))}}
 .recien .que b{{font-weight:600;color:{NAVY}}}
 .recien .cuantas{{font-size:25px}}
+.lista{{--k:1;padding:70px 80px 56px;font-family:'Helvetica Neue',Arial,sans-serif}}
+.lista .big{{font-family:Georgia,serif}}
+.lista .titulo{{font-size:88px;line-height:1.06;margin-top:64px}}
+.lista .dia{{font-size:36px;margin-top:26px;color:{VERDE};font-weight:500}}
+.lista .cuerpo{{margin:auto 0}}
+.lista .fila{{position:relative;padding:calc(29px*var(--k)) 0}}
+.lista .fila i{{position:absolute;left:-80px;top:0;bottom:0;width:44px}}
+.lista .nombre{{font-size:calc(42px*var(--k));line-height:1.2;font-weight:500;text-wrap:balance}}
+.lista .datos-fila{{font-size:calc(30px*var(--k));margin-top:calc(12px*var(--k));color:var(--sub)}}
+.barra{{position:absolute;left:0;top:0;bottom:0;width:44px;display:flex;flex-direction:column;gap:2px}}
+.barra i{{flex:1}}
 """
 
 FIT = """<script>
@@ -339,7 +350,7 @@ def portada(vs, grupo, fecha, lugar=None, tema_portada=None, foto=None, credito=
             f'<div class="bajada">{bajada}</div>{pills(vs)}{pie()}</div>')
 
 
-def final(grupo, fondo=None):
+def final(grupo):
     # Lily, 12/12/2026: sin "Revisa la fecha de cierre..." y con "vacante" al final
     siguenos = L("Síguenos para no perderte ninguna vacante.", "Siga-nos para não perder nenhuma vaga.")
     if grupo == "cierran":
@@ -348,51 +359,101 @@ def final(grupo, fondo=None):
     else:
         titulo = L("Encuentra<br><em>la tuya</em>", "Encontre<br><em>a sua</em>")
         bajada = siguenos  # sin la frase de los filtros en ningún carrusel (Lily, 9/12/2026)
-    fondo = fondo or ("perg" if grupo == "cierran" else "verde")  # la lista va siempre en pergamino
+    fondo = "perg" if grupo == "cierran" else "verde"
     return (f'<div class="s {fondo}">{cabeza(fondo)}<div class="big">{titulo}</div>'
             f'<div class="url">empleosconimpacto.com</div><div class="bajada">{bajada}</div>'
             f'{pie()}</div>')
 
 
-def lista(vs, grupo, fecha):
-    """Lista en slides (Lily, 18/12/2026): hasta 4 vacantes por slide, sin banderas, vacantes centradas,
-    y una slide final para que nos sigan. Desde el 22/12/2026, en pergamino y con las mismas filas de "Recién publicadas".
-    Devuelve la lista de slides."""
+# ---------- lista en slides (Lily, 23/12/2026) ----------
+AJUSTE_LISTA = """<script>
+document.fonts.ready.then(()=>{const s=document.querySelector(".lista"),f=s.querySelector(".cuerpo"),d=s.querySelector(".dia");let k=1;
+ while((s.scrollHeight>1350||f.offsetTop-d.offsetTop-d.offsetHeight<44)&&k>.6){k-=.02;s.style.setProperty("--k",k);}});
+</script>"""
+
+
+def cierre(v):
+    return dt.date.fromisoformat(v["cierre"]) if v.get("cierre") else None
+
+
+def un_solo_dia(vs):
+    """La fecha de cierre si todas cierran el mismo día; si no, None."""
+    dias = {cierre(v) for v in vs}
+    return dias.pop() if len(dias) == 1 else None
+
+
+def repartir(vs, grupo):
+    """Reparte las vacantes en slides sin cambiar el orden. El número de slides depende solo de cuántas vacantes hay
+    (1 a 4: 1; 5 a 8: 2; 9 a 10: 3), nunca de cuántos días de cierre. En "cierran", entre los repartos posibles
+    se elige el que deja más slides con un solo día; después, el más parejo. Ninguna slide queda con una sola vacante."""
     n = len(vs)
-    partes = -(-n // 4)  # 1 a 4 vacantes: 1 slide; 5 a 8: 2; 9 a 10: 3
-    por = -(-n // partes)
-    grupos = [vs[i:i + por] for i in range(0, n, por)]
-    uno = n == 1
-    vac = L("vacante" if uno else "vacantes", "vaga" if uno else "vagas")
+    partes = -(-n // 4)
+    opciones = []
+    for cortes in itertools.combinations(range(1, n), partes - 1):
+        bordes = [0, *cortes, n]
+        grupos = [vs[a:b] for a, b in zip(bordes, bordes[1:])]
+        tamanos = [len(x) for x in grupos]
+        if max(tamanos) <= 4 and (min(tamanos) > 1 or n == 1):
+            mezcladas = sum(un_solo_dia(x) is None for x in grupos) if grupo == "cierran" else 0
+            opciones.append((mezcladas, max(tamanos) - min(tamanos), [-t for t in tamanos], grupos))
+    return min(opciones, key=lambda o: o[:3])[3]
+
+
+def dias_de_cierre(vs):
+    """La línea bajo el título: "Hasta el jueves 31 de diciembre" o, si hay varios días, "Del martes 29 al jueves 31 de diciembre"."""
+    dias = sorted({cierre(v) for v in vs if cierre(v)})
+    if not dias:
+        return ""
+    a, b = dias[0], dias[-1]
+    nombre = lambda d: DIAS[IDIOMA][d.weekday()].lower()
+    fin = f"{nombre(b)} {fecha_txt(b)}"
+    if a == b:
+        return L("Hasta el ", "Até ") + fin
+    ini = f"{nombre(a)} {a.day}" if (a.month, a.year) == (b.month, b.year) else f"{nombre(a)} {fecha_txt(a)}"
+    return L(f"Del {ini} al {fin}", f"De {ini} a {fin}")
+
+
+def lista(vs, grupo, fecha):
+    """Lista en slides (Lily, 18/12/2026; diseño liviano desde el 23/12/2026): hasta 4 vacantes por slide, en pergamino,
+    con la letra que se ve en el boletín (Georgia y Helvetica) y una franja continua con el color del tema.
+    En "cierran", si todas las de la slide cierran el mismo día, la fecha va una sola vez arriba; si no, arriba van
+    los días que abarca y cada vacante lleva su fecha. Al final, una slide de cierre. Devuelve la lista de slides."""
+    uno = len(vs) == 1
     if grupo == "cierran":
-        verbo = L("cierra" if uno else "cierran", "encerra" if uno else "encerram")
-        primero = f"{n} {vac} <em>{verbo} {L('esta semana', 'esta semana')}</em>"
-        siguiente = L("Cierran <em>esta semana</em>", "Encerram <em>esta semana</em>")
+        titulo = L("Cierra" if uno else "Cierran", "Encerra" if uno else "Encerram") + "<br><em>esta semana</em>"
+        ultimo = L("Aún estás<br><em>a tiempo</em>", "Ainda dá<br><em>tempo</em>")
     else:
-        nuevas = L("nueva" if uno else "nuevas", "nova" if uno else "novas")
-        primero = f"{n} {vac} <em>{nuevas}</em>"
-        siguiente = L("Vacantes <em>nuevas</em>", "Vagas <em>novas</em>")
+        titulo = L("Vacante<br><em>nueva</em>" if uno else "Vacantes<br><em>nuevas</em>", "Vaga<br><em>nova</em>" if uno else "Vagas<br><em>novas</em>")
+        ultimo = L("Encuentra<br><em>la tuya</em>", "Encontre<br><em>a sua</em>")
     slides = []
-    for idx, parte in enumerate(grupos, 1):
-        titulo = primero if idx == 1 else siguiente
-        slides.append(
-            f'<div class="s perg orgs recien" data-k="1.25">{cabeza("perg")}<div class="titulo">{titulo}</div>'
-            f'<div class="sub"><b>{fecha_txt(fecha, con_dia=True)}</b></div>'
-            f'<div class="cuerpo">{filas_vacantes(parte, fecha)}</div>'
-            f'{pie()}</div>{AJUSTE_RECIEN}')
-    slides.append(final(grupo, fondo="perg"))
+    for parte in repartir(vs, grupo):
+        dia = dias_de_cierre(parte) if grupo == "cierran" else fecha_txt(fecha, con_dia=True)
+        fecha_por_fila = grupo != "cierran" or un_solo_dia(parte) is None
+        filas = []
+        for v in parte:
+            datos = [e(v["organizacion"]), e(ubicacion(v)), e(tr(v.get("modalidad") or ""))]
+            if fecha_por_fila and cierre(v):
+                datos.append(cierra_txt(cierre(v), None if grupo == "cierran" else fecha.year))
+            filas.append(f'<div class="fila"><i style="background:{PASTILLA.get(tema(v), NEUTRA)}"></i>'
+                         f'<div class="nombre">{e(v["titulo"])}</div>'
+                         f'<div class="datos-fila">{" · ".join(x for x in datos if x)}</div></div>')
+        slides.append(f'<div class="s perg lista">{cabeza("perg")}<div class="big titulo">{titulo}</div>'
+                      f'<div class="dia">{dia}</div><div class="cuerpo">{"".join(filas)}</div>{pie()}</div>{AJUSTE_LISTA}')
+    barra = "".join(f'<i style="background:{c}"></i>' for c in PASTILLA.values())
+    slides.append(f'<div class="s perg lista"><div class="barra">{barra}</div>{cabeza("perg")}<div class="big">{ultimo}</div>'
+                  f'<div class="url" style="margin-bottom:auto">empleosconimpacto.com</div>{pie()}</div>')
     return slides
 
 
 # ---------- recién publicadas (Lily, 22/12/2026) ----------
 AJUSTE_RECIEN = """<script>
-document.fonts.ready.then(()=>{const s=document.querySelector(".recien"),f=s.querySelector(".cuerpo");let k=+(s.dataset.k||1);s.style.setProperty("--k",k);
+document.fonts.ready.then(()=>{const s=document.querySelector(".recien"),f=s.querySelector(".cuerpo");let k=1;s.style.setProperty("--k",k);
  while((s.scrollHeight>1350||f.offsetTop-s.querySelector(".sub").offsetTop<70)&&k>.6){k-=.02;s.style.setProperty("--k",k);}});
 </script>"""
 
 
 def filas_vacantes(vs, fecha):
-    """Una fila por vacante, con el tema a la derecha y su color en la franja izquierda ("Recién publicadas" y la lista)."""
+    """Una fila por vacante, con el tema a la derecha y su color en la franja izquierda ("Recién publicadas")."""
     filas = []
     for v in vs:
         t = tema(v)

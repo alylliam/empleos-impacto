@@ -1,19 +1,80 @@
 {
  "resumen": {
-  "fecha": "2026-12-25 10:08",
-  "bloque_onu": "omitido (mañana)",
-  "fuentes_revisadas": 130,
+  "fecha": "2026-12-25 16:08",
+  "bloque_onu": "procesado",
+  "fuentes_revisadas": 140,
   "fuentes_caidas": 1,
-  "se_leen_desde_la_mac": 8,
+  "se_leen_desde_la_mac": 12,
   "conocidas_en_notion": 2252,
-  "candidatas": 0,
+  "candidatas": 2,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
   "paginas_con_cambios": 1,
-  "calidad_sospechosas": 4
+  "calidad_sospechosas": 3
  },
- "candidatas": [],
+ "candidatas": [
+  {
+   "id_unica": "onu:291111",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "National Consultancy for the Implementation of the Citizen Data Framework in Colombia",
+   "empresa": "Department of Economic and Social Affairs",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/291111?language=en",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "NEW YORK",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-25",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-06",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Result of Service The objective of this consultancy is to provide technical and methodological support for the territorial implementation of the Citizen Data Framework in Colombia, including support to the application of the Maturity Model, systematization of implementation experience and lessons learned, consolidation of stakeholder feedback, review of implementation instruments, and piloting of the quality attributes integrated into the Maturity Model, thereby supporting the continuous refinement of the Framework, its related tools and documenting the use of citizen data for evidence-informed policy. \n Work Location Colombia \n Expected duration 8 months \n Duties and Responsibilities Colombia has developed a Citizen Data Framework to guide the integration of citizen data into the National Statistical System, in alignment with the priorities of the National Administrative Department of Statistics (DANE) and the Sustainable Development Goals (SDGs). As a target country of the DA16 project, Colombia is focusing its work on the production and use of citizen data for inclusive policy. The DA16 project aims to increase the capacity of selected developing countries to produce and use non-traditional data, including citizen data, to formulate and implement evidence-informed policies and achieve Sustainable Development Goals (SDGs). It does so by strengthening national capacity to identify and fill data gaps, improving the use of timely and inclusive data in policy formulation, and sharing knowledge and good practices among countries. The consultant will work directly with the United Nations Statistics Division (UNSD) and the Economic Analysis and Policy Division (EAPD), both part of the United Nations Department of Economic and Social Affairs (DESA). UNSD supports countries in strengthening their national statistical systems, promotes the development of international statistical standards and frameworks, and supports SDG monitoring and statistical capacity development, including through the Collaborative on Citizen Data. EAPD provides research, policy analysis, and technical assistance to support the implementation of the 2030 Agenda, including capacity development in evidence-based policy formulation. The national consultant will support tasks under outputs OP1.3, OP1.4/OP2.5, OP2.4, OP3.2 and OP3.3 of the DA16 project, building on the results of the previous consultancy, which developed the Citizen Data Quality Model which was integrated into DANE’s Citizen Dat"
+  },
+  {
+   "id_unica": "onu:291067",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "LOGISTICS OFFICER, FS6",
+   "empresa": "UN Support Office in Haiti",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/291067?language=en",
+   "paises": [
+    "Haití"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "PORT-AU-PRINCE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-24",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-07",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Field Service · FS-6",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting The position is located within the United Nations Support Office in Haiti (UNSOH). Pursuant to Security Council resolution 2793 (2025), UNSOH has been mandated to provide support; primarily to the Gang Suppression Force (GSF), the United Nations Integrated Office in Haiti (BINUH), the Haitian National Police (HNP), and the Haitian Armed Forces in the context of any joint operations with the GSF. Additionally, UNSOH is tasked with delivering technical assistance to the Organization of American States (OAS). The Logistics Officer, FS-6, serves as a focal point for day-to-day liaison and coordination with the civilian and military component of the GSF, relevant civilian, military counterparts of the host country, monitors, analyzes and reports on operations related developments relevant to mission support and operational planning. The position is based in Port-au-Prince and is located in the Mission Support Centre and the incumbent will report to the Senior Logistics Officer P-5 or his/ her designate. \n Responsibilities Within delegated authority, the Logistics Officer, FS6 will be responsible for the following duties: · Prepares drafts of various, complex logistics plans, for planned or new missions. Develops contingency plans for drawdown and liquidation of missions. · Prepares and delivers Standard Operation Procedures (SOP), Logistic Support Plans, After Action Reviews, briefing notes and presentations to mission leadership and relevant stakeholders on military deployments, operational developments and associated mission-support requirements. · Attends routine and operational meetings to liaise across stake holders in UNSOH and GSF to ascertain logistic requirements and coordinate day-to-day activity in support of operations. · Manages logistics operations including management of logistics assets, material, contracts and personnel. · Ensures timely, accountable and cost-effective delivery of cargo and personnel. Coordinates and provides logistics support to ongoing operations in a field mission. · Ensures that logistics requirements take account of gender-specific needs. · Conduct field visits and site inspections to mission sites, FOBs, and to verify service delivery, assess infrastructure readiness, and resolve operational bottlenecks on the ground. · Identifies requirements and shortfalls within his/her unit and submits to supervisor for logistics plans; and manages special logistics operations. · Keeps required records of lo"
+  }
+ ],
  "paginas_con_cambios": [
   {
    "fuente": "UICN – Unión Internacional para la Conservación de la Naturaleza",
@@ -25,7 +86,7 @@
    ],
    "pais_sugerido": null,
    "lineas_nuevas": [
-    "Data and Platform Manager -> /iresy/index.cfm?event=vac.show&vacId=11876&lang=en"
+    "Film production consulant -> /iresy/index.cfm?event=vac.offline.download&offline_vacancy_id=6913"
    ]
   }
  ],
@@ -187,10 +248,10 @@
   {
    "fuente": "Pew Charitable Trusts",
    "prefijo": "pew",
-   "total": 25,
-   "error": null,
-   "fuera": 21,
-   "antiguas": 4,
+   "total": 0,
+   "error": "HTTP 429 (https://pewtrusts.wd5.myworkdayjobs.com/wday/cxs/pewtrusts/TrustsExternal/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -583,11 +644,11 @@
   {
    "fuente": "Open Society Foundations",
    "prefijo": "osf",
-   "total": 4,
-   "error": null,
+   "total": 0,
+   "error": "HTTP 429 (https://osfglobal.wd5.myworkdayjobs.com/wday/cxs/osfglobal/OSF/jobs)",
    "fuera": 0,
-   "antiguas": 1,
-   "duplicadas": 3,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1144,10 +1205,10 @@
   {
    "fuente": "Ipas",
    "prefijo": "ipas",
-   "total": 8,
-   "error": null,
-   "fuera": 7,
-   "antiguas": 1,
+   "total": 0,
+   "error": "HTTP 429 (https://ipas.wd5.myworkdayjobs.com/wday/cxs/ipas/Ipas/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1459,92 +1520,196 @@
    "duplicadas": 3,
    "candidatas": 0,
    "cerradas": 0
+  },
+  {
+   "fuente": "ONU (careers.un.org)",
+   "prefijo": "onu",
+   "total": 490,
+   "error": null,
+   "fuera": 444,
+   "antiguas": 4,
+   "duplicadas": 40,
+   "candidatas": 2,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNICEF",
+   "prefijo": "unicef",
+   "total": 14,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 14,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UN Women",
+   "prefijo": "unwomen",
+   "total": 38,
+   "error": null,
+   "fuera": 32,
+   "antiguas": 1,
+   "duplicadas": 5,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PNUD (UNDP)",
+   "prefijo": "pnud",
+   "total": 125,
+   "error": null,
+   "fuera": 107,
+   "antiguas": 0,
+   "duplicadas": 18,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNESCO",
+   "prefijo": "unesco",
+   "total": 84,
+   "error": null,
+   "fuera": 57,
+   "antiguas": 0,
+   "duplicadas": 27,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIM (IOM)",
+   "prefijo": "oim",
+   "total": 190,
+   "error": null,
+   "fuera": 168,
+   "antiguas": 0,
+   "duplicadas": 22,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "prefijo": "wmo",
+   "total": 5,
+   "error": null,
+   "fuera": 3,
+   "antiguas": 0,
+   "duplicadas": 2,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "FAO",
+   "prefijo": "fao",
+   "total": 53,
+   "error": null,
+   "fuera": 45,
+   "antiguas": 5,
+   "duplicadas": 3,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PMA – Programa Mundial de Alimentos (WFP)",
+   "prefijo": "pma",
+   "total": 0,
+   "error": "HTTP 429 (https://wfp.wd3.myworkdayjobs.com/wday/cxs/wfp/job_openings/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIT – Organización Internacional del Trabajo",
+   "prefijo": "oit",
+   "total": 35,
+   "error": null,
+   "fuera": 35,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
   }
  ],
  "paginas_con_error": [
   {
    "fuente": "Caribbean Biodiversity Fund (CBF)",
    "error": "HTTP 403 (https://caribbeanbiodiversityfund.org/join-our-team/)"
+  },
+  {
+   "fuente": "CANARI (Caribbean Natural Resources Institute)",
+   "error": "HTTP 403 (https://canari.org/job-openings/)"
   }
  ],
  "calidad": {
   "publicadas": 356,
   "sospechosas": [
    {
-    "id_unica": "irc:jr00006572",
-    "vacante": "Oficial de finanzas",
-    "empresa": "IRC (International Rescue Committee)",
-    "notion": "https://app.notion.com/p/Oficial-de-finanzas-440576618de08153b335d1d90683286a",
-    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Caracas-Venezuela/Oficial-de-finanzas_JR00006572",
-    "estado": "Nueva",
-    "deadline": null,
+    "id_unica": "onu:290756",
+    "vacante": "Humanitarian Affairs Officer / Head of Sub-Office, P3",
+    "empresa": "Office for the Coordination of Humanitarian Affairs",
+    "notion": "https://app.notion.com/p/Humanitarian-Affairs-Officer-Head-of-Sub-Office-P3-43f576618de081ab9a0ddf0ace2b165b",
+    "link": "https://careers.un.org/jobSearchDescription/290756?language=en",
+    "estado": "Abierta",
+    "deadline": "2027-01-05",
     "paises": [
      "Venezuela"
     ],
     "notas": "",
     "motivos": [
-     "sin_cierre"
-    ]
-   },
-   {
-    "id_unica": "irc:jr00006571",
-    "vacante": "Asistente de Finanzas",
-    "empresa": "IRC (International Rescue Committee)",
-    "notion": "https://app.notion.com/p/Asistente-de-Finanzas-440576618de081b1818dfbf742a185c5",
-    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Caracas-Venezuela/Asistente-de-Finanzas_JR00006571",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Venezuela"
+     "desaparecio"
     ],
-    "notas": "",
-    "motivos": [
-     "sin_cierre"
-    ]
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
    },
    {
-    "id_unica": "hi:0a9297fa1c",
-    "vacante": "Oficial Responsable de Alianzas Privadas (MGO)",
-    "empresa": "Humanity & Inclusion",
-    "notion": "https://app.notion.com/p/Oficial-Responsable-de-Alianzas-Privadas-MGO-440576618de081c1a123c3892154907f",
-    "link": "https://apply.workable.com/j/0A9297FA1C",
-    "estado": "Nueva",
-    "deadline": null,
+    "id_unica": "onu:289778",
+    "vacante": "Engineer, NOC",
+    "empresa": "Engineering Unit (Misión de Verificación de la ONU en Colombia)",
+    "notion": "https://app.notion.com/p/Engineer-NOC-43a576618de081b1bc19f098c8713382",
+    "link": "https://careers.un.org/jobSearchDescription/289778?language=en",
+    "estado": "Abierta",
+    "deadline": "2027-01-16",
     "paises": [
      "Colombia"
     ],
-    "notas": "Teletrabajo híbrido; viajes por el país.",
+    "notas": "Sede Bogotá.",
     "motivos": [
-     "sin_cierre"
+     "desaparecio"
     ],
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
-    "extracto": "Oficial Responsable de Alianzas Privadas (MGO) - Handicap International"
+    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
    },
    {
-    "id_unica": "care:8117",
-    "vacante": "ROVING HUMANITARIAN DIRECTOR",
-    "empresa": "CARE USA",
-    "notion": "https://app.notion.com/p/ROVING-HUMANITARIAN-DIRECTOR-440576618de081caa854e58c8fb56117",
-    "link": "https://phg.tbe.taleo.net/phg02/ats/careers/requisition.jsp?org=CAREUSA&cws=52&rid=8117",
-    "estado": "Nueva",
-    "deadline": null,
+    "id_unica": "onu:290649",
+    "vacante": "IC – Apoyo administrativo y logístico para la coordinación del viaje de estudio en Guatemala de actores de la cadena de valor apícola de Bogotá, Colombia",
+    "empresa": "Economic Commission for Latin America and the Caribbean",
+    "notion": "https://app.notion.com/p/IC-Apoyo-administrativo-y-log-stico-para-la-coordinaci-n-del-viaje-de-estudio-en-Guatemala-de-acto-43a576618de081c68938e826f12735a9",
+    "link": "https://careers.un.org/jobSearchDescription/290649?language=en",
+    "estado": "Cierra en 7 días",
+    "deadline": "2026-12-31",
     "paises": [
-     "Ecuador"
+     "México",
+     "Guatemala",
+     "Colombia"
     ],
-    "notas": "Sede Quito; despliegues globales en emergencias.",
+    "notas": "Consultoría con viaje de estudio a Guatemala.",
     "motivos": [
-     "sin_cierre"
+     "desaparecio"
     ],
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
-    "extracto": "Career Center \n New Search\n Login Page\nPosition Description\nROVING HUMANITARIAN DIRECTOR\nDepartment\nHUM\nWork Location\nEcuador - Quito\n Apply Now \n Work Location : Ecuador - Quito Type of Post : Accompanied - Family Other Possible Location : Chad - N'Djamena Funding : APPROVED Expected Travel : Greater than 50% Type of Contract : Language Requirement : English, Spanish Application Deadline : Employee Duration : Full-Time \n * Starting salaries are based on various factors, including candidate experience, education, knowledge, skills, and the cost of labor where the job is based. Salaries listed only apply to jobs based in the US. \n Who We Are: \n As a global leader, CARE is shaping the future of the humanitarian and development sector. Each year, we deliver support and services to millions of people globally. We do this by focusing on our mission and vision , and the values of equality and excellence that guide our organization. We seek dedicated individuals who align with our mission and are passionate about making it a reality by collaborating with others, embracing learning and innovation, and delivering results. \n What We Are Looking For: \n At CARE, we value diversely talented peo"
+    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
    }
   ],
-  "total_sospechosas": 4,
-  "links_revisados": 165,
+  "total_sospechosas": 3,
+  "links_revisados": 0,
   "fuentes_sin_comparar": [
    "bid"
   ]

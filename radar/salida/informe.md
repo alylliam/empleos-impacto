@@ -1,19 +1,22 @@
-# Corrida del Radar 2026-12-25 10:08
+# Corrida del Radar 2026-12-25 16:08
 
-- Fuentes revisadas: 130 · caídas: 1 · bloque ONU: omitido (mañana)
+- Fuentes revisadas: 140 · caídas: 1 · bloque ONU: procesado
 - Vacantes ya conocidas en Notion: 2252
-- **Candidatas nuevas para revisar: 0**
+- **Candidatas nuevas para revisar: 2**
 
 ## Páginas vigiladas con novedades: 1
 
 - UICN – Unión Internacional para la Conservación de la Naturaleza (1 líneas nuevas)
 
-## Revisión de calidad: 4 sospechosas de 356 publicadas
+## Páginas vigiladas con error
 
-- Oficial de finanzas (IRC (International Rescue Committee)): sin_cierre
-- Asistente de Finanzas (IRC (International Rescue Committee)): sin_cierre
-- Oficial Responsable de Alianzas Privadas (MGO) (Humanity & Inclusion): sin_cierre
-- ROVING HUMANITARIAN DIRECTOR (CARE USA): sin_cierre
+- CANARI (Caribbean Natural Resources Institute): HTTP 403 (https://canari.org/job-openings/)
+
+## Revisión de calidad: 3 sospechosas de 356 publicadas
+
+- Humanitarian Affairs Officer / Head of Sub-Office, P3 (Office for the Coordination of Humanitarian Affairs): desaparecio
+- Engineer, NOC (Engineering Unit (Misión de Verificación de la ONU en Colombia)): desaparecio
+- IC – Apoyo administrativo y logístico para la coordinación del viaje de estudio en Guatemala de actores de la cadena de valor apícola de Bogotá, Colombia (Economic Commission for Latin America and the Caribbean): desaparecio
 
 ## Fuentes caídas
 
@@ -21,7 +24,7 @@
 
 ## Se leen desde la Mac
 
-- 8, normal (GitHub no las puede abrir; la tarea de la Mac las lee lunes y jueves)
+- 12, normal (GitHub no las puede abrir; la tarea de la Mac las lee lunes y jueves)
 
 ## Fuentes con 0 avisos (normal en algunas; revisar si se repite)
 
@@ -44,6 +47,7 @@
 
 | Fuente | Total | Fuera de LATAM | Antiguas | Ya cargadas | Cerradas | Candidatas |
 |---|---|---|---|---|---|---|
+| ONU (careers.un.org) | 490 | 444 | 4 | 40 | 0 | 2 |
 | Enveritas | 5 | 1 | 3 | 1 | 0 | 0 |
 | FSC International | 2 | 2 | 0 | 0 | 0 | 0 |
 | Preferred by Nature | 4 | 4 | 0 | 0 | 0 | 0 |
@@ -58,7 +62,7 @@
 | Sedex | 6 | 5 | 1 | 0 | 0 | 0 |
 | Prewave | 8 | 8 | 0 | 0 | 0 | 0 |
 | The Nature Conservancy | 78 | 66 | 7 | 5 | 0 | 0 |
-| Pew Charitable Trusts | 25 | 21 | 4 | 0 | 0 | 0 |
+| Pew Charitable Trusts | Mac | 0 | 0 | 0 | 0 | 0 |
 | GGGI – Global Green Growth Institute | 27 | 18 | 7 | 2 | 0 | 0 |
 | Conservation International | 19 | 13 | 1 | 5 | 0 | 0 |
 | Ashoka | 11 | 11 | 0 | 0 | 0 | 0 |
@@ -94,7 +98,7 @@
 | Chemonics | 1 | 0 | 1 | 0 | 0 | 0 |
 | Fundação Itaú | 6 | 0 | 3 | 3 | 0 | 0 |
 | Fundación Avina | 1 | 1 | 0 | 0 | 0 | 0 |
-| Open Society Foundations | 4 | 0 | 1 | 3 | 0 | 0 |
+| Open Society Foundations | Mac | 0 | 0 | 0 | 0 | 0 |
 | Ford Foundation | Mac | 0 | 0 | 0 | 0 | 0 |
 | Luminate | 5 | 5 | 0 | 0 | 0 | 0 |
 | Fondo Acción | 30 | 0 | 20 | 10 | 0 | 0 |
@@ -145,7 +149,7 @@
 | CATIE – Centro Agronómico Tropical de Investigación y Enseñanza | 20 | 0 | 19 | 1 | 0 | 0 |
 | CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR) | 118 | 100 | 15 | 3 | 0 | 0 |
 | FHI 360 | Mac | 0 | 0 | 0 | 0 | 0 |
-| Ipas | 8 | 7 | 1 | 0 | 0 | 0 |
+| Ipas | Mac | 0 | 0 | 0 | 0 | 0 |
 | WUSC – World University Service of Canada | 24 | 22 | 2 | 0 | 0 | 0 |
 | Cuso International | 0 | 0 | 0 | 0 | 0 | 0 |
 | Mercy For Animals | 2 | 2 | 0 | 0 | 0 | 0 |
@@ -174,3 +178,12 @@
 | Aldeas Infantiles SOS Colombia | 2 | 0 | 0 | 2 | 0 | 0 |
 | Aldeas Infantiles SOS México | 1 | 0 | 0 | 1 | 0 | 0 |
 | Aldeas Infantiles SOS Uruguay | 20 | 1 | 16 | 3 | 0 | 0 |
+| UNICEF | 14 | 0 | 0 | 14 | 0 | 0 |
+| UN Women | 38 | 32 | 1 | 5 | 0 | 0 |
+| PNUD (UNDP) | 125 | 107 | 0 | 18 | 0 | 0 |
+| UNESCO | 84 | 57 | 0 | 27 | 0 | 0 |
+| OIM (IOM) | 190 | 168 | 0 | 22 | 0 | 0 |
+| WMO – Organización Meteorológica Mundial | 5 | 3 | 0 | 2 | 0 | 0 |
+| FAO | 53 | 45 | 5 | 3 | 0 | 0 |
+| PMA – Programa Mundial de Alimentos (WFP) | Mac | 0 | 0 | 0 | 0 | 0 |
+| OIT – Organización Internacional del Trabajo | 35 | 35 | 0 | 0 | 0 | 0 |

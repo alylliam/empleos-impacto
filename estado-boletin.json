@@ -567,8 +567,10 @@
  },
  "ultimoEnvio": "2026-12-24",
  "muestra": {
-  "dia": "2026-12-25",
+  "dia": "2026-12-28",
   "urls": [
+   "https://careers.un.org/jobSearchDescription/291111?language=en",
+   "https://careers.un.org/jobSearchDescription/291067?language=en",
    "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38817",
    "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18216",
    "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24766",
@@ -599,6 +601,6 @@
    "https://www.instagram.com/p/DhTC4X8pXCJ/",
    "https://tropicalstudies.org/wp_off/careers.php"
   ],
-  "aviso": 19
+  "aviso": 21
  }
 }

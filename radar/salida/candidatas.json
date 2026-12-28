@@ -1,80 +1,19 @@
 {
  "resumen": {
-  "fecha": "2026-12-25 16:08",
-  "bloque_onu": "procesado",
-  "fuentes_revisadas": 140,
-  "fuentes_caidas": 1,
-  "se_leen_desde_la_mac": 12,
-  "conocidas_en_notion": 2252,
-  "candidatas": 2,
+  "fecha": "2026-12-28 10:09",
+  "bloque_onu": "omitido (mañana)",
+  "fuentes_revisadas": 130,
+  "fuentes_caidas": 5,
+  "se_leen_desde_la_mac": 6,
+  "conocidas_en_notion": 2255,
+  "candidatas": 0,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
   "paginas_con_cambios": 1,
-  "calidad_sospechosas": 3
+  "calidad_sospechosas": 1
  },
- "candidatas": [
-  {
-   "id_unica": "onu:291111",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "National Consultancy for the Implementation of the Citizen Data Framework in Colombia",
-   "empresa": "Department of Economic and Social Affairs",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/291111?language=en",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "NEW YORK",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-25",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-06",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Result of Service The objective of this consultancy is to provide technical and methodological support for the territorial implementation of the Citizen Data Framework in Colombia, including support to the application of the Maturity Model, systematization of implementation experience and lessons learned, consolidation of stakeholder feedback, review of implementation instruments, and piloting of the quality attributes integrated into the Maturity Model, thereby supporting the continuous refinement of the Framework, its related tools and documenting the use of citizen data for evidence-informed policy. \n Work Location Colombia \n Expected duration 8 months \n Duties and Responsibilities Colombia has developed a Citizen Data Framework to guide the integration of citizen data into the National Statistical System, in alignment with the priorities of the National Administrative Department of Statistics (DANE) and the Sustainable Development Goals (SDGs). As a target country of the DA16 project, Colombia is focusing its work on the production and use of citizen data for inclusive policy. The DA16 project aims to increase the capacity of selected developing countries to produce and use non-traditional data, including citizen data, to formulate and implement evidence-informed policies and achieve Sustainable Development Goals (SDGs). It does so by strengthening national capacity to identify and fill data gaps, improving the use of timely and inclusive data in policy formulation, and sharing knowledge and good practices among countries. The consultant will work directly with the United Nations Statistics Division (UNSD) and the Economic Analysis and Policy Division (EAPD), both part of the United Nations Department of Economic and Social Affairs (DESA). UNSD supports countries in strengthening their national statistical systems, promotes the development of international statistical standards and frameworks, and supports SDG monitoring and statistical capacity development, including through the Collaborative on Citizen Data. EAPD provides research, policy analysis, and technical assistance to support the implementation of the 2030 Agenda, including capacity development in evidence-based policy formulation. The national consultant will support tasks under outputs OP1.3, OP1.4/OP2.5, OP2.4, OP3.2 and OP3.3 of the DA16 project, building on the results of the previous consultancy, which developed the Citizen Data Quality Model which was integrated into DANE’s Citizen Dat"
-  },
-  {
-   "id_unica": "onu:291067",
-   "fuente": "ONU (careers.un.org)",
-   "vacante": "LOGISTICS OFFICER, FS6",
-   "empresa": "UN Support Office in Haiti",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.un.org/jobSearchDescription/291067?language=en",
-   "paises": [
-    "Haití"
-   ],
-   "region_sugerida": "Caribe",
-   "ubicacion_original": "PORT-AU-PRINCE",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-24",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-07",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": "Field Service · FS-6",
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Org. Setting and Reporting The position is located within the United Nations Support Office in Haiti (UNSOH). Pursuant to Security Council resolution 2793 (2025), UNSOH has been mandated to provide support; primarily to the Gang Suppression Force (GSF), the United Nations Integrated Office in Haiti (BINUH), the Haitian National Police (HNP), and the Haitian Armed Forces in the context of any joint operations with the GSF. Additionally, UNSOH is tasked with delivering technical assistance to the Organization of American States (OAS). The Logistics Officer, FS-6, serves as a focal point for day-to-day liaison and coordination with the civilian and military component of the GSF, relevant civilian, military counterparts of the host country, monitors, analyzes and reports on operations related developments relevant to mission support and operational planning. The position is based in Port-au-Prince and is located in the Mission Support Centre and the incumbent will report to the Senior Logistics Officer P-5 or his/ her designate. \n Responsibilities Within delegated authority, the Logistics Officer, FS6 will be responsible for the following duties: · Prepares drafts of various, complex logistics plans, for planned or new missions. Develops contingency plans for drawdown and liquidation of missions. · Prepares and delivers Standard Operation Procedures (SOP), Logistic Support Plans, After Action Reviews, briefing notes and presentations to mission leadership and relevant stakeholders on military deployments, operational developments and associated mission-support requirements. · Attends routine and operational meetings to liaise across stake holders in UNSOH and GSF to ascertain logistic requirements and coordinate day-to-day activity in support of operations. · Manages logistics operations including management of logistics assets, material, contracts and personnel. · Ensures timely, accountable and cost-effective delivery of cargo and personnel. Coordinates and provides logistics support to ongoing operations in a field mission. · Ensures that logistics requirements take account of gender-specific needs. · Conduct field visits and site inspections to mission sites, FOBs, and to verify service delivery, assess infrastructure readiness, and resolve operational bottlenecks on the ground. · Identifies requirements and shortfalls within his/her unit and submits to supervisor for logistics plans; and manages special logistics operations. · Keeps required records of lo"
-  }
- ],
+ "candidatas": [],
  "paginas_con_cambios": [
   {
    "fuente": "UICN – Unión Internacional para la Conservación de la Naturaleza",
@@ -86,7 +25,8 @@
    ],
    "pais_sugerido": null,
    "lineas_nuevas": [
-    "Film production consulant -> /iresy/index.cfm?event=vac.offline.download&offline_vacancy_id=6913"
+    "Monitoring & Evaluation Officer",
+    "Monitoring & Evaluation Officer -> /iresy/index.cfm?event=vac.show&vacId=11768&lang=en"
    ]
   }
  ],
@@ -105,9 +45,9 @@
   {
    "fuente": "FSC International",
    "prefijo": "fsc",
-   "total": 2,
+   "total": 3,
    "error": null,
-   "fuera": 2,
+   "fuera": 3,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -116,9 +56,9 @@
   {
    "fuente": "Preferred by Nature",
    "prefijo": "pbn",
-   "total": 4,
+   "total": 3,
    "error": null,
-   "fuera": 4,
+   "fuera": 3,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -193,9 +133,9 @@
   {
    "fuente": "EcoVadis",
    "prefijo": "ecovadis",
-   "total": 30,
+   "total": 29,
    "error": null,
-   "fuera": 30,
+   "fuera": 29,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -204,9 +144,9 @@
   {
    "fuente": "Assent",
    "prefijo": "assent",
-   "total": 16,
+   "total": 17,
    "error": null,
-   "fuera": 16,
+   "fuera": 17,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -237,21 +177,21 @@
   {
    "fuente": "The Nature Conservancy",
    "prefijo": "tnc",
-   "total": 78,
+   "total": 76,
    "error": null,
-   "fuera": 66,
-   "antiguas": 7,
-   "duplicadas": 5,
+   "fuera": 65,
+   "antiguas": 8,
+   "duplicadas": 3,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Pew Charitable Trusts",
    "prefijo": "pew",
-   "total": 0,
-   "error": "HTTP 429 (https://pewtrusts.wd5.myworkdayjobs.com/wday/cxs/pewtrusts/TrustsExternal/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 25,
+   "error": null,
+   "fuera": 21,
+   "antiguas": 4,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -261,9 +201,9 @@
    "prefijo": "gggi",
    "total": 27,
    "error": null,
-   "fuera": 18,
+   "fuera": 19,
    "antiguas": 7,
-   "duplicadas": 2,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -273,8 +213,8 @@
    "total": 19,
    "error": null,
    "fuera": 13,
-   "antiguas": 1,
-   "duplicadas": 5,
+   "antiguas": 2,
+   "duplicadas": 4,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -317,8 +257,8 @@
    "total": 16,
    "error": null,
    "fuera": 13,
-   "antiguas": 1,
-   "duplicadas": 2,
+   "antiguas": 2,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -427,8 +367,8 @@
    "total": 16,
    "error": null,
    "fuera": 14,
-   "antiguas": 0,
-   "duplicadas": 2,
+   "antiguas": 1,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -438,8 +378,8 @@
    "total": 43,
    "error": null,
    "fuera": 27,
-   "antiguas": 9,
-   "duplicadas": 7,
+   "antiguas": 10,
+   "duplicadas": 6,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -457,11 +397,11 @@
   {
    "fuente": "Humanity & Inclusion",
    "prefijo": "hi",
-   "total": 88,
+   "total": 86,
    "error": null,
    "fuera": 36,
-   "antiguas": 33,
-   "duplicadas": 19,
+   "antiguas": 34,
+   "duplicadas": 16,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -490,9 +430,9 @@
   {
    "fuente": "Heifer International",
    "prefijo": "heifer",
-   "total": 21,
+   "total": 18,
    "error": null,
-   "fuera": 20,
+   "fuera": 17,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -504,8 +444,8 @@
    "total": 17,
    "error": null,
    "fuera": 1,
-   "antiguas": 10,
-   "duplicadas": 6,
+   "antiguas": 12,
+   "duplicadas": 4,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -592,8 +532,8 @@
    "total": 89,
    "error": null,
    "fuera": 88,
-   "antiguas": 0,
-   "duplicadas": 1,
+   "antiguas": 1,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -746,8 +686,8 @@
    "total": 3,
    "error": null,
    "fuera": 2,
-   "antiguas": 0,
-   "duplicadas": 1,
+   "antiguas": 1,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -820,10 +760,10 @@
   {
    "fuente": "ICV – Instituto Centro de Vida",
    "prefijo": "icv",
-   "total": 8,
-   "error": null,
+   "total": 0,
+   "error": "respuesta no es JSON (https://www.icv.org.br/wp-json/wp/v2/posts?categories=1099&per_page=20)",
    "fuera": 0,
-   "antiguas": 8,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -853,10 +793,10 @@
   {
    "fuente": "Fundación Natura Colombia",
    "prefijo": "naturacol",
-   "total": 4,
-   "error": null,
+   "total": 0,
+   "error": "respuesta no es JSON (https://natura.org.co/wp-json/wp/v2/posts?categories=45&per_page=20)",
    "fuera": 0,
-   "antiguas": 4,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -864,10 +804,10 @@
   {
    "fuente": "Fundación ProAves",
    "prefijo": "proaves",
-   "total": 11,
-   "error": null,
+   "total": 0,
+   "error": "respuesta no es JSON (https://www.proaves.org/wp-json/wp/v2/posts?categories=1483&per_page=20)",
    "fuera": 0,
-   "antiguas": 11,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -908,11 +848,11 @@
   {
    "fuente": "matteria",
    "prefijo": "matteria",
-   "total": 18,
+   "total": 20,
    "error": null,
    "fuera": 0,
-   "antiguas": 13,
-   "duplicadas": 5,
+   "antiguas": 14,
+   "duplicadas": 6,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -974,11 +914,11 @@
   {
    "fuente": "BID (IDB)",
    "prefijo": "bid",
-   "total": 20,
+   "total": 19,
    "error": null,
    "fuera": 10,
    "antiguas": 0,
-   "duplicadas": 10,
+   "duplicadas": 9,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -988,8 +928,8 @@
    "total": 17,
    "error": null,
    "fuera": 4,
-   "antiguas": 5,
-   "duplicadas": 8,
+   "antiguas": 8,
+   "duplicadas": 5,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1040,9 +980,9 @@
   {
    "fuente": "Prosper Global (ex Mercy Corps)",
    "prefijo": "prosper",
-   "total": 40,
+   "total": 41,
    "error": null,
-   "fuera": 31,
+   "fuera": 32,
    "antiguas": 3,
    "duplicadas": 6,
    "candidatas": 0,
@@ -1095,10 +1035,10 @@
   {
    "fuente": "WWF México",
    "prefijo": "wwf-mx",
-   "total": 0,
-   "error": "HTTP 403 (https://www.wwf.org.mx/el_panda/convocatorias_y_bolsa_de_trabajo/)",
+   "total": 5,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
+   "antiguas": 5,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1106,19 +1046,8 @@
   {
    "fuente": "WWF Perú",
    "prefijo": "wwf-pe",
-   "total": 3,
-   "error": null,
-   "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 3,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "WWF Paraguay",
-   "prefijo": "wwf-py",
    "total": 0,
-   "error": "HTTP 403 (https://www.wwf.org.py/informate/convocatorias/)",
+   "error": null,
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
@@ -1126,12 +1055,23 @@
    "cerradas": 0
   },
   {
+   "fuente": "WWF Paraguay",
+   "prefijo": "wwf-py",
+   "total": 3,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 2,
+   "duplicadas": 1,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
    "fuente": "WWF Chile",
    "prefijo": "wwf-cl",
-   "total": 0,
-   "error": "HTTP 403 (https://www.wwf.cl/quienes_somos/trabaja_con_nosotros/)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 10,
+   "error": null,
+   "fuera": 1,
+   "antiguas": 9,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1175,8 +1115,8 @@
    "total": 20,
    "error": null,
    "fuera": 0,
-   "antiguas": 19,
-   "duplicadas": 1,
+   "antiguas": 20,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1186,8 +1126,8 @@
    "total": 118,
    "error": null,
    "fuera": 100,
-   "antiguas": 15,
-   "duplicadas": 3,
+   "antiguas": 16,
+   "duplicadas": 2,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1205,10 +1145,10 @@
   {
    "fuente": "Ipas",
    "prefijo": "ipas",
-   "total": 0,
-   "error": "HTTP 429 (https://ipas.wd5.myworkdayjobs.com/wday/cxs/ipas/Ipas/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 7,
+   "error": null,
+   "fuera": 6,
+   "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1228,7 +1168,7 @@
    "fuente": "Cuso International",
    "prefijo": "cuso",
    "total": 0,
-   "error": null,
+   "error": "HTTP 429 (https://apply.workable.com/api/v3/accounts/cuso-international/jobs)",
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
@@ -1260,20 +1200,20 @@
   {
    "fuente": "Plan International",
    "prefijo": "plan",
-   "total": 56,
+   "total": 46,
    "error": null,
-   "fuera": 53,
+   "fuera": 44,
    "antiguas": 0,
-   "duplicadas": 3,
+   "duplicadas": 2,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "NRC – Consejo Noruego para Refugiados",
    "prefijo": "nrc",
-   "total": 67,
+   "total": 66,
    "error": null,
-   "fuera": 61,
+   "fuera": 60,
    "antiguas": 2,
    "duplicadas": 4,
    "candidatas": 0,
@@ -1282,9 +1222,9 @@
   {
    "fuente": "CICR – Comité Internacional de la Cruz Roja",
    "prefijo": "cicr",
-   "total": 98,
+   "total": 87,
    "error": null,
-   "fuera": 93,
+   "fuera": 82,
    "antiguas": 0,
    "duplicadas": 5,
    "candidatas": 0,
@@ -1315,9 +1255,9 @@
   {
    "fuente": "MSF – Médicos Sin Fronteras",
    "prefijo": "msf",
-   "total": 10,
+   "total": 9,
    "error": null,
-   "fuera": 10,
+   "fuera": 9,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1351,8 +1291,8 @@
    "total": 20,
    "error": null,
    "fuera": 12,
-   "antiguas": 0,
-   "duplicadas": 8,
+   "antiguas": 1,
+   "duplicadas": 7,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1392,11 +1332,11 @@
   {
    "fuente": "CRS – Catholic Relief Services",
    "prefijo": "crs",
-   "total": 56,
+   "total": 50,
    "error": null,
-   "fuera": 44,
-   "antiguas": 0,
-   "duplicadas": 12,
+   "fuera": 42,
+   "antiguas": 1,
+   "duplicadas": 7,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1406,17 +1346,17 @@
    "total": 12,
    "error": null,
    "fuera": 1,
-   "antiguas": 4,
-   "duplicadas": 7,
+   "antiguas": 5,
+   "duplicadas": 6,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Hivos",
    "prefijo": "hivos",
-   "total": 2,
+   "total": 1,
    "error": null,
-   "fuera": 2,
+   "fuera": 1,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1520,198 +1460,63 @@
    "duplicadas": 3,
    "candidatas": 0,
    "cerradas": 0
-  },
-  {
-   "fuente": "ONU (careers.un.org)",
-   "prefijo": "onu",
-   "total": 490,
-   "error": null,
-   "fuera": 444,
-   "antiguas": 4,
-   "duplicadas": 40,
-   "candidatas": 2,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UNICEF",
-   "prefijo": "unicef",
-   "total": 14,
-   "error": null,
-   "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 14,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UN Women",
-   "prefijo": "unwomen",
-   "total": 38,
-   "error": null,
-   "fuera": 32,
-   "antiguas": 1,
-   "duplicadas": 5,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "PNUD (UNDP)",
-   "prefijo": "pnud",
-   "total": 125,
-   "error": null,
-   "fuera": 107,
-   "antiguas": 0,
-   "duplicadas": 18,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UNESCO",
-   "prefijo": "unesco",
-   "total": 84,
-   "error": null,
-   "fuera": 57,
-   "antiguas": 0,
-   "duplicadas": 27,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "OIM (IOM)",
-   "prefijo": "oim",
-   "total": 190,
-   "error": null,
-   "fuera": 168,
-   "antiguas": 0,
-   "duplicadas": 22,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "WMO – Organización Meteorológica Mundial",
-   "prefijo": "wmo",
-   "total": 5,
-   "error": null,
-   "fuera": 3,
-   "antiguas": 0,
-   "duplicadas": 2,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "FAO",
-   "prefijo": "fao",
-   "total": 53,
-   "error": null,
-   "fuera": 45,
-   "antiguas": 5,
-   "duplicadas": 3,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "PMA – Programa Mundial de Alimentos (WFP)",
-   "prefijo": "pma",
-   "total": 0,
-   "error": "HTTP 429 (https://wfp.wd3.myworkdayjobs.com/wday/cxs/wfp/job_openings/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "OIT – Organización Internacional del Trabajo",
-   "prefijo": "oit",
-   "total": 35,
-   "error": null,
-   "fuera": 35,
-   "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 0,
-   "cerradas": 0
   }
  ],
  "paginas_con_error": [
+  {
+   "fuente": "BCRC-Caribe (Centro Regional del Convenio de Basilea)",
+   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
+  },
   {
    "fuente": "Caribbean Biodiversity Fund (CBF)",
    "error": "HTTP 403 (https://caribbeanbiodiversityfund.org/join-our-team/)"
   },
   {
-   "fuente": "CANARI (Caribbean Natural Resources Institute)",
-   "error": "HTTP 403 (https://canari.org/job-openings/)"
+   "fuente": "SOIL Haití",
+   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
+  },
+  {
+   "fuente": "Ya'axché Conservation Trust",
+   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
+  },
+  {
+   "fuente": "AECID",
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl (https://www.aecid.gob.es/activos)"
+  },
+  {
+   "fuente": "Forest Trends",
+   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
   }
  ],
  "calidad": {
-  "publicadas": 356,
+  "publicadas": 332,
   "sospechosas": [
    {
-    "id_unica": "onu:290756",
-    "vacante": "Humanitarian Affairs Officer / Head of Sub-Office, P3",
-    "empresa": "Office for the Coordination of Humanitarian Affairs",
-    "notion": "https://app.notion.com/p/Humanitarian-Affairs-Officer-Head-of-Sub-Office-P3-43f576618de081ab9a0ddf0ace2b165b",
-    "link": "https://careers.un.org/jobSearchDescription/290756?language=en",
+    "id_unica": "controlunion:7539750417786646530",
+    "vacante": "Asistente de Certificación - Programa Orgánico",
+    "empresa": "Control Union Ecuador",
+    "notion": "https://app.notion.com/p/Asistente-de-Certificaci-n-Programa-Org-nico-43d576618de081ffbd95cb8ed04a545a",
+    "link": "https://www.linkedin.com/posts/controlunionecuador-share-7539750417786646530-rdAg/",
     "estado": "Abierta",
-    "deadline": "2027-01-05",
+    "deadline": null,
     "paises": [
-     "Venezuela"
+     "Ecuador"
     ],
-    "notas": "",
+    "notas": "Agregada a mano. Presencial en Guayaquil; pide inglés intermedio. Se postula por correo (CV con asunto \"CV - OSP Review\"). Calidad OK 2026-12-21: es un post de LinkedIn, sin fecha de cierre.",
     "motivos": [
      "desaparecio"
     ],
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
-    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
-   },
-   {
-    "id_unica": "onu:289778",
-    "vacante": "Engineer, NOC",
-    "empresa": "Engineering Unit (Misión de Verificación de la ONU en Colombia)",
-    "notion": "https://app.notion.com/p/Engineer-NOC-43a576618de081b1bc19f098c8713382",
-    "link": "https://careers.un.org/jobSearchDescription/289778?language=en",
-    "estado": "Abierta",
-    "deadline": "2027-01-16",
-    "paises": [
-     "Colombia"
-    ],
-    "notas": "Sede Bogotá.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
-   },
-   {
-    "id_unica": "onu:290649",
-    "vacante": "IC – Apoyo administrativo y logístico para la coordinación del viaje de estudio en Guatemala de actores de la cadena de valor apícola de Bogotá, Colombia",
-    "empresa": "Economic Commission for Latin America and the Caribbean",
-    "notion": "https://app.notion.com/p/IC-Apoyo-administrativo-y-log-stico-para-la-coordinaci-n-del-viaje-de-estudio-en-Guatemala-de-acto-43a576618de081c68938e826f12735a9",
-    "link": "https://careers.un.org/jobSearchDescription/290649?language=en",
-    "estado": "Cierra en 7 días",
-    "deadline": "2026-12-31",
-    "paises": [
-     "México",
-     "Guatemala",
-     "Colombia"
-    ],
-    "notas": "Consultoría con viaje de estudio a Guatemala.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
+    "extracto": "ControlUnion Ecuador busca asistente de certificación orgánica | Control Union Latinoamérica posted on the topic | LinkedIn \n Agree & Join LinkedIn\n By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\n Skip to main content\n LinkedIn \n Top Content\n People\n Learning\n Jobs\n Games\n Sign in\n Join now\nControlUnion Ecuador busca asistente de certificación orgánica\n This title was summarized by AI from the post below. \n Control Union Latinoamérica\n 28,673 followers\n 1w\n Report this post\n #ControlUnionEcuador \nNos encontramos en la búsqueda de un/a Asistente de Certificación para el Programa Orgánico.\nObjetivo del puesto:\n✅ Revisar y validar la información y documentación presentada por los productores en sus procesos de certificación orgánica, y brindarles asistencia hasta la etapa previa a la auditoría, conforme a los procedimientos y normativas vigentes.\nPrincipales responsabilidades:\n✅ Revisar la documentación de los productores en procesos de certificación inicial y de renovación.\n✅ Verificar que los productos, proveedores e insumos declarados cumplan con los requisitos de la producción orgánica.\n✅ Mantener comunicación"
    }
   ],
-  "total_sospechosas": 3,
-  "links_revisados": 0,
+  "total_sospechosas": 1,
+  "links_revisados": 157,
   "fuentes_sin_comparar": [
-   "bid"
+   "bid",
+   "tnc"
   ]
  }
 }

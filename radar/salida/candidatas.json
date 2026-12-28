@@ -1,35 +1,637 @@
 {
  "resumen": {
-  "fecha": "2026-12-28 10:09",
-  "bloque_onu": "omitido (mañana)",
-  "fuentes_revisadas": 130,
-  "fuentes_caidas": 5,
-  "se_leen_desde_la_mac": 6,
-  "conocidas_en_notion": 2255,
-  "candidatas": 0,
+  "fecha": "2026-12-28 16:08",
+  "bloque_onu": "procesado",
+  "fuentes_revisadas": 145,
+  "fuentes_caidas": 1,
+  "se_leen_desde_la_mac": 9,
+  "conocidas_en_notion": 2259,
+  "candidatas": 20,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
-  "paginas_con_cambios": 1,
-  "calidad_sospechosas": 1
+  "paginas_con_cambios": 0,
+  "calidad_sospechosas": 5
  },
- "candidatas": [],
- "paginas_con_cambios": [
+ "candidatas": [
   {
-   "fuente": "UICN – Unión Internacional para la Conservación de la Naturaleza",
-   "prefijo": "uicn",
-   "pagina": "https://www.iucn.org/involved/jobs/",
-   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
+   "id_unica": "hi:3705ddf661",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "Oficial de Aprovisionamiento",
+   "empresa": "Humanity & Inclusion",
+   "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
-    "Naturaleza"
+    "Desarrollo Social"
    ],
-   "pais_sugerido": null,
-   "lineas_nuevas": [
-    "Monitoring & Evaluation Officer",
-    "Monitoring & Evaluation Officer -> /iresy/index.cfm?event=vac.show&vacId=11768&lang=en"
-   ]
+   "link": "https://apply.workable.com/j/3705DDF661",
+   "paises": [
+    "Venezuela"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Caracas Venezuela, Bolivarian Republic of",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-31",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Quiénes somos \n Humanity & Inclusion (en adelante HI) es una organización no gubernamental reconocida en más de 60 países por su trayectoria en la prevención de la discapacidad y en proporcionar apoyo y respaldo a las personas que se encuentran en dicha condición.\n HI vela por la autonomía y la integración de las personas con discapacidad promoviendo el mejoramiento de sus condiciones de vida, el respeto por su dignidad, sus derechos fundamentales y su independencia.\n Conjuntamente a la amplia experiencia técnica de más de 30 años adquirida en el desminado humanitario y la rehabilitación de víctimas de accidentes de minas antipersonal, HI posee una valiosa práctica y conocimiento en la rehabilitación física, la inserción social de las personas con discapacidad, la prevención de accidentes de tránsito, la defensa y protección de Derechos Humanos y la atención a personas afectadas por desastres naturales.\n HI tiene presencia en América Latina desde 1998 y su trabajo se basa actualmente en tres pilares estratégicos: 1) Mejorar el acceso a servicios de salud y rehabilitación; 2) Crear capacidad de resiliencia y entornos protectores; 3) Promover medios de vida sostenibles. Nuestras acciones incluyen: A) procesos de incidencia y participación de víctimas y personas con discapacidad en donde se desarrollan actividades de salud mental, rehabilitación e inclusión socio-económica (proyectos productivos); B) una acción integral contra las minas, incluida la asistencia a las víctimas, la liberación de tierras de artefactos explosivos por medio de desminado humanitario y la educación al riesgo de minas; C) Protección de personas vulnerables en zonas afectadas por el conflicto, especialmente mujeres y niñas; 4) Servicios de salud (salud mental y de rehabilitación) para personas migrantes venezolanas y colombianos retornados, excluidos del sistema de salud; 5) Apoyo a la gestión inclusiva de riesgos de desastres naturales. Todo esto, desde un enfoque de acción humanitaria inclusiva y de reducción de la violencia armada.\n HI interviene de manera directa e indirecta en seis países en la Región: Colombia, Cuba, Ecuador, Honduras, Perú y Venezuela.\n Misión general \n Reportando a la Gerencia LOG Venezuela, el/la Oficial de Aprovisionamiento tiene como misión gestionar los procesos de compra y contratación del programa, siguiendo los procedimientos de logística de HI y velando por la optimización de los recursos de la organización, en el marco de la respuesta a la emergencia.\n"
+  },
+  {
+   "id_unica": "hi:162671f7a8",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "Rehabilitation Senior Technical Officer - Venezuela",
+   "empresa": "Humanity & Inclusion",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://apply.workable.com/j/162671F7A8",
+   "paises": [
+    "Venezuela"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Caracas Venezuela, Bolivarian Republic of",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Place: Caracas \n Starting date: January 11, 2027 \n Duration of contract: 2.5 months \n Application review on a Rolling Basis: Due to the urgency of this recruitment, we encourage interested candidates to submit their applications as soon as possible. We will be reviewing applications on an ongoing basis.\n We need you to support our field teams in deploying this massive emergency response. Your help can make a difference. Join us! \n Humanity & Inclusion is an independent and impartial aid organisation working in situations of poverty and exclusion, conflict and disaster. The organisation works alongside people with disabilities and vulnerable populations, taking action and bearing witness in order to respond to their essential needs, improve their living conditions and promote respect for their dignity and fundamental rights.\n HI has missions in about 60 countries, 7 of them in Latin America. \n For more information about the organisation: http://www.hi.org ; http://www.hi-lac.org \n On the continent, HI is present in Cuba, Colombia, Ecuador, Haiti, Honduras, Peru and Venezuela and implementing projects at national and regional level. \n The projects implemented by HI or through its partners in Latin America are organized into three axes: (i) Inclusive health, (ii) Protection and Resilience and (iii) Social and economic inclusion. HI also seeks to provide humanitarian logistics services, in support of humanitarian organizations and the humanitarian system.\n At Handicap International-Humanity & Inclusion, we truly believe in the importance of inclusion and diversity within our organisation. This is why we are engaged to a disability policy to encourage the inclusion and integration of people with disabilities. Please indicate if you require any special accommodation, even at the first interview. For more information about the organisation: www.hi.org \n JOB CONTEXT: \n Following the earthquake in Venezuela and an initial assessment phase, Humanity & Inclusion (HI) is implementing a multi-sectoral humanitarian response to address the most acute needs of affected populations in La Guaira, Distrito Capital, Miranda, Yaracuy, Falcón, Aragua and Carabobo. \n HI's intervention focuses on rehabilitation, mental health and psychosocial support (MHPSS), basic needs and livelihoods, and inclusive education, prioritising individuals most affected by the earthquake, including injured people, persons with disabilities, women, children and older people. \n Rehabilitation services"
+  },
+  {
+   "id_unica": "itau:13068234",
+   "fuente": "Fundação Itaú",
+   "vacante": "Analista de Monitoramento, Avaliação e Dados Pleno (Observatório)",
+   "empresa": "Fundação Itaú",
+   "tipo_organizacion": "Fundación / fondo filantrópico",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fundacaoitau.gupy.io/jobs/13068234?jobBoardSource=gupy_public_page",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "São Paulo, São Paulo, Brasil, on-site",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2027-02-01",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice presencial",
+   "pistas_modalidad": [
+    "São Paulo, São Paulo, Brasil, on-site",
+    ". Disponibilidade para viagens de curta duração. Disponibilidade para trabalhar presencialmente em São Paulo."
+   ],
+   "descripcion": "O Observatório da Fundação Itaú busca promover, a partir da produção, sistematização e disseminação de conhecimento, uma cultura de evidências que inspire inovações e estimule a reflexão e o debate da sociedade civil e do poder público, sobre pautas contemporâneas e aprimoramento de políticas públicas em educação e cultura. Também busca inspirar novas iniciativas para programas da Fundação Itaú nas distintas superintendências como Itaú Social, Itaú Cultural e Itaú Educação e Trabalho.\n O Observatório realiza projetos de monitoramento e avaliação de forma consistente e com metodologias diversas no campo da arte, cultura, educação, economias emergentes, juventudes e mundo do trabalho, sempre com olhar atento para a promoção da equidade por meio de políticas públicas. A área de monitoramento, avaliação e dados conduz projetos que priorizam a articulação com o setor público, governos federal, estadual e municipal, além da atuação interna liderando e articulando as ações de monitoramento e avaliação da Fundação Itaú.\n Executar projetos de monitoramento, avaliação e dados sob orientação, com autonomia para propor ações dentro do escopo definido;\n Contribuir com a análise crítica de relatórios de monitoramento e avaliação, propondo melhorias e gerando recomendações para políticas públicas;\n Apoiar na gestão de projetos, realizando o acompanhamento junto a fornecedores e parceiros, zelando pelo alcance dos objetivos institucionais definidos, propondo e indicando intervenções sempre que necessário;\n Contribuir com o desenho e o desenvolvimento de projetos de monitoramento, avaliação e dados, aderentes às necessidades e desafios das temáticas priorizadas pelo Observatório da Fundação Itaú (arte, cultura, educação, equidade, economias emergentes, juventudes e mundo do trabalho);\n Analisar indicadores e dados secundários que possam contribuir para debates, reflexões e a atuação da equipe de Advocacy da Fundação Itaú nas áreas temáticas prioritárias, com foco no aprimoramento de políticas públicas;\n Contribuir com a geração e visualização de dados em dashboards, apresentações de slides e com a estruturação de narrativas com dados;\n Construir e documentar processos de análise de dados de monitoramento e avaliação nas temáticas priorizadas pela Fundação Itaú;\n Execução de rotinas administrativas: contratos, orçamento, pagamentos, acompanhamento e gestão de projetos.\n Formação: Superior Completo - Economia, Estatística, Engenharia, Políticas Públicas, Ciências Sociais ou "
+  },
+  {
+   "id_unica": "cip:268451000033670001",
+   "fuente": "CIP – Centro Internacional de la Papa (CGIAR)",
+   "vacante": "National Consultancy for the Design and Initial Implementation of PMEL Systems C-26-30",
+   "empresa": "CIP (CGIAR)",
+   "tipo_organizacion": "Investigación / universidad",
+   "vertical_sugerida": [
+    "Agro"
+   ],
+   "link": "https://cgiar.zohorecruit.com/jobs/CIP-Jobs/268451000033670001",
+   "paises": [
+    "Brasil",
+    "Colombia",
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": " (remote)",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-22",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-08",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Full time",
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el portal la marca como remota",
+   "pistas_modalidad": [
+    "(remote)",
+    "Projects: CAP4BIO and Transformar para Conservar Work modality: Remote. Application deadline: January 8, 2027 Background Landscape Alliance is implementing two projects f",
+    "egin with online orientation, and facilitated stakeholder engagement, including in-person workshops where feasible and approved, emphasizing community and organizational ownership. · Suppor"
+   ],
+   "descripcion": "Projects: CAP4BIO and Transformar para Conservar Work modality: Remote. Application deadline: January 8, 2027 Background Landscape Alliance is implementing two projects funded by the International Climate Initiative (IKI, 2025–2030): CAP4BIO and Transformar para Conservar (TpC). CAP4BIO supports Brazil, Colombia and Peru in translating and implementing National Biodiversity Strategies and Action Plans (NBSAPs) at subnational levels in each country. Its PMEL system must document progress in capacity development, governance, stakeholder engagement and financing mechanisms. Transformar para Conservar (TpC) promotes biodiversity conservation and climate action in Colombia and Peru through gender-transformative and rights-based solutions. Its PMEL system must document changes in capacities and leadership, as well as the results of conservation initiatives led by Indigenous and Afro-descendant women and youth. Both projects need to establish project monitoring, evaluation, and learning (PMEL) systems, agree on protocols with partners, and generate reliable evidence for project management, reporting to IKI and future impact assessment. The consultancy will support the design and initial implementation of these systems and ensure continuity of PMEL functions during the PMEL specialist’s temporary absence. Objectives: Develop and initiate implementation of PMEL systems for both projects, under the guidance of Landscape Alliance’s Q4I/MELIA team and in coordination with project teams, and consortium partners, building on existing theories of change, results frameworks and instruments. Agree on and initiate use of indicator matrices indicator-specific methods sheets and protocols, reporting and verification templates, schedules, responsibilities and evidence repositories, in line with project and IKI requirements (including IKI Standard Indicators, Strategic Objectives, gender, inclusion and safeguards). Establish procedures for compiling data across partner sites and incorporate qualitative and participatory evaluation tools, respecting agreements on consent and data governance. Coordinate with consortium partners to initiate co-creation of locally relevant MEL goals, indicators and monitoring systems with participating Indigenous Peoples and local communities (IPLCs) to co-design locally relevant MEL goals, indicators and monitoring systems that complement those required by IKI. Begin with online orientation, and facilitated stakeholder engagement, including in-per"
+  },
+  {
+   "id_unica": "cicr:1469478133",
+   "fuente": "CICR – Comité Internacional de la Cruz Roja",
+   "vacante": "Supervisor Sala de Operaciones",
+   "empresa": "CICR (Comité Internacional de la Cruz Roja)",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.icrc.org/job/Bogota-%28BOG%29-Supervisor-Sala-de-Operaciones-34694/1469478133/",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Bogota (BOG) · Bogota (BOG) Supervisor Sala de Operaciones 34694",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Supervisor Sala de Operaciones Job Details | icrc \n We use cookies to enhance your website experience. Your preferences will be saved in your browser. You can accept or opt out of cookies anytime to improve site performance and tailor content. Note that declining some cookies may impact your experience.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities & Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities & Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Candidate log in \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities and Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Search by Keyword \n Show More Options \n Loading... \n Region\n All \n Country\n All \n Job location\n All \n Job category\n All \n Contract type\n All \n Clear \n Create a job alert: select how often (in days) to receive an alert: \n Create Alert \n × \n Create a job alert: select how often (in days) to receive an alert: \n Apply now » \n Supervisor Sala de Operaciones\n Que Hacemos \n El Comité Internacional de la Cruz Roja (CICR) trabaja en todo el mundo para proporcionar asistencia humanitaria a las personas afectadas por conflictos y violencia armada. Tomamos medidas en respuesta a emergencias y al mismo tiempo promovemos el respeto del derecho internacional humanitario. Somos una organización independiente y neutral, y nuestro mandato se deriva esencialmente de los Convenios de Ginebra de 1949. Trabajamos en estrecha colaboración con las Sociedades Nacionales de la Cruz Roja y de la Media Luna Roja y con su Federación Internacional para garantizar una respuesta humanitaria concertada, racional y rápida a las necesidades de las víctimas de conflictos armados o cualquier otra situación de violencia interna.\n El CICR está firmemente comprometido con la diversidad y e inclu"
+  },
+  {
+   "id_unica": "stc:18198",
+   "fuente": "Save the Children",
+   "vacante": "Asistente de MERA (Piura)",
+   "empresa": "Save the Children",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18198",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Peru (PE) · Professional · Full time · Peru",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-15",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice presencial",
+   "pistas_modalidad": [
+    "continuación, algunas consideraciones a tomar en cuenta: Modalidad de trabajo: presencial. Lugar de trabajo: Piura. La presente convocatoria se realiza en el marco de una propuesta de proye"
+   ],
+   "descripcion": "LA OPORTUNIDAD \n El/la Asistente de MERA tiene como propósito contribuir a una gestión efectiva de las bases de datos de los proyectos y a la rendición de cuentas de Save the Children; dando voz a las comunidades, niñez y aliados y, permitirles participar de las decisiones que les afectan. Save the Children Perú, ha desarrollado un sistema de rendición de cuentas que permite a los beneficiarios proveer importante retroalimentación de una forma segura y así dar respuesta y mejorar la implementación del programa. \n En caso de una situación de emergencia, se espera flexibilidad del titular del puesto para trabajar fuera de su descripción de trabajo habitual y ser capaz de adaptarse a las tareas y horarios requeridos según la necesidad. \n A continuación, algunas consideraciones a tomar en cuenta: \n Modalidad de trabajo: presencial. \n Lugar de trabajo: Piura. \n La presente convocatoria se realiza en el marco de una propuesta de proyecto en proceso de adjudicación. \n Los/las postulantes que resulten preseleccionados(as) podrán ser incluidos(as) en la propuesta técnica que la institución presentará al cliente para la prestación del servicio. Por lo cual se solicita la exclusividad del/la candidato(a). \n La contratación estará sujeta a la confirmación del financiamiento correspondiente. \n Formación y Conocimientos: \n Indispensable: \n Egresado/a o Bachiller del área de estadística, informática, ciencias sociales o carreras afines. \n Conocimientos en manejo de base de datos. \n Conocimientos en paquete ofimático a nivel intermedio. \n Deseable: \n Conocimiento de Power BI. \n Deseable nivel intermedio de inglés (lectura y escritura). \n Experiencia y Habilidades: \n Experiencia mínima de 2 años en el recojo y consolidación de información cuantitativa y cualitativa de proyectos, incluyendo reportes utilizando gráficos, tablas dinámicas y otras herramientas (cuentan prácticas pre/pro).   \n Deseable experiencia en proyectos de desarrollo o emergencia.   \n Habilidades para analizar y sintetizar información.   \n Buenas habilidades de redacción de textos.   \n Buen nivel de organización y priorización de acciones.   \n Alta capacidad para trabajar en equipo.   \n Alto nivel de compromiso con valores de Save the Children.  \n Responsabilidades: (áreas claves de rendición de cuentas) \n Implementación del programa:        \n Apoyar en la implementación de los canales de rendición de cuentas del proyecto (centro de atención telefónica, WhatsApp, correo, buzones – Rendi y Cuentas), asegu"
+  },
+  {
+   "id_unica": "financeinmotion:87706c38-28e1-497e-9cd2-4e5fe66be3ca",
+   "fuente": "Finance in Motion",
+   "vacante": "IT Security and Data Protection Supervisor",
+   "empresa": "Finance in Motion",
+   "tipo_organizacion": "Empresa",
+   "vertical_sugerida": [
+    "Finanzas",
+    "Clima"
+   ],
+   "link": "https://financeinmotion.careers.hibob.com/jobs/87706c38-28e1-497e-9cd2-4e5fe66be3ca",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Rio de Janeiro, Brazil",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-18",
+   "publicacion_aproximada": false,
+   "deadline": null,
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "As part of the continued development of Finance in Motion's operations in Brazil, we are looking for an experienced and proactive IT Security and Data Protection Supervisor to join our team in Rio de Jaineiro. \nThe role will focus on strengthening the organization's ICT risk management, data protection and digital governance frameworks, ensuring effective oversight of technology-related risks, regulatory compliance and information security controls.\nThe successful candidate will work closely with local and international teams, supporting the implementation and continuous improvement of risk management processes, data protection practices and governance standards, while contributing to the responsible adoption of emerging technologies, including artificial intelligence.\nEnglish is the company's working language, while Portuguese is essential for effective interaction with local stakeholders and the Brazilian regulatory environment.\n Key Responsibilities: \n ICT Risk Management Maintain and further develop the ICT Risk Management Framework, including risk identification, assessment, monitoring and reporting.\n Provide second-line oversight and challenge of ICT risks, controls, incidents and remediation activities.\n Maintain ICT risk registers and coordinate periodic risk and control assessments, ensuring appropriate ownership and follow-up of identified risks.\n Oversee ICT third-party risk, including due diligence, risk assessments, ongoing monitoring and relevant contractual and outsourcing considerations.\n Support ICT incident management from a risk and compliance perspective, including assessment, escalation, reporting and remediation monitoring.\n Monitor applicable regulatory developments and support implementation of requirements relating to ICT risk, operational resilience and technology governance.\n Prepare ICT risk reporting for Senior Management and governance bodies and support related audits, regulatory reviews and examinations.\n Design and conduct ICT and Data Protection controls on 1st line activities.\n Conduct due diligence activities for implementation of new technologies and ICT projects.\n Data Protection Coordinate and maintain the organization’s data protection and privacy governance framework.\n Maintain the Record of Processing Activities and other relevant data protection documentation and inventories.\n Assess new processes, systems, technologies and service providers from a data protection and privacy risk perspective.\n Coordinate privacy "
+  },
+  {
+   "id_unica": "aldeas-co:dbd2c212-fcc5-49a8-8744-18e4a28edcfe",
+   "fuente": "Aldeas Infantiles SOS Colombia",
+   "vacante": "Profesional Administrativo(a)",
+   "empresa": "Aldeas Infantiles SOS Colombia",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://www.aldeasinfantiles.org.co/getmedia/dbd2c212-fcc5-49a8-8744-18e4a28edcfe/ON,-Profesional-Administrativo(a).pdf",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Bogotá, Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": null,
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-31",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Profesional en Administración de Empresas, Ingeniería Industrial o áreas afines. Entre 3 y 5 años de experiencia en cargos administrativos, con énfasis en la gestión de compras, proveedores y abastecimiento, así como en la coordinación de procesos logísticos y administrativos, elaboración y gestión de contratos. Deseable experiencia en organizaciones con manejo de proyectos o programas. Tipo de contrato: término fijo Salario: $4.325.916 Lugar de trabajo: Bogotá Fecha límite de aplicación: jueves, 31 de diciembre de 2026. Cómo aplicar: remitir hoja de vida actualizada al correo: [email protected] indicando en el asunto: Bogotá, Profesional Administrativo(a). Conoce los términos y condiciones aquí."
+  },
+  {
+   "id_unica": "onu:290635",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "RECEIVING AND INSPECTION ASSISTANT, G4",
+   "empresa": "UN Support Office in Haiti",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290635?language=en",
+   "paises": [
+    "Haití"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "PORT-AU-PRINCE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-11",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "General Service and Related Categories · G-4",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting These positions are located within the United Nations Support Office in Haiti (UNSOH). Pursuant to Security Council resolution 2793 (2025), UNSOH has been mandated to provide support; primarily to the Gang Suppression Force (GSF), the United Nations Integrated Office in Haiti (BINUH), the Haitian National Police (HNP), and the Haitian Armed Forces in the context of any joint operations with the GSF. Additionally, UNSOH is tasked with delivering technical assistance to the Organization of American States (OAS). The positions are located within the Centralized Warehouse Section (CWS) under the Supply Chain Management Pillar of the Mission Support Division. The incumbent reports to the Chief, Receiving and Inspection Unit, or his/her designate. \n Responsibilities Within delegated authority, the R&I Assistant will be responsible for the following duties: • Assists in receiving all deliveries of mission supplies, verifying them against purchase orders, packing lists and shipping documents. • Assists in conducting physical inspections and quality control of United Nations property to ensure that all items are accounted for and in serviceable condition. Assist in serializing and updating received equipment and/or batches, as applicable and print UN labels, as needed. Physical inspections include opening of boxes, containers, de-stuffing and re-stuffing as necessary and driving of light and medium capacity UN vehicles and/or Material Handling Equipment (MHE). • Assists in identifying anomalies and/or discrepancies and details thereof, or any other reason for rejection and record in Damage Discrepancy Reports (DDR), posted on the system and presented to R&I supervisor and Procurement for immediate action. • Process Goods’ Receipt reports in SAP/Umoja and updating inventory records. Maintains and monitors internal relevant databases. • Assists stakeholders with the application of property management policies and procedures to meet organizational standards and goals. • Assists in monitoring the execution of contracts in IFS (Instant feedback System). • Prepares statistical analysis and trend analysis on United Nations property. • Assists with the collection and analysis of data as well as preparation of data presentations and reports for information sharing, responding to queries, knowledge management, planning and decision making. • Hands over inspected items to the warehouse for put-away, ensuring Umoja records and supporting documents ar"
+  },
+  {
+   "id_unica": "onu:291124",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "ADMINISTRATIVE ASSISTANT, G5",
+   "empresa": "UN Support Office in Haiti",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/291124?language=en",
+   "paises": [
+    "Haití"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "PORT-AU-PRINCE - LOCAL",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-11",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "General Service and Related Categories · G-5",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting The position is located within the United Nations Support Office in Haiti (UNSOH). Pursuant to Security Council resolution 2793 (2025), UNSOH has been mandated to provide support; primarily to the Gang Suppression Force (GSF), the United Nations Integrated Office in Haiti (BINUH), the Haitian National Police (HNP), and the Haitian Armed Forces in the context of any joint operations with the GSF. Additionally, UNSOH is tasked with delivering technical assistance to the Organization of American States (OAS). The position is based in Port-au-Prince and is located in the office of the Chief Supply Chain Management. The incumbent will report to the Chief Supply Chain Management. \n Responsibilities Within delegated authority, the Administrative Assistant will be responsible for the following duties: Human Resources Management: • Performs various actions related to the administration of the work unit’s human resource activities, e.g., recruitment, placement, promotion, relocation, performance appraisal, job classification reviews, separation of staff members, training etc., consistently applying UN rules, regulations, policies and procedures. • Liaises with central administration/executive services as required; • Maintains vacancy announcement files and updates track vacancy announcements; • Prepares personnel actions through the UN's current electronic tools, e.g., MIS/Nucleus/Umoja; Advises staff on visa matters; • Provides advice and answers general queries on classification procedures and processes; • Provides information and advice to staff/consultants with respect to conditions of service, duties and responsibilities, and privileges and entitlements under the Staff Rules and Regulations; • Monitors assigned staffing tables for a variety of human resource activities, e.g., appointments, retirement, expiration of appointments, reassignments, transfer and movement of staff. Budget and Finance: • Provides assistance in the preparation and development of the office’s work programme and budget; • Assists in monitoring the budget/work programme with respect to various budgets, trust funds, grant and other funds on a regular basis, and records reallocations of resources and implements the reallocations as necessary; • Collects data from relevant databases and assist in preparation of financial reports; • Provides assistance in the review, and preparation of the medium-term plan and its revisions; • Reviews and assists in the finalization "
+  },
+  {
+   "id_unica": "onu:290492",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "RECEIVING AND INSPECTION ASSISTANT, G5",
+   "empresa": "UN Support Office in Haiti",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290492?language=en",
+   "paises": [
+    "Haití"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "PORT-AU-PRINCE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-11",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "General Service and Related Categories · G-5",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting These positions are located within the United Nations Support Office in Haiti (UNSOH). Pursuant to Security Council resolution 2793 (2025), UNSOH has been mandated to provide support; primarily to the Gang Suppression Force (GSF), the United Nations Integrated Office in Haiti (BINUH), the Haitian National Police (HNP), and the Haitian Armed Forces in the context of any joint operations with the GSF. Additionally, UNSOH is tasked with delivering technical assistance to the Organization of American States (OAS). The positions are based in Port au Prince and are located in the Centralized Warehousing Section. The incumbents will report to the Chief, Receiving and Inspection Unit. \n Responsibilities Within limits of delegated authority, the Receiving and Inspection Assistant, GS-5 will be responsible for the following duties: • Conducts physical inspections and quality control of mission United Nations Property to ensure that all items are accounted for and in serviceable condition. • Oversees material handling, including container offloading and cargo movement, ensuring safety compliance. • Prepares and submits Receiving and Inspection (R&I) reports, discrepancy reports, and disposal reports for the Unit Chief’s approval. • Identifies anomalies and/or discrepancies and the details thereof, or any other reason for rejection and record in Damage Discrepancy Reports (DDR), posted on the system and presented to R&I supervisor and Procurement for immediate action. • Reviews Goods’ Receipts reports in Umoja and R&I Reports in in electronic inventory management system. • Maintains on a daily basis accurate and auditable property records in electronic inventory management system for property control and accountability in conformance with administrative instructions, guidelines, manuals and SOPs. • Updates all physical verification records and data entry in electronic inventory management system. • Assist stakeholders in application of property management policies and procedures to meet organizational standards and goals set up in the DOS Directives, LD Guidelines and mission's SOPs. • Produces Business Object reports on monthly basis and when requested by supervisor • Leads receiving and inspection tasks, assigning daily work and guiding junior staff. • Processes and verifies goods receipts in Umoja and creates serialized equipment records. • Assist technical units in preparation of equipment write-offs and processing of write-off cases thr"
+  },
+  {
+   "id_unica": "onu:290529",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "PROPERTY DISPOSAL ASSISTANT, G5",
+   "empresa": "UN Support Office in Haiti",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290529?language=en",
+   "paises": [
+    "Haití"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "PORT-AU-PRINCE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-11",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "General Service and Related Categories · G-5",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting These positions are located within the United Nations Support Office in Haiti (UNSOH). Pursuant to Security Council resolution 2793 (2025), UNSOH has been mandated to provide support; primarily to the Gang Suppression Force (GSF), the United Nations Integrated Office in Haiti (BINUH), the Haitian National Police (HNP), and the Haitian Armed Forces in the context of any joint operations with the GSF. Additionally, UNSOH is tasked with delivering technical assistance to the Organization of American States (OAS). The positions are located within the Centralized Warehouse Section (CWS) under the Supply Chain Management Pillar of the Mission Support Division. The incumbent reports to the Chief, Property Disposal Unit, or his/her designate. \n Responsibilities Execute quality control in accordance with international and local environmental standards for the disposal of written-off assets, hazardous waste, and medical waste. • Assist in specifying rules, policy practices, and procedures in the area of asset disposal and establish an assessment plan to visit the team sites in order to verify the environmental disposal methods available for the hazardous waste. • Assist in organizing, planning, and physically disposing of all the written-off assets and financial inventory, and responsible for the environmental disposal of medical and hazardous waste generated in the mission area to avoid pollution or contamination. • Seek the advice and help of Technical Sections/Self-accounting Unit technicians concerning any assets whose components may be suspected to be hazardous. • Assist in liaising with the Liaison Officer on the disposition of UN property with the approval and coordination of the Customs and Local Authorities. • Inspect all equipment and documentation for general supplies and medical wastes to be disposed of. • Assist and coordinate with Stakeholders, Procurement, and Finance on the preparation of disposal contracts and procedures for the disposal of property under the care of the unit, including the sale, trade-in, donation, destruction, or transfer to other missions • Arrange and group items received according to their commodities and method of disposal to facilitate inspection before destruction or sale. • Assist in drafting Statement Of Works (SOW)/Terms of Reference (TOR) for contracts and services for property disposal and participate in the Technical Evaluation Committee (TEC). • Liaise with all SAUs to receive written-off as"
+  },
+  {
+   "id_unica": "onu:290637",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "LOGISTICS ASSISTANT, G4",
+   "empresa": "UN Support Office in Haiti",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290637?language=en",
+   "paises": [
+    "Haití"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "PORT-AU-PRINCE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-11",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "General Service and Related Categories · G-4",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting These positions are located within the United Nations Support Office in Haiti (UNSOH). Pursuant to Security Council resolution 2793 (2025), UNSOH has been mandated to provide support; primarily to the Gang Suppression Force (GSF), the United Nations Integrated Office in Haiti (BINUH), the Haitian National Police (HNP), and the Haitian Armed Forces in the context of any joint operations with the GSF. Additionally, UNSOH is tasked with delivering technical assistance to the Organization of American States (OAS). The incumbents provide support to UN Staff in the field and reports to the Chief, Warehouse Operations Unit, or his/her designate, under the Chief Centralized Warehouse Section. \n Responsibilities Within delegated authority and under the supervision of the Chief, Warehouse Operations Unit, or designated official, the Logistics Assistant will be responsible for all or some of the following duties: • Supports post-goods-receipt inspection, verifying items against Umoja goods receipt documents. • Processes put-away in Umoja, assigning storage bins and updating stock locations. • Labels and records serialized equipment, ensuring accurate equipment master data in Umoja. • Processes reservations, picking, packing and goods issues in Umoja for requesting units. • Operates forklifts to offload, move and stack goods, following safety procedures. • Prepares stock transfers and coordinates dispatch documentation with MovCon and receiving locations. • Performs cycle counts and physical verification, investigating and reporting stock discrepancies. • Monitors pending actions after goods receipt and supports safe, orderly warehouse operations. • Prepares material request orders for transfer of assets. • Prepares Service Entry Sheets and other actions within UMOJA and obtains the funding certification. • Liaises with relevant divisions/departments (e.g., procurement, accounting) with respect to verification and processing of invoices. • Maintains contact with relevant mission staff with respect to provision, co-ordination, monitoring and status of transport services. • Prepares requisitions and enters applicable systems data to initiate requisition process. • Follows-up and provides updates of ongoing logistics operations and planning as well as requisition status on a regular basis. • Assists staff within the Unit with respect to relevant procedures and practices. • Records and monitors contract activity. • Organizes and maintains contra"
+  },
+  {
+   "id_unica": "unwomen:38814",
+   "fuente": "UN Women",
+   "vacante": "ONU Mujeres: Consultoría de Investigación, Poner Fin a la Violencia contra las Mujeres y las Niñas (Programa Insignia “Ciudades y espacios públicos seguros para mujeres y niñas”) San Martin, Peru, home based, Consultoria Nacional",
+   "empresa": "ONU Mujeres",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38814",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Home Based (U2) · Local Consultancy (IC/SSA) · Part time · Home Based",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-07",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el portal la marca como remota",
+   "pistas_modalidad": [
+    "Home Based (U2) · Local Consultancy (IC/SSA) · Part time · Home Based"
+   ],
+   "descripcion": "Contexto organizacional \n ONU Mujeres trabaja para promover los derechos de las mujeres, la igualdad de género y el empoderamiento de todas las mujeres y las niñas.\n Como entidad líder de las Naciones Unidas en materia de igualdad de género y secretaría de la Comisión de la Condición Jurídica y Social de la Mujer, impulsamos cambios en las leyes, las instituciones, las normas sociales y los servicios para cerrar las brechas de género y construir un mundo más igualitario para todas las mujeres y las niñas. A través de nuestras alianzas con gobiernos, movimientos de mujeres y el sector privado, así como de nuestra labor de coordinación dentro del sistema de las Naciones Unidas, promovemos transformaciones sostenibles y duraderas. Nuestro trabajo se centra en cuatro ámbitos prioritarios: liderazgo, empoderamiento económico, erradicación de la violencia y paz, seguridad y acción humanitaria.\n ONU Mujeres sitúa los derechos de las mujeres y las niñas en el centro del progreso mundial, siempre y en todas partes.\n Porque la igualdad de género no es solo lo que hacemos. Es lo que somos. \n ONU-Mujeres aborda integralmente las causas profundas de la desigualdad desde una perspectiva de transformación de los sistemas de reproducción de las desigualdades de género y discriminaciones y con un enfoque de construcción de paz en torno a: \n Voz, liderazgo y autonomías de las mujeres\n Fortalecimiento de marcos normativos multilaterales y regional, y leyes, políticas e instituciones que promuevan la igualdad de género a nivel nacional y subnacional; \n Participación efectiva y protección de las mujeres en todos los ámbitos de la construcción de la Paz, la Seguridad, y la acción humanitaria\n Acceso equitativo de las mujeres a los servicios, bienes y recursos; \n Financiamiento de la igualdad de género y el empoderamiento de las mujeres; \n Normas sociales positivas, incluida la participación de hombres y niños; \n Producción, análisis y utilización de estadísticas de género; y \n Coordinación del sistema de las Naciones Unidas para la igualdad de género y el empoderamiento de las mujeres.\n El Plan Estratégico 2026–2029 tiene como objetivo avanzar hacia la igualdad de género, el empoderamiento de todas las mujeres y las niñas y la realización plena de sus derechos humanos. El Plan está anclado en las obligaciones internacionales en materia de derechos humanos y en compromisos globales como la Convención sobre la Eliminación de Todas las Formas de Discriminación contra la Mujer (CED"
+  },
+  {
+   "id_unica": "pnud:38831",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Asistente en análisis de datos de transformación digital y movilidad urbana",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38831",
+   "paises": [
+    "Perú"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Lima, Peru (PE) · National PSA- Short term · Full time · Lima, Peru",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-04",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [
+    "Arequipa. La modalidad de trabajo será desde casa (home - based) con reuniones presenciales en Lima, cuando se requiera. INFORMACIÓN IMPORTANTE La presente plaza es convocada como NPSA Short"
+   ],
+   "descripcion": "Background \n El Programa de las Naciones Unidas para el Desarrollo (PNUD) en el Perú implementa el proyecto global ACCESS (Acelerando el Acceso a Soluciones de Movilidad Urbana Bajas en Carbono mediante la Digitalización), financiado por la Iniciativa Internacional sobre el Clima (IKI) y liderado por el Programa de las Naciones Unidas para el Medio Ambiente (PNUMA). El proyecto es ejecutado por un consorcio de organizaciones internacionales en seis países de América Latina: Argentina, Brasil, Colombia, Ecuador, México y Perú. Su objetivo es promover la digitalización del transporte urbano para acelerar estrategias de “evitar, cambiar y mejorar” que impulsen la transición hacia modos de transporte de bajas emisiones de carbono. \n El PNUD lidera el Producto 3 del proyecto, “Desarrollo de marcos nacionales de apoyo que habiliten la digitalización de la movilidad”, que comprende: (i) la aplicación del Diagnóstico de Nivel de Preparación Digital (Digital Readiness Assessment, DRA) para el sector transporte; (ii) el desarrollo de una Estrategia Nacional de Digitalización del Transporte, con enfoque de inclusión, para Perú, Colombia y Argentina; y (iii) la facilitación de diálogos técnico-políticos para diseñar mecanismos financieros público-privados que impulsen la digitalización del transporte. \n En el Perú, el DRA permitirá identificar brechas, oportunidades y condiciones habilitantes para la transformación digital de la movilidad urbana a nivel nacional y en las ciudades de Lima y Arequipa. El análisis se organiza en los seis pilares del marco metodológico del PNUD: gobierno, regulación, personas, infraestructura pública digital, conectividad y sector empresarial, Sus resultados orientarán el diseño de políticas, inversiones y soluciones digitales, y servirán de base para la futura Estrategia Nacional de Digitalización del Transporte. \n El DRA se desarrollará con un equipo de tres profesionales: un/a Analista especializado/a en movilidad urbana, que lidera el proceso; un/a experto/a en transformación digital; y un/a Asistente en análisis de datos de transformación digital y movilidad urbana, en adelante denominados “equipo técnico”. El proceso comprende la revisión documental y línea de base, la adaptación del cuestionario DRA, talleres de inicio y talleres de validación en Lima y Arequipa, la recolección y el análisis de datos, y la elaboración del documento DRA. La recolección prioriza la información secundaria, las entrevistas y los talleres, y el nivel de"
+  },
+  {
+   "id_unica": "pnud:38819",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Asistente de Adquisiciones",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38819",
+   "paises": [
+    "El Salvador"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "San Salvador, El Salvador (SV) · National PSA- Regular · Full time · San Salvador, El Salvador",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-26",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-08",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Tiered Approach \n In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby:\n Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed during 2026.\n Tier 1 : Other UNDP/UNCDF/UNV staff holding permanent (PA) and fixed-term (FTA) appointments\n Tier 2 : UNDP/UNCDF/UNV staff holding temporary appointments (TA), personnel on regular PSA contracts, and Expert and Specialist UN Volunteers\n Tier 3 or no tier indicated : All other contract types from UNDP/UNCDF/UNV and other agencies, and other external candidates\n Please make note of the Tier(s) indicated in the vacancy title, if any, and ensure that you satisfy the eligibility to apply.\n Descripción de proyectos \n El PNUD está comprometido con lograr la diversidad en su fuerza laboral en términos de género, nacionalidad y cultura. Se alienta por igual a postularse a personas pertenecientes a grupos minoritarios, grupos indígenas y personas con discapacidad. Todas las solicitudes serán tratadas con la máxima confidencialidad. \n El PNUD no tolera la explotación y el abuso sexual, ningún tipo de acoso, incluido el acoso sexual, ni la discriminación. Por lo tanto, todos los candidatos seleccionados serán sometidos a rigurosas verificaciones de referencias y antecedentes. \n El PNUD es la principal organización de las Naciones Unidas que lucha por poner fin a la injusticia de la pobreza, la desigualdad y el cambio climático. Trabajando con nuestra amplia red de expertos y socios en 170 países, ayudamos a las naciones a construir soluciones integradas y duraderas para las personas y el planeta. Conoce más en https://www.undp.org/es/el-salvador o síguenos en @UNDP. \n El PNUD se esfuerza por garantizar que su función y prácticas de adquisiciones sean una parte integral de su ventaja competitiva como socio de desarrollo preferido. Esto requiere prestar mayor atención a la integración estratégica de las adquisiciones desde la etapa de diseño de los proyectos, fomentar la innovación en especificaciones y tecnologías, y adoptar prácticas de producción y consumo más sostenibles que estén alineadas con los objetivos de desarrollo sostenible del PNUD. \n La adquisición sostenible significa asegurarse de que los productos, servicios y compras sean lo más sostenibles posible, con el "
+  },
+  {
+   "id_unica": "unesco:1381095257",
+   "fuente": "UNESCO",
+   "vacante": "Information Technology Officer",
+   "empresa": "UNESCO",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.unesco.org/job/Brasilia-Information-Technology-Officer/1381095257/",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Brasilia  · Brasilia Information Technology Officer",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-18",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "OVERVIEW OF THE FUNCTIONS OF THE POST \n Under the authority of the Director and Representative of UNESCO in Brazil, the overall guidance of the Bureau for Digital Business Solutions (DBS) and the direct supervision of the Senior Administrative and Finance Officer, the IT Manager is expected to coordinate and manage the IT unit and the IT infrastructure and software development teams by appraising, designing, monitoring, controlling, evaluating and following-up, developing new approaches, procedures, concepts and policies in the solution of problems. He/She will also provide technical support to UNESCO programs in identifying, assessing, and integrating technological solutions, standards, and tools that empower programs to make data-driven decisions, strengthen value chains and facilitate accurate, real-time information. \n MAIN TASKS AND SERVICES \n Supervise the ICT team; \n Ensure the security of ICT systems, infrastructure and data in compliance with UNESCO's ICT policies, standards and information security requirements; \n Develop and maintain the office's ICT roadmap in alignment with organizational priorities and UNESCO's global ICT strategy; \n Coordinate the ICT Infrastructure maintenance (telephony, CCTV, network, servers, data center, teleconference, security, workstations); \n Manage ICT budget and risks; \n Implement Disaster Recovery Plans (DRP) and Business Continuity Plans (BCP) to assure the continuity of the services under emergency situations; \n Provide support to end users on SAP and local systems; \n Act as a project manager for software development; \n Perform business analysis and business process modeling (BPM) in collaboration with process owners; \n Propose system solutions to daily issues; \n Coordinate and execute training internal and external workshops for knowledge sharing; \n Negotiate and provide infrastructure support to project partners; \n Elaborate terms of references to support ICT procurement processes; \n Manage ICT maintenance contracts (printers, access control, no-break); \n Act as liaison between HQ and BRZ on ICT matters; \n Apply appropriate methodologies (such as SCRUM) to follow-up team's daily work and coordinate the planning of activities; \n Prioritize IT activities to ensure the appropriate allocation of human resources according to the organization's needs; \n Provide the Administrative Officer with regular feedback on ICT matters (hardware and software); \n Additional activities that may be required to ensure the success o"
+  },
+  {
+   "id_unica": "oim:24589",
+   "fuente": "OIM (IOM)",
+   "vacante": "Expedited: Field Security Officer (P)",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24589",
+   "paises": [
+    "Haití"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "Port-au-Prince, Haiti (HT) · Professional · Port-au-Prince, Haiti",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2026-12-31",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Introduction \n Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of all. It saves lives and protects people on the move, drives solutions to displacement, and facilitates pathways for regular migration, while providing services and advice to governments and migrants. \n IOM is committed to fostering a respectful, inclusive and supportive workplace where all employees can thrive professionally and feel valued. By creating such an environment, IOM aims to better harness the full potential of migration and strengthen its support to people on the move.\n IOM invites candidates from diverse backgrounds to apply and provides reasonable accommodation throughout the recruitment process when required. Learn more about IOM’s workplace culture at IOM workplace culture | International Organization for Migration \n This is an expedited recruitment process, open for applications from internal and internal-equivalent candidates only. \n Organizational Context and Scope \n The Office of Staff Security (OSS) is responsible for providing leadership on security policy management and Country Office (CO) operational support to enable effective implementation and delivery of International Organization for Migration (IOM) programmes and activities, while managing security risks at acceptable levels.\nUnder the direct supervision of the Chief of Mission (COM), and under the technical supervision of the Office of Staff Security (OSS) as represented by the Regional Security Officer (RSO) based in the Regional Office in Central and North America and the Caribbean, the Field Security Officer will be responsible and accountable for providing expert support to enable IOM’s activities in the CO with all aspects of security risk management.\nThe Field Security Officer will be expected to implement appropriate safety and security management procedures that will effectively address issues that could and have an impact on the security of IOM personnel, premises, assets, and operational activities.\n Establish and maintain effective working exchanges and relationships with security officials of other UN Security Management System (UNSMS) organizations, government counterparts, and partner security services, country United Nations Department of Safety and Security (UNDSS) office and all"
+  },
+  {
+   "id_unica": "oim:24762",
+   "fuente": "OIM (IOM)",
+   "vacante": "Operation Associate - AVR",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24762",
+   "paises": [
+    "Chile"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Santiago, Chile (CL) · General Service · Santiago, Chile",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-07",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Organizational Context and Scope \n Established in 1951, IOM is the leading intergovernmental organization in the field of migration and works closely with government and non-governmental partners. IOM is dedicated to promoting human and orderly migration for the benefit of all. To do so, it provides services and advice to governments and migrants to ensure that migrants' needs and rights are respected. \n In partnership with key stakeholders, IOM has been implementing Assisted Voluntary Return and Reintegration Assistance (AVRR) programmes throughout the region. This programme assists vulnerable migrants who wish to return voluntarily to their country of origin but cannot do so on their own. These migrants, if they freely express their wish, can receive administrative, logistical and financial assistance for a return to their country of origin in safe, dignified and human rights-respecting conditions. \n Under the general supervision of the Head of Programmes and the direct supervision of the Senior Project Coordinator, and in coordination with the Regional Project Manager, t he Operations Assistant, is responsible for supporting all activities of the program, with the following duties and responsibilities: \n Provide migrants who are interested in joining the IOM Assisted Voluntary Return (AVR) Programme with timely and transparent information to support their informed decision. \n Screen migrants requesting AVR to assess and establish their willingness and eligibility to join the Programme or other global assistance funds. \n Identify any potential vulnerabilities and, in coordination with the Senior Project Coordinator and the Country Office in the country of origin, refer to appropriate service and put in place appropriate mitigating measures. Provide timely follow-up of each case. \n Support migrants in filling out and signing all relevant AVR administrative procedures. \n Organize logistical and administrative aspect for the safe and dignified return of the migrants, including consular formalities for safe conduct, liaison with the National Service for Migration, accommodation, onward transportation, etc. \n Notifying the IOM country office in the country of origin and provide the necessary documentation (forms and reports), in accordance with the procedures established by the IOM, so that the necessary assistance can be provided. \n Check that the documentation received from the operations team in relation to tickets for transport is correct in terms of fare"
+  },
+  {
+   "id_unica": "oim:24763",
+   "fuente": "OIM (IOM)",
+   "vacante": "Movement Operations Associate (Beneficiary-Facing Activities)",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24763",
+   "paises": [
+    "Chile"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Santiago, Chile (CL) · General Service · Santiago, Chile",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-07",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Organizational Context and Scope \n Since the inception of IOM in 1951, Movement Operations have been and continue to be a fundamental pillar of the Organization’s work. The organized movement of persons in need of international migration assistance is a primary mandate of the Organization and a cornerstone of IOM’s operations. Movement Operations Units in various IOM Country Offices, coordinated under the Resettlement and Movement Management (RMM) Unit in the Division of Movement, Resettlement and Labour Pathways (MRLP) at IOM’s Headquarters, are responsible for all aspects of travel for migrants and refugees under IOM’s auspices, in accordance with the various framework agreements with resettlement and receiving Governments and partners across the spectrum of the Organization's programmes. \n Under the overall supervision of the Chief of Mission, the direct supervision of Head of program, the Movement Operations Associate (2 vacancies), is responsible for the following duties and responsibilities: \n Undertake beneficiary-facing activities under the Field Support and Data Processing Pillar within IOM’s movement operations, which occur at various stages of refugee resettlement, relocation, humanitarian admissions, family reunification, voluntary repatriation, and other emergency humanitarian initiatives conducted by land, air, or water. When necessary, monitor and provide guidance to teams of Movement Operations Assistants in performing related activities. \n Coordinate field support activities with relevant units, agencies and service providers to assist beneficiaries in an assigned area or areas, such as at an airport, seaport, transit center, third-party facility, camp-based operations or sub-office to ensure beneficiary movements are conducted safely and appropriately. If required, provide assistance for extended periods and during overnight periods and weekends, ensuring the needs of individuals are met throughout their stay. \n Coordinate transportation of beneficiaries to and from designated consolidation points, locations, and facilities, working with relevant units and service providers to help ensure that vulnerable individuals are assisted in a manner that ensures their safety, security and comfort. \n Assist in timely and appropriate provision of food and other essential items to beneficiaries during IOM movement operations. Collaborate with the relevant IOM units and service providers to ensure that assistance meets established standards of quality"
   }
  ],
+ "paginas_con_cambios": [],
  "fuentes": [
   {
    "fuente": "Enveritas",
@@ -133,9 +735,9 @@
   {
    "fuente": "EcoVadis",
    "prefijo": "ecovadis",
-   "total": 29,
+   "total": 30,
    "error": null,
-   "fuera": 29,
+   "fuera": 30,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -177,9 +779,9 @@
   {
    "fuente": "The Nature Conservancy",
    "prefijo": "tnc",
-   "total": 76,
+   "total": 73,
    "error": null,
-   "fuera": 65,
+   "fuera": 62,
    "antiguas": 8,
    "duplicadas": 3,
    "candidatas": 0,
@@ -254,9 +856,9 @@
   {
    "fuente": "WRI – World Resources Institute",
    "prefijo": "wri",
-   "total": 16,
+   "total": 17,
    "error": null,
-   "fuera": 13,
+   "fuera": 14,
    "antiguas": 2,
    "duplicadas": 1,
    "candidatas": 0,
@@ -364,9 +966,9 @@
   {
    "fuente": "CARE USA",
    "prefijo": "care",
-   "total": 16,
+   "total": 14,
    "error": null,
-   "fuera": 14,
+   "fuera": 12,
    "antiguas": 1,
    "duplicadas": 1,
    "candidatas": 0,
@@ -397,12 +999,12 @@
   {
    "fuente": "Humanity & Inclusion",
    "prefijo": "hi",
-   "total": 86,
+   "total": 87,
    "error": null,
    "fuera": 36,
-   "antiguas": 34,
+   "antiguas": 33,
    "duplicadas": 16,
-   "candidatas": 0,
+   "candidatas": 2,
    "cerradas": 0
   },
   {
@@ -529,9 +1131,9 @@
   {
    "fuente": "DT Global",
    "prefijo": "dtglobal",
-   "total": 89,
+   "total": 88,
    "error": null,
-   "fuera": 88,
+   "fuera": 87,
    "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
@@ -562,12 +1164,12 @@
   {
    "fuente": "Fundação Itaú",
    "prefijo": "itau",
-   "total": 6,
+   "total": 7,
    "error": null,
    "fuera": 0,
    "antiguas": 3,
    "duplicadas": 3,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -584,21 +1186,21 @@
   {
    "fuente": "Open Society Foundations",
    "prefijo": "osf",
-   "total": 0,
-   "error": "HTTP 429 (https://osfglobal.wd5.myworkdayjobs.com/wday/cxs/osfglobal/OSF/jobs)",
+   "total": 4,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
+   "antiguas": 1,
+   "duplicadas": 3,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Ford Foundation",
    "prefijo": "ford",
-   "total": 0,
-   "error": "HTTP 429 (https://fordfoundation.wd1.myworkdayjobs.com/wday/cxs/fordfoundation/FordFoundationCareerP)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 4,
+   "error": null,
+   "fuera": 3,
+   "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -760,10 +1362,10 @@
   {
    "fuente": "ICV – Instituto Centro de Vida",
    "prefijo": "icv",
-   "total": 0,
-   "error": "respuesta no es JSON (https://www.icv.org.br/wp-json/wp/v2/posts?categories=1099&per_page=20)",
+   "total": 8,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
+   "antiguas": 8,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -793,10 +1395,10 @@
   {
    "fuente": "Fundación Natura Colombia",
    "prefijo": "naturacol",
-   "total": 0,
-   "error": "respuesta no es JSON (https://natura.org.co/wp-json/wp/v2/posts?categories=45&per_page=20)",
+   "total": 4,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
+   "antiguas": 4,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -804,10 +1406,10 @@
   {
    "fuente": "Fundación ProAves",
    "prefijo": "proaves",
-   "total": 0,
-   "error": "respuesta no es JSON (https://www.proaves.org/wp-json/wp/v2/posts?categories=1483&per_page=20)",
+   "total": 11,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
+   "antiguas": 11,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -848,11 +1450,11 @@
   {
    "fuente": "matteria",
    "prefijo": "matteria",
-   "total": 20,
+   "total": 18,
    "error": null,
    "fuera": 0,
-   "antiguas": 14,
-   "duplicadas": 6,
+   "antiguas": 13,
+   "duplicadas": 5,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -927,10 +1529,10 @@
    "prefijo": "cip",
    "total": 17,
    "error": null,
-   "fuera": 4,
+   "fuera": 3,
    "antiguas": 8,
    "duplicadas": 5,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -1035,19 +1637,8 @@
   {
    "fuente": "WWF México",
    "prefijo": "wwf-mx",
-   "total": 5,
-   "error": null,
-   "fuera": 0,
-   "antiguas": 5,
-   "duplicadas": 0,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "WWF Perú",
-   "prefijo": "wwf-pe",
    "total": 0,
-   "error": null,
+   "error": "HTTP 403 (https://www.wwf.org.mx/el_panda/convocatorias_y_bolsa_de_trabajo/)",
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
@@ -1055,23 +1646,34 @@
    "cerradas": 0
   },
   {
-   "fuente": "WWF Paraguay",
-   "prefijo": "wwf-py",
+   "fuente": "WWF Perú",
+   "prefijo": "wwf-pe",
    "total": 3,
    "error": null,
    "fuera": 0,
-   "antiguas": 2,
-   "duplicadas": 1,
+   "antiguas": 0,
+   "duplicadas": 3,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "WWF Paraguay",
+   "prefijo": "wwf-py",
+   "total": 0,
+   "error": "HTTP 403 (https://www.wwf.org.py/informate/convocatorias/)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "WWF Chile",
    "prefijo": "wwf-cl",
-   "total": 10,
-   "error": null,
-   "fuera": 1,
-   "antiguas": 9,
+   "total": 0,
+   "error": "HTTP 403 (https://www.wwf.cl/quienes_somos/trabaja_con_nosotros/)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1145,10 +1747,10 @@
   {
    "fuente": "Ipas",
    "prefijo": "ipas",
-   "total": 7,
-   "error": null,
-   "fuera": 6,
-   "antiguas": 1,
+   "total": 0,
+   "error": "HTTP 429 (https://ipas.wd5.myworkdayjobs.com/wday/cxs/ipas/Ipas/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1168,7 +1770,7 @@
    "fuente": "Cuso International",
    "prefijo": "cuso",
    "total": 0,
-   "error": "HTTP 429 (https://apply.workable.com/api/v3/accounts/cuso-international/jobs)",
+   "error": null,
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
@@ -1200,9 +1802,9 @@
   {
    "fuente": "Plan International",
    "prefijo": "plan",
-   "total": 46,
+   "total": 43,
    "error": null,
-   "fuera": 44,
+   "fuera": 41,
    "antiguas": 0,
    "duplicadas": 2,
    "candidatas": 0,
@@ -1211,9 +1813,9 @@
   {
    "fuente": "NRC – Consejo Noruego para Refugiados",
    "prefijo": "nrc",
-   "total": 66,
+   "total": 64,
    "error": null,
-   "fuera": 60,
+   "fuera": 58,
    "antiguas": 2,
    "duplicadas": 4,
    "candidatas": 0,
@@ -1222,12 +1824,12 @@
   {
    "fuente": "CICR – Comité Internacional de la Cruz Roja",
    "prefijo": "cicr",
-   "total": 87,
+   "total": 89,
    "error": null,
-   "fuera": 82,
+   "fuera": 83,
    "antiguas": 0,
    "duplicadas": 5,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -1321,12 +1923,12 @@
   {
    "fuente": "Save the Children",
    "prefijo": "stc",
-   "total": 98,
+   "total": 97,
    "error": null,
-   "fuera": 77,
+   "fuera": 75,
    "antiguas": 10,
    "duplicadas": 11,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -1385,6 +1987,61 @@
    "cerradas": 0
   },
   {
+   "fuente": "Fundación Capital",
+   "prefijo": "fundacioncapital",
+   "total": 3,
+   "error": null,
+   "fuera": 2,
+   "antiguas": 1,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Finance in Motion",
+   "prefijo": "financeinmotion",
+   "total": 15,
+   "error": null,
+   "fuera": 10,
+   "antiguas": 4,
+   "duplicadas": 0,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "BlueOrchard",
+   "prefijo": "blueorchard",
+   "total": 4,
+   "error": null,
+   "fuera": 3,
+   "antiguas": 1,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Oikocredit",
+   "prefijo": "oikocredit",
+   "total": 7,
+   "error": null,
+   "fuera": 7,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "Triple Jump",
+   "prefijo": "triplejump",
+   "total": 1,
+   "error": null,
+   "fuera": 1,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
    "fuente": "IWPR",
    "prefijo": "iwpr",
    "total": 5,
@@ -1431,12 +2088,12 @@
   {
    "fuente": "Aldeas Infantiles SOS Colombia",
    "prefijo": "aldeas-co",
-   "total": 2,
+   "total": 3,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 2,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -1460,60 +2117,228 @@
    "duplicadas": 3,
    "candidatas": 0,
    "cerradas": 0
+  },
+  {
+   "fuente": "ONU (careers.un.org)",
+   "prefijo": "onu",
+   "total": 459,
+   "error": null,
+   "fuera": 412,
+   "antiguas": 4,
+   "duplicadas": 38,
+   "candidatas": 5,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNICEF",
+   "prefijo": "unicef",
+   "total": 14,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 14,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UN Women",
+   "prefijo": "unwomen",
+   "total": 33,
+   "error": null,
+   "fuera": 27,
+   "antiguas": 1,
+   "duplicadas": 4,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PNUD (UNDP)",
+   "prefijo": "pnud",
+   "total": 122,
+   "error": null,
+   "fuera": 105,
+   "antiguas": 0,
+   "duplicadas": 15,
+   "candidatas": 2,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNESCO",
+   "prefijo": "unesco",
+   "total": 82,
+   "error": null,
+   "fuera": 54,
+   "antiguas": 0,
+   "duplicadas": 27,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIM (IOM)",
+   "prefijo": "oim",
+   "total": 182,
+   "error": null,
+   "fuera": 162,
+   "antiguas": 0,
+   "duplicadas": 17,
+   "candidatas": 3,
+   "cerradas": 0
+  },
+  {
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "prefijo": "wmo",
+   "total": 4,
+   "error": null,
+   "fuera": 2,
+   "antiguas": 0,
+   "duplicadas": 2,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "FAO",
+   "prefijo": "fao",
+   "total": 49,
+   "error": null,
+   "fuera": 41,
+   "antiguas": 5,
+   "duplicadas": 3,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PMA – Programa Mundial de Alimentos (WFP)",
+   "prefijo": "pma",
+   "total": 0,
+   "error": "HTTP 429 (https://wfp.wd3.myworkdayjobs.com/wday/cxs/wfp/job_openings/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIT – Organización Internacional del Trabajo",
+   "prefijo": "oit",
+   "total": 34,
+   "error": null,
+   "fuera": 34,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
   }
  ],
  "paginas_con_error": [
-  {
-   "fuente": "BCRC-Caribe (Centro Regional del Convenio de Basilea)",
-   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
-  },
   {
    "fuente": "Caribbean Biodiversity Fund (CBF)",
    "error": "HTTP 403 (https://caribbeanbiodiversityfund.org/join-our-team/)"
   },
   {
-   "fuente": "SOIL Haití",
-   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
-  },
-  {
-   "fuente": "Ya'axché Conservation Trust",
-   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
-  },
-  {
    "fuente": "AECID",
    "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl (https://www.aecid.gob.es/activos)"
-  },
-  {
-   "fuente": "Forest Trends",
-   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
   }
  ],
  "calidad": {
-  "publicadas": 332,
+  "publicadas": 335,
   "sospechosas": [
    {
-    "id_unica": "controlunion:7539750417786646530",
-    "vacante": "Asistente de Certificación - Programa Orgánico",
-    "empresa": "Control Union Ecuador",
-    "notion": "https://app.notion.com/p/Asistente-de-Certificaci-n-Programa-Org-nico-43d576618de081ffbd95cb8ed04a545a",
-    "link": "https://www.linkedin.com/posts/controlunionecuador-share-7539750417786646530-rdAg/",
-    "estado": "Abierta",
-    "deadline": null,
+    "id_unica": "technoserve:7543308384188571648",
+    "vacante": "Consultor(a) Agroforestal Senior",
+    "empresa": "TechnoServe",
+    "notion": "https://app.notion.com/p/Consultor-a-Agroforestal-Senior-444576618de0814685f8f06a3bf4a232",
+    "link": "https://www.linkedin.com/posts/technoserve_rfq-consultora-agroforestal-senior-casa-activity-7543308384188571648-Tz39",
+    "estado": "Nueva",
+    "deadline": "2027-01-11",
     "paises": [
-     "Ecuador"
+     "Perú"
     ],
-    "notas": "Agregada a mano. Presencial en Guayaquil; pide inglés intermedio. Se postula por correo (CV con asunto \"CV - OSP Review\"). Calidad OK 2026-12-21: es un post de LinkedIn, sin fecha de cierre.",
+    "notas": "Agregada a mano. Consultoría de 40-50 días (tiempo parcial) en 6 meses desde enero de 2027, con viajes de campo. Inglés deseable. Postulación por formulario (link en el post).",
+    "motivos": [
+     "desaparecio"
+    ],
+    "http": 200,
+    "cierre_en_pagina": "2027-01-11",
+    "dice_cerrada": null,
+    "extracto": "RFQ: Consultor(a) Agroforestal Senior – CASA Plus Perú | TechnoServe \n Agree & Join LinkedIn\n By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\n Skip to main content\n LinkedIn \n Top Content\n People\n Learning\n Jobs\n Games\n Sign in\n Join now\nTechnoServe’s Post\n TechnoServe\n 142,904 followers\n 5h\n Report this post\n 📢 Solicitud de Cotización (RFQ): Consultor(a) Agroforestal Senior – Perú\n¿Es usted un experto en agroforestería con trayectoria en las cadenas de suministro de cacao en la Amazonía peruana?\nEn TechnoServe, creemos que todos merecen la oportunidad de construir una vida mejor. A través de nuestro programa CASA Plus, trabajamos para fortalecer sistemas agrícolas inclusivos y resilientes al clima que ayuden a prosperar a los pequeños productores.\nEstamos buscando un(a) Consultor(a) Agroforestal Senior para brindar liderazgo técnico en la implementación de un programa de reforestación en fincas junto a una empresa peruana líder en el procesamiento y exportación de cacao, en alianza con el INIA. Esta consultoría será clave para cumplir con los requisitos de árboles de sombra de Rainforest Alliance (RA), abarcand"
+   },
+   {
+    "id_unica": "onu:290810",
+    "vacante": "Senior Technical Consultant for the Brazilian Emissions Trading System (SBCE): Sectoral Baseline Study for the Glass and Ceramics Sector",
+    "empresa": "United Nations Environment Programme",
+    "notion": "https://app.notion.com/p/Senior-Technical-Consultant-for-the-Brazilian-Emissions-Trading-System-SBCE-Sectoral-Baseline-Stu-43e576618de08158903fd0d34a1ca577",
+    "link": "https://careers.un.org/jobSearchDescription/290810?language=en",
+    "estado": "Cierra en 7 días",
+    "deadline": "2026-12-31",
+    "paises": [],
+    "notas": "Home-based, 9 meses; trabaja para el Ministerio de Hacienda de Brasil. Elegibilidad no explícita.",
     "motivos": [
      "desaparecio"
     ],
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
-    "extracto": "ControlUnion Ecuador busca asistente de certificación orgánica | Control Union Latinoamérica posted on the topic | LinkedIn \n Agree & Join LinkedIn\n By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .\n Skip to main content\n LinkedIn \n Top Content\n People\n Learning\n Jobs\n Games\n Sign in\n Join now\nControlUnion Ecuador busca asistente de certificación orgánica\n This title was summarized by AI from the post below. \n Control Union Latinoamérica\n 28,673 followers\n 1w\n Report this post\n #ControlUnionEcuador \nNos encontramos en la búsqueda de un/a Asistente de Certificación para el Programa Orgánico.\nObjetivo del puesto:\n✅ Revisar y validar la información y documentación presentada por los productores en sus procesos de certificación orgánica, y brindarles asistencia hasta la etapa previa a la auditoría, conforme a los procedimientos y normativas vigentes.\nPrincipales responsabilidades:\n✅ Revisar la documentación de los productores en procesos de certificación inicial y de renovación.\n✅ Verificar que los productos, proveedores e insumos declarados cumplan con los requisitos de la producción orgánica.\n✅ Mantener comunicación"
+    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
+   },
+   {
+    "id_unica": "wwf-pe:402792",
+    "vacante": "Consultoría: Diagramación de memoria técnica del primer congreso peruano de restauración de ecosistemas y tierras forestales con enfoque de paisaje",
+    "empresa": "WWF Perú",
+    "notion": "https://app.notion.com/p/Consultor-a-Diagramaci-n-de-memoria-t-cnica-del-primer-congreso-peruano-de-restauraci-n-de-ecosiste-437576618de081d7b12ad501386dca29",
+    "link": "https://www.wwf.org.pe/?402792/Consultoria-Diagramacion-de-memoria-tecnica-del-primer-congreso-peruano-de-restauracion-de-ecosistemas-y-tierras-forestales-con-enfoque-de-paisaje",
+    "estado": "Abierta",
+    "deadline": "2027-01-11",
+    "paises": [
+     "Perú"
+    ],
+    "notas": "El aviso no dice dónde se trabaja; entregable es un documento (modalidad deducida). Calidad OK 2026-12-21: la página sigue abierta, cierre 2027-01-11 coincide con el Deadline.",
+    "motivos": [
+     "desaparecio"
+    ],
+    "http": 200,
+    "cierre_en_pagina": "2027-01-11",
+    "dice_cerrada": null,
+    "extracto": "Consultoría: “Diagramación de memoria técnica del primer congreso peruano de restauración de ecosistemas y tierras forestales con enfoque de paisaje” | WWF \n Toggle navigation \n WWF\n Nuestra historia \n ¿Cómo trabajamos? \n Bolsa laboral \n Convocatoria consultorías \n Contáctanos \n Nuestro Equipo \n Mecanismo de quejas \n Nuestro Trabajo\n Estrategias de conservación \n Amazonía Norte \n Amazonía Sur \n Pacífico \n Infórmate\n Noticias \n Publicaciones \n Campañas \n Español \n Language \n English \n Español \n Donación\n Adopción\n Membresía\n English\n Spanish\n Donación \n Adopción \n Membresía \n WWF \n Nuestra historia \n ¿Cómo trabajamos? \n Bolsa laboral \n Convocatoria consultorías \n Contáctanos \n Nuestro Equipo \n Mecanismo de quejas \n Nuestro Trabajo \n Estrategias de conservación \n Amazonía Norte \n Amazonía Sur \n Pacífico \n Infórmate \n Noticias \n Publicaciones \n Campañas \n What would you like to search for?\n BUSCAR \n The WWF is run at a local level by the following offices...\n WWF Global \n Adria \n Argentina \n Armenia \n AsiaPacific \n Australia \n Austria \n Azerbaijan \n Belgium \n Bhutan \n Bolivia \n Borneo \n Brazil \n Bulgaria \n Cambodia \n Cameroon \n Canada \n Caucasus \n Central African Republic \n Central Am"
+   },
+   {
+    "id_unica": "onu:288438",
+    "vacante": "Economic Affairs Officer, P3",
+    "empresa": "CEPAL (Comisión Económica para América Latina y el Caribe)",
+    "notion": "https://app.notion.com/p/Economic-Affairs-Officer-P3-41c576618de081edadfef0b60d72f870",
+    "link": "https://careers.un.org/jobSearchDescription/288438?language=en",
+    "estado": "Cierra en 7 días",
+    "deadline": "2027-01-01",
+    "paises": [
+     "Chile"
+    ],
+    "notas": "Santiago, Chile. Calidad OK 2026-12-21: no está en la lista, la página no confirma cierre",
+    "motivos": [
+     "desaparecio"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
+   },
+   {
+    "id_unica": "irc:jr00006586",
+    "vacante": "Auxiliar de Salud",
+    "empresa": "IRC (International Rescue Committee)",
+    "notion": "https://app.notion.com/p/Auxiliar-de-Salud-444576618de081068aade833eaecf035",
+    "link": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Cucuta-Colombia/Auxiliar-de-Salud_JR00006586",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Colombia"
+    ],
+    "notas": "Requiere autorización vigente para trabajar en el país. Sin fecha de cierre en el aviso. Mismo título que irc:jr00006505, pero es otro aviso y otra ciudad (Cúcuta).",
+    "motivos": [
+     "sin_cierre"
+    ]
    }
   ],
-  "total_sospechosas": 1,
-  "links_revisados": 157,
+  "total_sospechosas": 5,
+  "links_revisados": 0,
   "fuentes_sin_comparar": [
    "bid",
    "tnc"

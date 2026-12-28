@@ -75,6 +75,9 @@ PAGINAS = [
     ("FONPLATA – Banco de Desarrollo", "fonplata", "https://fonplata.org/en/opportunities/staff-recruitment", MUL, ["Finanzas", "Desarrollo Social"], None),
     ("Banco de Desarrollo del Caribe (CDB)", "cdb", "https://www.caribank.org/work-with-us/careers/open-positions", MUL, ["Finanzas", "Desarrollo Social"], "Barbados"),
     ("UICN – Unión Internacional para la Conservación de la Naturaleza", "uicn", "https://www.iucn.org/involved/jobs/", MUL, ["Naturaleza"], None),
+    # Finanzas de impacto (28/12/2026, tanda con Lily)
+    ("Deetken Impact", "deetken", "https://deetkenimpact.com/job-opportunities/", EMP, ["Finanzas", "Clima"], None),
+    ("MCE Social Capital", "mce", "https://www.mcesocap.org/careers", ONG, ["Finanzas", "Agro"], None),
     # Perfiles en PDF como imágenes con link (18/12/2026, pedido de Lily)
     ("Instituto 25A (I25A)", "i25a", "https://i25a.gt/convocatorias/", ONG, ["Desarrollo Social"], "Guatemala"),
     # Marca cada puesto como abierto o cerrado, sin fechas ni links propios (21/12/2026, decisión de Lily)

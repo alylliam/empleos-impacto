@@ -295,10 +295,25 @@ def zoho(url_lista):
         out.append({
             "id": str(j["id"]), "titulo": j.get("Posting_Title"), "url": "%s/%s" % (url_lista, j["id"]),
             "ubicacion": ", ".join(filter(None, [j.get("City"), j.get("State"), j.get("Country")])) + (" (remote)" if j.get("Remote_Job") else ""),
+            "remoto": bool(j.get("Remote_Job")),  # sin esto se perdían los remotos sin país
             "publicado": fecha_iso(j.get("Date_Opened")), "cierre": cierre_en_texto(desc[:3000]) or fecha_iso(j.get("Target_Date")),
             "descripcion": desc[:LARGO], "extra": j.get("Job_Type") or "",
         })
+        if not desc:  # algunos portales (Fundación Capital) dejan el texto y la fecha solo en la página del aviso
+            out[-1]["detalle"] = _zoho_detalle
     return out
+
+
+def _zoho_detalle(a):
+    m = re.search(r"var jobs = JSON\.parse\('(.*?)'\);", bajar(a["url"]), re.S)
+    if not m:
+        raise FalloFuente("Zoho: no aparece el texto del aviso")
+    # El JSON viene escrito como texto de JavaScript (\x22 por comilla, \- por guion)
+    crudo = re.sub(r"\\(x[0-9a-fA-F]{2}|u[0-9a-fA-F]{4}|.)", lambda c: chr(int(c.group(1)[1:], 16)) if len(c.group(1)) > 1 else c.group(1), m.group(1), flags=re.S)
+    j = json.loads(crudo)[0]
+    a["descripcion"] = texto(j.get("Job_Description"), LARGO)
+    a["publicado"] = fecha_iso(j.get("Date_Opened"))
+    a["cierre"] = cierre_en_texto(a["descripcion"][:3000]) or fecha_iso(j.get("Target_Date"))
 
 
 def ipa():

@@ -6,6 +6,7 @@ from unittest import mock
 import calidad
 import fuentes
 import plataformas as P
+import radar
 import sitios as S
 from util import FalloFuente
 
@@ -116,6 +117,33 @@ class AldeasTest(unittest.TestCase):
         h = '<h5>Vacantes disponibles</h5><ul><li><a href="/getmedia/%s/t.pdf">Consultoría</a></li></ul><a href="/getmedia/%s/aviso.pdf">Privacidad</a>' % (self.ID, self.ID)
         with mock.patch.object(S, "bajar", return_value=h):
             self.assertEqual([a["titulo"] for a in S.aldeas_mexico()], ["Consultoría"])
+
+
+class HibobTest(unittest.TestCase):
+    def test_lee_lugar_modalidad_y_fecha(self):
+        d = {"jobAdDetails": [
+            {"id": "a", "title": "Analista", "country": "Brazil", "workspaceTypeId": "on_site", "publishedAt": "2026-12-18T16:59:37Z", "description": "Texto",
+             "postingLocations": [{"city": "Rio de Janeiro", "country": "Brazil"}]},
+            {"id": "b", "title": "Oficial", "country": "Colombia", "workspaceTypeId": "hybrid", "publishedAt": None, "postingLocations": []}]}
+        with mock.patch.object(P, "bajar_json", return_value=d):
+            a, b = P.hibob("x")
+        self.assertEqual((a["ubicacion"], a["publicado"], a["descripcion"]), ("Rio de Janeiro, Brazil", "2026-12-18", "Texto"))
+        self.assertEqual((b["ubicacion"], b["url"]), ("Colombia (hybrid)", "https://x.careers.hibob.com/jobs/b"))
+
+    def test_un_cambio_de_respuesta_es_falla(self):
+        with mock.patch.object(P, "bajar_json", return_value={}), self.assertRaises(FalloFuente):
+            P.hibob("x")
+
+
+class ZohoTest(unittest.TestCase):
+    def test_sin_texto_en_la_lista_lo_lee_en_el_aviso(self):
+        lista = '<input value="[{&quot;id&quot;:&quot;1&quot;,&quot;Posting_Title&quot;:&quot;Consultor&quot;,&quot;Remote_Job&quot;:true}]" id="jobs">'
+        aviso = r"""var jobs = JSON.parse('[{\x22Job_Description\x22:\x22<p>Remoto \\\x22Latinoam\u00e9rica\\\x22<\\\/p>\\n\x22,\x22Date_Opened\x22:\x222026\-09\-15\x22}]');"""
+        with mock.patch.object(S, "bajar", side_effect=[lista, aviso]):
+            a = S.zoho("https://x/jobs/Careers")[0]
+            self.assertEqual(radar.ubicar(a), ([], "remoto"))
+            a.pop("detalle")(a)
+        self.assertEqual((a["descripcion"].strip(), a["publicado"]), ('Remoto "Latinoamérica"', "2026-09-15"))
 
 
 if __name__ == "__main__":

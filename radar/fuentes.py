@@ -175,6 +175,12 @@ FUENTES = [
     F("Generation", "generation", "Generation", ONG, [DS], lambda: P.bamboohr("generation")),
     # Selva tropical y pueblos indígenas, oficinas en Perú (22/12/2026, pedido de Lily)
     F("Cool Earth", "coolearth", "Cool Earth", ONG, [NAT, CLIMA], lambda: S.workable("cool-earth")),
+    # Finanzas de impacto (28/12/2026, tanda con Lily)
+    F("Fundación Capital", "fundacioncapital", "Fundación Capital", ONG, [FIN, DS], lambda: S.zoho("https://fundacioncapital.zohorecruit.com/jobs/Careers")),
+    F("Finance in Motion", "financeinmotion", "Finance in Motion", EMP, [FIN, CLIMA], lambda: P.hibob("financeinmotion")),
+    F("BlueOrchard", "blueorchard", "BlueOrchard", EMP, [FIN], lambda: P.bamboohr("blueorchard")),
+    F("Oikocredit", "oikocredit", "Oikocredit", EIM, [FIN, AGRO], lambda: P.teamtailor("https://jobs.oikocredit.coop/jobs.json")),
+    F("Triple Jump", "triplejump", "Triple Jump", EMP, [FIN], lambda: P.recruitee("triplejump")),
     F("IWPR", "iwpr", "IWPR (Institute for War & Peace Reporting)", INV, [DS], lambda: _iwpr()),
     F("Humane World for Animals (ex Humane Society International)", "humaneworld", "Humane World for Animals", ONG, [AGRO], lambda: P.dayforce("humaneworld")),
     F("Oxfam Internacional (Secretariado)", "oxfam-int", "Oxfam Internacional", ONG, [DS], S.oxfam_int),

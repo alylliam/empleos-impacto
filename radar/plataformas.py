@@ -222,6 +222,24 @@ def dayforce(empresa, tablero="CANDIDATEPORTAL"):
             return out
 
 
+def hibob(empresa):
+    """HiBob: la misma lista pública (JSON) que usa su portal de empleos."""
+    raiz = "https://%s.careers.hibob.com" % empresa
+    d = bajar_json(raiz + "/api/job-ad", cabeceras={"companyidentifier": empresa})
+    if "jobAdDetails" not in d:
+        raise FalloFuente("HiBob cambió su respuesta (%s)" % raiz)
+    out = []
+    for j in d["jobAdDetails"]:
+        lugares = [", ".join(filter(None, [l.get("city"), l.get("country")])) for l in j.get("postingLocations") or []]
+        ubic = " / ".join(dict.fromkeys(filter(None, lugares))) or j.get("country") or ""
+        modo = {"remote": " (remote)", "hybrid": " (hybrid)"}.get(j.get("workspaceTypeId"), "")
+        desc = texto("<br>".join(filter(None, (j.get(k) for k in ("description", "responsibilities", "requirements", "benefits")))), LARGO)
+        out.append({"id": j["id"], "titulo": (j.get("title") or "").strip(), "url": "%s/jobs/%s" % (raiz, j["id"]),
+                    "ubicacion": ubic + modo, "remoto": modo == " (remote)",
+                    "publicado": fecha_iso(j.get("publishedAt")), "cierre": cierre_en_texto(desc), "descripcion": desc})
+    return out
+
+
 def clearcompany(site_id):
     """ClearCompany: el site_id sale del data-site-id de su página de empleos."""
     d = bajar_json("https://careers-api.clearcompany.com/v1/%s" % site_id)

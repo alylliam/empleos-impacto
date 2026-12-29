@@ -240,6 +240,46 @@ def hibob(empresa):
     return out
 
 
+def adp(cid, ccid="19000101_000001"):
+    """ADP Workforce Now: la misma lista pública (JSON) que usa su portal de empleos. El texto se lee en cada aviso."""
+    raiz = "https://workforcenow.adp.com/mascsr/default/"
+    clave = "cid=%s&ccId=%s" % (cid, ccid)
+    api = raiz + "careercenter/public/events/staffing/v1/job-requisitions"
+    out, total = [], 1
+    while len(out) < total:
+        d = bajar_json("%s?%s&lang=en_US&locale=en_US&$top=50&$skip=%d" % (api, clave, len(out) + 1))  # ADP cuenta desde 1
+        if "jobRequisitions" not in d:
+            raise FalloFuente("ADP cambió su respuesta (%s)" % cid)
+        total = (d.get("meta") or {}).get("totalNumber") or 0
+        for j in d["jobRequisitions"]:
+            campos = j.get("customFieldGroup") or {}
+            id_ = _adp_campo(campos.get("stringFields"), "ExternalJobID", "stringValue")
+            if not id_:
+                raise FalloFuente("ADP: un aviso vino sin número (%s)" % cid)
+            ubic = " / ".join(filter(None, (((l.get("nameCode") or {}).get("shortName") or "").strip() for l in j.get("requisitionLocations") or [])))
+            out.append({"id": id_, "titulo": (j.get("requisitionTitle") or "").strip(),
+                        "url": "%smdf/recruitment/recruitment.html?%s&jobId=%s&lang=en_US" % (raiz, clave, id_),
+                        "ubicacion": ubic, "remoto": "remote" in ubic.lower(),
+                        "publicado": fecha_iso(_adp_campo(campos.get("dateFields"), "PostingDate", "dateValue") or j.get("postDate")),
+                        "cierre": None, "descripcion": "",
+                        "detalle": _adp_detalle("%s/%s?%s&lang=en_US&locale=en_US" % (api, id_, clave))})
+        if not d["jobRequisitions"]:
+            break
+    return out
+
+
+def _adp_campo(campos, codigo, valor):
+    return next((c.get(valor) for c in campos or [] if (c.get("nameCode") or {}).get("codeValue") == codigo), None)
+
+
+def _adp_detalle(url):
+    def f(a):
+        desc = texto(bajar_json(url).get("requisitionDescription"))
+        a["cierre"] = cierre_en_texto(desc)  # antes de recortar: suele venir al final del aviso
+        a["descripcion"] = texto(desc, LARGO)
+    return f
+
+
 def clearcompany(site_id):
     """ClearCompany: el site_id sale del data-site-id de su página de empleos."""
     d = bajar_json("https://careers-api.clearcompany.com/v1/%s" % site_id)

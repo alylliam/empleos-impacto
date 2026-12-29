@@ -135,6 +135,30 @@ class HibobTest(unittest.TestCase):
             P.hibob("x")
 
 
+class AdpTest(unittest.TestCase):
+    @staticmethod
+    def _aviso(id_, titulo, lugar):
+        return {"requisitionTitle": titulo, "requisitionLocations": [{"nameCode": {"shortName": lugar}}],
+                "customFieldGroup": {"stringFields": [{"nameCode": {"codeValue": "ExternalJobID"}, "stringValue": id_}],
+                                     "dateFields": [{"nameCode": {"codeValue": "PostingDate"}, "dateValue": "2026-12-23T16:14Z"}]}}
+
+    def test_lee_todas_las_paginas_y_el_cierre_del_aviso(self):
+        paginas = [{"meta": {"totalNumber": 2}, "jobRequisitions": [self._aviso("1", "Directora", "City of Belmopan, Belize, BZ")]},
+                   {"meta": {"totalNumber": 2}, "jobRequisitions": [self._aviso("2", "Analista", "Remote, Chile, CL")]},
+                   {"requisitionDescription": "<p>%s</p><p>Please apply by January 11, 2027</p>" % ("texto " * 3000)}]
+        with mock.patch.object(P, "bajar_json", side_effect=paginas) as pedir:
+            a, b = P.adp("x")
+            self.assertEqual([c.args[0].rsplit("=", 1)[1] for c in pedir.call_args_list], ["1", "2"])
+            self.assertEqual((radar.ubicar(a)[0], a["publicado"], a["remoto"], b["remoto"]), (["Belice"], "2026-12-23", False, True))
+            a.pop("detalle")(a)
+        self.assertEqual(a["cierre"], "2027-01-11")
+        self.assertIn("jobId=1&", a["url"])
+
+    def test_un_cambio_de_respuesta_es_falla(self):
+        with mock.patch.object(P, "bajar_json", return_value={}), self.assertRaises(FalloFuente):
+            P.adp("x")
+
+
 class ZohoTest(unittest.TestCase):
     def test_sin_texto_en_la_lista_lo_lee_en_el_aviso(self):
         lista = '<input value="[{&quot;id&quot;:&quot;1&quot;,&quot;Posting_Title&quot;:&quot;Consultor&quot;,&quot;Remote_Job&quot;:true}]" id="jobs">'

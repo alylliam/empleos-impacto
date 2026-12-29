@@ -181,6 +181,8 @@ FUENTES = [
     F("BlueOrchard", "blueorchard", "BlueOrchard", EMP, [FIN], lambda: P.bamboohr("blueorchard")),
     F("Oikocredit", "oikocredit", "Oikocredit", EIM, [FIN, AGRO], lambda: P.teamtailor("https://jobs.oikocredit.coop/jobs.json")),
     F("Triple Jump", "triplejump", "Triple Jump", EMP, [FIN], lambda: P.recruitee("triplejump")),
+    # Océanos, oficinas en Belice, Brasil, Chile, México y Perú (29/12/2026, encontrada por la Bandeja, OK de Lily)
+    F("Oceana", "oceana", "Oceana", ONG, [NAT], lambda: P.adp("c636b4b1-9b8d-4e27-a0d2-6cdea1e0fdc6")),
     F("IWPR", "iwpr", "IWPR (Institute for War & Peace Reporting)", INV, [DS], lambda: _iwpr()),
     F("Humane World for Animals (ex Humane Society International)", "humaneworld", "Humane World for Animals", ONG, [AGRO], lambda: P.dayforce("humaneworld")),
     F("Oxfam Internacional (Secretariado)", "oxfam-int", "Oxfam Internacional", ONG, [DS], S.oxfam_int),

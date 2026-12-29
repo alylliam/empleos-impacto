@@ -1,19 +1,415 @@
 {
  "resumen": {
-  "fecha": "2026-12-29 10:08",
-  "bloque_onu": "omitido (mañana)",
-  "fuentes_revisadas": 135,
+  "fecha": "2026-12-29 16:08",
+  "bloque_onu": "procesado",
+  "fuentes_revisadas": 146,
   "fuentes_caidas": 1,
-  "se_leen_desde_la_mac": 10,
-  "conocidas_en_notion": 2279,
-  "candidatas": 0,
+  "se_leen_desde_la_mac": 11,
+  "conocidas_en_notion": 2280,
+  "candidatas": 13,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
   "paginas_con_cambios": 0,
-  "calidad_sospechosas": 7
+  "calidad_sospechosas": 1
  },
- "candidatas": [],
+ "candidatas": [
+  {
+   "id_unica": "hi:151cf7ddfa",
+   "fuente": "Humanity & Inclusion",
+   "vacante": "Gerente de Operaciones Colombia",
+   "empresa": "Humanity & Inclusion",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://apply.workable.com/j/151CF7DDFA",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Bogotá Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-29",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-06",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice presencial",
+   "pistas_modalidad": [
+    "nte excluidas. Condiciones Tipo de contrato : Indefinido Modalidad de trabajo : Presencial. Duración : 12 meses. La contratación y duración de este puesto están sujetas a la aprobación y dis"
+   ],
+   "descripcion": "Quiénes somos \n Humanity & Inclusion (HI) / Federación Handicap International es una organización de ayuda y desarrollo independiente e imparcial, sin afiliaciones religiosas ni políticas, que trabaja en situaciones de pobreza y exclusión, conflictos y catástrofes. Trabajamos junto a las personas con discapacidad para ayudarles a satisfacer sus necesidades básicas, mejorar sus condiciones de vida y promover el respeto por su dignidad y sus derechos fundamentales. Indignados por la injusticia a la que se enfrentan las personas con discapacidad y las poblaciones vulnerables, aspiramos a un mundo de solidaridad e inclusión, enriquecido por nuestras diferencias, en el que todos podamos vivir con dignidad. Desde su creación en 1982, HI ha llevado a cabo programas de desarrollo en más de 59 países y ha respondido a numerosas situaciones de emergencia.\n HI trabaja para garantizar la autonomía y la inclusión de las personas con discapacidad, promoviendo la mejora de sus condiciones de vida, el respeto a su dignidad, sus derechos fundamentales y su independencia.\n En la región, HI opera en Colombia, Cuba, Ecuador, Haití, Honduras, Perú y Venezuela, y lleva a cabo iniciativas específicas en Guatemala. Los proyectos ejecutados por HI o a través de sus socios en América Latina y el Caribe se organizan en torno a tres áreas clave en el marco de una estrategia regional (StratOp 2026-2030) centrada en promover tres pilares: salud inclusiva, protección y resiliencia, y la inclusión de las personas en situaciones vulnerables, en particular las personas con discapacidad, mediante acciones multisectoriales y alianzas estratégicas, especialmente con el sector privado.\n Con la entrada en vigor de la nueva Estrategia Operativa 2026-2030, es necesario desarrollar un discurso adaptado a los nuevos públicos prioritarios, con especial énfasis en el sector privado y los nuevos donantes, utilizando formatos de comunicación alternativos y eficaces para apoyar la consecución de los objetivos de posicionamiento y recaudación de fondos.\n Misiones / Responsabilidades\n Objetivo general de la función:\n El/ La Gerente de Operaciones reporta al Director País contribuyendo a la implementación del mandato y la estrategia de Humanity & Inclusión en Colombia. Asegura la óptima calidad e impacto de los proyectos implementados en su Colombia mediante un sistema de delegación con mecanismos de control adecuados. Con todos los directores de HI y a través de cambios de paradigma, comparte la responsab"
+  },
+  {
+   "id_unica": "stc:18555",
+   "fuente": "Save the Children",
+   "vacante": "Auxiliar Logístico  - Tumaco",
+   "empresa": "Save the Children",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18555",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Colombia (CO) · Profesional · Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-29",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-15",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "TITULO DEL PUESTO: Auxiliar Logístico\n EQUIPO/PROGRAMA:\n Soporte – logística y adquisiciones UBICACION: Tumaco, Nariño Colombia.\n GRADO: (6) – Auxiliar Tipo de Contrato: Término Fijo Término Indefinido\n POLITICA DE MARCO DE SALVAGUARDA DE LA NIÑEZ:\n Nivel 1: Este cargo no tiene contacto con niños, niñas o adolescentes, ni accede a información relacionada.\n Nosotros necesitamos mantener procesos seguros de selección, por lo cual se incluyen verificaciones rigurosas de antecedentes, refleja nuestro compromiso con la protección de los niños contra el abuso.\n El Marco de Salvaguarda se compone por tres políticas y un Código de Conducta: Política de Salvaguarda de la niñez, Política para la Protección contra el Abuso, el Acoso y la Explotación Sexual (PSEAH) o Salvaguarda de la adultez y Política Antiacoso, Antidiscriminación y/o antibullyg.\n PERFIL DE LA ORGANIZACIÓN:\n Save the Children es la organización líder en defensa de los derechos de la infancia en todo el mundo. Trabajamos en más de 119 países salvando vidas, proporcionando seguridad y protección a los niños y niñas y defendiendo sus derechos.\n Save the Children está presente en Colombia desde 1991, centrando sus esfuerzos en defender los derechos de la niñez. Su programa desarrolla diversas acciones en los temas de educación, protección, asistencia humanitaria y participación. Trabajamos en comunidades y municipios de Arauca, Cauca, Valle del Cauca y Nariño, zonas afectadas por el conflicto armado donde la niñez es más vulnerable.\n Save the Children desarrolla modelos innovadores, efectivos y escalables, que permiten a los niños, niñas y adolescentes más excluidos alcanzar su máximo potencial y gozar de sus derechos de manera plena y sostenible. Trabajamos en las zonas más complejas y alejadas de Colombia, llegando a niños, niñas y adolescentes afectados por la pobreza extrema, los desastres naturales, el conflicto armado y otras formas de violencia.\n Nuestros enfoques reconocen a los niños, niñas y adolescentes como sujetos integrales, activos y participantes en todas las esferas de la sociedad, por lo cual trabajamos junto con ellos y ellas, sus familias, escuelas y comunidades, en la búsqueda de soluciones a problemas sociales desde la garantía de derechos y la generación de cambios positivos en todos los niveles.\n En línea con las necesidades y el contexto colombiano, trabajamos en las áreas de protección infantil, educación, salud y reducción de pobreza. Todas nuestras acciones se desarrollan ten"
+  },
+  {
+   "id_unica": "aldeas-co:6a6a1989-9fed-4cbe-8139-57001ac0ab37",
+   "fuente": "Aldeas Infantiles SOS Colombia",
+   "vacante": "Gerente de Oficina Jurídica Nacional",
+   "empresa": "Aldeas Infantiles SOS Colombia",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://www.aldeasinfantiles.org.co/getmedia/6a6a1989-9fed-4cbe-8139-57001ac0ab37/ON,-Gerente-de-Oficina-Juridica-Nacional.pdf",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Bogotá, Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": null,
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-08",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Pregrado (obligatorio): Profesional en Derecho. Especialización (obligatoria): Derecho administrativo, contratación pública o contractual, procesal, público, civil, comercial, tributario, laboral, gobierno corporativo, cumplimiento, gestión del riesgo o afines. Maestría (deseable): En cualquiera de las áreas anteriores. Inglés avanzado B2 o C1, certificado. Mínimo 8 años de experiencia profesional. Obligatorio: mínimo 2 años en liderazgo de equipos jurídicos o en gestión de abogados externos. Deseable: experiencia en cargos de coordinación, dirección, subdirección o jefatura jurídica, y trabajo con el Sistema Nacional de Bienestar Familiar. Tipo de contrato: término indefinido Salario: $11.677.661 Lugar de trabajo: Bogotá Fecha límite de aplicación: viernes, 08 de enero del 2027. Cómo aplicar: interesados(as) en la vacante deberán de postularse aquí. Conoce los términos y condiciones aquí."
+  },
+  {
+   "id_unica": "aldeas-co:197088cb-0c15-4c1a-8b3f-3caa3954e578",
+   "fuente": "Aldeas Infantiles SOS Colombia",
+   "vacante": "Auxiliar Contable y Administrativo(a)",
+   "empresa": "Aldeas Infantiles SOS Colombia",
+   "tipo_organizacion": "ONG / sin fines de lucro",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://www.aldeasinfantiles.org.co/getmedia/197088cb-0c15-4c1a-8b3f-3caa3954e578/Cartagena,-Auxiliar-Contable-y-Administrativo(a).pdf",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Cartagena, Colombia",
+   "motivo_ubicacion": "latam",
+   "publicacion": null,
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-03",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Técnico o tecnólogo en Contabilidad. Mínimo tres (3) años de experiencia en el registro de operaciones contables, causación de facturas de compra, aplicación y liquidación de impuestos, elaboración de conciliaciones bancarias y contables, así como apoyo en las actividades de cierre contable mensual. Tipo de contrato: obra o labor Salario: $1.991.645 más prestaciones de ley Lugar de trabajo: Cartagena Fecha límite de aplicación: domingo, 03 de enero del 2027 Cómo aplicar: remitir hoja de vida actualizada al correo: [email protected] indicando en el asunto: Cartagena, Auxiliar Contable y Administrativo(a) Conoce los términos y condiciones aquí."
+  },
+  {
+   "id_unica": "onu:291064",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "Apoyo para la recolección y análisis de datos sobre instrumentos de precios al carbono",
+   "empresa": "Economic Commission for Latin America and the Caribbean",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/291064?language=en",
+   "paises": [
+    "Chile"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "SANTIAGO",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-29",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-04",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "Affiliate Personnel – Consultants/Individual Contractors · CON",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Result of Service Entrega de insumos a la Unidad de Cambio Climático para la elaboración de documentos técnicos sobre precios al carbono. \n Work Location At the office \n Expected duration 6 meses \n Duties and Responsibilities Bajo la supervisión del Oficial de Asuntos Económicos, el/la asistente de investigación reforzará el trabajo que hace la Unidad de Economía del Cambio Climático de la CEPAL en el programa Euroclima en temas de precios al carbono. El/la profesional realizará las siguientes tareas: o Elaboración de cuadros y notas informativas sobre la dinámica de los instrumentos de precios al carbono (impuesto al carbono, impuesto a los combustibles, subsidio a los combustibles fósiles), emisiones totales y sectoriales y otras variables económicas, ambientales y sociales de los países de la región de ALC. o Revisión de bases de datos y recopilación de información necesaria para la construcción de modelos econométricos que permitan hacer inferencias y responder preguntas de interés para los países en la temática de precios al carbono. o Procesamiento de datos, elaboración de gráficos y cuadros de las variables relevantes y análisis resultados arrojados por los modelos. o Apoyo para la elaboración de guías y documentos técnicos sobre precio social del carbono y su uso en sectores clave. o Participar en la obtención de información para la realización de estudios regionales sobre los precios al carbono (explícitos e implícitos) y mercados de carbono en la región de ALC y sus implicaciones económicas y ambientales. o Apoyo para la elaboración de modelos econométricos y simulaciones con base en escenarios sobre la aplicación de distintas tarifas de precios al carbono. o Prestar apoyo en actividades relacionadas con el trabajo de la Unidad de Cambio Climático. \n Qualifications/special skills El/la individual contractor debe ser profesional en economía o ingeniería. Estudios avanzados de segundo nivel en cambio climático, economía aplicada, desarrollo sostenible o economía ambiental es deseable. Diplomado en gestión de políticas públicas es deseable. Conocimientos en métodos cuantitativos, manejo de bases de datos, econometría, R, Stata, economía y precios al carbono es deseable. El/la profesional debe contar con, por lo menos, 18 meses de experiencia profesional en la elaboración de reportes técnicos o de políticas. Se requiere al menos 12 meses de experiencia en análisis de datos. \n Languages El inglés y el francés son los idiomas de trabajo de la Secretarí"
+  },
+  {
+   "id_unica": "onu:290632",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "PROPERTY MANAGEMENT ASSISTANT, G4",
+   "empresa": "UN Support Office in Haiti",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290632?language=en",
+   "paises": [
+    "Haití"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "PORT-AU-PRINCE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-11",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "General Service and Related Categories · G-4",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Org. Setting and Reporting These positions are located within the United Nations Support Office in Haiti (UNSOH). Pursuant to Security Council resolution 2793 (2025), UNSOH has been mandated to provide support; primarily to the Gang Suppression Force (GSF), the United Nations Integrated Office in Haiti (BINUH), the Haitian National Police (HNP), and the Haitian Armed Forces in the context of any joint operations with the GSF. Additionally, UNSOH is tasked with delivering technical assistance to the Organization of American States (OAS). The positions are located within the Centralized Warehouse Section (CWS) under the Supply Chain Management Pillar of the Mission Support Division. The incumbents report to the Chief, Warehouse Operations Unit, or his/her designate. \n Responsibilities Major duties and responsibilities. As a member of the Centralized Warehouse Section, the incumbent performs the following duties: - Assists in conducting physical inspections and quality control of mission United Nations Property to ensure that all items are accounted for and in serviceable condition; - Assists in receiving all deliveries of mission supplies; - Assists in identifying anomalies and/or discrepancies and the details thereof, or any other reason for rejection and record in Damage Discrepancy Reports (DDR), posted on the system and presented to R&I supervisor and Procurement for immediate action; - Processes Goods’ Receipt reports in Umoja and R&I Reports in electronic inventory management system; - Maintains on a daily basis accurate and auditable property records in Umoja and other electronic inventory management systems for property control and accountability in conformance with administrative instructions, guidelines, manuals and SOPs; - Conducts physical verification and cycle counts, updates all records and data entry in electronic inventory management system, and reports discrepancies; - Assists stakeholders in application of property management policies and procedures to meet organizational standards and goals set up in the DOS Directives, LD Guidelines and mission's SOPs; - Assists in monitoring the execution of contracts for the disposal of property and supplies, including all types of waste material; - Assists the supervisor in coordinating with SAUs in preparation of equipment write-offs and processing of write-off cases through relevant property survey boards; - Prepares statistical analysis and trend analysis on United Nations property; - Performs othe"
+  },
+  {
+   "id_unica": "onu:290622",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "PROPERTY MANAGEMENT ASSISTANT, G5",
+   "empresa": "UN Support Office in Haiti",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://careers.un.org/jobSearchDescription/290622?language=en",
+   "paises": [
+    "Haití"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "PORT-AU-PRINCE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-11",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "General Service and Related Categories · G-5",
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice remoto",
+   "pistas_modalidad": [
+    "tions to collect and validate supporting documents required by UNGSC for timely remote processing of property management transactions. Assist in the preparation, verification, and consol",
+    "anagement files and supporting documentation for submission to UNGSC, to enable remote processing of related inventory, asset, and disposal transactions. • Assist stakeholders in applica"
+   ],
+   "descripcion": "Org. Setting and Reporting This position is located within the United Nations Support Office in Haiti (UNSOH). Pursuant to Security Council resolution 2793 (2025), UNSOH has been mandated to provide support; primarily to the Gang Suppression Force (GSF), the United Nations Integrated Office in Haiti (BINUH), the Haitian National Police (HNP), and the Haitian Armed Forces in the context of any joint operations with the GSF. Additionally, UNSOH is tasked with delivering technical assistance to the Organization of American States (OAS). The position is based in Port au Prince and is located iin the Centralized Warehouse Section. The incumbents will report to the Chief, Receiving and Inspection Unit. \n Responsibilities Within limits of delegated authority, the Property Management Assistant, GS-5 will be responsible for the following duties: • Conducts physical inspections and quality control of mission United Nations Property to ensure that all items are accounted for and in serviceable condition. • Interacts with other property management stakeholders and providers of services, in particular Technical Units, Procurement Section, Joint Logistics Operations Center, and Local Property Survey Boards, as appropriate. • Prepares and reviews property management, discrepancy and disposal reports for the unit chief’s approval. • Identifies anomalies and/or discrepancies and the details thereof, or any other reason for rejection and record in Damage Discrepancy Reports (DDR), posted on the system and presented to R&I supervisor and Procurement for immediate action. • Reviews Goods’ Receipts reports and equipment master records in Umoja, resolving errors with concerned units. • Maintains on a daily basis accurate and auditable property records in electronic inventory management system for property control and accountability in conformance with administrative instructions, guidelines, manuals and SOPs. • Liaise with relevant UNSOH sections to collect and validate supporting documents required by UNGSC for timely remote processing of property management transactions. Assist in the preparation, verification, and consolidation of property management files and supporting documentation for submission to UNGSC, to enable remote processing of related inventory, asset, and disposal transactions. • Assist stakeholders in application of property management policies and procedures to meet organizational standards and goals set up in the DOS Directives, LD Guidelines and mission's S"
+  },
+  {
+   "id_unica": "unicef:00139957",
+   "fuente": "UNICEF",
+   "vacante": "Administrative Officer (NO-1), TA (6 months), #00139957, Ciudad Guayana – Venezuela, LACR",
+   "empresa": "UNICEF",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://jobs.unicef.org/jobs/administrative-officer-no-1-ta-6-months-00139957-ciudad-guayana-venezuela-lacr-venezuela",
+   "paises": [
+    "Venezuela"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "administrative officer no 1 ta 6 months 00139957 ciudad guayana venezuela lacr venezuela · Venezuela, VE",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-28",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-07",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to a Champion \n Venezuela's complex economic and social situation in recent years has created significant challenges in ensuring that children and adolescents, particularly the most vulnerable, can exercise their rights to basic services such as education, healthcare, nutrition, participation and comprehensive protection. \n In this context, UNICEF has strengthened its presence and support for Venezuelan children to respond to emerging needs in the areas of healthcare, access to water, sanitation and hygiene (WASH), nutrition, education and child protection. \n How can you make a difference? \n As focal point of administrative management services in the field office, the incumbent is accountable for delivery of efficient and cost-effective administrative support services, providing guidance for\noperations of administrative support services and management of administrative staff. Ensures the office’s administrative operations and services are in compliance with the organization's\nadministrative policy, procedures, rules and regulations.\n Key functions, accountabilities and related duties/tasks: \n Policy, procedures and strategies \n Budget management \n Administrative support and services \n Property management \n Contract arrangement and control \n Staff learning and development \n Partnership, coordination and collaboration \n If you would like to know more about this position, please review the complete Job Description here: Job description- Administrative Officer- NO1, TA-6months, Ciudad Guayana, Venezuela.pdf \n To qualify as a champion for every child you will have… \n Minimum requirements: \n Education : A completed first level university degree (Bachelor or eq"
+  },
+  {
+   "id_unica": "unicef:00139937",
+   "fuente": "UNICEF",
+   "vacante": "Asociado/a de Programas (Salud y Nutrición), (G-6), Temporal (7 meses), #00139937, Bogotá – Colombia, LACR",
+   "empresa": "UNICEF",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://jobs.unicef.org/jobs/asociado-a-de-programas-salud-y-nutricion-g-6-temporal-7-meses-00139937-bogota-colombia-lacr-colombia",
+   "paises": [
+    "Colombia"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "asociado a de programas salud y nutricion g 6 temporal 7 meses 00139937 bogota colombia lacr colombia · Colombia, CO",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-29",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-05",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "UNICEF trabaja en más de 190 países y territorios para salvar las vidas de niños y niñas, defender sus derechos y ayudarlos a alcanzar su máximo potencial, desde la primera infancia hasta la adolescencia.\n En UNICEF, somos un equipo comprometido, apasionado y orgulloso de desempeñar nuestra labor, y así seguirá siendo mientras se nos necesite. Promover los derechos de todos los niños y niñas no es solo un trabajo, es una vocación.\n UNICEF es un lugar donde se forjan carreras profesionales. Ofrecemos a nuestro personal diversas oportunidades de desarrollo profesional y personal que les ayudarán a reforzar su motivación, al tiempo que trabajan al servicio de la infancia y las comunidades de todo el mundo. Buscamos a candidatas y candidatos que deseen integrarse y crecer en una cultura diversa y apasionada, a la vez que reciben una remuneración y unas prestaciones atractivas.\n Visite nuestro sitio web para obtener más información sobre la labor de UNICEF.\n Para cada infancia, el derecho a la salud \n En los últimos años, Colombia ha logrado avances importantes en materia de desarrollo socioeconómico. Sin embargo, persisten desafíos relacionados con las desigualdades estructurales, el conflicto armado, los desplazamientos forzados, la migración y los efectos del cambio climático, que afectan especialmente a niños, niñas y adolescentes de comunidades rurales, indígenas y afrocolombianas. Según datos publicados por UNICEF en 2026, aproximadamente el 43% de los niños, niñas y adolescentes viven en hogares cuyos ingresos no son suficientes para cubrir sus necesidades básicas.\n Asimismo, en marzo de 2026, UNICEF señaló que 3,7 millones de niños y niñas necesitaban asistencia humanitaria urgente. Persisten importantes desafíos relacionados con la desnutrición, la salud materno infantil, el acceso a servicios esenciales de salud, agua, saneamiento e higiene, así como la protección frente a distintas formas de violencia, especialmente entre las poblaciones más vulnerables.\n ¿Cómo puedes marcar la diferencia? \n ¡En UNICEF, tu trabajo puede contribuir a salvar vidas y transformar el futuro de la niñez! Buscamos un/a Asociado/a de Programas (G-6) comprometido/a con la promoción de los derechos de niños, niñas y mujeres embarazadas en comunidades afectadas por el conflicto armado en Colombia. Si te motiva trabajar por las poblaciones más vulnerables y contribuir a generar resultados que marquen una diferencia en sus vidas, ¡esta oportunidad es para ti!\n Bajo la supervisión"
+  },
+  {
+   "id_unica": "pnud:38836",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Asistente Administrativo",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38836",
+   "paises": [
+    "Honduras"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "Tegucigalpa, Honduras (HN) · National PSA- Regular · Full time · Tegucigalpa, Honduras",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-29",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-10",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Tiered Approach \n De acuerdo con el compromiso de salvaguardar capacidad y apoyar al personal actual de la Organización, la mayoría de vacantes de PNUD/UNCDF/UNV se han anunciado utilizando un proceso de aplicación por niveles (tiers) en donde:\n Nivel 0: personal internacional del PNUD/UNCDF/VNU con nombramientos permanentes (PA) y de plazo fijo (FTA), cuyos puestos sáran abolidos, o cuyos contratos serán rescindidos o no renovados durante el año 2027\n Nivel 1: otro personal del PNUD/UNCDF/VNU con nombramientos permanentes (PA) y de plazo fijo (FTA)\n Nivel 2: personal del PNUD/UNCDF/VNU con nombramientos temporales (TA), personal con contratos PSA regulares y Voluntarios Expertos y Eespecialistas de las Naciones Unidas\n Nivel 3 o sin nivel indicado: todos los demás tipos de contratos del PNUD/UNCDF/VNU y de otros organismos, y demás candidatos externos\n Por favor tenga en cuenta del nivel(es) indicado(s) en el título de la vacante, si lo hay, y asegúrese de que cumple con la elegibilidad para aplicar..\n Background \n La Unidad de Crecimiento Inclusivo del Programa de las Naciones Unidas para el Desarrollo (PNUD) en Honduras forma parte del área de “Prosperidad para todos y Crecimiento Inclusivo”, orientando su accionar al diseño e implementación de intervenciones estratégicas que contribuyen a la reducción de desigualdades estructurales mediante la generación de oportunidades económicas sostenibles, el fortalecimiento de capacidades y la mejora del acceso a servicios de calidad.\n En el marco del próximo Documento de Programa de País (CPD), la Unidad se posiciona con un enfoque clave en la promoción de un modelo de desarrollo que integra crecimiento económico, inclusión social y resiliencia, colocando a las personas en el centro del desarrollo y asegurando que los beneficios del crecimiento alcancen a las poblaciones en situación de vulnerabilidad. Este enfoque responde a la necesidad de abordar de forma sistémica las brechas persistentes en empleo, productividad, acceso a financiamiento, protección social y calidad de servicios públicos. \n El accionar de la Unidad se estructura en torno a cuatro áreas estratégicas interrelacionadas:\n Transformación productiva y crecimiento inclusivo, promoviendo la articulación efectiva entre sectores público y privado, el fortalecimiento de cadenas de valor y la generación de mercados más inclusivos.\n Empleabilidad y desarrollo de capacidades, impulsando la certificación de competencias, la intermediación laboral y el fort"
+  },
+  {
+   "id_unica": "pnud:38837",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Asociado en Administración",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38837",
+   "paises": [
+    "Honduras"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "Tegucigalpa, Honduras (HN) · National PSA- Regular · Full time · Tegucigalpa, Honduras",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-29",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-10",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Tiered Approach \n De acuerdo con el compromiso de salvaguardar capacidad y apoyar al personal actual de la Organización, la mayoría de vacantes de PNUD/UNCDF/UNV se han anunciado utilizando un proceso de aplicación por niveles (tiers) en donde:\n Nivel 0: personal internacional del PNUD/UNCDF/VNU con nombramientos permanentes (PA) y de plazo fijo (FTA), cuyos puestos sáran abolidos, o cuyos contratos serán rescindidos o no renovados durante el año 2026\n Nivel 1: otro personal del PNUD/UNCDF/VNU con nombramientos permanentes (PA) y de plazo fijo (FTA)\n Nivel 2: personal del PNUD/UNCDF/VNU con nombramientos temporales (TA), personal con contratos PSA regulares y Voluntarios Expertos y Eespecialistas de las Naciones Unidas\n Nivel 3 o sin nivel indicado: todos los demás tipos de contratos del PNUD/UNCDF/VNU y de otros organismos, y demás candidatos externos\n Por favor tenga en cuenta del nivel(es) indicado(s) en el título de la vacante, si lo hay, y asegúrese de que cumple con la elegibilidad para aplicar.\n Background \n El PNUD en Honduras facilita el acceso a asesorías en políticas, finanzas y programas para crear soluciones innovadoras y audaces que aceleren los esfuerzos nacionales para abordar los complejos desafíos del desarrollo. Emplea un enfoque integrador, involucrando activamente y forjando alianzas con diversos actores en la sociedad comprometidos con los Objetivos de Desarrollo Sostenible y el bienestar del país.\n PNUD está presente en unos 170 países y territorios, ofrece una perspectiva global y un conocimiento local. La ventaja comparativa del PNUD en la implementación de proyectos consiste en el aseguramiento de una ejecución presupuestaria (fondos nacionales, préstamos y donaciones, etc.) rápida, eficaz y transparente, con uso eficiente de los recursos, al mismo tiempo que desarrollan y fortalece capacidades en las instituciones de gobierno. El PNUD tiene una capacidad probada de gestión basada en la obtención de resultados, y de transferencia de conocimientos con un expertise de nivel mundial.\n A través de sus programas, el PNUD en Honduras trabaja para promover la participación ciudadana y el goce de derechos al desarrollo trabajando en pilares esenciales para el fortalecimiento de un Estado de Derecho. En ese sentido, su trabajo en el área de gobernabilidad democrática se centra en apoyar reformas, mecanismos y veedurías a favor de la representatividad y la participación ciudadana. Se promueve mejoras en el ejercicio de los derechos humanos "
+  },
+  {
+   "id_unica": "pnud:38860",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Asociado(a) en Análisis de Desarrollo Humano y Desarrollo de Contenidos",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38860",
+   "paises": [
+    "México"
+   ],
+   "region_sugerida": "México",
+   "ubicacion_original": "Mexico (MX) · National PSA- Regular · Full time · Mexico",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-29",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-11",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Descripción de Proyecto: \n El Programa de las Naciones Unidas para el Desarrollo (PNUD) en México, a través de la Unidad de Desarrollo Social y Económico (UDSE), tiene como mandato promover un desarrollo inclusivo, sostenible y centrado en las personas, mediante el fortalecimiento de políticas públicas orientadas a la reducción de desigualdades y al fortalecimiento de capacidades institucionales a nivel nacional y subnacional. En alineación con la Agenda 2030 para el Desarrollo Sostenible y las prioridades nacionales, la UDSE trabaja de manera transversal en temas relacionados con desarrollo humano, inclusión social, desigualdad, desarrollo territorial, sostenibilidad y fortalecimiento institucional. \n Como parte de su trabajo, la UDSE impulsa procesos de fortalecimiento de la política social y económica mediante asistencia técnica, generación de evidencia, análisis aplicado y acompañamiento a gobiernos subnacionales, instituciones públicas y otros actores estratégicos. Lo anterior incluye el desarrollo de herramientas metodológicas, generación de contenidos técnicos y construcción de insumos orientados a la “reducción de la pobreza y las desigualdades en el acceso a oportunidades y a servicios inclusivos y de calidad en educación, salud, alimentación nutritiva, vivienda adecuada y cultura” [1] \n En este contexto, la UDSE desarrolla proyectos e iniciativas orientadas al fortalecimiento de capacidades institucionales y a la generación de conocimiento aplicado para política pública en temas relacionados con desarrollo humano, evaluación de políticas públicas, desigualdades territoriales, financiamiento para el desarrollo, sostenibilidad y procesos de transición en contextos subnacionales. Estas iniciativas requieren capacidades analíticas para integrar información cuantitativa y cualitativa, desarrollar análisis técnicos y generar productos especializados orientados a la toma de decisiones y al fortalecimiento de capacidades institucionales. \n La posición de Asociado/a en Análisis de Desarrollo Humano y Desarrollo de Contenidos contribuirá al desarrollo de contenidos técnicos y analíticos para distintos proyectos e iniciativas estratégicas de la Unidad, con énfasis en la generación de conocimiento aplicado para política pública. La persona seleccionada apoyará el desarrollo de análisis sustantivos, revisiones documentales y metodológicas, integración de evidencia y elaboración de productos técnicos vinculados con desarrollo humano, desigualdad, desarrollo te"
+  },
+  {
+   "id_unica": "pnud:38854",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Technical Officer (Modelling and Planning (NZNP) (Open to Internal and External Candidates)",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38854",
+   "paises": [
+    "Trinidad y Tobago"
+   ],
+   "region_sugerida": "Caribe",
+   "ubicacion_original": "Port of Spain, Trinidad and Tobago (TT) · National PSA- Regular · Full time · Port of Spain, Trinidad and Tobago",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-29",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-12",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Tiered Approach \n In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby:\n Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed during 2026.\n Tier 1 : Other UNDP/UNCDF/UNV staff holding permanent (PA) and fixed-term (FTA) appointments\n Tier 2 : UNDP/UNCDF/UNV staff holding temporary appointments (TA), personnel on regular PSA contracts, and Expert and Specialist UN Volunteers\n Tier 3 or no tier indicated : All other contract types from UNDP/UNCDF/UNV and other agencies, and other external candidates\n Please make note of the Tier(s) indicated in the vacancy title, if any, and ensure that you satisfy the eligibility to apply.\n Background \n Trinidad and Tobago, a country heavily reliant on its oil and gas sector, is at a pivotal moment in its energy transition journey. In alignment with the Paris Agreement and its Nationally Determined Contributions (NDCs), the country has committed to reducing cumulative greenhouse gas emissions by 15% by 2030, with a specific 30% reduction target applicable to public transportation. Recognizing the urgency of diversifying its energy mix and enhancing climate resilience, the UNDP TTMCO has built a portfolio of largely donor funded Nature, Climate and Energy (NCE) projects which support national priorities. \n This portfolio engages with various arms of the government of Trinidad and Tobago and a broad cross section of stakeholders to address a range of areas. It strives to build on past successes and lessons learnt while incorporating emerging trends and current global and national issues. In doing so it accompanies the government in its efforts to align with key international conventions and agreement obligations and to build and sustain national capacity in achieving these objectives. The emphasis is on policy, strategy and regulation, piloting of key technologies, strengthening of partnerships and data systems and public awareness raising. To address funding constraints, existing and emerging sources of grant funding are accessed wherever possible. The programme is carried out at regional, national and community levels as required by the proposed outcome objectives and programming logic.\n Project Description \n Trinidad and Tobago is embarking on a transformative transi"
+  }
+ ],
  "paginas_con_cambios": [],
  "fuentes": [
   {
@@ -164,9 +560,9 @@
    "prefijo": "tnc",
    "total": 70,
    "error": null,
-   "fuera": 59,
+   "fuera": 60,
    "antiguas": 8,
-   "duplicadas": 3,
+   "duplicadas": 2,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -239,9 +635,9 @@
   {
    "fuente": "WRI – World Resources Institute",
    "prefijo": "wri",
-   "total": 18,
+   "total": 17,
    "error": null,
-   "fuera": 15,
+   "fuera": 14,
    "antiguas": 2,
    "duplicadas": 1,
    "candidatas": 0,
@@ -360,9 +756,9 @@
   {
    "fuente": "WWF (SmartRecruiters)",
    "prefijo": "wwf-smart",
-   "total": 43,
+   "total": 46,
    "error": null,
-   "fuera": 27,
+   "fuera": 30,
    "antiguas": 10,
    "duplicadas": 6,
    "candidatas": 0,
@@ -382,12 +778,12 @@
   {
    "fuente": "Humanity & Inclusion",
    "prefijo": "hi",
-   "total": 88,
+   "total": 89,
    "error": null,
    "fuera": 37,
    "antiguas": 33,
    "duplicadas": 18,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
@@ -547,10 +943,10 @@
   {
    "fuente": "Fundação Itaú",
    "prefijo": "itau",
-   "total": 7,
+   "total": 6,
    "error": null,
    "fuera": 0,
-   "antiguas": 3,
+   "antiguas": 2,
    "duplicadas": 4,
    "candidatas": 0,
    "cerradas": 0
@@ -569,11 +965,11 @@
   {
    "fuente": "Open Society Foundations",
    "prefijo": "osf",
-   "total": 4,
-   "error": null,
+   "total": 0,
+   "error": "HTTP 429 (https://osfglobal.wd5.myworkdayjobs.com/wday/cxs/osfglobal/OSF/jobs)",
    "fuera": 0,
-   "antiguas": 1,
-   "duplicadas": 3,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -690,9 +1086,9 @@
   {
    "fuente": "Watershed",
    "prefijo": "watershed",
-   "total": 38,
+   "total": 39,
    "error": null,
-   "fuera": 31,
+   "fuera": 32,
    "antiguas": 7,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1075,9 +1471,9 @@
   {
    "fuente": "J-PAL LAC",
    "prefijo": "jpal",
-   "total": 57,
+   "total": 56,
    "error": null,
-   "fuera": 56,
+   "fuera": 55,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -1130,10 +1526,10 @@
   {
    "fuente": "Ipas",
    "prefijo": "ipas",
-   "total": 0,
-   "error": "HTTP 429 (https://ipas.wd5.myworkdayjobs.com/wday/cxs/ipas/Ipas/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 7,
+   "error": null,
+   "fuera": 6,
+   "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1185,9 +1581,9 @@
   {
    "fuente": "Plan International",
    "prefijo": "plan",
-   "total": 32,
+   "total": 33,
    "error": null,
-   "fuera": 30,
+   "fuera": 31,
    "antiguas": 0,
    "duplicadas": 2,
    "candidatas": 0,
@@ -1196,9 +1592,9 @@
   {
    "fuente": "NRC – Consejo Noruego para Refugiados",
    "prefijo": "nrc",
-   "total": 68,
+   "total": 67,
    "error": null,
-   "fuera": 62,
+   "fuera": 61,
    "antiguas": 2,
    "duplicadas": 4,
    "candidatas": 0,
@@ -1306,20 +1702,20 @@
   {
    "fuente": "Save the Children",
    "prefijo": "stc",
-   "total": 101,
+   "total": 104,
    "error": null,
-   "fuera": 79,
+   "fuera": 81,
    "antiguas": 10,
    "duplicadas": 12,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
    "fuente": "CRS – Catholic Relief Services",
    "prefijo": "crs",
-   "total": 66,
+   "total": 67,
    "error": null,
-   "fuera": 58,
+   "fuera": 59,
    "antiguas": 1,
    "duplicadas": 7,
    "candidatas": 0,
@@ -1425,6 +1821,17 @@
    "cerradas": 0
   },
   {
+   "fuente": "Oceana",
+   "prefijo": "oceana",
+   "total": 4,
+   "error": null,
+   "fuera": 3,
+   "antiguas": 0,
+   "duplicadas": 1,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
    "fuente": "IWPR",
    "prefijo": "iwpr",
    "total": 5,
@@ -1471,12 +1878,12 @@
   {
    "fuente": "Aldeas Infantiles SOS Colombia",
    "prefijo": "aldeas-co",
-   "total": 3,
+   "total": 6,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 3,
-   "candidatas": 0,
+   "duplicadas": 4,
+   "candidatas": 2,
    "cerradas": 0
   },
   {
@@ -1495,9 +1902,119 @@
    "prefijo": "aldeas-uy",
    "total": 20,
    "error": null,
-   "fuera": 1,
-   "antiguas": 16,
+   "fuera": 2,
+   "antiguas": 15,
    "duplicadas": 3,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "ONU (careers.un.org)",
+   "prefijo": "onu",
+   "total": 441,
+   "error": null,
+   "fuera": 392,
+   "antiguas": 4,
+   "duplicadas": 42,
+   "candidatas": 3,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNICEF",
+   "prefijo": "unicef",
+   "total": 14,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 12,
+   "candidatas": 2,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UN Women",
+   "prefijo": "unwomen",
+   "total": 30,
+   "error": null,
+   "fuera": 27,
+   "antiguas": 0,
+   "duplicadas": 3,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PNUD (UNDP)",
+   "prefijo": "pnud",
+   "total": 128,
+   "error": null,
+   "fuera": 107,
+   "antiguas": 0,
+   "duplicadas": 17,
+   "candidatas": 4,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNESCO",
+   "prefijo": "unesco",
+   "total": 77,
+   "error": null,
+   "fuera": 54,
+   "antiguas": 0,
+   "duplicadas": 23,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIM (IOM)",
+   "prefijo": "oim",
+   "total": 181,
+   "error": null,
+   "fuera": 160,
+   "antiguas": 0,
+   "duplicadas": 21,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "prefijo": "wmo",
+   "total": 3,
+   "error": null,
+   "fuera": 2,
+   "antiguas": 0,
+   "duplicadas": 1,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "FAO",
+   "prefijo": "fao",
+   "total": 47,
+   "error": null,
+   "fuera": 39,
+   "antiguas": 5,
+   "duplicadas": 3,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PMA – Programa Mundial de Alimentos (WFP)",
+   "prefijo": "pma",
+   "total": 0,
+   "error": "HTTP 429 (https://wfp.wd3.myworkdayjobs.com/wday/cxs/wfp/job_openings/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIT – Organización Internacional del Trabajo",
+   "prefijo": "oit",
+   "total": 35,
+   "error": null,
+   "fuera": 35,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   }
@@ -1506,161 +2023,36 @@
   {
    "fuente": "Caribbean Biodiversity Fund (CBF)",
    "error": "HTTP 403 (https://caribbeanbiodiversityfund.org/join-our-team/)"
-  },
-  {
-   "fuente": "AECID",
-   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl (https://www.aecid.gob.es/activos)"
   }
  ],
  "calidad": {
-  "publicadas": 355,
+  "publicadas": 330,
   "sospechosas": [
    {
-    "id_unica": "unicef:00124717",
-    "vacante": "People and Culture Specialist (P-3), FT, #00124717, Mexico City – Mexico, LACR",
-    "empresa": "UNICEF",
-    "notion": "https://app.notion.com/p/People-and-Culture-Specialist-P-3-FT-00124717-Mexico-City-Mexico-LACR-439576618de081238c86f0e1a41210c2",
-    "link": "https://jobs.unicef.org/jobs/people-and-culture-specialist-p-3-ft-00124717-mexico-city-mexico-lacr-mexico",
+    "id_unica": "onu:290820",
+    "vacante": "Diagnóstico, análisis y propuesta de fortalecimiento de la cadena de valor de la miel en el estado de Guerrero, México",
+    "empresa": "CEPAL (Comisión Económica para América Latina y el Caribe)",
+    "notion": "https://app.notion.com/p/Diagn-stico-an-lisis-y-propuesta-de-fortalecimiento-de-la-cadena-de-valor-de-la-miel-en-el-estado-d-43d576618de0812eb982d7a5018c6b65",
+    "link": "https://careers.un.org/jobSearchDescription/290820?language=en",
     "estado": "Cierra en 2 días",
-    "deadline": "2026-12-28",
+    "deadline": "2026-12-30",
     "paises": [
      "México"
     ],
-    "notas": "",
-    "motivos": [
-     "link_muerto"
-    ],
-    "http": 202,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": ""
-   },
-   {
-    "id_unica": "hias:cff12b20",
-    "vacante": "Oficial de Género - Darién",
-    "empresa": "HIAS",
-    "notion": "https://app.notion.com/p/Oficial-de-G-nero-Dari-n-43d576618de081e49c3bf606daf540a5",
-    "link": "https://hias.clearcompany.com/careers/jobs/cff12b20-22e7-2938-5b6f-cffbe71cc5d3",
-    "estado": "Abierta",
-    "deadline": null,
-    "paises": [
-     "Panamá"
-    ],
-    "notas": "Calidad OK 2026-12-22: sin fecha de cierre; la página sigue abierta.",
+    "notas": "Consultoría individual, 01/02/27 a 31/05/27. Trabajo remoto.",
     "motivos": [
      "desaparecio"
     ],
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
-    "extracto": ""
-   },
-   {
-    "id_unica": "matteria:736c4cdd-6f7b-4977-8e35-9405f89554ba",
-    "vacante": "Gerencia de Proyectos",
-    "empresa": "Corporación Movilizatorio",
-    "notion": "https://app.notion.com/p/Gerencia-de-Proyectos-439576618de0815ab2cbe939d7057026",
-    "link": "https://jobs.matteria.co/es/jobs/760560-gerencia-de-proyectos-corporacion-movilizatorio",
-    "estado": "Abierta",
-    "deadline": null,
-    "paises": [
-     "Colombia"
-    ],
-    "notas": "Bogotá, remoto híbrido. Justicia socioambiental y participación ciudadana. Calidad OK 2026-12-22: sin fecha de cierre; la página sigue abierta.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 410,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": ""
-   },
-   {
-    "id_unica": "350org:71",
-    "vacante": "Campaigner, Brazil",
-    "empresa": "350.org",
-    "notion": "https://app.notion.com/p/Campaigner-Brazil-437576618de0812bb2ffcf2df6d1a88c",
-    "link": "https://350.bamboohr.com/careers/71",
-    "estado": "Abierta",
-    "deadline": null,
-    "paises": [
-     "Brasil"
-    ],
-    "notas": "Ubicación: Río de Janeiro; modalidad remota según el Radar. Calidad OK 2026-12-22: sin fecha de cierre; la página sigue abierta.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "BambooHR"
-   },
-   {
-    "id_unica": "cicr:1469478133",
-    "vacante": "Supervisor Sala de Operaciones",
-    "empresa": "CICR (Comité Internacional de la Cruz Roja)",
-    "notion": "https://app.notion.com/p/Supervisor-Sala-de-Operaciones-444576618de08107abcdd7f6df94e1e6",
-    "link": "https://careers.icrc.org/job/Bogota-%28BOG%29-Supervisor-Sala-de-Operaciones-34694/1469478133/",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Colombia"
-    ],
-    "notas": "Sin fecha de cierre en el aviso.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Supervisor Sala de Operaciones Job Details | icrc \n We use cookies to enhance your website experience. Your preferences will be saved in your browser. You can accept or opt out of cookies anytime to improve site performance and tailor content. Note that declining some cookies may impact your experience.\n Modify Cookie Preferences \n Reject All Cookies \n Accept All Cookies \n Skip to main content \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities & Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities & Benefits \n How to Apply \n FAQ \n Media Hub \n Latest Updates \n Employee Stories \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Language \n English (United Kingdom) \n Français (France) \n Candidate log in \n Candidate log in \n Open Jobs \n Life at ICRC \n Who We Are \n What We Look For \n Graduates and Students \n Opportunities and Benefits \n H"
-   },
-   {
-    "id_unica": "hi:162671f7a8",
-    "vacante": "Rehabilitation Senior Technical Officer - Venezuela",
-    "empresa": "Humanity & Inclusion",
-    "notion": "https://app.notion.com/p/Rehabilitation-Senior-Technical-Officer-Venezuela-444576618de0811d822cc13105803329",
-    "link": "https://apply.workable.com/j/162671F7A8",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Venezuela"
-    ],
-    "notas": "Caracas, contrato de 2,5 meses desde 11/01/2027. Revisión de postulaciones continua.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Rehabilitation Senior Technical Officer - Venezuela - Handicap International"
-   },
-   {
-    "id_unica": "financeinmotion:87706c38-28e1-497e-9cd2-4e5fe66be3ca",
-    "vacante": "IT Security and Data Protection Supervisor",
-    "empresa": "Finance in Motion",
-    "notion": "https://app.notion.com/p/IT-Security-and-Data-Protection-Supervisor-444576618de0816394d3faf0ce5ae4ee",
-    "link": "https://financeinmotion.careers.hibob.com/jobs/87706c38-28e1-497e-9cd2-4e5fe66be3ca",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Brasil"
-    ],
-    "notas": "Río de Janeiro. Sin fecha de cierre en el aviso.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Careers"
+    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
    }
   ],
-  "total_sospechosas": 7,
-  "links_revisados": 166,
+  "total_sospechosas": 1,
+  "links_revisados": 0,
   "fuentes_sin_comparar": [
-   "bid",
-   "tnc"
+   "bid"
   ]
  }
 }

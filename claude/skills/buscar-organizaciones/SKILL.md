@@ -69,7 +69,7 @@ Sigue la fila "Sumar o sacar una organización" de `repo/MAPA-DE-LUGARES.md` (es
 
 1. Código: `radar/fuentes.py` (plataforma con lector) o `radar/vigilancia.py` (página de texto fijo); lector nuevo en `plataformas.py` o `sitios.py` si hace falta; `bloqueadas.py` si GitHub no la puede leer (por ejemplo, Workday con 429). Si es de la ONU, sumarla a la lista "Nunca ONU ni BID" de la skill post-vacante-linkedin.
 2. Probar la lectura sin Notion (que traiga vacantes o, si hoy no hay, que responda bien) y correr las pruebas de `.github/workflows/pruebas.yml`.
-3. Ficha técnica: fila nueva "En el radar" con Company Unique ID igual al prefijo del código, Nombre público, Otros nombres, Tipo de organización, Plataforma, Forma de lectura y URL.
+3. Ficha técnica: fila nueva "En el radar" con Company Unique ID igual al prefijo del código, Nombre público, Otros nombres (separados por punto y coma, nunca por coma), Tipo de organización, Plataforma, Forma de lectura y URL.
 4. Subir a GitHub (commit en main) y republicar el sitio para que el catálogo la muestre.
 5. Memoria: sumar la tanda a `busqueda-organizaciones.md` y, si cambia el número de fuentes activas, a `estado-actual.md`.
 

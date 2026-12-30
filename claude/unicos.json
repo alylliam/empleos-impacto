@@ -117,6 +117,15 @@
       ]
     },
     {
+      "dato": "Regla de remotas con lista cerrada de países (qué va en País y Región)",
+      "lugar": [
+        "radar/INSTRUCCIONES-CLAUDE.md"
+      ],
+      "huellas": [
+        "Remota con lista cerrada de países"
+      ]
+    },
+    {
       "dato": "Lista de fuentes que se leen desde la Mac",
       "lugar": [
         "radar/bloqueadas.py"

@@ -132,6 +132,16 @@
         "claude/skills/post-vacante-linkedin/generar.py"
       ],
       "prueba": "boletin/boletin.test.mjs"
+    },
+    {
+      "dato": "Frases con las que un aviso dice su fecha de cierre",
+      "lugar": [
+        "radar/plataformas.py"
+      ],
+      "huellas": [
+        "_CIERRE_CLARO = "
+      ],
+      "prueba": "radar/cierre_test.py"
     }
   ]
 }

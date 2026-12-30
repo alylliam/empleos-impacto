@@ -1,292 +1,38 @@
 {
  "resumen": {
-  "fecha": "2026-12-30 10:08",
-  "bloque_onu": "omitido (mañana)",
-  "fuentes_revisadas": 160,
+  "fecha": "2026-12-30 16:08",
+  "bloque_onu": "procesado",
+  "fuentes_revisadas": 170,
   "fuentes_caidas": 1,
-  "se_leen_desde_la_mac": 4,
-  "conocidas_en_notion": 2296,
-  "candidatas": 33,
+  "se_leen_desde_la_mac": 12,
+  "conocidas_en_notion": 2329,
+  "candidatas": 4,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
   "paginas_con_cambios": 1,
-  "calidad_sospechosas": 2
+  "calidad_sospechosas": 14
  },
  "candidatas": [
   {
-   "id_unica": "wri:jr100672",
-   "fuente": "WRI – World Resources Institute",
-   "vacante": "Especialista en Energía",
-   "empresa": "WRI",
-   "tipo_organizacion": "Investigación / universidad",
+   "id_unica": "unicef:00139936",
+   "fuente": "UNICEF",
+   "vacante": "Programme Associate Emergency (G-6), TA (9 months), #00139936, Bogota – Colombia, LACR",
+   "empresa": "UNICEF",
+   "tipo_organizacion": "ONU",
    "vertical_sugerida": [
-    "Clima"
+    "Desarrollo Social"
    ],
-   "link": "https://wri.wd501.myworkdayjobs.com/WRI/job/Bogota-Colombia/Especialista-en-Energa_2026-JR100672",
+   "link": "https://jobs.unicef.org/jobs/programme-associate-emergency-g-6-ta-9-months-00139936-bogota-colombia-lacr-colombia",
    "paises": [
     "Colombia"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Bogota, Colombia / Colombia (Office Flex)",
+   "ubicacion_original": "programme associate emergency g 6 ta 9 months 00139936 bogota colombia lacr colombia · Colombia, CO",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-29",
+   "publicacion": "2026-12-30",
    "publicacion_aproximada": false,
-   "deadline": "2026-12-31",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Híbrido",
-   "modalidad_razon": "el aviso dice híbrido",
-   "pistas_modalidad": [
-    "Especialista en Energía Esta es una posición híbrida para WRI Colombia que requiere una asistencia de 8 días al mes en la oficina u otros espacios labor",
-    "s de afinidad para dar forma al futuro de WRI. Apuesta por el modelo de trabajo híbrido. Contrato a término fijo, de acuerdo con las regulaciones laborales colombianas. Sobre nosotros: El"
-   ],
-   "descripcion": "Especialista en Energía \n Esta es una posición híbrida para WRI Colombia que requiere una asistencia de 8 días al mes en la oficina u otros espacios laborales. \n Sobre el Programa: \n El programa de Energía de WRI Colombia acompaña al Gobierno nacional y a los actores del sector en la transformación del sistema energético del país hacia fuentes limpias, confiables y asequibles, estructurada en torno a cuatro pilares: (i) suministro de energía limpia, escalando la generación de cero emisiones en la matriz eléctrica e invirtiendo en infraestructura resiliente; (ii) consumo energético descarbonizado, reduciendo el uso de combustibles fósiles en edificaciones, transporte e industria; (iii) acceso a la energía y desarrollo equitativo, llevando energía limpia, asequible y confiable a comunidades e instituciones; y (iv) minerales energéticos y circularidad, expandiendo de forma responsable los minerales para la transición y construyendo una economía circular de la energía.\n Para más información sobre el programa por favor consultar https://www.wri.org/latin-america/wri-colombia \n Aspectos destacados del puesto: \n El/la Especialista en Energía brindará apoyo técnico y estratégico al programa de Clima, Economía y Finanzas (CEF) de WRI Colombia, liderando el componente de energía y contribuyendo al avance de la agenda a nivel nacional y subnacional. El/la Especialista brindará acompañamiento directo en la investigación, estructuración y gestión de iniciativas de energía, e impulsará su desarrollo mediante el análisis técnico, la identificación de oportunidades y la articulación con actores públicos, privados, de la academia y de la cooperación internacional.\n Reportará a la Directora de Clima, Economía y Finanzas.\n Lo que harás: \n Gestión estratégica #1 (20%) \n · Apoyar la planeación y la estrategia del componente de energía dentro del programa de Clima, Economía y Finanzas (CEF) de WRI Colombia, contribuyendo a la definición de prioridades y a la consolidación de la agenda energética.\n · Apoyar la estructuración de propuestas de fondeo/financiamiento a la dirección de CEF desde el componente de energía para su presentación ante aliados, donantes y mecanismos de financiamiento, asegurando coherencia con los objetivos programáticos y en estrecha articulación con los equipos de los demás programas de WRI Colombia y WRI Global.\n · Trabajar con el equipo y programas Nacionales y Globales (Ciudades; Alimentos Uso del Suelo y Agua, entre otros) en la agenda energética del "
-  },
-  {
-   "id_unica": "ember:6936b578ca",
-   "fuente": "Ember",
-   "vacante": "Energy Data Analyst, Japan (Remote)",
-   "empresa": "Ember",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Clima"
-   ],
-   "link": "https://apply.workable.com/j/6936B578CA",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": " Japan (remote)",
-   "motivo_ubicacion": "remoto_fuera",
-   "publicacion": "2026-12-15",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": "Remota: en la lista figura en otro país, pero el aviso dice: Location - fully remote, worldwide.",
-   "extra": null,
-   "modalidad_sugerida": "Remoto",
-   "modalidad_razon": "el portal la marca como remota",
-   "pistas_modalidad": [
-    "Japan (remote)",
-    "o maximise Ember’s impact on Japan’s energy transition debate. Location - fully remote, worldwide. Remote. Preferably, Japan. This is a remote role, working with a pan-Asia team. Must ha",
-    "lisation. Able to work autonomously and collaboratively within a multicultural, remote-working team. Nice to have Experience in power system modelling. Experience using AI-assisted tools",
-    "UK, a local payroll contract is available, dependent on the country. Location: Remote Remote culture and diverse team: Ember is a remote-first organisation, with talents of diverse back"
-   ],
-   "descripcion": "Join Ember’s growing Japan programme. We are hiring an energy data analyst to strengthen our data analysis in Japan and the wider East Asia region, and to help accelerate the energy transition in the region. \n The Role \n Ember is recruiting an energy data analyst to join our Japan programme, which is part of the East Asia team. You will report to the Senior Energy Analyst, Japan. \n You will provide data analysis and modelling to support our technical analysis and communications in Japan. You will also have the opportunity to undertake your own data-driven research to inform the policy debate on Japan’s energy transition. \n The area of work will include a range of topics including power sector transition, energy security, electrification, power system flexibility, transmission and distribution grids, interconnection, offshore grids, energy market reforms.\n About Ember \n Ember is an independent, not-for-profit energy think tank that aims to accelerate the clean energy transition with data and policy. We gather, curate and analyse data on the power sector and coal mine methane emissions, and use our findings to improve energy and climate policy.\n See our work at https://ember-energy.org/ and https://x.com/ember_energy \n Key responsibilities \n Provide data analysis and modelling to inform the Japan programme’s strategy and research agenda.\n Collect data on Japan’s electricity sector and develop methodology for Ember’s Japan research.\n Working closely with the Senior Energy Analyst, Japan, to produce data-driven reports, policy briefings, social media posts, and data visualisation in line with Ember’s Japan strategy.\n Working closely with Ember’s data team to build datasets, data tools, and develop methodologies for work in Japan and across the wider Asia team. \n Develop clear, impactful data visualisation for reports, presentations and interactive tools, together with Ember’s Visual Storytelling team. \n Support Senior Energy Analyst, Japan, in building an influential network of external stakeholders and experts to maximise Ember’s impact on Japan’s energy transition debate.\n Location - fully remote, worldwide. \n Remote. Preferably, Japan. This is a remote role, working with a pan-Asia team. \n Must have \n Demonstrable professional experience in a research or analytical role on Japan’s energy transition.\n Excellent skills in interpreting and visualising data. \n Coding skills in Python or a similar language.\n Good knowledge of Japan’s electricity sector, its ener"
-  },
-  {
-   "id_unica": "pegas:767828",
-   "fuente": "Pegas con Sentido",
-   "vacante": "Gestora Educativa en Talca",
-   "empresa": "Acompañando Pasos",
-   "tipo_organizacion": null,
-   "vertical_sugerida": [],
-   "link": "https://www.pegasconsentido.cl/ofertas-laborales/767828-gestora-educativa-en-talca",
-   "paises": [
-    "Chile"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Chile",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-29",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": true,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice presencial",
-   "pistas_modalidad": [
-    "en un entorno seguro mientras sus familias trabajan tranquilas. tiempo completo presencial"
-   ],
-   "descripcion": "gestora educativa en talca acompanando pasos acompana cada tarde a un grupo de 15 ninos y ninas en nuestra nueva sede de talca y ayudanos a que aprendan en un entorno seguro mientras sus familias trabajan tranquilas.  tiempo completo presencial"
-  },
-  {
-   "id_unica": "pegas:767784",
-   "fuente": "Pegas con Sentido",
-   "vacante": "Director/a Ejecutivo/a Global",
-   "empresa": "Fútbol Más",
-   "tipo_organizacion": null,
-   "vertical_sugerida": [],
-   "link": "https://www.pegasconsentido.cl/ofertas-laborales/767784-director-a-ejecutivo-a-global",
-   "paises": [
-    "Chile"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Chile",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-29",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": true,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Híbrido",
-   "modalidad_razon": "el aviso dice híbrido",
-   "pistas_modalidad": [
-    "sociodeportiva y la sostenibilidad financiera e institucional. tiempo completo hibrido"
-   ],
-   "descripcion": "director/a ejecutivo/a global futbol mas buscamos profesional para liderar la estrategia global de fundacion futbol mas garantizando la calidad e impacto de la metodologia sociodeportiva y la sostenibilidad financiera e institucional.  tiempo completo hibrido"
-  },
-  {
-   "id_unica": "generation:191",
-   "fuente": "Generation",
-   "vacante": "Due Diligence Senior Associate (18-months Fixed-Term / Remote)",
-   "empresa": "Generation",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://generation.bamboohr.com/careers/191",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "London, United Kingdom (remote)",
-   "motivo_ubicacion": "remoto_fuera",
-   "publicacion": "2026-12-21",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": "Remota: en la lista figura en otro país, pero el aviso dice: The role is fully remote and global, on an 18-month fixed-term contract with the possibility of extension.",
-   "extra": null,
-   "modalidad_sugerida": "Remoto",
-   "modalidad_razon": "el portal la marca como remota",
-   "pistas_modalidad": [
-    "London, United Kingdom (remote)",
-    "ed work with defined deliverables and reporting requirements. The role is fully remote and global, on an 18-month fixed-term contract with the possibility of extension. We are looking fo"
-   ],
-   "descripcion": "About Generation: \n At Generation, we believe in the power of employment to change lives. We are a global nonprofit network that supports adults to achieve economic mobility through employment. Generation trains and places adult learners of all ages into careers that are otherwise inaccessible, and we advocate to improve the workforce system for everyone. Launched in 2015, Generation comprises a global hub (Generation You Employed, or GYE) and a network of in-country affiliates that spans 17 countries. Since 2015, we have supported 165,000+ graduates who have now earned more than $3 billion in life-changing wages in 45+ professions, and we have worked with more than 28,000 employers, implementation partners, and funders. \n Job Objectives: \n Program Delivery Support (PDS) works at the intersection of market intelligence, portfolio strategy, and country-level growth decisions, alongside program delivery and systems support for Generation’s global network. Its mandate is to help Generation grow, embedded in the real decisions that country and regional teams are navigating every day. The Due Diligence Senior Associate is a new role that leads the diagnostics on AI-induced and AI-resilient professions : assessing whether a profession is right for a country and landing a clear go / no-go recommendation. The role works hand in hand with the Labour Market Analyst. The Analyst tracks emerging professions and provides the labor market data and research; the Senior Associate turns that evidence, together with employer and learner research, into decision-ready recommendations. \n Key Accountabilities & Responsibilities: \n 1) Profession Diagnostics \n Lead diagnostics for professions, from screening through to clear go/no-go recommendations. \n Run diagnostics on shortlisted AI-induced and AI-resilient professions,recommending launch for those with sufficient market demand, learner accessibility and job quality. \n Run PDS’ Professions Demand Diagnostic process with country teams. \n Build robust business cases for new programs. \n Set the analytical questions and evidence plan for each diagnostic, and assure output \n Lead structured interviews with employers, hiring managers and industry bodies to validate demand, skills requirements, hiring volumes and entry-level wages for professions in scope. \n Lead research to understand how attractive and viable a profession is for target learners. \n Synthesize findings into concise, decision-ready recommendations. \n Track progress ag"
-  },
-  {
-   "id_unica": "generation:192",
-   "fuente": "Generation",
-   "vacante": "Labour Market Analyst (18-months Fixed-Term / Remote)",
-   "empresa": "Generation",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://generation.bamboohr.com/careers/192",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "London, United Kingdom (remote)",
-   "motivo_ubicacion": "remoto_fuera",
-   "publicacion": "2026-12-21",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": "Remota: en la lista figura en otro país, pero el aviso dice: The role is fully remote and global, on an 18-month fixed-term contract with the possibility of extension.",
-   "extra": null,
-   "modalidad_sugerida": "Remoto",
-   "modalidad_razon": "el portal la marca como remota",
-   "pistas_modalidad": [
-    "London, United Kingdom (remote)",
-    "ications for workforce development programs is a strong plus. The role is fully remote and global, on an 18-month fixed-term contract with the possibility of extension. We are looking fo"
-   ],
-   "descripcion": "About Generation: \n At Generation, we believe in the power of employment to change lives. We are a global nonprofit network that supports adults to achieve economic mobility through employment. Generation trains and places adult learners of all ages into careers that are otherwise inaccessible, and we advocate to improve the workforce system for everyone. Launched in 2015, Generation comprises a global hub (Generation You Employed, or GYE) and a network of in-country affiliates that spans 17 countries. Since 2015, we have supported 165,000+ graduates who have now earned more than $3 billion in life-changing wages in 45+ professions, and we have worked with more than 28,000 employers, implementation partners, and funders. \n Job Objectives: \n Program Delivery Support (PDS) works at the intersection of market intelligence, portfolio strategy, and country-level growth decisions, alongside program delivery and systems support for Generation’s global network. Its mandate is to help Generation grow, embedded in the real decisions that country and regional teams are navigating every day. The Labour Market Analyst is a new role that provides PDS’s analytical capacity on how AI is changing jobs and on emerging AI-induced and AI-resilient professions . The Analyst works closely with the Due Diligence Senior Associate, PDS team members and other functions including Global Data & Impact.\n Key Accountabilities & Responsibilities: \n 1) AI Impact on Jobs Research \n Triangulate survey insights with job-vacancy and task-level data for specific professions.\n Analyze whether tasks in each profession are rising or declining across relevant markets, and how this compares with what Generation alumni report.\n Bring PDS’s labour market expertise to the survey design and analysis, working with Data & Impact and the Alumni team.\n Contribute analysis and drafting for reporting and potential public outputs.\n 2) Emerging Professions Tracking \n Run a regular, standardized scan of emerging professions across the network.\n Help build and test solutions to automate this task so that tracking becomes a lightweight, repeatable process.\n Provide the labour market evidence for due diligence on AI-induced and AI-resilient professions, in partnership with the Due Diligence Senior Associate.\n 3) Labour Market Data Analysis \n Assess our labour market research tools for the study professions and relevant network countries, and prepare investment recommendations.\n Manage any purchased data with clea"
-  },
-  {
-   "id_unica": "generation:198",
-   "fuente": "Generation",
-   "vacante": "Global C&I Lead, Professions Research and Validation (12-month Fixed-term/Remote)",
-   "empresa": "Generation",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://generation.bamboohr.com/careers/198",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Nairobi, Kenya (remote)",
-   "motivo_ubicacion": "remoto_fuera",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": "Remota: en la lista figura en otro país, pero el aviso dice: This role is remote with preference given to candidates located in North American, LatAm, South America, Ghana, Kenya and India.",
-   "extra": null,
-   "modalidad_sugerida": "Remoto",
-   "modalidad_razon": "el portal la marca como remota",
-   "pistas_modalidad": [
-    "Nairobi, Kenya (remote)",
-    "nt and to work in a fast-paced, ever-changing, global environment. This role is remote, with preference given to candidates based in any of our current Generation global affiliate countr",
-    "encourages applications from people of all backgrounds. LOCATION: This role is remote with preference given to candidates located in North American, LatAm, South America, Ghana, Kenya a",
-    "en to receiving and giving frequent feedback A self-starter who can thrive in a remote work environment ***Please apply with your English resume, thank you***"
-   ],
-   "descripcion": "ABOUT GENERATION: \n At Generation, we believe in the power of employment to change lives. We are a global nonprofit network that supports adults to achieve economic mobility through employment. Generation trains and places adult learners of all ages into careers that are otherwise inaccessible, and we advocate to improve the workforce system for everyone. Launched in 2015, Generation comprises a global hub (Generation You Employed, or GYE) and a network of in-country affiliates that spans 17 countries. Since 2015, we have supported 165,000+ graduates who have now earned more than $3 billion in life-changing wages in 45+ professions, and we have worked with more than 28,000 employers, implementation partners, and funders.\n POSITION OVERVIEW: \n Under the guidance and review of the C&I Global Director, Product Development, you will lead professions research in order to provide strategic thought partnership on curriculum for a portfolio of Generation countries. \n You will lead a team that deeply researches the skills, tasks and activities accomplished in the roles for which Generation offers training programs; thus, you will be critical to ensuring that the curriculum is aligned to current market requirements and expectations. As a member of our global team, you will also develop and maintain relationships globally in order to instill employer needs into curricula. Finally, you will contribute to strategic projects as needed to continuously innovate on our methodology. \n This role is suited for an experienced leader in curriculum development who is excited to be at the cutting-edge of workforce development and to work in a fast-paced, ever-changing, global environment.\n This role is remote, with preference given to candidates based in any of our current Generation global affiliate countries.\n Generation is an equal opportunity employer and actively encourages applications from people of all backgrounds. \n LOCATION: \n This role is remote with preference given to candidates located in North American, LatAm, South America, Ghana, Kenya and India.\n KEY ACCOUNTABILITIES & RESPONSIBILITIES: \n Professions Research and Activity Mapping (70%) \n Set a clear vision for professions research and activity mapping, and ensure your team’s processes support that vision explicitly; when data and stakeholder inputs require it, adjust vision accordingly. \n Unify your design team around this vision in an organized, accountable and transparent manner.\n Investigate relevant and repr"
-  },
-  {
-   "id_unica": "generation:199",
-   "fuente": "Generation",
-   "vacante": "Global Curriculum Designer (12-month Fixed-term/Remote)",
-   "empresa": "Generation",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://generation.bamboohr.com/careers/199",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Accra, Ghana (remote)",
-   "motivo_ubicacion": "remoto_fuera",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": "Remota: en la lista figura en otro país, pero el aviso dice: This role is remote with preference given to candidates located in North American, LatAm, South America, Ghana, Kenya and India.",
-   "extra": null,
-   "modalidad_sugerida": "Remoto",
-   "modalidad_razon": "el portal la marca como remota",
-   "pistas_modalidad": [
-    "Accra, Ghana (remote)",
-    "a growing global organization that is taking its work to scale. Designers will work remotely and no relocation is required. Fluency in Spanish, French,Thai, Portuguese or Italian, will be high",
-    "encourages applications from people of all backgrounds. LOCATION: This role is remote with preference given to candidates located in North American, LatAm, South America, Ghana, Kenya a",
-    "deliver the lesson effectively with limited or no additional support Design for in-person and online context across multiple sectors (e.g. tech and healthcare) in alignment with our methodo"
-   ],
-   "descripcion": "ABOUT GENERATION: \n At Generation, we believe in the power of employment to change lives. We are a global nonprofit network that supports adults to achieve economic mobility through employment. Generation trains and places adult learners of all ages into careers that are otherwise inaccessible, and we advocate to improve the workforce system for everyone. Launched in 2015, Generation comprises a global hub (Generation You Employed, or GYE) and a network of in-country affiliates that spans 17 countries. Since 2015, we have supported 165,000+ graduates who have now earned more than $3 billion in life-changing wages in 45+ professions, and we have worked with more than 28,000 employers, implementation partners, and funders.\n POSITION OVERVIEW: \n Global C&I Curriculum Designers will work with Generation Global Curriculum Leads, Design Managers, country program teams, and technical experts to develop content for individual sessions in the bootcamp training. They will be responsible for developing practice-based sessions, including simulations that mimic daily on-the-job situations, role plays, case studies and sessions that introduce technical content in a way that connects it with behavioral skills and mindsets. \n The Global Curriculum Designer role is a great fit for an instructional designer who loves to learn and experiment and is interested in doing innovative design work for a growing global organization that is taking its work to scale. Designers will work remotely and no relocation is required. \n Fluency in Spanish, French,Thai, Portuguese or Italian, will be highly regarded. \n Generation is an equal opportunity employer and actively encourages applications from people of all backgrounds. \n LOCATION: \n This role is remote with preference given to candidates located in North American, LatAm, South America, Ghana, Kenya and India.\n KEY ACCOUNTABILITIES & RESPONSIBILITIES: \n Work collaboratively with a team to innovate on engaging, relevant and impactful learning experiences that empower adult learners to secure meaningful employment opportunities. \n Design with an “AI first” mindset that leverages AI tools and approaches to building more interactive sessions with increasing efficiencies; test and adopt emerging AI tools to enhance your work. \n Design active learning experiences for each session\n Design practice-based, active learning content for each session (e.g., role plays, simulations, field experiences, etc.)\n Design all supporting materials for each"
-  },
-  {
-   "id_unica": "halotrust:2f311a2d5d",
-   "fuente": "HALO Trust",
-   "vacante": "Gestor de Casos de Asistencia Integral a Víctimas (AIV)",
-   "empresa": "The HALO Trust",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/2F311A2D5D",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Cúcuta Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-17",
-   "publicacion_aproximada": false,
-   "deadline": null,
+   "deadline": "2027-01-07",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
@@ -296,368 +42,25 @@
    "modalidad_sugerida": "Presencial",
    "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
    "pistas_modalidad": [],
-   "descripcion": "Horario flexible según necesidades operativas y de respuesta a emergencias \n Contrato : Indefinido o prestación de servicios , según las expectativas del candidato y las necesidades de la operación.\n Salario: $3.080.000 \n Horario: Lunes a jueves de 7:00 a.m. a 4:30 p.m, Viernes 4:00pm\n Disponibilidad para viajar frecuentemente por toda el área de intervención de HALO en el Catatumbo, incluyendo zonas rurales, según las condiciones de seguridad y acceso. \n OBJETIVO DEL CARGO \n Gestionar e implementar la línea de Asistencia Integral a Víctimas (AIV) del Fondo Complementario de HALO, garantizando una respuesta oportuna, adecuada y centrada en las necesidades de las víctimas de artefactos explosivos y sus familias.\n La persona será responsable de brindar orientación, acompañamiento psicosocial, asesoría jurídica básica y gestión de casos a sobrevivientes de accidentes por MAP/MUSE/TE y a sus núcleos familiares, facilitando el acceso efectivo a la Ruta de Atención Integral a Víctimas y promoviendo su rehabilitación, restablecimiento de derechos e inclusión socioeconómica con enfoque diferencial, de género y de protección a la niñez, de acuerdo con los procedimientos de HALO.\n RESPONSABILIDADES GENERALES DEL CARGO: \n Gestión de casos y acompañamiento directo: identificar, caracterizar y realizar seguimiento individualizado a sobrevivientes de artefactos explosivos garantizando la confidencialidad y el principio de Acción sin Daño. Esto implica: identificar y recibir alertas sobre accidentes con artefactos explosivos, activar la respuesta de AIV dentro de las primeras 48 horas desde la recepción de la alerta, según los procedimientos establecidos y verificar los criterios de elegibilidad del Fondo Complementario de Desminado Humanitario de HALO.\n Activación de rutas institucionales: orientar y acompañar a las víctimas en los trámites de declaración ante el Ministerio Público (Personería, Defensoría, Procuraduría), inclusión en el Registro Único de Víctimas (RUV) y acceso a medidas de atención y reparación ante la Unidad para las Víctimas (UARIV). También se deberá orientar a las víctimas sobre sus derechos y las rutas institucionales de atención en Colombia.\n Articulación en salud y rehabilitación: Gestionar y hacer seguimiento al acceso oportuno a servicios médicos de urgencia, rehabilitación física, entrega de ayudas técnicas, (sillas de ruedas, muletas etc) y atención en salud mental a través de las EPS, IPS y Secretarías de Salud.\n Gestión de asistencia human"
+   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to a future \n UNICEF has been working in Colombia for 73 years, supporting the country's most vulnerable children and adolescents. We address their basic needs, provide immediate assistance in emergencies, and work to ensure the protection and fulfilment of their rights through programmes and initiatives across different regions. Our efforts focus primarily on remote rural areas, where children and adolescents are at greater risk of illness, discrimination, inequality, violence and abuse of all kinds.\n UNICEF is one of the world's most widely recognized organizations for its work on behalf of children. One of its key distinguishing features is its commitment to achieving long-term, sustainable impact that brings about meaningful change in the most vulnerable communities. To this end, we adopt a rights-based approach to create positive and lasting improvements in the lives of children and adolescents.\n To learn more about our work, please visit UNICEF Colombia .\n How can you make a difference? \n Are you passionate about humanitarian action and making a difference in vulnerable communities? Join UNICEF Colombia as an Emergency Associate (G-6), where you will support humanitarian interventions, collaborate with teams and partners, and strengthen emergency response efforts across the country. Be part of our mission to protect children's rights and well-being!\n Under the supervision of the Emergency Specialist, the TA will provide technical, operational and coordination support to UNICEF Colombia’s humanitarian preparedness and response activities, with particular emphasis on the implementation of Phase II of the Colombia Humanitarian Fund, support to sudden-"
   },
   {
-   "id_unica": "halotrust:e8a6154ce9",
-   "fuente": "HALO Trust",
-   "vacante": "Oficial Nacional de Flota",
-   "empresa": "The HALO Trust",
-   "tipo_organizacion": "ONG / sin fines de lucro",
+   "id_unica": "unicef:00139935",
+   "fuente": "UNICEF",
+   "vacante": "Health & Nutrition Officer (NO-1), TA (364 days), #00139935, Bogota, Colombia– LACR",
+   "empresa": "UNICEF",
+   "tipo_organizacion": "ONU",
    "vertical_sugerida": [
     "Desarrollo Social"
    ],
-   "link": "https://apply.workable.com/j/E8A6154CE9",
+   "link": "https://jobs.unicef.org/jobs/health-nutrition-officer-no-1-ta-364-days-00139935-bogota-colombia-lacr-colombia",
    "paises": [
     "Colombia"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Yarumal Colombia",
+   "ubicacion_original": "health nutrition officer no 1 ta 364 days 00139935 bogota colombia lacr colombia · Colombia, CO",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-17",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Permanente, full time\n $3.500.000\n Disponibilidad para viajar entre las diferentes locaciones ubicadas en los departamentos (Antioquia, Casanare, Cauca/Valle del Cauca, Meta, Norte de Santander).\n OBJETIVO DEL CARGO \n Gestionar y garantizar la administración, control, mantenimiento y disponibilidad operativa de la flota vehicular a nivel nacional, asegurando el cumplimiento de los requisitos legales, normativos y de la política de seguridad vial de la organización.\n RESPONSABILIDADES GENERALES DEL CARGO \n Generar y presentar informes periódicos durante las visitas a locación del estado, ubicación y proyecciones de flota; incluyendo otras gestiones como pruebas, capacitaciones y/o seguimientos realizados. \n Apoyar la administración mantenimiento de la flota vehicular nacional. \n Apoyar la generación de indicadores de control y análisis de consumo de combustible, costos operativos y utilización de vehículos. \n Apoyar la gestión de cumplimiento de requisitos legales asociados a la flota, incluidos seguros, impuestos, licencias, revisiones e infracciones. \n Gestionar la asignación, distribución y reemplazo de vehículos según las necesidades operativas. \n Gestionar la adquisición de repuestos, accesorios y servicios externos relacionados con flota. \n Asegurar la calidad de las intervenciones de mantenimiento de proveedores internos y externos.\n Asegurar la disponibilidad de información confiable para la toma de decisiones relacionadas con activos, mantenimiento y renovación de flota. \n Capacidad de negociación con proveedores de repuestos y servicios de mantenimiento.\n Profesional en Ingeniería Mecánica, Eléctrica o Mecatrónica, o contar con experiencia equivalente y demostrable en áreas afines. \n Tecnólogo en Mantenimiento Industrial, Mecánica Automotriz, Mantenimiento motores Diésel, gestión logística de transporte.\n Experiencia mínima de 5 años en el área de Flota. \n Conocimientos en control de inventarios y manejo de bases de datos, gestión y administración de equipos y flota, manejo de hojas de vida de equipos, reportes de falla, controles de calidad y emisión de informes, mecánica y conducción, normatividad de tránsito y transporte, administración de proveedores de mantenimiento, mantenimiento industrial, mecánica automotriz, mantenimiento motores diésel y/o electrónica automotriz, mantenimiento preventivo y correctivo de equipos, manejo de personal. \n Manejo intermedio - avanzado paquete Office.\n Disponibilidad para viajar a las locaciones regionales de "
-  },
-  {
-   "id_unica": "halotrust:42d6ff62bf",
-   "fuente": "HALO Trust",
-   "vacante": "Oficial Senior de Finanzas",
-   "empresa": "The HALO Trust",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/42D6FF62BF",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Bogota Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-17",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Híbrido",
-   "modalidad_razon": "el aviso dice híbrido",
-   "pistas_modalidad": [
-    "Permanente, full time $5.650.000 Trabajo hibrido Disponibilidad para viajar OBJETIVO DEL CARGO Apoyar al área en la planeación, el control de la eje"
-   ],
-   "descripcion": "Permanente, full time\n $5.650.000\n Trabajo hibrido\n Disponibilidad para viajar\n OBJETIVO DEL CARGO \n Apoyar al área en la planeación, el control de la ejecución del presupuesto, gestión financiera y contable del Programa, cumpliendo con la Ley Colombiana y con la Normatividad Internacional.\n RESPONSABILIDADES GENERALES DEL CARGO \n Apoyar en la preparación presupuestos económicos en conjunto con el área de apoyo, reporte y enlace de los posibles nuevos contratos que se presentan a los donantes.\n Orientar las asignaciones de donantes, línea y sub-línea presupuestales a las solicitudes de acuerdo con el gasto y los contratos vigentes.\n Verificar y consolidar las necesidades de efectivo a nivel local y central para presentar a la gerencia de finanzas, a través de la solicitud de efectivo (cash-request) de los recursos necesarios del mes, con base en la información del pre-comité, el comité de compra, los gastos fijos, los gastos variables y los gastos por imprevistos.\n Validar cálculos y realizar seguimiento al pago de los gastos asociados al personal como son la nómina de nacionales y extranjeros, aportes patronales y parafiscales, liquidación de contratos e indemnizaciones, deducciones de nómina, seguros, entre otros.\n Hacer seguimiento al pago de las obligaciones contraídas con los proveedores, financieras, particulares, entre otros.\n Hacer seguimiento, acompañamiento y capacitación a las Locaciones en relación con pagos y presupuesto.\n Preparar la documentación necesaria, atender los requerimientos específicos de las auditorías que se realicen localmente o desde Casa Matriz a la Organización.\n Recomendar herramientas que faciliten la gestión local de los procesos financieros y contables, y participar en la implementación.\n Analizar y proyectar la herramienta de proyección de gastos (Spend-Out Tool, y Netsuite).\n Verificar y velar por la adecuada liquidación de Impuestos (Retención en la Fuente, Renta Anual y Exógenas).\n Apoyar en la preparación oportuna de informes a Entidades Gubernamentales, Cámaras de Comercio, auditores y otros usuarios de la información.\n Mantener actualizadas las políticas necesarias para el manejo de las Finanzas y la Contabilidad y gestionar auditorías internas.\n Capacitar y entrenar constantemente al personal a su cargo en la Oficina principal y locaciones.\n Revisar la nómina mensual e informar oportunamente a Recursos Humanos, los ajustes necesarios, seguridad social y retención en la fuente, garantizando que los cálculos sean ad"
-  },
-  {
-   "id_unica": "halotrust:c492bd1f40",
-   "fuente": "HALO Trust",
-   "vacante": "Oficial Senior de Recursos Humanos",
-   "empresa": "The HALO Trust",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://apply.workable.com/j/C492BD1F40",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Bogotá Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-17",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Híbrido",
-   "modalidad_razon": "el aviso dice híbrido",
-   "pistas_modalidad": [
-    "Permanente, full time $4.450.000 Trabajo hibrido Disponibilidad para viajar OBJETIVO DEL CARGO Responsable de ejecutar planes, procesos y actividade"
-   ],
-   "descripcion": "Permanente, full time\n $4.450.000\n Trabajo hibrido\n Disponibilidad para viajar\n OBJETIVO DEL CARGO \n Responsable de ejecutar planes, procesos y actividades pertinentes a la administración de personal y a la gestión del talento humano de HALO Colombia, aplicando técnicas administrativas, políticas organizacionales y normatividad vigente, con el propósito de contribuir con el desarrollo de los objetivos estratégicos de la Organización.\n RESPONSABILIDADES GENERALES DEL CARGO \n Apoyar en el diseño, implementación y sensibilización de políticas, programas, procedimientos de Recursos humanos y relaciones laborales, así mismo su actualización cuando sea requerido.\n Asesorar sobre la interpretación de políticas de personal, programas de beneficio, acuerdos colectivos y análisis ocupacional.\n Elaborar y mantener actualizadas las descripciones de cargo de todo el personal.\n Administrar y coordinar la realización de programas de bienestar y capacitación nacional, de acuerdo a los lineamientos dados por la Gerencia Administrativa y de Recursos Humanos.\n Liderar el proceso de evaluación del desempeño de acuerdo a la dinámica establecida por la Organización.\n Realizar y coordinar procesos de selección y contratación de personal a nivel nacional de acuerdo al procedimiento establecido, garantizando estándares de calidad, transparencia, satisfacción del cliente interno.\n Diseñar planes de desarrollo y acción al personal, generando el acompañamiento desde Recursos Humanos y fortaleciendo el desempeño del personal. \n Apoyar en la realización y revisión de la nómina, liquidaciones de personal, seguridad social cuando sea requerido.\n Diligenciar y mantener actualizado el registro de asistencia del personal del área.\n Presentar los informes de gestión de los procesos que sean solicitados.\n Realizar o revisar contratos, prórrogas de acuerdo a las políticas de contratación establecidas por la Organización.\n Realizar y coordinar la inducción y reinducción de personal de acuerdo a los lineamientos establecidos.\n Asistir en caso de requerirse, los procesos disciplinarios (entregar citaciones y notificaciones, recibir declaraciones, diligenciar descargos y recolectar firmas), bajo la instrucción y acompañamiento de la Gerencia Legal y/o el Gerencia Administrativa y de Recursos Humanos.\n Coordinar lo pertinente para procesos de auditoría interna y externa de la Organización.\n Informar de manera inmediata cualquier violación o incumplimiento de la normatividad laboral colombiana, polí"
-  },
-  {
-   "id_unica": "helvetas:15568",
-   "fuente": "Helvetas",
-   "vacante": "Desarrollo del catastro técnico georreferenciado de los sistemas urbanos de agua potable de los municipios de San Miguel Ixtahuacan, San José Ojetenam y Sipacapa, departamento de San Marcos",
-   "empresa": "Helvetas",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social",
-    "Agro"
-   ],
-   "link": "https://www.helvetas.org/es/guatemala/quienes-somos/Empleos%2C%20Consultor%C3%ADas%20y%20Licitaciones/Desarrollo-del-catastro-tecnico-georreferenciado-de-los-sistemas-urbanos-de-agua-potable-de-los-municipios-de-San-Miguel-Ixtahuacan-San-Jose-Ojetenam-y-Sipacapa-departamento-de-San-Marcos_job_15568",
-   "paises": [
-    "Guatemala"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Guatemala: Departamento de San Marcos",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Desarrollo del catastro técnico georreferenciado de los sistemas urbanos de agua potable de los municipios de San Miguel Ixtahuacan, San José Ojetenam y Sipacapa, departamento de San Marcos\n Helvetas Centroamérica, contratará un/una profesional para la Consultoría Desarrollo del catastro técnico georreferenciado de los sistemas urbanos de agua potable de los municipios de San Miguel Ixtahuacan, San José Ojetenam y Sipacapa, departamento de San Marcos. \n Objetivo General de la Consultoría: Elaborar el catastro técnico georreferenciado de los componentes de los sistemas urbanos de agua potable de los tres municipios priorizados, en coordinación con las autoridades y personal técnico municipal, para apoyar la planificación de mejoras en la prestación del servicio.\n Objetivos específicos: \n Crear y entregar a cada municipalidad un sistema de registro y archivo de información técnica estandarizada relacionada con agua, en cada uno de los municipios priorizados.\n Inventariar y georreferenciar los componentes de cada sistema urbano de agua, desde las fuentes a las conexiones domiciliares, registrando su ubicación, características técnicas y estado, según información verificable en campo o registros municipales.\n Caracterizar las condiciones de operación del servicio por sector, considerando presiones, continuidad del suministro y puntos críticos. Registrar valores de cloro residual. Estimar el agua no contabilizada cuando no existan datos suficientes de volumen suministrado y consumo para un mismo periodo.\n Capacitar al personal de las OMAS, de las direcciones municipales de planificación (DMP) u otras dependencias designadas en el uso del catastro y en la actualización de mapas, fichas y registros cuando se realicen reparaciones, ampliaciones o nuevas conexiones.\n Revisión y establecimiento de la ruta de actualización de padrones de usuarios y su vinculación al sistema.\n Duración: el tiempo para la realización del estudio es de 90 días calendario, contados a partir de la fecha de contratación.\n Para información detallada, por favor descargue el pdf adjunto a esta convocatoria. \n Desarrollo del catastro técnico georreferenciado de los sistemas urbanos de agua potable de los municipios de San Miguel Ixtahuacan, San José Ojetenam y Sipacapa, departamento de San Marcos \n PDF (0.31 MB)\n Descargar y Llenar Formulario para Consultorías: \n DOC (0.21 MB)"
-  },
-  {
-   "id_unica": "helvetas:15569",
-   "fuente": "Helvetas",
-   "vacante": "Asistencia Técnica para el fortalecimiento de emprendimientos productivos individuales y organizados.",
-   "empresa": "Helvetas",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social",
-    "Agro"
-   ],
-   "link": "https://www.helvetas.org/es/guatemala/quienes-somos/Empleos%2C%20Consultor%C3%ADas%20y%20Licitaciones/Asistencia-Tecnica-para-el-fortalecimiento-de-emprendimientos-productivos-individuales-y-organizados_job_15569",
-   "paises": [
-    "Guatemala"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Guatemala: Departamento de San Marcos",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Asistencia Técnica para el fortalecimiento de emprendimientos productivos individuales y organizados.\n Helvetas Centroamérica, contratará contratará un/una profesional para la Consultoría Asistencia Técnica para el fortalecimiento de emprendimientos productivos individuales y organizados. \n Objetivo General de la Consultoría: Fortalecer emprendimientos productivos individuales y organizados mediante asistencia técnica especializada, promoción de la innovación, adopción de prácticas productivas sostenibles, fortalecimiento empresarial y vinculación comercial, contribuyendo al incremento de ingresos y al desarrollo económico sostenible con enfoque de economía circular y resiliencia climática.\n Objetivos específicos: \n Fortalecer las capacidades técnicas, empresariales, organizativas y financieras de mujeres, jóvenes y personas emprendedoras para mejorar la gestión y sostenibilidad de sus emprendimientos.\n Promover la adopción de prácticas productivas sostenibles, climáticamente inteligentes y de economía circular en los emprendimientos apoyados por el proyecto.\n Impulsar procesos de innovación, diversificación productiva y generación de valor agregado que fortalezcan la competitividad de los emprendimientos y faciliten su transición hacia modelos MIPYME sostenibles.\n Facilitar la articulación comercial y el establecimiento de alianzas estratégicas con actores públicos y privados para ampliar el acceso y diversificación de mercados de los emprendimientos participantes\n Cobertura geográfica: Esta consultoría se desarrollará en diferentes municipios y comunidades definidas con las municipalidades de los siguientes municipios: San José Ojetenam, San Marcos, Concepción Tutuapa, San Miguel Ixtahuacan, y Sipacapa. Todos del departamento de San Marcos.\n Duración: El tiempo para la realización de la presente consultoría es de 10 meses, previendo iniciar a partir de febrero 2027.\n Para información detallada, por favor descargue el pdf adjunto a esta convocatoria. \n Asistencia Técnica para el fortalecimiento de emprendimientos productivos individuales y organizados. \n PDF (0.25 MB)\n Descargar y Llenar Formulario para Consultorías: \n DOC (0.21 MB)"
-  },
-  {
-   "id_unica": "helvetas:15570",
-   "fuente": "Helvetas",
-   "vacante": "Asistencia técnica para la recopilación, análisis y sistematización de información primaria para caracterización socioeconómica inclusiva género, juventud, y pueblos indígenas, Río Cuilco",
-   "empresa": "Helvetas",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social",
-    "Agro"
-   ],
-   "link": "https://www.helvetas.org/es/guatemala/quienes-somos/Empleos%2C%20Consultor%C3%ADas%20y%20Licitaciones/Asistencia-tecnica-para-la-recopilacion-analisis-y-sistematizacion-de-informacion-primaria-para-caracterizacion-socioeconomica-inclusiva-genero-juventud-y-pueblos-indigenas-Rio-Cuilco_job_15570",
-   "paises": [
-    "Guatemala"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Huehuetenango, Quetzaltenango y San Marcos",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Asistencia técnica para la recopilación, análisis y sistematización de información primaria para caracterización socioeconómica inclusiva género, juventud, y pueblos indígenas, Río Cuilco\n Helvetas Centroamérica, contratará profesional para la Consultoría Asistencia técnica para la recopilación, análisis y sistematización de información primaria para caracterización socioeconómica inclusiva género, juventud, y pueblos indígenas, Río Cuilco. \n Objetivo General de la Consultoría: Recopilar, analizar y sistematizar información primaria de caracterización socioeconómica de género, juventud y pueblos indígenas por medio de talleres departamentales con representantes de instituciones y dependencias municipales de los municipios que integran el territorio de la cuenca del río Cuilco.\n Objetivos específicos: \n Identificar y seleccionar instituciones con información sobre actividades económicas, formas de organización y participación ciudadana, historia, aspectos culturales, género, juventud y pueblos indígenas de los municipios y departamentos que integran la cuenca del río Cuilco\n Diseñar y desarrollar talleres de consulta a nivel departamental con metodologías participativas que permita obtener información primaria para la caracterización socioeconómica del territorio de la cuenca del río Cuilco .\n Analizar y sistematizar la información recopilada y generar uninforme, identificando las principales dinámicas socioeconómicas, formas de organización y participación ciudadana, historia y aspectos culturales.\n Formular conclusiones recomendaciones que orienten la incorporación de género, juventud y pueblos indígenas en las acciones estratégicas del plan de protección y conservación de la cuenca del rio Cuilco.\n Cobertura geográfica del estudio: La consultoría se desarrollará en el territorio de la cuenca del río Cuilco que abarca 30 municipios en los departamentos de San Marcos, Huehuetenango, Quetzaltenango y Totonicapán por medio de tres talleres de consulta en las cabeceras departamentales de Huehuetenango, Quetzaltenango y San Marcos, en coordinación con el equipo de gestión del proyecto.\n Para información detallada, por favor descargue el pdf adjunto a esta convocatoria. \n Asistencia técnica para la recopilación, análisis y sistematización de información primaria para caracterización socioeconómica inclusiva género, juventud, y pueblos indígenas de la Cuenca del Río Cuilco \n PDF (0.28 MB)\n Descargar y Llenar Formulario para Consultorías: \n DOC (0.21 MB)"
-  },
-  {
-   "id_unica": "helvetas:15550",
-   "fuente": "Helvetas",
-   "vacante": "Dos (2) facilitadores/as de Agua, Saneamiento e Higiene (ASH) en emergencias para implementar la metodología SAHTOSO en el municipio de Santa Cruz del Quiché, departamento de Quiché",
-   "empresa": "Helvetas",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social",
-    "Agro"
-   ],
-   "link": "https://www.helvetas.org/es/guatemala/quienes-somos/Empleos%2C%20Consultor%C3%ADas%20y%20Licitaciones/Dos-2-facilitadores/as-de-Agua-Saneamiento-e-Higiene-ASH-en-emergencias-para-implementar-la-metodologia-SAHTOSO-en-el-municipio-de-Santa-Cruz-del-Quiche-departamento-de-Quiche_job_15550",
-   "paises": [
-    "Guatemala"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Guatemala: Departamento de El Quiché",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-18",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Dos (2) facilitadores/as de Agua, Saneamiento e Higiene (ASH) en emergencias para implementar la metodología SAHTOSO en el municipio de Santa Cruz del Quiché, departamento de Quiché\n Helvetas Centroamérica, contratará Dos (2) facilitadores/as de Agua, Saneamiento e Higiene (ASH) en emergencias para implementar la metodología SAHTOSO en el municipio de Santa Cruz del Quiché, departamento de Quiché. (Contratación sujeta a confirmación del financiamiento).\n Objetivo General del Puesto: Promover prácticas sostenibles de higiene, saneamiento y manejo seguro del agua en 12 comunidades de Santa Cruz del Quiché, mediante la aplicación de la metodología SAHTOSO en emergencias y el acompañamiento a las familias y a los grupos de apoyo. Cada facilitador/a atenderá seis comunidades.\n Objetivos específicos: \n Establecer con cada comunidad su situación inicial de higiene, saneamiento y acceso al agua, y acordar las acciones prioritarias.\n Fortalecer a los grupos de apoyo comunitario y promover la participación de las mujeres en las decisiones y el seguimiento a los hogares.\n Facilitar actividades prácticas sobre lavado de manos, disposición segura de excretas, uso de instalaciones sanitarias y manejo del agua en el hogar.\n Participar en las reuniones de la Comisión Municipal de Seguridad Alimentaria y Nutricional (COMUSAN) y dar seguimiento a los acuerdos locales.\n Colaborar con el responsable de logística en la planificación y distribución de ecofiltros y kits de higiene en las comunidades asignadas.\n Apoyar la formación del Comité Municipal de Verificación y acompañar sus visitas para comprobar los cambios en las prácticas de las familias.\n Preparar y acompañar las misiones de UNICEF y otros donantes a las comunidades de intervención, en coordinación con HELVETAS.\n Mantener actualizados los registros de KoboCollect y los expedientes comunitarios de cada producto.\n Ubicación: El trabajo se desarrollará en comunidades rurales del municipio de Santa Cruz del Quiché, departamento de Quiché. HELVETAS coordinará la priorización con UNICEF, la municipalidad, la COMUSAN y el Distrito Municipal de Salud. El primer producto consignará las seis comunidades asignadas a cada facilitador/a, sus códigos y el calendario de visitas.\n Dos (2) facilitadores/as de Agua, Saneamiento e Higiene (ASH) en emergencias para implementar la metodología SAHTOSO en el municipio de Santa Cruz del Quiché, departamento de Quiché \n PDF (0.3 MB)\n Descargar y Llenar Formulario para Consultorías: \n DOC (0"
-  },
-  {
-   "id_unica": "helvetas:15551",
-   "fuente": "Helvetas",
-   "vacante": "Dos (2) facilitadores/as de Agua, Saneamiento e Higiene (ASH) en emergencias para implementar la metodología SAHTOSO en el municipio de Jutiapa, departamento de Jutiapa",
-   "empresa": "Helvetas",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social",
-    "Agro"
-   ],
-   "link": "https://www.helvetas.org/es/guatemala/quienes-somos/Empleos%2C%20Consultor%C3%ADas%20y%20Licitaciones/Dos-2-facilitadores/as-de-Agua-Saneamiento-e-Higiene-ASH-en-emergencias-para-implementar-la-metodologia-SAHTOSO-en-el-municipio-de-Jutiapa-departamento-de-Jutiapa_job_15551",
-   "paises": [
-    "Guatemala"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Departamento de Jutiapa",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-18",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Dos (2) facilitadores/as de Agua, Saneamiento e Higiene (ASH) en emergencias para implementar la metodología SAHTOSO en el municipio de Jutiapa, departamento de Jutiapa\n Helvetas Centroamérica, contratará Dos (2) facilitadores/as de Agua, Saneamiento e Higiene (ASH) en emergencias para implementar la metodología SAHTOSO en el municipio de Jutiapa, departamento de Jutiapa. (Contratación sujeta a confirmación del financiamiento)\n Objetivo General del Puesto: Promover prácticas sostenibles de higiene, saneamiento y manejo seguro del agua en 12 comunidades de Jutiapa, mediante la aplicación de la metodología SAHTOSO en emergencias y el acompañamiento a las familias y a los grupos de apoyo. Cada facilitador/a atenderá seis comunidades.\n Objetivos específicos: \n Establecer con cada comunidad su situación inicial de higiene, saneamiento y acceso al agua, y acordar las acciones prioritarias.\n Fortalecer a los grupos de apoyo comunitario y promover la participación de las mujeres en las decisiones y el seguimiento a los hogares.\n Facilitar actividades prácticas sobre lavado de manos, disposición segura de excretas, uso de instalaciones sanitarias y manejo del agua en el hogar.\n Participar en las reuniones de la Comisión Municipal de Seguridad Alimentaria y Nutricional (COMUSAN) y dar seguimiento a los acuerdos locales.\n Colaborar con el responsable de logística en la planificación y distribución de ecofiltros y kits de higiene en las comunidades asignadas.\n Apoyar la formación del Comité Municipal de Verificación y acompañar sus visitas para comprobar los cambios en las prácticas de las familias.\n Preparar y acompañar las misiones de UNICEF y otros donantes a las comunidades de intervención, en coordinación con HELVETAS.\n Mantener actualizados los registros de KoboCollect y los expedientes comunitarios de cada producto\n Ubicación: El trabajo se desarrollará en comunidades rurales del municipio de Jutiapa, departamento de Jutiapa. HELVETAS coordinará la priorización con UNICEF, la municipalidad, la COMUSAN y el Distrito Municipal de Salud. El primer producto consignará las seis comunidades asignadas a cada facilitador/a, sus códigos y el calendario de visitas. Cualquier cambio requerirá la validación del proyecto para evitar que ambos facilitadores atiendan la misma comunidad.\n Dos (2) facilitadores/as de Agua, Saneamiento e Higiene (ASH) en emergencias para implementar la metodología SAHTOSO en el municipio de Jutiapa, departamento de Jutiapa. \n PDF (0.29 MB)\n Desc"
-  },
-  {
-   "id_unica": "helvetas:15552",
-   "fuente": "Helvetas",
-   "vacante": "Dos (2) facilitadores/as de Agua, Saneamiento e Higiene (ASH) en emergencias para implementar la metodología SAHTOSO en el municipio de Chiquimula, departamento de Chiquimula.",
-   "empresa": "Helvetas",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social",
-    "Agro"
-   ],
-   "link": "https://www.helvetas.org/es/guatemala/quienes-somos/Empleos%2C%20Consultor%C3%ADas%20y%20Licitaciones/Dos-2-facilitadores/as-de-Agua-Saneamiento-e-Higiene-ASH-en-emergencias-para-implementar-la-metodologia-SAHTOSO-en-el-municipio-de-Chiquimula-departamento-de-Chiquimula_job_15552",
-   "paises": [
-    "Guatemala"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Guatemala: Departamento de Chiquimula",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-18",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Dos (2) facilitadores/as de Agua, Saneamiento e Higiene (ASH) en emergencias para implementar la metodología SAHTOSO en el municipio de Chiquimula, departamento de Chiquimula.\n Helvetas Centroamérica, contratará Dos (2) facilitadores/as de Agua, Saneamiento e Higiene (ASH) en emergencias para implementar la metodología SAHTOSO en el municipio de Chiquimula, departamento de Chiquimula. (Contratación sujeta a confirmación del financiamiento)\n Objetivo General del Puesto: Promover prácticas sostenibles de higiene, saneamiento y manejo seguro del agua en 12 comunidades de Chiquimula, mediante la aplicación de la metodología SAHTOSO en emergencias y el acompañamiento a las familias y a los grupos de apoyo. Cada facilitador/a atenderá seis comunidades.\n Objetivos específicos: \n Establecer con cada comunidad su situación inicial de higiene, saneamiento y acceso al agua, y acordar las acciones prioritarias.\n Fortalecer a los grupos de apoyo comunitario y promover la participación de las mujeres en las decisiones y el seguimiento a los hogares.\n Facilitar actividades prácticas sobre lavado de manos, disposición segura de excretas, uso de instalaciones sanitarias y manejo del agua en el hogar.\n Participar en las reuniones de la Comisión Municipal de Seguridad Alimentaria y Nutricional (COMUSAN) y dar seguimiento a los acuerdos locales.\n Colaborar con el responsable de logística en la planificación y distribución de ecofiltros y kits de higiene en las comunidades asignadas.\n Apoyar la formación del Comité Municipal de Verificación y acompañar sus visitas para comprobar los cambios en las prácticas de las familias.\n Preparar y acompañar las misiones de UNICEF y otros donantes a las comunidades de intervención, en coordinación con HELVETAS.\n Mantener actualizados los registros de KoboCollect y los expedientes comunitarios de cada producto.\n Ubicación: El trabajo se desarrollará en comunidades rurales del municipio de Chiquimula, departamento de Chiquimula. HELVETAS coordinará la priorización con UNICEF, la municipalidad, la COMUSAN y el Distrito Municipal de Salud. El primer producto consignará las seis comunidades asignadas a cada facilitador/a, sus códigos y el calendario de visitas\n Dos (2) facilitadores/as de Agua, Saneamiento e Higiene (ASH) en emergencias para implementar la metodología SAHTOSO en el municipio de Chiquimula, departamento de Chiquimula. \n PDF (0.3 MB)\n Descargar y Llenar Formulario para Consultorías: \n DOC (0.21 MB)"
-  },
-  {
-   "id_unica": "helvetas:15572",
-   "fuente": "Helvetas",
-   "vacante": "Técnico/a WASH para brindar asistencia técnica de campo en la implementación de acciones del Proyecto Respuesta Humanitaria ante efectos FEN 2026/2027, Honduras, Choluteca",
-   "empresa": "Helvetas",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social",
-    "Agro"
-   ],
-   "link": "https://www.helvetas.org/es/honduras/empleos/Tecnico/a-WASH-para-brindar-asistencia-tecnica-de-campo-en-la-implementacion-de-acciones-del-Proyecto-Respuesta-Humanitaria-ante-efectos-FEN-2026/2027-Honduras-Choluteca_job_15572",
-   "paises": [
-    "Honduras"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "HONDURAS: Duyure, Choluteca",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Técnico/a WASH para brindar asistencia técnica de campo en la implementación de acciones del Proyecto Respuesta Humanitaria ante efectos FEN 2026/2027, Honduras, Choluteca\n HELVETAS en Centroamérica contratará Técnico/a WASH para brindar asistencia técnica de campo en la implementación de acciones del Proyecto Respuesta Humanitaria ante efectos FEN 2026/2027, Honduras, Choluteca. \n Objetivo general: Brindar asistencia técnica, coordinar y ejecutar las actividades planificadas en el Resultado 1.3 del proyecto, vinculadas a la priorización, diagnóstico, diseño, presupuesto y supervisión de mejoras en instalaciones de ASH y capacitación en el funcionamiento y mantenimiento de las instalaciones de comunidades priorizadas, promoviendo la participación de actores locales de los municipios de en el municipio de Duyure, asegurando una respuesta humanitaria pertinente, oportuna, eficiente, transparente y de calidad, conforme a los objetivos, resultados, presupuesto, cronograma y lineamientos institucionales aprobados por HELVETAS.\n Alcances de la consultoría: El/la Técnico/a WASH planificará y coordinará las acciones de respuesta con actores claves en la zona de intervención (COPECO, organizaciones de la red humanitaria, Comité de emergencia municipal, comité de emergencia local, población afectada, gobierno local, técnicos municipales, de salud u otros) bajo la supervisión de la persona que designe Helvetas y el acompañamiento técnico de la Asesora WASH de HELVETAS.\n Ubicación: Municipio de Duyure, departamento de Choluteca, con intervención prioritaria en las comunidades de Liraquí, Tierra Colorada, Carrizal Prieto y El Horno y otras comunidades que requieran asistencia.\n Duración de la consultoría: La contratación tendrá una duración estimada de 5 meses, contados a partir de la fecha de la firma del contrato. La modalidad será mediante contrato por servicios profesionales, con entregas de productos y reportes conforme al – cronograma aprobado.\n Para más información descargue el documento pdf con los Términos de Referencia. \n Técnico/a WASH para brindar asistencia técnica de campo en la implementación de acciones del Proyecto Respuesta Humanitaria ante efectos FEN 2026/2027, Honduras, Choluteca. \n PDF (0.28 MB)\n Ficha de postulación \n DOC (0.21 MB)"
-  },
-  {
-   "id_unica": "helvetas:15573",
-   "fuente": "Helvetas",
-   "vacante": "Facilitador Social del Proyecto Respuesta Humanitaria ante efectos FEN 2026/2027, Honduras, Choluteca",
-   "empresa": "Helvetas",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social",
-    "Agro"
-   ],
-   "link": "https://www.helvetas.org/es/honduras/empleos/Facilitador-Social-del-Proyecto-Respuesta-Humanitaria-ante-efectos-FEN-2026/2027-Honduras-Choluteca_job_15573",
-   "paises": [
-    "Honduras"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "HONDURAS: Duyure, Choluteca",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-23",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Facilitador Social del Proyecto Respuesta Humanitaria ante efectos FEN 2026/2027, Honduras, Choluteca\n HELVETAS en Centroamérica contratará Facilitador Social del Proyecto Respuesta Humanitaria ante efectos FEN 2026/2027, Honduras, Choluteca. \n Objetivo general: Facilitar, coordinar y ejecutar las actividades planificadas en el Resultado 1 y componentes del Resultado 3 del proyecto, vinculadas a la entrega de kits de alimentos, kit de dignidad, eco filtros y fortalecimiento de capacidades de CODEM y CODEL, promoviendo la participación de actores locales de los municipios de en el municipio de Duyure, asegurando una respuesta humanitaria pertinente, oportuna, eficiente, transparente y de calidad, conforme a los objetivos, resultados, presupuesto, cronograma y lineamientos institucionales aprobados por HELVETAS.\n Alcances de la consultoría: El/la Facilitador/a Social planificará y coordinará las acciones de respuesta con actores claves en la zona de intervención (COPECO, organizaciones de la red humanitaria, Comité de emergencia municipal, comité de emergencia local, población afectada, gobierno local, técnicos municipales, de salud u otros) bajo la supervisión de la persona que designe Helvetas y el acompañamiento técnico de la Asesora WASH de HELVETAS.\n Ubicación: Municipio de Duyure, departamento de Choluteca, con intervención prioritaria en las comunidades de Liraquí, Tierra Colorada, Carrizal Prieto y El Horno y otras comunidades que requieran asistencia.\n Duración de la consultoría: La contratación tendrá una duración estimada de 4meses, contados a partir de la fecha de - firma del contrato. La modalidad será mediante contrato por servicios profesionales, con entregas de productos y reportes conforme al calendario aprobado.\n Para más información descargue el documento pdf con los Términos de Referencia. \n Facilitador Social del Proyecto Respuesta Humanitaria ante efectos FEN 2026/2027, Honduras, Choluteca. \n PDF (0.3 MB)\n Ficha de postulación \n DOC (0.21 MB)"
-  },
-  {
-   "id_unica": "helvetas:15549",
-   "fuente": "Helvetas",
-   "vacante": "Administrador(a) de Proyecto",
-   "empresa": "Helvetas",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social",
-    "Agro"
-   ],
-   "link": "https://www.helvetas.org/es/peru/quienes-somos/novedades/empleos/Administrador-a-de-Proyecto_job_15549",
-   "paises": [
-    "Perú"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Lima, Peru",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-18",
+   "publicacion": "2026-12-30",
    "publicacion_aproximada": false,
    "deadline": "2027-01-10",
    "posible_no_empleo": null,
@@ -667,391 +70,69 @@
    "nota_radar": null,
    "extra": null,
    "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "Administrador(a) de Proyecto\n PROYECTO PAISAJES ANDINOS \n Administrador(a) de Proyecto \n Presentación de Hoja de Vida (no documentada) incluyendo 3 referencias personales y Carta de Motivación, hasta el 10 de enero del 2027.\no Correo-e: peru@helvetas.org\no Asunto: Administrador Proyecto “Paisajes Andinos”\no Adjuntar documentos en formato PDF\n Descarga y revisa los TERMINOS DE REFERENCIA"
-  },
-  {
-   "id_unica": "helpage:project-manager-colombia-and-venezuela",
-   "fuente": "HelpAge International",
-   "vacante": "Project Manager-Colombia and Venezuela",
-   "empresa": "HelpAge International",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://www.helpage.org/vacancy/project-manager-colombia-and-venezuela/",
-   "paises": [
-    "Colombia",
-    "Venezuela"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Latin America",
-   "motivo_ubicacion": "latam",
-   "publicacion": null,
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-08",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Remoto",
-   "modalidad_razon": "el aviso dice remoto",
-   "pistas_modalidad": [
-    "etter and CV to Jobs@helpage.org no later than 8 January 2027 . The position is home-based, with travel required, and open to candidates based in Latin America, preferably Colombia. Applican"
-   ],
-   "descripcion": "Project Manager-Colombia and Venezuela \n Location Latin America\n Closing date 08/01/2027\n Work with us \n Vacancies \n Project Manager-Colombia and Venezuela \n Share \n (opens in a new window) \n (opens in a new window) \n (opens in a new window) \n (opens in a new window) \n Copy \n HelpAge International is seeking an experienced and committed Project Manager to lead the implementation of our GFFO funded humanitarian programme in Colombia and Venezuela. This key role will oversee programme delivery, ensuring effective project management, donor compliance, financial accountability and high-quality humanitarian responses that address the needs of older people and other vulnerable populations. Working closely with local implementing partners and internal teams, the successful candidate will strengthen partner-led humanitarian programming, support monitoring, evaluation, accountability and learning, and promote inclusive, safe and accountable approaches. The role will also involve building strong relationships with partners, donors and humanitarian stakeholders, contributing to HelpAge’s commitment to locally led humanitarian action.\n Qualified and experienced candidates are encouraged to review the full Job Description and submit their Cover Letter and CV to Jobs@helpage.org no later than 8 January 2027 . The position is home-based, with travel required, and open to candidates based in Latin America, preferably Colombia. Applicants must have the legal right to live and work in their country of residence. Please note that only shortlisted candidates will be contacted.\n More information in the PDF below:\n Download: Project-Manager-Colombia-and-Venezuela-ToR-1.pdf"
-  },
-  {
-   "id_unica": "swisscontact:77.tdralianzacafe-profesionalacompañamientopsicosocial.pdf",
-   "fuente": "Swisscontact",
-   "vacante": "Profesionales psicosociales (Antioquia y Huila) – Alianza Café Colombia Swisscontact – Colombia",
-   "empresa": "Swisscontact",
-   "tipo_organizacion": "Fundación / fondo filantrópico",
-   "vertical_sugerida": [
-    "Desarrollo Social",
-    "Agro"
-   ],
-   "link": "https://www.swisscontact.org/_Resources/Persistent/6/4/b/8/64b815a5f3ae0b43c81c83ab9f25535252cee7f3/77.TDR%20Alianza%20Cafe%20-%20Profesional%20Acompa%C3%B1amiento%20Psicosocial.pdf",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Colombia, Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": null,
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": "Link = PDF del aviso (la página no tiene texto).",
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": ""
-  },
-  {
-   "id_unica": "ayudaenaccion:131244958",
-   "fuente": "Ayuda en Acción",
-   "vacante": "Coordinador/a del Proyecto SAT y Acción Anticipatoria – Especialista en Gestión de Riesgos – Tegucigalpa, Francisco Morazán",
-   "empresa": "Ayuda en Acción",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.talentclue.com/es/node/131244958/4590/modal",
-   "paises": [
-    "Honduras"
-   ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Distrito Central, Honduras",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-22",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice presencial",
-   "pistas_modalidad": [
-    "ctor: Sector público y ONGs Vacantes: 1 Disciplina: Otros Modalidad de trabajo: Presencial Mira el resto de nuestras ofertas 𝕏 Mira el resto de nuestras ofertas 𝕏 Powered by Inscríbete Inscr"
-   ],
-   "descripcion": "Descripción de la oferta\n En el marco de la colaboración entre la Fundación Ayuda en Acción y el Programa Mundial de Alimentos (PMA) de las Naciones Unidas en Honduras, se prevé implementar el proyecto Fortalecimiento del Sistema de Alerta Temprana (SAT) y Acción Anticipatoria por Sequía, segunda fase , en los municipios de Alubarén, Curarén y Reitoca, departamento de Francisco Morazán, ubicados en el corredor seco de Honduras.\n Esta iniciativa da continuidad a los esfuerzos orientados a fortalecer la resiliencia de las comunidades frente a los efectos del cambio climático, particularmente la sequía, mediante el fortalecimiento de las capacidades institucionales y comunitarias para la gestión del riesgo de desastres, el monitoreo de amenazas, la generación y difusión oportuna de alertas y la implementación de mecanismos de acción anticipatoria que contribuyan a proteger los medios de vida y la seguridad alimentaria y nutricional de las poblaciones más vulnerables.\n El proyecto se desarrollará desde el Programa de Innovación y Clima de Ayuda en Acción Honduras, en estrecha coordinación con el PMA, COPECO, los gobiernos municipales, los Comités de Emergencia Municipal (CODEM), los Comités de Emergencia Local (CODEL) y demás actores territoriales, promoviendo la participación comunitaria, la igualdad de género, la inclusión social y la sostenibilidad de los procesos impulsados.\n La Fundación Ayuda en Acción es una organización no gubernamental de cooperación internacional, independiente, aconfesional y apartidista. Tiene como objetivo general mejorar las condiciones de vida de niñas, niños, jóvenes, familias y comunidades de los países en vías de desarrollo a través de proyectos de desarrollo rural integral, campañas de sensibilización e incidencia política y acciones para la protección a personas en situación de riesgo en las comunidades, promoviendo la convivencia pacífica y la solidaridad como estrategia para reducir las situaciones de violencia.\n Misión \n Promovemos la solidaridad de las personas en un mundo global para impulsar que la infancia, sus familias y poblaciones que sufren pobreza, exclusión y desigualdad, desarrollen sus capacidades para conseguir sus aspiraciones de vida digna, de modo sostenible.\n Visión \n Aspiramos a un mundo sin pobreza, exclusión y desigualdad. Un mundo donde las personas se ayuden unas a otras y puedan desarrollar sus capacidades, disfruten plenamente de los derechos humanos que les corresponden y participen a través de c"
-  },
-  {
-   "id_unica": "ayudaenaccion:131226587",
-   "fuente": "Ayuda en Acción",
-   "vacante": "Coordinador/a de proyecto, Carabobo - Venezuela",
-   "empresa": "Ayuda en Acción",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.talentclue.com/es/node/131226587/4590/modal",
-   "paises": [
-    "Venezuela"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Venezuela",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-21",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-04",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice presencial",
-   "pistas_modalidad": [
-    "rnada laboral: Jornada completa Sector: Otros Vacantes: 1 Modalidad de trabajo: Presencial Mira el resto de nuestras ofertas 𝕏 Mira el resto de nuestras ofertas 𝕏 Powered by Inscríbete Inscr"
-   ],
-   "descripcion": "Descripción de la oferta\n Objetivo del puesto \n Dirigir la ejecución técnica, operativa y financiera del proyecto, de modo que se cumplan los tres resultados en tiempo, con la calidad esperada y conforme a los requisitos del Ayuntamiento de Madrid y a las políticas de Ayuda en Acción. La persona coordina al equipo del proyecto y a los socios locales, y es la referencia del proyecto ante las comunidades, las autoridades locales y los actores humanitarios en Carabobo.\n Funciones y responsabilidades \n Gestión y planificación del proyecto \n Elaborar y actualizar el plan operativo, el cronograma de actividades y el plan de compras del proyecto.\n Dar seguimiento al avance de las 19 actividades y de los indicadores, y proponer ajustes cuando haya desviaciones.\n Identificar riesgos operativos, de seguridad y de contexto, y proponer medidas de mitigación.\n Velar por el cumplimiento de la normativa del Ayuntamiento de Madrid y de las políticas de Ayuda en Acción.\n Coordinación del equipo y de los socios locales \n Coordinar al equipo del proyecto (especialista WASH, oficial de logística y personal de protección y apoyo psicosocial) y asignar tareas y prioridades.\n Coordinar y supervisar la ejecución de los socios locales, Proyecto Tadeo y Fundación Tierra Viva, según los convenios firmados.\n Revisar los informes técnicos y financieros de los socios y dar seguimiento a sus compromisos.\n Gestión financiera y administrativa \n Hacer seguimiento a la ejecución presupuestaria por partida y por actividad, junto con el área de Administración.\n Validar las solicitudes de compra y los pagos del proyecto, de acuerdo con los procedimientos de Ayuda en Acción.\n Asegurar que cada gasto cuente con sus soportes completos para la justificación y la auditoría.\n Calidad, seguimiento y rendición de cuentas \n Coordinar con el área MEAL la recolección de datos, las encuestas post-distribución y el registro de participantes.\n Asegurar la aplicación de los mecanismos de quejas y retroalimentación, y la rendición de cuentas a las comunidades.\n Aplicar los enfoques de género, protección, inclusión y «no hacer daño» en todas las actividades.\n Informes y comunicación \n Elaborar los informes de seguimiento, el informe técnico final y los aportes para el informe financiero.\n Documentar historias de cambio, lecciones aprendidas y material de comunicación y visibilidad del financiador.\n Relación con actores externos \n Representar al proyecto ante autoridades locales, comunidades, Mesas Técnicas de "
-  },
-  {
-   "id_unica": "ayudaenaccion:131218073",
-   "fuente": "Ayuda en Acción",
-   "vacante": "Auxiliar contable, Caracas - Venezuela",
-   "empresa": "Ayuda en Acción",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.talentclue.com/es/node/131218073/4590/modal",
-   "paises": [
-    "Venezuela"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Caracas, Venezuela",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-21",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-04",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice presencial",
-   "pistas_modalidad": [
-    "rnada laboral: Jornada completa Sector: Otros Vacantes: 1 Modalidad de trabajo: Presencial Mira el resto de nuestras ofertas 𝕏 Mira el resto de nuestras ofertas 𝕏 Powered by Inscríbete Inscr"
-   ],
-   "descripcion": "Descripción de la oferta\n Objetivo del puesto \n Apoyar al área de Administración y Finanzas en el registro contable, la gestión de pagos y tesorería, y la organización y consolidación de los expedientes administrativos de la oficina y de los proyectos, garantizando que cada operación cuente con sus soportes completos y cumpla la normativa venezolana, las políticas de Ayuda en Acción y los requisitos de cada financiador.\n Funciones y responsabilidades \n Contabilidad \n Registrar diariamente las operaciones contables de la oficina y de los proyectos, con la imputación correcta por proyecto, financiador y partida presupuestaria, garantizando el cumplimiento de las normativas y procedimientos internos, y la observancia de las prácticas contables según los principios de la contabilidad generalmente aceptados.\n Recibir, revisar y organizar periódicamente los documentos contables, garantizando que se cumplan los procedimientos administrativos y financieros establecidos por Ayuda en Acción.\n Elaborar las conciliaciones bancarias mensuales de todas las cuentas, en bolívares y en divisas.\n Realizar los procesos de cierres contables mensuales y anuales.\n Elaborar los Estados Financieros.\n Llevar los libros de compras, el control de las retenciones de IVA e ISLR y apoyar la preparación de las declaraciones ante el SENIAT.\n Atender los requerimientos de información de auditorías, consultorías contables externas y del equipo financiero de sede.\n Gestión de pagos \n Revisar que cada pago cuente con los soportes completos antes de tramitarlo: solicitud de compra, cotizaciones, orden de compra o contrato, acta de recepción conforme y factura que cumpla la Providencia 0071 del SENIAT.\n Cargar los pagos en la banca en línea para su aprobación, según el esquema de firmas autorizado, y hacer seguimiento hasta su ejecución.\n Archivar los comprobantes de pago y comunicar a proveedores y personal la confirmación de las transferencias.\n Tramitar los pagos de reembolsos, dietas y anticipos al personal por transferencia, conforme a los procedimientos internos.\n Tesorería \n Llevar el control diario de los saldos bancarios y de caja en las distintas monedas.\n Preparar el flujo de caja semanal y mensual y apoyar las solicitudes de fondos a sede según las necesidades de cada proyecto.\n Administrar la caja chica: custodia, registro, arqueos periódicos y reposiciones con sus soportes.\n Controlar los anticipos entregados al personal y sus rendiciones en los plazos establecidos.\n Organización"
-  },
-  {
-   "id_unica": "ayudaenaccion:131127649",
-   "fuente": "Ayuda en Acción",
-   "vacante": "Extensionista de Campo (Convenio AECID “Cacao para La Paz”) – Cordillera, Nariño, Colombia.",
-   "empresa": "Ayuda en Acción",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://careers.talentclue.com/es/node/131127649/4590/modal",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Nariño, Colombia",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-16",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Híbrido",
-   "modalidad_razon": "el aviso dice híbrido",
-   "pistas_modalidad": [
-    "Discontinuo Jornada laboral: Jornada completa Vacantes: 1 Modalidad de trabajo: Híbrida Mira el resto de nuestras ofertas 𝕏 Mira el resto de nuestras ofertas 𝕏 Powered by Inscríbete Inscr"
-   ],
-   "descripcion": "Descripción de la oferta\n Objetivo de la posición: \n Realizar acompañamiento y seguimiento técnico, mejorando las técnicas de producción, tratamiento en fases de cosecha y postcosecha, transformación agroindustrial, condiciones de sostenibilidad y competitividad de pequeños y medianos productores de Cacao de la subregional, Cordillera, Nariño.\n Principales responsabilidades: \n Ejecutar el plan operativo de actividades propuesto en el proyecto para el municipio asignado.\n Realizar jornadas de capacitación con los beneficiarios del proyecto, relacionadas con el cultivo de cacao, aplicando diferentes metodologías para la transferencia de conocimiento a los productores.\n Brindar asistencia técnica permanente a los beneficiarios del proyecto en todo lo relacionado con el cultivo de cacao, mediante visitas a finca y días de campo.\n Hacer uso de las herramientas de seguimiento y evaluación de los indicadores de resultados del proyecto, según su responsabilidad.\n Apoyar la convocatoria y participación de beneficiarias(os) y demás actores del proyecto.\n Participar en reuniones interinstitucionales con líderes de base y autoridades municipales y en las jornadas de nivelación del equipo técnico.\n Apoyar la identificación de herramientas e insumos para la mejora de cultivo e infraestructura en finca.\n Apoyar la identificación de las necesidades de infraestructura colectiva para mejorar la postcosecha del municipio asignado.\n Aportar en el desarrollo de estrategias para la sostenibilidad de los procesos priorizados por la organización.\n Supervisar el proceso de mejoramiento genético en finca.\n Apoyar la elaboración y diseño didáctico de un modelo de producción de cacao enfocado a producción agroforestal y orgánica.\n Apoyar elaboración de informes de gestión relacionados con la prestación del servicio.\n Reportar asistencia de los productores a ECAs, visitas y demás actividades, en el sistema de información, de acuerdo con las indicaciones de monitoreo y evaluación y entregar informes de actividades mensual con registro fotográfico y evidencias de las actividades desarrolladas.\n Reportar las actividades de acompañamiento a productores, reuniones de articulación institucional, reuniones con líderes, según el plan de trabajo mensual acordado con el Coordinador subregional.\n Realizar los diagnósticos y georreferenciación en finca de cada uno de los beneficiarios del municipio asignado y tomar muestras para el análisis de suelos organizacional, para las fincas en las que sea"
-  },
-  {
-   "id_unica": "pbi:vacancy-global-security-officer",
-   "fuente": "Peace Brigades International (PBI)",
-   "vacante": "Global Security Officer",
-   "empresa": "Peace Brigades International (PBI)",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://peacebrigades.org/en/publications/vacancy-global-security-officer",
-   "paises": [
-    "México"
-   ],
-   "region_sugerida": "México",
-   "ubicacion_original": "This position will be based in PBI’s Office in Ciudad de México, México, and reports to the senior management.\nDeadline: January 17th",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-29",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-17",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
    "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
    "pistas_modalidad": [],
-   "descripcion": "Vacancy: Global Security Officer This position will be based in PBI’s Office in CDMX, and reports to the senior management.\nDeadline: January 17th\n Vacancy: Global Security Officer \nKey responsibilities \n Act as the focal point for the organization’s work on Security and Protection\n Enhance PBI’s internal collaboration on the topic and foster ongoing learning and exchange on related topics, including convening the respective working group\n Support other Security and Protection related activities as needed\n Share general tasks within the PBI Mexico Coordination office, including emergency phone duty, situational analysis, report drafting, accompanying field teams, participating in weekly team meetings, advocacy and representation tasks etc.\n Other shared tasks as determined by PBI’s needs and consensus-based decisions.\n Join us!\n We encourage highly motivated individuals from all backgrounds to apply, even if they do not meet all the specified criteria. Our commitment to diversity and inclusion is paramount, and we welcome applications from people of any gender identity, ethnic background, social background, religion, age, and those with physical or mental conditions or any other individual characteristics.\n We are looking forward receiving your application at: recruitment@peacebrigades.org (Motivational letter and CV) by January 17th, and are assessing applications on a rolling basis. \n The selection process will include a virtual interview, and may include a short exercise. Please note that only shortlisted candidates will be contacted.\n TERMS OF REFERENCE"
+   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to health. \n UNICEF Colombia operates in a complex, geographically diverse, multicultural middle-income country (MIC) characterized by significant structural disparities. The country programme is implemented within a demanding environment shaped by \"triple affectations\" the overlapping impacts of armed conflict, irregular migration flows, and localized natural disasters exacerbated by climate change.\n To effectively address these challenges, UNICEF Colombia’s Country Programme Management Plan (CPMP) 2025–2028 establishes a comprehensive territorial approach. This strategy decentralizes technical support through two Zone Offices (Norte de Santander and Cauca) and seven outposts (including Riohacha, Quibdó, Arauca, Puerto Carreño, and Pasto) to ensure direct, integrated results for the most vulnerable and excluded children.\n How can you make a difference? \n At UNICEF, we believe that every child deserves a healthy start in life and equal opportunities to thrive. We are looking for a Health & Nutrition Officer who can bring their knowledge and commitment to strengthening programmes, building partnerships, and implementing strategies that improve the well-being of children and their families, especially those facing the greatest challenges. Join UNICEF and help us build a future with more opportunities for every child!\n Key functions, accountabilities and related duties/tasks: \n Accurate information, data analysis, and documentation are timely made available to contribute to situation analysis, sectoral input and reporting. \n Technical assistance are provided in the implementation of integrated Health & Nutrition approaches through participation and collabor"
   },
   {
-   "id_unica": "givedirectly:4765051005",
-   "fuente": "GiveDirectly",
-   "vacante": "Senior Manager, Philanthropy",
-   "empresa": "GiveDirectly",
-   "tipo_organizacion": "ONG / sin fines de lucro",
+   "id_unica": "unwomen:38764",
+   "fuente": "UN Women",
+   "vacante": "UNW: Apoyo administrativo, financiero y operativo - Buenos Aires, Argentina, Consultoría Local",
+   "empresa": "ONU Mujeres",
+   "tipo_organizacion": "ONU",
    "vertical_sugerida": [
     "Desarrollo Social"
    ],
-   "link": "https://job-boards.greenhouse.io/givedirectly/jobs/4765051005",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Remote",
-   "motivo_ubicacion": "remoto",
-   "publicacion": "2026-12-17",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Remoto",
-   "modalidad_razon": "el aviso dice remoto",
-   "pistas_modalidad": [
-    "Remote",
-    "ong>Reports to:</strong> Head of Philanthropy</p> <p><strong>Location:</strong> Remote, US Based. We are unable to sponsor or take over sponsorship of employment visas in the U.S. at thi",
-    "ng\">here</a>.</p> <p>The total compensation for this role in the United States (remote) is broken down as follows:</p> <p><strong>United States</strong></p> <p>Base Salary: $126,500<br>A",
-    "<li>Allowances for desk set-up and learning and development.</li> </ul> <p>#LI-REMOTE</p><div class=\"content-conclusion\"><p><strong>Working at GiveDirectly</strong></p> <p>GiveDirectly"
-   ],
-   "descripcion": "<div class=\"content-intro\"><p><strong>About GiveDirectly</strong><strong> </strong></p>\n<p>What if the most effective way to fight poverty was also the simplest: give people money and trust them to decide what they need?</p>\n<p>Since 2011, GiveDirectly has proven that idea at scale. We’ve delivered more than $1B in cash directly to 2+ million people living in poverty and crisis across 15 countries, and rigorous research shows the results: healthier kids, stronger businesses, sturdier homes, and more resilient families and local economies. Cash is now widely recognized as one of the most scalable, cost-effective, and dignified forms of aid.</p>\n<p>Our ambition goes beyond our own programs. We want cash to become the benchmark for aid, much as the index fund became the benchmark for investing, so that every aid dollar is held to one question: <em>is this doing more good than giving the money directly to people living in poverty?</em></p>\n<p><strong>We’re growing fast, and this is a rare and important moment to join.</strong></p>\n<p>We expect to hit $1B in revenue in 2026 with significant growth forecast for 2027. At the same time we are building a new technology stack and operating model designed for a roughly 10x change in scale, and we are actively pursuing partnerships with major funders to move even more money in bigger ways, to people who need it. We are known for our extensive integration of technology into field processes; our quantitative approach to performance measurement; and our commitment to rigorous, independent, experimental evaluation of our impact, with multiple Randomized Control Trials completed and others in progress.</p>\n<p><strong>How we work</strong></p>\n<p>Our team spans 20+ countries and 69 languages. Our culture is candid, analytical, and non-hierarchical. We expect high ownership and give people real responsibility early. Our values are central to how we hire, work, and grow, and they are deliberately opinionated:</p>\n<ol>\n<li><strong>Recipients first.</strong> Recipients’ preferences come before those of donors or ourselves.</li>\n<li><strong>Team next.</strong> We optimize for organizational success, not individual success.</li>\n<li><strong>Be proactively candid.</strong> We say what we believe and share information openly.</li>\n<li><strong>Create positive energy.</strong> We aim to be a source of energy for colleagues, not a drain.</li>\n<li><strong>Think rigorously; act quickly.</strong> We reason from first principles, then act "
-  },
-  {
-   "id_unica": "givedirectly:4764689005",
-   "fuente": "GiveDirectly",
-   "vacante": "Social Content Producer (Manager)",
-   "empresa": "GiveDirectly",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://job-boards.greenhouse.io/givedirectly/jobs/4764689005",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Remote",
-   "motivo_ubicacion": "remoto",
-   "publicacion": "2026-12-16",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Remoto",
-   "modalidad_razon": "el aviso dice que se trabaja desde casa",
-   "pistas_modalidad": [
-    "Remote",
-    "\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\"><strong>Location: Remote</strong>, with a requirement to overlap with an East Africa timezone by at least 3 hours, and meani",
-    "taxable income.</span></p> <p><span style=\"font-size: 12pt;\">This role is fully remote, so if you are not based in Kenya, the US, or the UK, we will share an estimated salary benchmark f"
-   ],
-   "descripcion": "<div class=\"content-intro\"><p><strong>About GiveDirectly</strong><strong> </strong></p>\n<p>What if the most effective way to fight poverty was also the simplest: give people money and trust them to decide what they need?</p>\n<p>Since 2011, GiveDirectly has proven that idea at scale. We’ve delivered more than $1B in cash directly to 2+ million people living in poverty and crisis across 15 countries, and rigorous research shows the results: healthier kids, stronger businesses, sturdier homes, and more resilient families and local economies. Cash is now widely recognized as one of the most scalable, cost-effective, and dignified forms of aid.</p>\n<p>Our ambition goes beyond our own programs. We want cash to become the benchmark for aid, much as the index fund became the benchmark for investing, so that every aid dollar is held to one question: <em>is this doing more good than giving the money directly to people living in poverty?</em></p>\n<p><strong>We’re growing fast, and this is a rare and important moment to join.</strong></p>\n<p>We expect to hit $1B in revenue in 2026 with significant growth forecast for 2027. At the same time we are building a new technology stack and operating model designed for a roughly 10x change in scale, and we are actively pursuing partnerships with major funders to move even more money in bigger ways, to people who need it. We are known for our extensive integration of technology into field processes; our quantitative approach to performance measurement; and our commitment to rigorous, independent, experimental evaluation of our impact, with multiple Randomized Control Trials completed and others in progress.</p>\n<p><strong>How we work</strong></p>\n<p>Our team spans 20+ countries and 69 languages. Our culture is candid, analytical, and non-hierarchical. We expect high ownership and give people real responsibility early. Our values are central to how we hire, work, and grow, and they are deliberately opinionated:</p>\n<ol>\n<li><strong>Recipients first.</strong> Recipients’ preferences come before those of donors or ourselves.</li>\n<li><strong>Team next.</strong> We optimize for organizational success, not individual success.</li>\n<li><strong>Be proactively candid.</strong> We say what we believe and share information openly.</li>\n<li><strong>Create positive energy.</strong> We aim to be a source of energy for colleagues, not a drain.</li>\n<li><strong>Think rigorously; act quickly.</strong> We reason from first principles, then act "
-  },
-  {
-   "id_unica": "givedirectly:4765036005",
-   "fuente": "GiveDirectly",
-   "vacante": "Technical Program Manager, Emergency Cash",
-   "empresa": "GiveDirectly",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://job-boards.greenhouse.io/givedirectly/jobs/4765036005",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": "Remote",
-   "motivo_ubicacion": "remoto",
-   "publicacion": "2026-12-16",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Remoto",
-   "modalidad_razon": "el aviso dice que se trabaja desde casa",
-   "pistas_modalidad": [
-    "Remote",
-    "e solution forward.</span></p> <p><span style=\"font-size: 12pt;\">The EC team is remote-first and built around trust, ownership and flexibility. Because this role supports emergency respo",
-    "pt;\"><span style=\"font-family: helvetica, arial, sans-serif;\"><strong>Location: Remote, based in Africa or Europe, within three hours of East Africa Time (GMT+0 to GMT+4).</strong> We ca",
-    "font-family: helvetica, arial, sans-serif; font-size: 12pt;\">This role is fully remote, so if you are not based in the UK or Kenya, we will share an estimated …"
-   ],
-   "descripcion": "<div class=\"content-intro\"><p><strong>About GiveDirectly</strong><strong> </strong></p>\n<p>What if the most effective way to fight poverty was also the simplest: give people money and trust them to decide what they need?</p>\n<p>Since 2011, GiveDirectly has proven that idea at scale. We’ve delivered more than $1B in cash directly to 2+ million people living in poverty and crisis across 15 countries, and rigorous research shows the results: healthier kids, stronger businesses, sturdier homes, and more resilient families and local economies. Cash is now widely recognized as one of the most scalable, cost-effective, and dignified forms of aid.</p>\n<p>Our ambition goes beyond our own programs. We want cash to become the benchmark for aid, much as the index fund became the benchmark for investing, so that every aid dollar is held to one question: <em>is this doing more good than giving the money directly to people living in poverty?</em></p>\n<p><strong>We’re growing fast, and this is a rare and important moment to join.</strong></p>\n<p>We expect to hit $1B in revenue in 2026 with significant growth forecast for 2027. At the same time we are building a new technology stack and operating model designed for a roughly 10x change in scale, and we are actively pursuing partnerships with major funders to move even more money in bigger ways, to people who need it. We are known for our extensive integration of technology into field processes; our quantitative approach to performance measurement; and our commitment to rigorous, independent, experimental evaluation of our impact, with multiple Randomized Control Trials completed and others in progress.</p>\n<p><strong>How we work</strong></p>\n<p>Our team spans 20+ countries and 69 languages. Our culture is candid, analytical, and non-hierarchical. We expect high ownership and give people real responsibility early. Our values are central to how we hire, work, and grow, and they are deliberately opinionated:</p>\n<ol>\n<li><strong>Recipients first.</strong> Recipients’ preferences come before those of donors or ourselves.</li>\n<li><strong>Team next.</strong> We optimize for organizational success, not individual success.</li>\n<li><strong>Be proactively candid.</strong> We say what we believe and share information openly.</li>\n<li><strong>Create positive energy.</strong> We aim to be a source of energy for colleagues, not a drain.</li>\n<li><strong>Think rigorously; act quickly.</strong> We reason from first principles, then act "
-  },
-  {
-   "id_unica": "witness:67",
-   "fuente": "WITNESS",
-   "vacante": "Senior Manager, Media Authenticity Policy & Standards (Content Provenance & AI Standards)",
-   "empresa": "WITNESS",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://witness.bamboohr.com/careers/67",
-   "paises": [],
-   "region_sugerida": null,
-   "ubicacion_original": " (remote)",
-   "motivo_ubicacion": "remoto",
-   "publicacion": "2026-12-21",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-10",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Remoto",
-   "modalidad_razon": "el portal la marca como remota",
-   "pistas_modalidad": [
-    "(remote)"
-   ],
-   "descripcion": "About the role \n WITNESS is seeking a Senior Manager to lead our Media Authenticity Policy & Standards (MAPS) work. MAPS helps shape the policy, standards, technologies, regulatory and multilateral frameworks that decide how audiovisual content is created, verified and trusted, so that they reflect the needs, rights and realities of journalists, human rights defenders and the communities most affected. \n MAPS works on two levers: \n Tech standards: how technology is designed and built, such as content provenance and authenticity standards like Coalition for Content Provenance and Authenticity (C2PA) and Creator Assertions Working Group (CAWG) . \n Policy: how governments, industry and civil society govern technology through laws such as the EU AI Act and US federal and state legislation, as well as company policies and industry standards. \n This role will focus mainly on tech standards, leading WITNESS's engagement in standards bodies and making sure human rights and the realities of affected communities are built into how provenance and authenticity technologies are designed. You will also shape our wider policy and advocacy work, alongside a dedicated policy colleague on the team. \n You will lead one of four workstreams in our Programs division, report to the Global Programs Director, and manage a small team. \n What you’ll do \n Lead WITNESS' engagement in content provenance and authenticity standards such as C2PA, CAWG, IEEE Standards Association and JPEG Trust, making sure the experiences of journalists, human rights defenders and affected communities shape how these technologies are designed, including through safeguards such as harm assessment, threat modelling and privacy protections. \n Engage governments and multilateral bodies on how these standards are reflected in regulation and AI governance. \n Advocate with technology companies on product design and platform policy, so that provenance and authenticity tools reflect the realities of communities using them. \n Own the strategy and direction of MAPS, anticipating shifts in the global standards and policy landscape, and lead and mentor a small team. \n Work closely with our other teams, sharing how provenance and policy-level developments affect their work with communities, and bringing what they learn on the ground into our standards and policy advocacy. \n Act as a public spokesperson, lead reports, op-eds and briefings, and support fundraising and donor reporting. \n What you bring to the role \n 7+ ye"
-  },
-  {
-   "id_unica": "blueventures:f8e6b3b3-bc14-48d5-8bd5-7aa126e13d66",
-   "fuente": "Blue Ventures",
-   "vacante": "Partnership Coordinator - Belize",
-   "empresa": "Blue Ventures",
-   "tipo_organizacion": "ONG / sin fines de lucro",
-   "vertical_sugerida": [
-    "Naturaleza"
-   ],
-   "link": "https://careers.blueventures.org/jobs/8902716-partnership-coordinator-belize",
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38764",
    "paises": [
-    "Belice"
+    "Argentina"
    ],
-   "region_sugerida": "Centroamérica",
-   "ubicacion_original": "Belize City, BZ",
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Argentina (AR) · Local Consultancy (IC/SSA) · Full time · Argentina",
    "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-17",
+   "publicacion": "2026-12-30",
    "publicacion_aproximada": false,
-   "deadline": "2027-01-05",
+   "deadline": "2027-01-11",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
    "alerta": null,
    "nota_radar": null,
    "extra": null,
-   "modalidad_sugerida": "Remoto",
-   "modalidad_razon": "el aviso dice remoto",
-   "pistas_modalidad": [
-    "e, and reports directly to the Country Director. It requires frequent travel to remote coastal communities, flexibility to accommodate weather- and tide-dependent schedules, and the abil"
+   "modalidad_sugerida": null,
+   "modalidad_razon": "consultoría y el aviso no dice dónde se trabaja: decidir por los entregables",
+   "pistas_modalidad": [],
+   "descripcion": "Background: \n Contexto organizacional \n ONU Mujeres trabaja para promover los derechos de las mujeres, la igualdad de género y el empoderamiento de todas las mujeres y las niñas.\n Como entidad líder de las Naciones Unidas en materia de igualdad de género y secretaría de la Comisión de la Condición Jurídica y Social de la Mujer, impulsamos cambios en las leyes, las instituciones, las normas sociales y los servicios para cerrar las brechas de género y construir un mundo más igualitario para todas las mujeres y las niñas. A través de nuestras alianzas con gobiernos, movimientos de mujeres y el sector privado, así como de nuestra labor de coordinación dentro del sistema de las Naciones Unidas, promovemos transformaciones sostenibles y duraderas. Nuestro trabajo se centra en cuatro ámbitos prioritarios: liderazgo, empoderamiento económico, erradicación de la violencia y paz, seguridad y acción humanitaria.\n ONU Mujeres sitúa los derechos de las mujeres y las niñas en el centro del progreso mundial, siempre y en todas partes.\n Porque la igualdad de género no es solo lo que hacemos. Es lo que somos. \n ONU-Mujeres aborda integralmente las causas profundas de la desigualdad desde una perspectiva de transformación de los sistemas de reproducción de las desigualdades de género y discriminaciones y con un enfoque de construcción de paz en torno a: \n Voz, liderazgo y autonomías de las mujeres\n Fortalecimiento de marcos normativos multilaterales y regional, y leyes, políticas e instituciones que promuevan la igualdad de género a nivel nacional y subnacional; \n Participación efectiva y protección de las mujeres en todos los ámbitos de la construcción de la Paz, la Seguridad, y la acción humanitaria\n Acceso equitativo de las mujeres a los servicios, bienes y recursos; \n Financiamiento de la igualdad de género y el empoderamiento de las mujeres; \n Normas sociales positivas, incluida la participación de hombres y niños; \n Producción, análisis y utilización de estadísticas de género; y \n Coordinación del sistema de las Naciones Unidas para la igualdad de género y el empoderamiento de las mujeres.\n El Plan Estratégico 2026–2029 tiene como objetivo avanzar hacia la igualdad de género, el empoderamiento de todas las mujeres y las niñas y la realización plena de sus derechos humanos. El Plan está anclado en las obligaciones internacionales en materia de derechos humanos y en compromisos globales como la Convención sobre la Eliminación de Todas las Formas de Discriminación contra"
+  },
+  {
+   "id_unica": "pnud:38861",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Public Management Project Analyst (1 vaga) (Office Based) [Open to Tier 1 & 2 applicants]",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
    ],
-   "descripcion": "Location: Belize\n Contract type and duration: One-year fixed-term contract, with a possibility of extension\n Closing date for applications: 5 January 2027\n Reports to: Belize Country Director\n Start date: As soon as possible\n Remuneration: Competitive and commensurate with qualifications and experience, in alignment with the organization's internal pay structure\n We unlock power with coastal communities\n Blue Ventures connects coastal communities restoring the ocean, providing the resources and partnerships they need to unlock their power and turn local action into global impact. We link communities with allies, knowledge and influence to create unstoppable waves of change.\n Together, we’re placing communities at the centre of solutions to sustain fisheries, manage ecosystems and redefine how the world protects the ocean.\n Summary job description \n Blue Ventures is seeking a Partnership Coordinator to expand and strengthen its partner network across Belize, Latin America, and the Caribbean. The role focuses on identifying, establishing, and supporting partnerships with civil society organisations (CSOs) and non-governmental organisations (NGOs) working alongside coastal communities to advance sustainable fisheries management and locally managed marine areas. \n The Partnership Coordinator will be responsible for developing partnership strategies, identifying and assessing potential partners, coordinating and monitoring grant processes, and providing technical and organisational support to strengthen partner capacity. The role will also facilitate government engagement, foster collaboration and knowledge sharing, and support initiatives that place local communities at the centre of fisheries management and decision-making. \n The position is full-time, based in Belize, and reports directly to the Country Director. It requires frequent travel to remote coastal communities, flexibility to accommodate weather- and tide-dependent schedules, and the ability to collaborate effectively across multiple time zones.\n To download the full job description please click here ."
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38861",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Brasilia, Brazil (BR) · National PSA- Regular · Full time · Brasilia, Brazil",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-30",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-13",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice presencial",
+   "pistas_modalidad": [],
+   "descripcion": "Tiered Approach \n Em linha com o compromisso de preservar a capacidade institucional e apoiar o pessoal já presente na Organização, a maioria das vagas do PNUD/UNCDF/UNV é publicada utilizando um processo de candidatura em camadas, no qual:\n • Tier 0: Funcionários internacionais do PNUD/UNCDF/UNV com contratos permanentes (PA) e de prazo fixo (FTA), cujos postos serão abolidos ou cujos contratos serão encerrados ou não renovados durante 2026. \n • Tier 1: Outros funcionários do PNUD/UNCDF/UNV com contratos permanentes (PA) e de prazo fixo (FTA). \n • Tier 2: Funcionários do PNUD/UNCDF/UNV com contratos temporários (TA), pessoal com contratos PSA regulares, e Voluntários da ONU nas categorias Especialista e Expert. \n • Tier 3 ou sem tier indicado: Todos os demais tipos de contrato do PNUD/UNCDF/UNV e de outras agências, bem como candidatos externos.\n Por favor, observe o(s) Tier(s) indicado(s) no título da vaga, se aplicável, e certifique-se de que atende aos critérios de elegibilidade para candidatura.\n Escritório/Unidade/Descrição do Projeto \n O Cluster de Governança e Justiça para o Desenvolvimento do PNUD Brasil possui algumas Unidades de Gestão de Projetos (UGPs). O Cluster busca uma nova pessoa Analista de Projetos de Gestão Pública para dar suporte aos projetos de sua carteira, com previsão de atuação em uma de suas UGPs, qual seja, a que se dedica às parcerias com o Governo Federal, dentre outras iniciativas.\n O Cluster de Governança e Justiça para o Desenvolvimento trabalha de forma integrada com os demais Clusters do PNUD, e é responsável por impulsionar o portfólio de projetos do Escritório Nacional em suas áreas prioritárias de atuação. As responsabilidades da pessoa Analista de Projetos de Gestão Pública selecionada englobarão atividades em projetos de implementação direta dentro da UGP mencionada.\n Contexto específico da posição: Sob a supervisão da Gerente Sênior de Projetos que lidera a Unidade de Gestão de Projetos (UGP) e em conjunto com assistentes de projeto, a pessoa Analista de Projetos de Gestão Pública será responsável por contribuições técnicas e de gestão para os projetos que compõem o portfólio de atuação da equipe, que tratam de temas de direitos humanos, segurança pública, gestão pública, acesso à Justiça, entre outros. Também espera-se que o/a profissional selecionado apoie atividades administrativas e realize outras ações de apoio ao portfólio de projetos.\n Esta é uma posição que requer sólida experiência em gestão de projetos e"
   }
  ],
  "paginas_con_cambios": [
@@ -1065,7 +146,9 @@
    ],
    "pais_sugerido": "Costa Rica",
    "lineas_nuevas": [
-    "Job Opportunities 3"
+    "Job Opportunities 4",
+    "Internship",
+    "CBIT2 09-281126\n National Energy Balance Data – fuel profile or electricity profile\n Internship -> javascript: void(0)"
    ]
   }
  ],
@@ -1216,21 +299,21 @@
   {
    "fuente": "The Nature Conservancy",
    "prefijo": "tnc",
-   "total": 69,
+   "total": 67,
    "error": null,
    "fuera": 51,
-   "antiguas": 16,
-   "duplicadas": 2,
+   "antiguas": 15,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Pew Charitable Trusts",
    "prefijo": "pew",
-   "total": 25,
-   "error": null,
-   "fuera": 21,
-   "antiguas": 4,
+   "total": 0,
+   "error": "HTTP 429 (https://pewtrusts.wd5.myworkdayjobs.com/wday/cxs/pewtrusts/TrustsExternal/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1297,8 +380,8 @@
    "error": null,
    "fuera": 14,
    "antiguas": 2,
-   "duplicadas": 1,
-   "candidatas": 1,
+   "duplicadas": 2,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1403,11 +486,11 @@
   {
    "fuente": "CARE USA",
    "prefijo": "care",
-   "total": 15,
+   "total": 13,
    "error": null,
-   "fuera": 13,
+   "fuera": 12,
    "antiguas": 1,
-   "duplicadas": 1,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1429,16 +512,16 @@
    "error": null,
    "fuera": 0,
    "antiguas": 1,
-   "duplicadas": 0,
-   "candidatas": 1,
+   "duplicadas": 1,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Humanity & Inclusion",
    "prefijo": "hi",
-   "total": 89,
+   "total": 90,
    "error": null,
-   "fuera": 37,
+   "fuera": 38,
    "antiguas": 33,
    "duplicadas": 19,
    "candidatas": 0,
@@ -1568,9 +651,9 @@
   {
    "fuente": "DT Global",
    "prefijo": "dtglobal",
-   "total": 109,
+   "total": 113,
    "error": null,
-   "fuera": 108,
+   "fuera": 112,
    "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1623,21 +706,21 @@
   {
    "fuente": "Open Society Foundations",
    "prefijo": "osf",
-   "total": 4,
-   "error": null,
+   "total": 0,
+   "error": "HTTP 429 (https://osfglobal.wd5.myworkdayjobs.com/wday/cxs/osfglobal/OSF/jobs)",
    "fuera": 0,
-   "antiguas": 2,
-   "duplicadas": 2,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Ford Foundation",
    "prefijo": "ford",
-   "total": 4,
-   "error": null,
-   "fuera": 3,
-   "antiguas": 1,
+   "total": 0,
+   "error": "HTTP 429 (https://fordfoundation.wd1.myworkdayjobs.com/wday/cxs/fordfoundation/FordFoundationCareerP)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1788,11 +871,11 @@
   {
    "fuente": "ISA – Instituto Socioambiental",
    "prefijo": "isa",
-   "total": 5,
+   "total": 0,
    "error": null,
-   "fuera": 1,
+   "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 4,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1935,8 +1018,8 @@
    "error": null,
    "fuera": 1,
    "antiguas": 15,
-   "duplicadas": 3,
-   "candidatas": 2,
+   "duplicadas": 5,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -2019,9 +1102,9 @@
   {
    "fuente": "Prosper Global (ex Mercy Corps)",
    "prefijo": "prosper",
-   "total": 40,
+   "total": 41,
    "error": null,
-   "fuera": 31,
+   "fuera": 32,
    "antiguas": 3,
    "duplicadas": 6,
    "candidatas": 0,
@@ -2129,9 +1212,9 @@
   {
    "fuente": "J-PAL LAC",
    "prefijo": "jpal",
-   "total": 56,
+   "total": 55,
    "error": null,
-   "fuera": 55,
+   "fuera": 54,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -2173,10 +1256,10 @@
   {
    "fuente": "FHI 360",
    "prefijo": "fhi360",
-   "total": 45,
-   "error": null,
-   "fuera": 41,
-   "antiguas": 4,
+   "total": 0,
+   "error": "HTTP 429 (https://fhi.wd1.myworkdayjobs.com/wday/cxs/fhi/FHI_360_External_Career_Portal/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -2184,10 +1267,10 @@
   {
    "fuente": "Ipas",
    "prefijo": "ipas",
-   "total": 7,
-   "error": null,
-   "fuera": 5,
-   "antiguas": 2,
+   "total": 0,
+   "error": "HTTP 429 (https://ipas.wd5.myworkdayjobs.com/wday/cxs/ipas/Ipas/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -2195,9 +1278,9 @@
   {
    "fuente": "WUSC – World University Service of Canada",
    "prefijo": "wusc",
-   "total": 19,
+   "total": 17,
    "error": null,
-   "fuera": 17,
+   "fuera": 15,
    "antiguas": 2,
    "duplicadas": 0,
    "candidatas": 0,
@@ -2228,11 +1311,11 @@
   {
    "fuente": "IRC – International Rescue Committee",
    "prefijo": "irc",
-   "total": 363,
-   "error": null,
-   "fuera": 285,
-   "antiguas": 61,
-   "duplicadas": 17,
+   "total": 0,
+   "error": "HTTP 429 (https://theirc.wd1.myworkdayjobs.com/wday/cxs/theirc/External_Careers/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -2250,9 +1333,9 @@
   {
    "fuente": "NRC – Consejo Noruego para Refugiados",
    "prefijo": "nrc",
-   "total": 67,
+   "total": 70,
    "error": null,
-   "fuera": 61,
+   "fuera": 64,
    "antiguas": 2,
    "duplicadas": 4,
    "candidatas": 0,
@@ -2261,9 +1344,9 @@
   {
    "fuente": "CICR – Comité Internacional de la Cruz Roja",
    "prefijo": "cicr",
-   "total": 87,
+   "total": 88,
    "error": null,
-   "fuera": 82,
+   "fuera": 83,
    "antiguas": 0,
    "duplicadas": 5,
    "candidatas": 0,
@@ -2272,10 +1355,10 @@
   {
    "fuente": "PATH",
    "prefijo": "path",
-   "total": 51,
-   "error": null,
-   "fuera": 20,
-   "antiguas": 31,
+   "total": 0,
+   "error": "HTTP 429 (https://path.wd1.myworkdayjobs.com/wday/cxs/path/External/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -2408,8 +1491,8 @@
    "error": null,
    "fuera": 13,
    "antiguas": 3,
-   "duplicadas": 5,
-   "candidatas": 4,
+   "duplicadas": 9,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -2496,8 +1579,8 @@
    "error": null,
    "fuera": 8,
    "antiguas": 8,
-   "duplicadas": 0,
-   "candidatas": 4,
+   "duplicadas": 9,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -2507,8 +1590,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 9,
+   "duplicadas": 9,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -2518,8 +1601,8 @@
    "error": null,
    "fuera": 3,
    "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 1,
+   "duplicadas": 1,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -2540,8 +1623,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 1,
+   "duplicadas": 1,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -2573,8 +1656,8 @@
    "error": null,
    "fuera": 14,
    "antiguas": 15,
-   "duplicadas": 0,
-   "candidatas": 4,
+   "duplicadas": 4,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -2595,8 +1678,8 @@
    "error": null,
    "fuera": 1,
    "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 1,
+   "duplicadas": 1,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -2716,8 +1799,8 @@
    "error": null,
    "fuera": 9,
    "antiguas": 12,
-   "duplicadas": 0,
-   "candidatas": 3,
+   "duplicadas": 3,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -2727,8 +1810,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 1,
+   "duplicadas": 1,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -2815,8 +1898,8 @@
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 1,
+   "duplicadas": 1,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -2825,6 +1908,116 @@
    "total": 2,
    "error": null,
    "fuera": 2,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "ONU (careers.un.org)",
+   "prefijo": "onu",
+   "total": 444,
+   "error": null,
+   "fuera": 395,
+   "antiguas": 4,
+   "duplicadas": 45,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNICEF",
+   "prefijo": "unicef",
+   "total": 15,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 13,
+   "candidatas": 2,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UN Women",
+   "prefijo": "unwomen",
+   "total": 38,
+   "error": null,
+   "fuera": 34,
+   "antiguas": 0,
+   "duplicadas": 3,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PNUD (UNDP)",
+   "prefijo": "pnud",
+   "total": 129,
+   "error": null,
+   "fuera": 108,
+   "antiguas": 0,
+   "duplicadas": 20,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNESCO",
+   "prefijo": "unesco",
+   "total": 76,
+   "error": null,
+   "fuera": 54,
+   "antiguas": 0,
+   "duplicadas": 22,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIM (IOM)",
+   "prefijo": "oim",
+   "total": 184,
+   "error": null,
+   "fuera": 163,
+   "antiguas": 1,
+   "duplicadas": 20,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "prefijo": "wmo",
+   "total": 3,
+   "error": null,
+   "fuera": 2,
+   "antiguas": 0,
+   "duplicadas": 1,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "FAO",
+   "prefijo": "fao",
+   "total": 47,
+   "error": null,
+   "fuera": 38,
+   "antiguas": 6,
+   "duplicadas": 3,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PMA – Programa Mundial de Alimentos (WFP)",
+   "prefijo": "pma",
+   "total": 0,
+   "error": "HTTP 429 (https://wfp.wd3.myworkdayjobs.com/wday/cxs/wfp/job_openings/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIT – Organización Internacional del Trabajo",
+   "prefijo": "oit",
+   "total": 35,
+   "error": null,
+   "fuera": 35,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -2838,49 +2031,283 @@
   }
  ],
  "calidad": {
-  "publicadas": 339,
+  "publicadas": 367,
   "sospechosas": [
    {
-    "id_unica": "coolearth:1E66RdG7l1k99stu_IbrPzC1iytbD2glZ",
-    "vacante": "Consultoría de diagnóstico integral y rutas de fortalecimiento, soporte y financiamiento para Ayompari y Metsori",
-    "empresa": "Cool Earth",
-    "notion": "https://app.notion.com/p/Consultor-a-de-diagn-stico-integral-y-rutas-de-fortalecimiento-soporte-y-financiamiento-para-Ayompa-43a576618de081eb8c53d7161c60b2b3",
-    "link": "https://drive.google.com/file/d/1E66RdG7l1k99stu_IbrPzC1iytbD2glZ/view",
-    "estado": "Abierta",
-    "deadline": "2027-01-17",
+    "id_unica": "unicef:00139937",
+    "vacante": "Asociado/a de Programas (Salud y Nutrición), (G-6), Temporal (7 meses), Bogotá",
+    "empresa": "UNICEF",
+    "notion": "https://app.notion.com/p/Asociado-a-de-Programas-Salud-y-Nutrici-n-G-6-Temporal-7-meses-Bogot-445576618de081c9b44bd165c41abc00",
+    "link": "https://jobs.unicef.org/jobs/asociado-a-de-programas-salud-y-nutricion-g-6-temporal-7-meses-00139937-bogota-colombia-lacr-colombia",
+    "estado": "Cierra en 7 días",
+    "deadline": "2027-01-05",
+    "paises": [
+     "Colombia"
+    ],
+    "notas": "",
+    "motivos": [
+     "desaparecio"
+    ],
+    "http": 200,
+    "cierre_en_pagina": "2027-01-05",
+    "dice_cerrada": null,
+    "extracto": "Asociado/a de Programas (Salud y Nutrición), (G-6), Temporal (7 meses), #00139937, Bogotá – Colombia, LACR - Colombia \n Skip to main content \n Explore UNICEF \n Search jobs \n Candidate login \n Kiosk mode \n Asociado/a de Programas (Salud y Nutrición), (G-6), Temporal (7 meses), #00139937, Bogotá – Colombia, LACR\n 597833\n Colombia\n Temporary Appointment\n Closing at: 5 Jan 2027 - 23:55 -05\n G-6\n UNICEF trabaja en más de 190 países y territorios para salvar las vidas de niños y niñas, defender sus derechos y ayudarlos a alcanzar su máximo potencial, desde la primera infancia hasta la adolescencia.\n En UNICEF, somos un equipo comprometido, apasionado y orgulloso de desempeñar nuestra labor, y así seguirá siendo mientras se nos necesite. Promover los derechos de todos los niños y niñas no es solo un trabajo, es una vocación.\n UNICEF es un lugar donde se forjan carreras profesionales. Ofrecemos a nuestro personal diversas oportunidades de desarrollo profesional y personal que les ayudarán a reforzar su motivación, al tiempo que trabajan al servicio de la infancia y las comunidades de todo el mundo. Buscamos a candidatas y candidatos que deseen integrarse y crecer en una cultura diversa y a"
+   },
+   {
+    "id_unica": "onu:290638",
+    "vacante": "Consultor/a nacional para talleres de capacitación sobre sustancias alternativas de bajo PCA y eficiencia energética en el sector RAC (Perú)",
+    "empresa": "PNUMA (UNEP)",
+    "notion": "https://app.notion.com/p/Consultor-a-nacional-para-talleres-de-capacitaci-n-sobre-sustancias-alternativas-de-bajo-PCA-y-efici-43d576618de081559603d7e6fc1f2669",
+    "link": "https://careers.un.org/jobSearchDescription/290638?language=en",
+    "estado": "Cierra en 2 días",
+    "deadline": "2026-12-30",
     "paises": [
      "Perú"
     ],
-    "notas": "Agregada a mano. Consultoría para consultor individual o equipo, feb-jul 2027, con trabajo de campo en Cutivireni y Parijaro (Río Tambo, Satipo, Junín); prioriza base en Junín. Se postula por correo (propuesta técnica y económica). PDF compartido por Redinfor. Calidad OK 2026-12-23: no está en la lista, la página no confirma cierre (PDF abre 200, deadline 2027-01-17).",
+    "notas": "Consultoría a tiempo parcial, 10 meses, desde casa.",
     "motivos": [
      "desaparecio"
     ],
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
-    "extracto": "261216 EL Diagnóstico Integral 2027 TDR v2.pdf - Google Drive Loading… Sign in"
+    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
    },
    {
-    "id_unica": "asi:2927389",
-    "vacante": "CSU Program Support Officer",
-    "empresa": "Assurance Services International (ASI)",
-    "notion": "https://app.notion.com/p/CSU-Program-Support-Officer-446576618de081128768d88ad8ba9fc2",
-    "link": "https://asi-assurance-services-international.jobs.personio.de/job/2927389?language=en",
-    "estado": "Abierta",
+    "id_unica": "unicef:00118604",
+    "vacante": "Emergency Specialist, (P-3), Fixed Term, #00118604, Panama City – Panama, LACRO",
+    "empresa": "UNICEF",
+    "notion": "https://app.notion.com/p/Emergency-Specialist-P-3-Fixed-Term-00118604-Panama-City-Panama-LACRO-433576618de081a68e47f6c3e5b4833c",
+    "link": "https://jobs.unicef.org/jobs/emergency-specialist-p-3-fixed-term-00118604-panama-city-panama-lacro-panama-panama",
+    "estado": "Cierra en 7 días",
+    "deadline": "2027-01-04",
+    "paises": [
+     "Panamá"
+    ],
+    "notas": "Calidad OK 2026-12-23: no está en la lista, la página sigue abierta (cierre 2027-01-04)",
+    "motivos": [
+     "desaparecio"
+    ],
+    "http": 200,
+    "cierre_en_pagina": "2027-01-04",
+    "dice_cerrada": null,
+    "extracto": "Emergency Specialist, (P-3), Fixed Term, #00118604, Panama City – Panama, LACRO - Panama, Panamá \n Skip to main content \n Explore UNICEF \n Search jobs \n Candidate login \n Kiosk mode \n Emergency Specialist, (P-3), Fixed Term, #00118604, Panama City – Panama, LACRO\n 597523\n Panama, Panamá\n Fixed Term Appointment\n Closing at: 4 Jan 2027 - 23:55 EST\n P-3\n UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to Help \n Latin America and "
+   },
+   {
+    "id_unica": "generation:198",
+    "vacante": "Global C&I Lead, Professions Research and Validation (12-month Fixed-term/Remote)",
+    "empresa": "Generation",
+    "notion": "https://app.notion.com/p/Global-C-I-Lead-Professions-Research-and-Validation-12-month-Fixed-term-Remote-446576618de081118589f21c7929faf7",
+    "link": "https://generation.bamboohr.com/careers/198",
+    "estado": "Nueva",
     "deadline": null,
     "paises": [],
-    "notas": "Agregada a mano. Tiempo completo, permanente. Prefieren Bonn (Alemania) o Kuala Lumpur (Malasia); remoto global posible. El aviso no dice fecha de cierre ni salario.",
+    "notas": "Remoto con preferencia por candidatos de Norteamérica, LatAm, Sudamérica, Ghana, Kenia e India. Postular con CV en inglés.",
     "motivos": [
      "sin_cierre"
     ],
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
-    "extracto": "CSU Program Support Officer | Jobs at ASI - Assurance Services International Skip to main content Back to all jobs CSU Program Support Officer\n Global Full-time Permanent employee Apply for this job The Opportunity\n ASI Assurance Services International (ASI) is looking for a detail-oriented, proactive new team member to join the Central Service Unit (CSU) as CSU Program Support Officer. Reporting directly to the CSU Manager, you will play a vital role in ensuring the effective planning, implementation, and monitoring of ASI’s program activities.\nIn this role, you will work at the heart of ASI’s operations and serve as a central coordination hub—collaborating closely with Program Managers (PMs), Conformity Assessment Bodies (CABs), Assessors, and external Technical Experts. This is an opportunity to optimize operational workflows, maintain high data integrity, and apply AI-enabled tools to enhance team efficiency and program delivery. Key Responsibilities\n Assessment planning & coordination: Support the preparation and delivery of annual assessment schedules, track milestones, and coordinate timely adjustments.\n Resource coordination: Coordinate the allocation of assessors, technica"
+    "extracto": "BambooHR"
+   },
+   {
+    "id_unica": "pegas:767784",
+    "vacante": "Director/a Ejecutivo/a Global",
+    "empresa": "Fútbol Más",
+    "notion": "https://app.notion.com/p/Director-a-Ejecutivo-a-Global-446576618de08130af7efa027dc485d9",
+    "link": "https://www.pegasconsentido.cl/ofertas-laborales/767784-director-a-ejecutivo-a-global",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Chile"
+    ],
+    "notas": "Vía Pegas con Sentido.",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "Director/a Ejecutivo/a Global — Fútbol Más | Pegas con Sentido Saltar al contenido Comunidad \n Servicios \n Ofertas laborales \n Blog \n Quiénes somos \n Ingresar Organizaciones Talentos Contacto Menú Comunidad \n Servicios \n Ofertas laborales \n Blog \n Quiénes somos \n Ingresar Organizaciones Talentos Contacto Inicio / \n Ofertas laborales / \n Director/a Ejecutivo/a Global \n Fútbol Más\n Director/a Ejecutivo/a Global\n Buscamos profesional para liderar la estrategia global de Fundación Fútbol Más garantizando la calidad e impacto de la Metodología Sociodeportiva y la sostenibilidad financiera e institucional.\n Postular a esta vacante Ver todas las vacantes Buscamos profesional para liderar la estrategia global de Fundación Fútbol Más y su red de países, asegurando la calidad e impacto de la Metodología Sociodeportiva, la protección de niños, niñas y jóvenes, y la sostenibilidad financiera e institucional de la organización, para promover su bienestar a través del juego y el deporte, en coherencia con la misión, los valores y los lineamientos del Directorio.\n Entre sus funciones principales está:\n Proponer al Directorio el plan estratégico global y liderar su ejecución, traduciéndolo en meta"
+   },
+   {
+    "id_unica": "generation:199",
+    "vacante": "Global Curriculum Designer (12-month Fixed-term/Remote)",
+    "empresa": "Generation",
+    "notion": "https://app.notion.com/p/Global-Curriculum-Designer-12-month-Fixed-term-Remote-446576618de081539601d6e0ba6eb784",
+    "link": "https://generation.bamboohr.com/careers/199",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [],
+    "notas": "Remoto con preferencia por candidatos de Norteamérica, LatAm, Sudamérica, Ghana, Kenia e India. Postular con CV en inglés.",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "BambooHR"
+   },
+   {
+    "id_unica": "ayudaenaccion:131127649",
+    "vacante": "Extensionista de Campo (Convenio AECID “Cacao para La Paz”) – Cordillera, Nariño, Colombia.",
+    "empresa": "Ayuda en Acción",
+    "notion": "https://app.notion.com/p/Extensionista-de-Campo-Convenio-AECID-Cacao-para-La-Paz-Cordillera-Nari-o-Colombia-446576618de08164a6aef856e8972142",
+    "link": "https://careers.talentclue.com/es/node/131127649/4590/modal",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Colombia"
+    ],
+    "notas": "Convenio AECID \"Cacao para La Paz\". Nariño.",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "Extensionista de Campo (Convenio AECID “Cacao para La Paz”) – Cordillera, Nariño, Colombia. \n Extensionista de Campo (Convenio AECID “Cacao para La Paz”) – Cordillera, Nariño, Colombia.\n Ubicación: Nariño (Colombia) \n Tipo de Contrato: Fijo Discontinuo \n Jornada laboral: Jornada completa \n Vacantes: 1 \n Modalidad de trabajo: Híbrida \n Ayuda en Acción\n Descripción de la oferta\n Objetivo de la posición: \n Realizar acompañamiento y seguimiento técnico, mejorando las técnicas de producción, tratamiento en fases de cosecha y postcosecha, transformación agroindustrial, condiciones de sostenibilidad y competitividad de pequeños y medianos productores de Cacao de la subregional, Cordillera, Nariño.\n Principales responsabilidades: \n Ejecutar el plan operativo de actividades propuesto en el proyecto para el municipio asignado.\n Realizar jornadas de capacitación con los beneficiarios del proyecto, relacionadas con el cultivo de cacao, aplicando diferentes metodologías para la transferencia de conocimiento a los productores.\n Brindar asistencia técnica permanente a los beneficiarios del proyecto en todo lo relacionado con el cultivo de cacao, mediante visitas a finca y días de campo.\n Hacer us"
+   },
+   {
+    "id_unica": "halotrust:2f311a2d5d",
+    "vacante": "Gestor de Casos de Asistencia Integral a Víctimas (AIV)",
+    "empresa": "The HALO Trust",
+    "notion": "https://app.notion.com/p/Gestor-de-Casos-de-Asistencia-Integral-a-V-ctimas-AIV-446576618de0816ab092d83abf8f1912",
+    "link": "https://apply.workable.com/j/2F311A2D5D",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Colombia"
+    ],
+    "notas": "Cúcuta. Contrato indefinido o prestación de servicios.",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "Gestor de Casos de Asistencia Integral a Víctimas (AIV) - The HALO Trust"
+   },
+   {
+    "id_unica": "halotrust:42d6ff62bf",
+    "vacante": "Oficial Senior de Finanzas",
+    "empresa": "The HALO Trust",
+    "notion": "https://app.notion.com/p/Oficial-Senior-de-Finanzas-446576618de0818a9a4edf1bbcde70d6",
+    "link": "https://apply.workable.com/j/42D6FF62BF",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Colombia"
+    ],
+    "notas": "Bogotá. Permanente, tiempo completo.",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "Oficial Senior de Finanzas - The HALO Trust"
+   },
+   {
+    "id_unica": "halotrust:e8a6154ce9",
+    "vacante": "Oficial Nacional de Flota",
+    "empresa": "The HALO Trust",
+    "notion": "https://app.notion.com/p/Oficial-Nacional-de-Flota-446576618de081999969e9bdac2e5de5",
+    "link": "https://apply.workable.com/j/E8A6154CE9",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Colombia"
+    ],
+    "notas": "Yarumal. Cargo de gestión y administración de la flota (no es chofer). Disponibilidad para viajar.",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "Oficial Nacional de Flota - The HALO Trust"
+   },
+   {
+    "id_unica": "generation:191",
+    "vacante": "Due Diligence Senior Associate (18-months Fixed-Term / Remote)",
+    "empresa": "Generation",
+    "notion": "https://app.notion.com/p/Due-Diligence-Senior-Associate-18-months-Fixed-Term-Remote-446576618de081a895d8f85ddd054802",
+    "link": "https://generation.bamboohr.com/careers/191",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [],
+    "notas": "El aviso dice \"fully remote and global\". Contrato de 18 meses con posible extensión.",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "BambooHR"
+   },
+   {
+    "id_unica": "ayudaenaccion:131244958",
+    "vacante": "Coordinador/a del Proyecto SAT y Acción Anticipatoria – Especialista en Gestión de Riesgos – Tegucigalpa, Francisco Morazán",
+    "empresa": "Ayuda en Acción",
+    "notion": "https://app.notion.com/p/Coordinador-a-del-Proyecto-SAT-y-Acci-n-Anticipatoria-Especialista-en-Gesti-n-de-Riesgos-Tegucig-446576618de081b983d6c2ed5efcc5fa",
+    "link": "https://careers.talentclue.com/es/node/131244958/4590/modal",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Honduras"
+    ],
+    "notas": "Proyecto con el PMA en Honduras. Tegucigalpa.",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "Coordinador/a del Proyecto SAT y Acción Anticipatoria – Especialista en Gestión de Riesgos – Tegucigalpa, Francisco Morazán \n Coordinador/a del Proyecto SAT y Acción Anticipatoria – Especialista en Gestión de Riesgos – Tegucigalpa, Francisco Morazán\n Posición: Especialista \n Departamento: P: Impacto \n Ubicación: Distrito Central (Honduras) \n Tipo de Contrato: Temporal \n Jornada laboral: Jornada completa \n Sector: Sector público y ONGs \n Vacantes: 1 \n Disciplina: Otros \n Modalidad de trabajo: Presencial \n Ayuda en Acción\n Descripción de la oferta\n En el marco de la colaboración entre la Fundación Ayuda en Acción y el Programa Mundial de Alimentos (PMA) de las Naciones Unidas en Honduras, se prevé implementar el proyecto Fortalecimiento del Sistema de Alerta Temprana (SAT) y Acción Anticipatoria por Sequía, segunda fase , en los municipios de Alubarén, Curarén y Reitoca, departamento de Francisco Morazán, ubicados en el corredor seco de Honduras.\n Esta iniciativa da continuidad a los esfuerzos orientados a fortalecer la resiliencia de las comunidades frente a los efectos del cambio climático, particularmente la sequía, mediante el fortalecimiento de las capacidades institucionales y "
+   },
+   {
+    "id_unica": "generation:192",
+    "vacante": "Labour Market Analyst (18-months Fixed-Term / Remote)",
+    "empresa": "Generation",
+    "notion": "https://app.notion.com/p/Labour-Market-Analyst-18-months-Fixed-Term-Remote-446576618de081f395b2c36baa23b0d6",
+    "link": "https://generation.bamboohr.com/careers/192",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [],
+    "notas": "El aviso dice \"fully remote and global\". Contrato de 18 meses con posible extensión.",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "BambooHR"
+   },
+   {
+    "id_unica": "halotrust:c492bd1f40",
+    "vacante": "Oficial Senior de Recursos Humanos",
+    "empresa": "The HALO Trust",
+    "notion": "https://app.notion.com/p/Oficial-Senior-de-Recursos-Humanos-446576618de081f6865ef616d9cfaae5",
+    "link": "https://apply.workable.com/j/C492BD1F40",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Colombia"
+    ],
+    "notas": "Bogotá. Permanente, tiempo completo.",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "Oficial Senior de Recursos Humanos - The HALO Trust"
    }
   ],
-  "total_sospechosas": 2,
-  "links_revisados": 154,
+  "total_sospechosas": 14,
+  "links_revisados": 0,
   "fuentes_sin_comparar": [
    "bid"
   ]

@@ -19,6 +19,43 @@ class Cierre(unittest.TestCase):
         self.assertIsNone(cierre_en_texto("This position will remain open until filled."))
 
 
+class FrasesClaras(unittest.TestCase):
+    """29/12/2026: 12 avisos publicados tenían la fecha escrita de formas que el lector no reconocía."""
+
+    def setUp(self):
+        import util
+        from datetime import date
+        self.util, self.hoy = util, util.hoy
+        util.hoy = lambda: date(2026, 12, 29)
+
+    def tearDown(self):
+        self.util.hoy = self.hoy
+
+    def test_avisos_reales(self):
+        for t, dia in (("The deadline for submitting applications is Friday, 8th January 2027.", "2027-01-08"),
+                       ("subir su CV actualizado a más tardar el 31 de diciembre del 2026.", "2026-12-31"),
+                       ("una carta de expresión de interés mediante el enlace a más tardes el <strong>31 de diciembre del 2026", "2026-12-31"),
+                       ("Los postulantes deberán enviar un correo a más tardar el día 17 de enero. La postulación debe incluir", "2027-01-17"),
+                       ("Fecha límita de postulación: 10 de enero de 2027", "2027-01-10"),
+                       ("Fecha cierre Convocatoria: 04 de enero de 2027", "2027-01-04"),
+                       ("Convocatoria y recepción de propuestas: Del 17 de diciembre del 2026 al de 06 de enero del 2027 Preselección: 08 de enero del 2027", "2027-01-06")):
+            self.assertEqual(cierre_en_texto(t), dia, t)
+
+    def test_el_anio_escrito_manda(self):
+        self.assertEqual(cierre_en_texto("La fecha límite para recepción de propuestas es el lunes 18 de junio de 2026 a las 18:00 horas"), "2026-06-18")
+
+    def test_sin_anio(self):
+        self.assertEqual(cierre_en_texto("Fecha Límite: Recibiremos postulaciones hasta el 25 de mayo."), "2026-05-25")  # aviso viejo
+        self.assertEqual(cierre_en_texto("Fecha límite: 15 de diciembre"), "2026-12-15")
+        self.assertEqual(cierre_en_texto("Apply by January 9. Start date: March 1, 2027"), "2027-01-09")
+
+    def test_lo_que_no_es_cierre(self):
+        for t in ("El consultor entregará el informe final a más tardar el 30 de junio de 2027",
+                  "Ability to meet deadlines. Founded on 5 May by volunteers",
+                  "Consultancy Duration: 25 working days. Contract period: 01 February 2027 – 31 March 2027"):
+            self.assertIsNone(cierre_en_texto(t), t)
+
+
 class UnicefLista(unittest.TestCase):
     """La fecha sale de la lista de búsqueda (la página de cada vacante suele llegar vacía por el freno para robots)."""
 

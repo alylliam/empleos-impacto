@@ -9,7 +9,7 @@ from datetime import timedelta
 import xml.etree.ElementTree as ET
 
 from util import (LARGO, FalloFuente, bajar, bajar_json, fecha_iso, fecha_texto, texto, paises_en, menciona_region, hoy)
-from plataformas import _json, _sesion, aviso_idealist, cierre_en_texto
+from plataformas import _json, _sesion, aviso_idealist, cierre_claro, cierre_en_texto
 
 try:
     from zoneinfo import ZoneInfo
@@ -396,13 +396,10 @@ def workable(cuenta):
     return out
 
 
-_CIERRE_FUERTE = r"(fecha m[aá]xima|fecha l[ií]mite|deadline|closing date|apply by|date limite|data limite)"
-
-
 def _workable_detalle(cuenta, a):
     """Workable no trae cierre en un campo: se baja el aviso y se busca la fecha en el texto
     (ej. HI "Fecha máxima de postulación: 03 de enero de 2027"). Solo avisos de LATAM o remotos.
-    Primero las palabras fuertes, para no tomar "contrato hasta el 30 de septiembre" como cierre."""
+    Solo con frase clara (cierre_claro), para no tomar "contrato hasta el 30 de septiembre" como cierre."""
     if not a.get("id") or not (a.get("remoto") or paises_en((a.get("ubicacion") or "") + " " + (a.get("titulo") or ""))):
         return
     try:
@@ -410,12 +407,7 @@ def _workable_detalle(cuenta, a):
     except Exception:
         return
     cuerpo = texto(" ".join(d.get(k) or "" for k in ("description", "requirements", "benefits")), 20000)
-    cierre = None
-    for m in re.finditer(_CIERRE_FUERTE, cuerpo, re.I):
-        cierre = fecha_texto(cuerpo[m.start():m.start() + 120])
-        if cierre:
-            break
-    a["cierre"] = a.get("cierre") or cierre
+    a["cierre"] = a.get("cierre") or cierre_claro(cuerpo)
     if not a.get("descripcion"):
         a["descripcion"] = cuerpo[:LARGO]
 

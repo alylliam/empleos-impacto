@@ -29,6 +29,7 @@ from util import (CHILE, FalloFuente, dias_desde, es_remoto, estado_http, hoy, m
                   paises_en, region_de)
 from fuentes import ALIAS_PREFIJO, FUENTES
 import calidad
+from plataformas import cierre_claro
 import notion
 import vigilancia
 from bloqueadas import FUENTES_MAC, PAGINAS_MAC
@@ -208,6 +209,10 @@ def completar(par):
             det(a)
         except Exception as e:
             a["error_detalle"] = str(e)[:120]
+    if not a.get("cierre"):  # muchos lectores no traen cierre: se busca en el texto, solo con frase clara y si no ha pasado
+        cierre = cierre_claro(a.get("descripcion"))
+        if cierre and cierre >= hoy().isoformat():
+            a["cierre"] = cierre
     return f, a
 
 

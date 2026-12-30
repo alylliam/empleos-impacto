@@ -6,7 +6,7 @@ Claude la revisa en el paso 4b de INSTRUCCIONES-CLAUDE.md y decide (corregir un 
 Qué mira en cada vacante publicada:
   - desaparecio:   su fuente se leyó bien hoy y la vacante ya no está en la lista. Es solo una pista: algunas listas traen
                    una parte (la ONU) y una vacante abierta puede no estar; por eso Claude solo la cierra si la página lo confirma
-  - link_muerto:   el link responde 404 o 410 (solo en la corrida de la mañana, para las que no se pueden mirar en su lista)
+  - link_muerto:   el link, o el aviso mismo en BambooHR y Greenhouse, responde 404 o 410 (solo en la corrida de la mañana, para las que no se pueden mirar en su lista)
   - postulacion:   el link lleva al formulario para postular, no a la descripción
   - operativo:     el título es de un puesto operativo (lista EXCLUIR de radar.py)
   - sin_cierre:    no tiene Deadline
@@ -111,9 +111,29 @@ def repetidas_de(publicadas, nombres=None):
     return out
 
 
+# Sitios cuya página responde 200 aunque el aviso ya no exista (29/12/2026: 350.org y Generation seguían publicadas).
+# Se pregunta por el aviso mismo en la dirección de donde la página saca sus datos.
+_AVISO_DIRECTO = (
+    (re.compile(r"https?://([\w-]+)\.bamboohr\.com/careers/(\d+)"), r"https://\1.bamboohr.com/careers/\2/detail"),
+    (re.compile(r"https?://(?:job-)?boards\.greenhouse\.io/([\w-]+)/jobs/(\d+)"), r"https://boards-api.greenhouse.io/v1/boards/\1/jobs/\2"),
+)
+# Sitios donde no se puede preguntar por el aviso, pero el lector trae la lista completa: si ya no está ahí, está cerrado.
+# No sumar UltiPro (solo se leen las destacadas) ni la ONU (la lista trae una parte).
+_LISTA_COMPLETA = re.compile(r"https?://(?:[\w-]+\.clearcompany\.com|apply\.workable\.com)/")
+
+
+def estado_aviso(url):
+    """Código HTTP del aviso. Un 404 o 410 del aviso mismo manda sobre el 200 de la página."""
+    for patron, directo in _AVISO_DIRECTO:
+        m = patron.match(url or "")
+        if m and estado_http(m.expand(directo)) in (404, 410):
+            return 404
+    return estado_http(url)
+
+
 def mirar_pagina(url):
     """Lo que dice la página del aviso: código HTTP, cierre encontrado, aviso de cerrada y un extracto."""
-    codigo = estado_http(url)
+    codigo = estado_aviso(url)
     info = {"http": codigo, "cierre_en_pagina": None, "dice_cerrada": None, "extracto": ""}
     if codigo != 200:
         return info
@@ -167,7 +187,7 @@ def revisar(publicadas, leidas, excluido, hoy, manana, saltar_prefijos=(), hilos
         otras = [v for v in publicadas if v.get("prefijo") not in leidas and v.get("prefijo") not in saltar_prefijos
                  and v.get("url") and v.get("id_unica") not in ids]
         with ThreadPoolExecutor(hilos) as ex:
-            codigos = list(ex.map(lambda v: estado_http(v["url"]), otras))
+            codigos = list(ex.map(lambda v: estado_aviso(v["url"]), otras))
         revisados = len(otras)
         for v, c in zip(otras, codigos):
             if c in (404, 410):
@@ -183,6 +203,8 @@ def revisar(publicadas, leidas, excluido, hoy, manana, saltar_prefijos=(), hilos
         paginas = list(ex.map(lambda s: mirar_pagina(s["url"]) if s.get("url") and s.get("prefijo") not in saltar_prefijos else {}, sospechosas))
     salida = []
     for s, p in zip(sospechosas, paginas):
+        if "desaparecio" in s["motivos"] and p and not p.get("dice_cerrada") and _LISTA_COMPLETA.match(s.get("url") or ""):
+            p["dice_cerrada"] = "ya no está en la lista completa de empleos de la organización"
         salida.append({"id_unica": s.get("id_unica"), "vacante": s.get("titulo"), "empresa": s.get("empresa"),
                        "notion": s.get("page_url"), "link": s.get("url"), "estado": s.get("estado"),
                        "deadline": s.get("deadline"), "paises": s.get("paises"), "notas": s.get("notas"),

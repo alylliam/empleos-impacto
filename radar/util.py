@@ -232,7 +232,7 @@ def fecha_texto(s, formato_num="DMY"):
     if not s:
         return None
     t = norm(s)
-    m = re.search(r"\b(\d{1,2}) (?:de )?([a-z]{3,10})\.? (?:de |del )?(\d{4})\b", t)
+    m = re.search(r"\b(\d{1,2})(?:st|nd|rd|th|ro|o)? (?:de |of )?([a-z]{3,10})\.? (?:de |del )?(\d{4})\b", t)
     if m and m.group(2) in MESES:
         return _ok(int(m.group(3)), MESES[m.group(2)], int(m.group(1)))
     m = re.search(r"\b([a-z]{3,10})\.? (\d{1,2})(?:st|nd|rd|th)? (\d{4})\b", t)
@@ -246,6 +246,30 @@ def fecha_texto(s, formato_num="DMY"):
     if m:
         return _ok(int(m.group(1)), int(m.group(2)), int(m.group(3)))
     return None
+
+
+def fecha_sin_anio(s, hasta=70):
+    """Primera fecha del texto cuando no dice el año ("a más tardar el día 17 de enero"): la próxima vez que llega ese día, o la
+    última si faltan más de 120 días (un aviso viejo, no uno que cierra en medio año). Tiene que empezar en los primeros `hasta` caracteres.
+    None si no hay fecha o si la primera sí trae año (esa la lee fecha_texto)."""
+    t = norm(s)
+    hallados = []
+    for patron, dia, mes in ((r"\b(\d{1,2})(?:st|nd|rd|th|ro|o)? (?:de |of )?([a-z]{3,10})\b(?! (?:de |del )?\d{4}\b)", 1, 2),
+                             (r"\b([a-z]{3,10}) (\d{1,2})(?:st|nd|rd|th)?\b(?! \d{4}\b)", 2, 1)):
+        for m in re.finditer(patron, t):
+            if m.group(mes) in MESES:
+                hallados.append((m.start(), MESES[m.group(mes)], int(m.group(dia))))
+                break
+    if not hallados:
+        return None
+    pos, mes, dia = min(hallados)
+    if pos > hasta:
+        return None
+    con_anio = re.search(r"\b(?:\d{1,2}(?:st|nd|rd|th|ro|o)? (?:de |of )?[a-z]{3,10}|[a-z]{3,10} \d{1,2}(?:st|nd|rd|th)?) (?:de |del )?\d{4}\b", t)
+    if con_anio and con_anio.start() < pos:
+        return None
+    opciones = [f for f in (_ok(hoy().year + n, mes, dia) for n in (-1, 0, 1)) if f and (date.fromisoformat(f) - hoy()).days <= 120]
+    return max(opciones) if opciones else None
 
 
 def _ok(y, mo, d):

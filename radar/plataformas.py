@@ -11,7 +11,7 @@ import re
 import urllib.request
 import xml.etree.ElementTree as ET
 
-from util import (LARGO, UA, FalloFuente, bajar, bajar_json, cierre_iso, fecha_iso, fecha_texto, texto, workday_fecha,
+from util import (LARGO, UA, FalloFuente, bajar, bajar_json, cierre_iso, fecha_iso, fecha_sin_anio, fecha_texto, texto, workday_fecha,
                   ISO_A_PAIS, paises_en)
 
 
@@ -531,9 +531,37 @@ def aviso_idealist(html_txt):
     return {"activa": True if m or '"JobPosting"' in t else None, "cierre": m.group(1) if m else None}
 
 
+# Frases que solo se usan para el último día de postulación. Con ellas se acepta también una fecha sin año.
+_CIERRE_CLARO = re.compile(r"fecha m[aá]xima|fecha l[ií]mit[ea]|fecha (?:de )?cierre|cierre de (?:la )?(?:convocatoria|postulaci|recepci)|"
+                           r"\bdeadline\b|closing date|closing at|apply by|date limite|data limite|"
+                           r"a m[aá]s tard(?:ar|es?)\b|no later than|recepci[oó]n de (?:propuestas|postulaciones|ofertas|candidaturas|cv)", re.I)
+_TARDAR = re.compile(r"a m[aá]s tard|no later than", re.I)
+_POSTULAR = re.compile(r"postul|candidat|curr[ií]cul|\bcvs?\b|\bapply|applica|solicitud|expresi[oó]n de inter|"
+                       r"(?:enviar|env[ií]e|remitir|presentar)[^.]{0,60}propuesta", re.I)
+
+
+def cierre_claro(t, formato_num="DMY"):
+    """Fecha de cierre solo si el aviso la dice con una frase clara. "A más tardar" también se usa para los entregables
+    de una consultoría: cuenta solo si justo antes habla de postular (29/12/2026)."""
+    for m in _CIERRE_CLARO.finditer(t or ""):
+        if _TARDAR.match(m.group(0)) and not _POSTULAR.search(t[max(0, m.start() - 250):m.start()]):
+            continue
+        ventana = t[m.start():m.start() + 130]
+        rango = re.match(r"recepci[^:]{0,40}:?\s*del?\b.{5,40}?\bal\b", ventana, re.I | re.S)
+        if rango:  # "recepción de propuestas: del 17 de diciembre al 6 de enero": vale la segunda
+            ventana = t[m.start() + rango.end():m.start() + rango.end() + 60]
+        f = fecha_sin_anio(ventana) or fecha_texto(ventana, formato_num)
+        if f:
+            return f
+    return None
+
+
 def _cierre_en_texto(t, formato_num="DMY"):
     if not t:
         return None
+    claro = cierre_claro(t, formato_num)
+    if claro:
+        return claro
     for m in re.finditer(_PAL_CIERRE, t, re.I):
         f = fecha_texto(t[m.start():m.start() + 120], formato_num)
         if f:

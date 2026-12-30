@@ -85,6 +85,32 @@ class SinComparar(unittest.TestCase):
         self.assertEqual(r["total_sospechosas"], 0)
 
 
+class AvisoDirecto(unittest.TestCase):
+    """29/12/2026: la página responde 200 aunque el aviso ya no exista."""
+
+    def codigos(self, tabla):
+        original = calidad.estado_http
+        self.addCleanup(setattr, calidad, "estado_http", original)
+        calidad.estado_http = lambda u: tabla.get(u, 200)
+
+    def test_bamboohr_y_greenhouse(self):
+        self.codigos({"https://350.bamboohr.com/careers/71/detail": 404,
+                      "https://boards-api.greenhouse.io/v1/boards/kivaorg/jobs/9": 404,
+                      "https://generation.bamboohr.com/careers/184/detail": 0})
+        self.assertEqual(calidad.estado_aviso("https://350.bamboohr.com/careers/71"), 404)
+        self.assertEqual(calidad.estado_aviso("https://boards.greenhouse.io/kivaorg/jobs/9?gh_jid=9"), 404)
+        self.assertEqual(calidad.estado_aviso("https://generation.bamboohr.com/careers/184"), 200)  # sin respuesta no es cerrada
+
+    def test_lista_completa_confirma_el_cierre(self):
+        original = calidad.mirar_pagina
+        self.addCleanup(setattr, calidad, "mirar_pagina", original)
+        calidad.mirar_pagina = lambda u: {"http": 200, "dice_cerrada": None}
+        for url, cerrada in (("https://hias.clearcompany.com/careers/jobs/2", True), ("https://recruiting.ultipro.com/x/2", False)):
+            v = vac(id_unica="hias:2", clave="hias:2", url=url, url_norm=url)
+            r = calidad.revisar([v], LEIDAS, excluido, HOY, manana=False, hilos=1)
+            self.assertEqual(bool(r["sospechosas"][0]["dice_cerrada"]), cerrada, url)
+
+
 class Pagina(unittest.TestCase):
     def test_dice_cerrada(self):
         self.assertTrue(calidad._CERRADA.search("Sorry, this position has been filled."))

@@ -30,7 +30,7 @@ Una organización que ya aparezca en cualquiera de esas listas (mismo nombre, si
 
 Cada organización revisada queda en uno de dos grupos:
 
-**Propuesta** (máximo 7 por tanda), si cumple las tres:
+**Propuesta** (unas 7 por tanda: es una guía, no un tope; si más cumplen, se proponen todas y ninguna se descarta por el número), si cumple las tres:
 1. **Es de impacto** según `INSTRUCCIONES-CLAUDE.md`, sección 2.
 2. **Contrata en América Latina o el Caribe**: tiene una vacante abierta hoy para la región, u oficinas o contrataciones en la región aunque hoy tenga cero vacantes (decirlo: "hoy 0 vacantes LATAM").
 3. **El Radar la puede leer**: su plataforma tiene lector en `radar/plataformas.py` o `radar/sitios.py`, o su página es texto fijo que `radar/vigilancia.py` puede vigilar, y su `robots.txt` lo permite. Si falta un lector nuevo pero es simple (una lista JSON o XML pública), se puede proponer diciendo "lector nuevo".

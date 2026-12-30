@@ -847,6 +847,94 @@ def panda(url, raiz, pais):
     return out
 
 
+# ---------- ONG europeas con portal propio (29/12/2026, tanda con Lily) ----------
+
+def _detalle_h1(a):
+    """El aviso va desde su título (h1) hasta el pie de la página."""
+    t = bajar(a["url"])
+    i = t.find("<h1")
+    if i < 0:
+        raise FalloFuente("no aparece el texto del aviso")
+    a["descripcion"] = texto(re.split(r"</main>|<footer", t[i:])[0], LARGO)
+    a["cierre"] = a.get("cierre") or cierre_en_texto(a["descripcion"])
+
+
+# Cada oficina publica en su propia página; la de Suiza no trae las vacantes de los países.
+HELVETAS = {"Bolivia": "bolivia/empleos", "Guatemala": "guatemala/quienes-somos/Empleos%2C%20Consultor%C3%ADas%20y%20Licitaciones",
+            "Honduras": "honduras/empleos", "Perú": "peru/quienes-somos/novedades/empleos"}
+
+
+def helvetas():
+    out = []
+    for pais, ruta in HELVETAS.items():
+        t = bajar("https://www.helvetas.org/es/" + ruta)
+        if not re.search(r"js-filter-form|no hay vacantes", t):
+            raise FalloFuente("Helvetas cambió su página de empleos (%s)" % pais)
+        for b in t.split("listteaser--job")[1:]:
+            m = re.search(r'<a href="([^"]+_job_(\d+))"[^>]*>(.*?)</a>', b, re.S)
+            if not m:
+                continue
+            fecha = re.search(r"(\d{1,2})\. ([a-zé]+ \d{4})", b[:m.start()])
+            lugar = re.search(r'text-primary">(.*?)</span>', b[:m.start()], re.S)
+            out.append({"id": m.group(2), "titulo": texto(m.group(3)), "url": "https://www.helvetas.org" + htmlmod.unescape(m.group(1)),
+                        "ubicacion": texto(lugar.group(1)) if lugar else pais, "paises": [pais],
+                        "publicado": fecha_texto(" ".join(fecha.groups())) if fecha else None, "cierre": None,
+                        "descripcion": "", "detalle": _detalle_h1})
+    return out
+
+
+def helpage():
+    t = bajar("https://www.helpage.org/work-with-us/vacancies/")
+    if "card-listing" not in t:
+        raise FalloFuente("HelpAge cambió su página de vacantes")
+    out = []
+    for b in t.split("<article")[1:]:
+        m = re.search(r'<a href="(https://www\.helpage\.org/vacancy/([^"/]+)/?)"[^>]*>(.*?)</a>', b, re.S)
+        if not m:
+            continue
+        dato = dict((texto(k), texto(v)) for k, v in re.findall(r"<li[^>]*><span>(.*?)</span>(.*?)</li>", b, re.S))
+        out.append({"id": m.group(2), "titulo": texto(m.group(3)), "url": m.group(1), "ubicacion": dato.get("Location", ""),
+                    "publicado": None, "cierre": fecha_texto(dato.get("Closing date")), "descripcion": "",
+                    "sin_fechas": True, "detalle": _detalle_h1})
+    return out
+
+
+def malteser():
+    raiz = "https://jobs.malteser-international.org/"
+    t = bajar(raiz + "de/?lang=en")
+    if "job-offer-list" not in t:
+        raise FalloFuente("Malteser cambió su lista de vacantes")
+    out = []
+    for b in t.split('<tr role="row">')[1:]:
+        m = re.search(r'<a href="(de/job-offer-list/job-detail/[^"]+-(\d+)\.html)"[^>]*>(.*?)</a>', b, re.S)
+        if m:
+            celdas = [texto(c) for c in re.findall(r"<p>(.*?)</p>", b.split("</tr>")[0], re.S)]
+            out.append({"id": m.group(2), "titulo": texto(m.group(3)), "url": raiz + m.group(1), "ubicacion": ", ".join(celdas[1:]),
+                        "publicado": None, "cierre": None, "descripcion": "", "sin_fechas": True, "detalle": _detalle_h1})
+    return out
+
+
+def swisscontact():
+    """La lista que usa su página de empleos, solo con los países donde trabaja en LATAM. Muchos avisos son un PDF."""
+    d = bajar_json("https://www.swisscontact.org/es?" + urllib.parse.urlencode({
+        "ajaxDestination[identifier]": "jobs", "ajaxDestination[search]": "", "ajaxDestination[countries]": "bo,co,gt,hn,pe,sv",
+        "ajaxDestination[page]": 1, "ajaxDestination[deviceType]": "desktop"}))
+    if "results" not in d or d.get("pageCount", 0) > 1:
+        raise FalloFuente("Swisscontact cambió su lista de empleos")
+    out = []
+    for href, b in re.findall(r'<a [^>]*href="([^"]+)"[^>]*>(.*?)</a>', d["results"], re.S):
+        url = urllib.parse.urljoin("https://www.swisscontact.org", htmlmod.unescape(href))
+        campo = lambda c: texto((re.search(c + r'">(.*?)</(?:span|div)>', b, re.S) or [0, ""])[1])
+        a = {"id": urllib.parse.unquote(url.rstrip("/").rsplit("/", 1)[-1]), "titulo": campo("item--title"), "url": url,
+             "ubicacion": campo("item--location"), "publicado": None, "cierre": None, "descripcion": "", "sin_fechas": True}
+        if url.lower().endswith(".pdf"):
+            a["nota_radar"] = "Link = PDF del aviso (la página no tiene texto)."
+        else:
+            a["detalle"] = _detalle_h1
+        out.append(a)
+    return out
+
+
 # FAO: se lee la búsqueda del portal Taleo (la misma que usa su página), que trae todas las vacantes
 # abiertas con país, tipo de contrato y cierre. El RSS que se usaba antes traía solo las 11 últimas,
 # sin país ni cierre; por eso la FAO estuvo en "Solo aviso" hasta el 16/12/2026.

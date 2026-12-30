@@ -183,6 +183,14 @@ FUENTES = [
     F("Triple Jump", "triplejump", "Triple Jump", EMP, [FIN], lambda: P.recruitee("triplejump")),
     # Océanos, oficinas en Belice, Brasil, Chile, México y Perú (29/12/2026, encontrada por la Bandeja, OK de Lily)
     F("Oceana", "oceana", "Oceana", ONG, [NAT], lambda: P.adp("c636b4b1-9b8d-4e27-a0d2-6cdea1e0fdc6")),
+    # ONG y think tanks europeos (29/12/2026, tanda con Lily)
+    F("HALO Trust", "halotrust", "The HALO Trust", ONG, [DS], lambda: S.workable("the-halo-trust")),
+    F("Helvetas", "helvetas", "Helvetas", ONG, [DS, AGRO], S.helvetas),
+    F("HelpAge International", "helpage", "HelpAge International", ONG, [DS], S.helpage),
+    F("GI-TOC (Global Initiative Against Transnational Organized Crime)", "gitoc", "GI-TOC", INV, [DS], lambda: P.bamboohr("globalinitiative")),
+    F("Swisscontact", "swisscontact", "Swisscontact", FUN, [DS, AGRO], S.swisscontact),
+    F("International IDEA", "idea", "International IDEA", MUL, [DS], lambda: P.teamtailor("https://careers.idea.int/jobs.json")),
+    F("Malteser International", "malteser", "Malteser International", ONG, [DS], S.malteser),
     F("IWPR", "iwpr", "IWPR (Institute for War & Peace Reporting)", INV, [DS], lambda: _iwpr()),
     F("Humane World for Animals (ex Humane Society International)", "humaneworld", "Humane World for Animals", ONG, [AGRO], lambda: P.dayforce("humaneworld")),
     F("Oxfam Internacional (Secretariado)", "oxfam-int", "Oxfam Internacional", ONG, [DS], S.oxfam_int),

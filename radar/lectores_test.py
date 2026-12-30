@@ -170,5 +170,42 @@ class ZohoTest(unittest.TestCase):
         self.assertEqual((a["descripcion"].strip(), a["publicado"]), ('Remoto "Latinoamérica"', "2026-09-15"))
 
 
+class EuropeasTest(unittest.TestCase):
+    """ONG europeas con portal propio (29/12/2026)."""
+
+    def test_helvetas_lee_fecha_y_lugar(self):
+        pagina = """<div class="js-filter-form"></div><div class="listteaser listteaser--job"><span class="text-primary"> HONDURAS: Duyure </span>
+            <span class="text-grey"> 23. diciembre 2026 </span><a href="/es/honduras/empleos/Tecnico/a-WASH_job_15572"> Técnico/a WASH </a></div>"""
+        vacia = "Actualmente no hay vacantes."
+        with mock.patch.object(S, "bajar", side_effect=lambda u: pagina if "honduras" in u else vacia):
+            a, = S.helvetas()
+        self.assertEqual((a["id"], a["titulo"], a["paises"], a["publicado"]), ("15572", "Técnico/a WASH", ["Honduras"], "2026-12-23"))
+        with mock.patch.object(S, "bajar", return_value="otra página"), self.assertRaises(FalloFuente):
+            S.helvetas()
+
+    def test_helpage_lee_lugar_y_cierre(self):
+        pagina = """<section class="card-listing"><article><a href="https://www.helpage.org/vacancy/pm/" class="card-link">Project Manager</a>
+            <li class="x"><span>Location </span>Latin America</li><li class="x"><span>Closing date </span>08/01/2027</li></article>"""
+        with mock.patch.object(S, "bajar", return_value=pagina):
+            a, = S.helpage()
+        self.assertEqual((a["id"], a["ubicacion"], a["cierre"]), ("pm", "Latin America", "2027-01-08"))
+
+    def test_malteser_lee_el_pais(self):
+        pagina = """<tr role="row"><a href="de/job-offer-list/job-detail/Nurse-9.html">Nurse</a><p>National Position</p><p>America</p><p>Colombia</p></tr>"""
+        with mock.patch.object(S, "bajar", return_value=pagina):
+            a, = S.malteser()
+        self.assertEqual((a["id"], a["ubicacion"], radar.ubicar(a)[0]), ("9", "America, Colombia", ["Colombia"]))
+
+    def test_swisscontact_aviso_en_pdf(self):
+        fila = """<a target="_blank" href="https://www.swisscontact.org/x/TDR%20Cafe.pdf"><span class="item--location">Colombia, Colombia</span>
+            <div class="joblist__item--title">Psicosocial</div></a>"""
+        with mock.patch.object(S, "bajar_json", return_value={"results": fila, "pageCount": 1}):
+            a, = S.swisscontact()
+        self.assertEqual((a["id"], a["titulo"], a["ubicacion"]), ("TDR Cafe.pdf", "Psicosocial", "Colombia, Colombia"))
+        self.assertIn("PDF", a["nota_radar"])
+        with mock.patch.object(S, "bajar_json", return_value={"results": "", "pageCount": 2}), self.assertRaises(FalloFuente):
+            S.swisscontact()
+
+
 if __name__ == "__main__":
     unittest.main()

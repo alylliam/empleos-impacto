@@ -182,6 +182,15 @@ test('Recién publicadas: publicada hace 2 días o menos; sin fecha de publicaci
   const g = [V({ u: 'g1', o: 'Grande', fp: '2026-12-21' }), V({ u: 'g2', o: 'Grande', fp: '2026-12-21' }), V({ u: 'g3', o: 'Grande', fd: '2026-12-01' }), V({ u: 'c1', o: 'Chica', fp: '2026-12-19' })];
   assert.deepEqual(recienPublicadas(g, h).map(v => v.u), ['c1', 'g1', 'g2']);
 });
+test('Recién publicadas: se arma para el día hábil siguiente y sin las que cierran ese día o antes', async () => {
+  const { saleEl, cierraAntes } = await import('./linkedin.mjs');
+  assert.equal(saleEl('2026-12-31'), '2026-12-31'); // hasta el 31/12/2026, para el mismo día
+  assert.equal(saleEl('2027-01-01'), '2027-01-04'); // viernes: el lunes
+  assert.equal(saleEl('2027-01-04'), '2027-01-05');
+  assert.ok(cierraAntes('2027-01-05', '2027-01-04', '2027-01-05') && cierraAntes('2027-01-04', '2027-01-04', '2027-01-05'));
+  assert.ok(!cierraAntes('2027-01-06', '2027-01-04', '2027-01-05') && !cierraAntes(null, '2027-01-04', '2027-01-05'));
+  assert.ok(!cierraAntes('2026-12-30', '2026-12-30', '2026-12-30'));
+});
 test('Recién publicadas: lee la lista "Nunca ONU ni BID" de la skill y revisa los links', async () => {
   const { nuncaOnuNiBid, problema, muerto } = await import('./linkedin.mjs');
   const { readFileSync } = await import('node:fs');

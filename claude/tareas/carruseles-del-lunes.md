@@ -16,6 +16,9 @@ Reglas fijas (no esperes a que Lily las recuerde):
 - LUNES = el lunes siguiente a hoy. DOMINGO = LUNES + 6 días. Calcúlalas con `date` en la hora local del Mac.
 - La carpeta de salida es posts-linkedin/AA-MM-DD con la fecha del LUNES (el generador la arma solo con `--fecha LUNES` en formato AAAA-MM-DD).
 
+- Si en Drive ya está la carpeta AA-MM-DD/cierran de ese LUNES, o en posts-linkedin/AA-MM-DD ya hay slides-cierran, ese post ya se preparó antes (por ejemplo, por un feriado): dilo en una línea y termina sin hacer nada más.
+- El lugar de este post en la semana y su hora están en "Calendario fijo de publicaciones" de la skill.
+
 ## 2. Leer Notion (conector de Notion, modo "rows" con filtros, no SQL: la cuota SQL se comparte con el Radar)
 Base Vacantes: collection://89de640a-9552-465f-82f9-59ee24e9539e
 Estados publicados (los únicos que pueden ir): Nueva, Abierta, Cierra en 7 días, Cierra en 2 días. Nunca Por revisar, Descartar ni Cerrada.
@@ -52,6 +55,6 @@ Si la subida falla, deja todo en la carpeta local y dilo.
 Corto:
 - Link a la carpeta de Drive (o la ruta local si no se pudo subir).
 - Qué quedó en el carrusel, con el mismo número de la lista (A3 · cargo · organización).
-- Lo que Lily debe hacer: reemplazar [ESCRIBE AQUÍ TU FRASE] en el texto y programar el post para el lunes, subiendo las imágenes en orden.
+- Lo que Lily debe hacer: reemplazar [ESCRIBE AQUÍ TU FRASE] en el texto y programar el post para el lunes a la hora del calendario, subiendo las imágenes en orden.
 - Cualquier cosa que deba revisar (vacante dudosa, imagen que no te convenció).
 No publiques nada en LinkedIn.

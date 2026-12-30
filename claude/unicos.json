@@ -151,6 +151,11 @@
         "_CIERRE_CLARO = "
       ],
       "prueba": "radar/cierre_test.py"
+    },
+    {
+      "dato": "Calendario fijo de LinkedIn (tema de cada día, horas y rotación)",
+      "lugar": ["claude/skills/post-vacante-linkedin/SKILL.md"],
+      "huellas": ["## Calendario fijo de publicaciones"]
     }
   ]
 }

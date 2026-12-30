@@ -46,6 +46,7 @@ Carpeta del proyecto: /Users/lilliam/Documents/LYL/Claude-Job Board (el repo est
 2. **Las 4 preguntas:** qué está repetido, qué está viejo, qué se contradice y qué riesgos hay.
 3. **Registro:** filas de `repo/claude/unicos.json` que ya no sirven o datos que deberían tener fila. Propón, no cambies.
 4. **Mapa de procesos:** el artifact que nombra `mapa-procesos/LEEME.txt`. Guarda una copia de la versión actual en `archivo/mapa-procesos-AAAA-MM-DD.html` y crea una versión nueva con lo de hoy.
+   - Solo el 5/2/2027: revisa el "Calendario fijo de publicaciones" de la skill post-vacante-linkedin. En Brevo (solo lectura), el campo ORIGEN dice de qué post llegó cada suscriptor. Dile a Lily qué temas trajeron suscriptores y si conviene bajar de dos posts por día. Después de esa fecha, borra esta línea con su OK.
 5. **Hasta 3 mejoras**, ordenadas por cuánto ayudan a sumar suscriptores reales (el dato rector). Van como las preguntas del mensaje.
 
 ## 3. Anotar y contar

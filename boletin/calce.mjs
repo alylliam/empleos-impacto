@@ -91,6 +91,8 @@ export function enChile(f = new Date()) {
 }
 // Fechas "AAAA-MM-DD".
 export const restar = (f, d) => new Date(Date.parse(f + 'T12:00:00Z') - d * 86400000).toISOString().slice(0, 10);
+// El día hábil que sigue (lunes a viernes; no mira feriados). El post "Recién publicadas" se arma hoy y sale ese día.
+export const siguienteHabil = f => { const d = new Date(f + 'T12:00:00Z').getUTCDay(); return restar(f, d === 5 ? -3 : d === 6 ? -2 : -1); };
 export const lunesDe = f => restar(f, (new Date(f + 'T12:00:00Z').getUTCDay() + 6) % 7);
 // El semanal sale el lunes. Si ese día no salió o quedó alguien pendiente, sigue tocando hasta que se complete.
 export const tocaSemanal = (estado, hoy) => estado.ultimoLunes < lunesDe(hoy);

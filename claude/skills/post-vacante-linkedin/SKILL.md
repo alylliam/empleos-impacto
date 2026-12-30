@@ -31,11 +31,32 @@ Decisión de Lily (3/12/2026): en LinkedIn nunca van vacantes de la ONU ni del B
 - Excluye las vacantes con Tipo de organización "ONU" o "Multilateral / Banco de Desarrollo".
 - Por si el tipo viene vacío o mal puesto, excluye también las que en Empresa/Organización digan: ONU, UN, Naciones Unidas, United Nations, PNUD, UNDP, PNUMA, UNEP, UNICEF, UNESCO, OIM, IOM, OMM, WMO, FAO, PMA, WFP, OIT, ILO, OPS, PAHO, OMS, WHO, CEPAL, ECLAC, ONU Mujeres, UN Women, ITC, BID, IDB, BID Invest, BID Lab o IDB Lab.
 
+## Calendario fijo de publicaciones (única copia)
+
+Elegido por Lily el 29/12/2026; empieza el lunes 4/1/2027. Dos posts por día, a las **7:00** y a las **14:00 de Nicaragua**. Lily los deja programados uno o dos días antes; nadie más publica.
+
+| Día | 7:00 | 14:00 | Para qué sirve |
+|---|---|---|---|
+| Lunes | Recién publicadas | **Cierran esta semana** | Urgencia: razón para entrar hoy |
+| Martes | Recién publicadas | **Vacantes por país**: México, Colombia, Perú, Centroamérica, Brasil | La gente lo comparte con su red local |
+| Miércoles | Recién publicadas | **Remotas** una semana, **por profesión** la otra | Llega a toda la región |
+| Jueves | Recién publicadas | **Conoce el sector**: dato del mes, organizaciones poco conocidas o una pregunta | Conversación y comentarios |
+| Viernes | Recién publicadas | **La semana en números** + invitación al boletín | Suscriptores, la meta principal |
+
+- **Quién lo prepara:** Recién publicadas, GitHub cada mañana para el día hábil siguiente. El tema del lunes, la tarea `carruseles-del-lunes` (viernes). Los demás, la tarea `linkedin-temas`: el lunes los del martes y miércoles, y el miércoles los del jueves y viernes.
+- **Martes:** 5/1 México; 12/1 **no hay país** (lanzamiento del boletín, desde el perfil de Lily); 19/1 Colombia; 26/1 Perú; 2/2 Centroamérica; 9/2 Brasil (en portugués). Después se repite el orden. Si un país no tiene 4 vacantes buenas sin publicar, pasa el siguiente.
+- **Miércoles:** 6/1 por profesión, 13/1 remotas, y se alternan. La profesión es la que tenga más vacantes buenas esa semana, sin repetir la anterior.
+- **Jueves de enero:** 7/1 "¿Por qué creé Empleos con Impacto?" (lo escribe Lily, desde su perfil); 14/1 dato del mes; 21/1 pregunta; 28/1 organizaciones poco conocidas. Desde febrero, cada mes: un dato, unas organizaciones y una pregunta; si hay un jueves más, otra pregunta.
+- **Dato del mes:** sobre las organizaciones que contratan. A Lily no le gustaron los de plazo para postular, inglés, modalidad ni país (29/12/2026). Idea para enero, sin su OK todavía: cuántas organizaciones tienen una sola vacante abierta (29 de 63 el 29/12, sin ONU ni BID).
+- **La semana en números:** los números se calculan ese día con `vacantes.json` y el texto dice "últimos 7 días" y que son de empleosconimpacto.com. Siempre termina con la invitación al boletín.
+- Nunca un post dedicado a una sola organización que no pague (Lily, 28/12/2026).
+- **Revisión:** viernes 5/2/2027, en la tarea `mejora-continua`: qué posts trajeron suscriptores y si dos por día es demasiado.
+
 ## Cuando Lily pide ideas de posts
 
 Si pregunta "qué posts podemos hacer", "propuestas de posts" o algo parecido:
-1. Mira primero qué hay ya preparado para esa fecha en `posts-linkedin/AA-MM-DD/` y revisa que sus vacantes sigan en el sitio.
-2. **Una vez al mes, incluye entre las ideas el post de organizaciones** (Lily, 21/12/2026). Toca si en `posts-linkedin/` ninguna carpeta del mes (`AA-MM-*`) tiene un `entrada-organizaciones*.json`. Si ya hay uno este mes, no lo propongas; si ella lo pide igual, hazlo. No hay tarea automática: solo se propone cuando Lily pregunta.
+1. Mira primero qué toca en el calendario fijo y qué hay ya preparado para esa fecha en `posts-linkedin/AA-MM-DD/` y revisa que sus vacantes sigan en el sitio.
+2. **El post de organizaciones va una vez al mes**, un jueves del calendario (Lily, 29/12/2026). Toca si en `posts-linkedin/` ninguna carpeta del mes (`AA-MM-*`) tiene un `entrada-organizaciones*.json`. Si ya hay uno este mes, no lo propongas; si ella lo pide igual, hazlo. Lo propone la tarea `linkedin-temas`; también inclúyelo si Lily pregunta por ideas.
 
 ## Post de organizaciones (mensual)
 
@@ -60,7 +81,7 @@ Diseño fijo: pergamino; franja con la foto del tema (sale de `ESTILO_TEMA` en `
 | Post de una sola vacante | `--formato post` | una carpeta por vacante con post.png y texto.txt |
 | Post diario "Recién publicadas" | `--formato recien --imagen <ruta>.png` | el texto por la consola y la imagen de una slide en esa ruta (sin `--imagen`, solo el texto) |
 
-**"Recién publicadas"** (21/12/2026): post diario con texto y una imagen de una sola slide (la imagen, desde el 22/12/2026), sin frase de Lily (la primera línea es "Recién publicadas · fecha"). No se arma a mano: cada mañana GitHub lo arma (`boletin/linkedin.mjs`, que lee la lista "Nunca ONU ni BID" de esta skill) y la Mac lo deja en Drive (LinkedIn/AA-MM-DD/recien-publicadas/recien-publicadas.txt y recien-publicadas.png) para que Lily lo suba.
+**"Recién publicadas"** (21/12/2026): post diario con texto y una imagen de una sola slide (la imagen, desde el 22/12/2026), sin frase de Lily (la primera línea es "Recién publicadas · fecha"). No se arma a mano: cada mañana GitHub lo arma **para el día hábil siguiente** (desde el 1/1/2027; el viernes, el del lunes; sin las que cierran ese día o antes) (`boletin/linkedin.mjs`, que lee la lista "Nunca ONU ni BID" de esta skill) y la Mac lo deja en Drive (LinkedIn/AA-MM-DD/recien-publicadas/recien-publicadas.txt y recien-publicadas.png) para que Lily lo programe. AA-MM-DD es el día en que sale el post.
 
 Diseño de la imagen (aprobado por Lily el 22/12/2026): pergamino, líneas finas, el tema escrito en verde a la derecha y su color en una franja lisa pegada al borde izquierdo; cada vacante lleva organización, lugar, modalidad y cierre. **Sin** foto, pastillas, cuadros ni degradados (Lily: "se ve muy IA"). Si los títulos son largos, la letra se achica sola.
 

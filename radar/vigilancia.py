@@ -85,6 +85,13 @@ PAGINAS = [
     # ONG europeas (29/12/2026, tanda con Lily)
     ("Diakonia", "diakonia", "https://www.diakonia.se/en/about-us/job-opportunities/", ONG, ["Desarrollo Social"], None),
     ("We Effect", "weeffect", "https://www.weeffect.org/jobs-announcements/", ONG, ["Desarrollo Social", "Agro"], None),
+    # Organizaciones remotas y con equipo en LATAM (29/12/2026, tanda con Lily)
+    ("Tor Project", "torproject", "https://www.torproject.org/about/jobs/", ONG, ["Desarrollo Social"], None),
+    ("The Engine Room", "engineroom", "https://www.theengineroom.org/jobs/", ONG, ["Desarrollo Social"], None),
+    ("Global Voices", "globalvoices", "https://globalvoices.org/about/jobs/", ONG, ["Desarrollo Social"], None),
+    ("Open Earth Foundation", "openearth", "https://www.openearth.org/careers", ONG, ["Clima"], None),
+    ("ITDP (Institute for Transportation and Development Policy)", "itdp", "https://itdp.org/careers/", ONG, ["Clima", "Desarrollo Social"], None),
+    ("Nia Tero", "niatero", "https://www.niatero.org/careers", ONG, ["Naturaleza", "Desarrollo Social"], None),
 ]
 
 _EMPLEO = re.compile(

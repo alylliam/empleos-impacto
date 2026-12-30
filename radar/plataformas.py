@@ -142,6 +142,35 @@ def recruitee(cuentas):
     return out
 
 
+def pinpoint(dominio):
+    """Pinpoint no dice cuándo se publicó; en las remotas el lugar es la sede."""
+    out = []
+    for j in bajar_json("https://%s/postings.json" % dominio)["data"]:
+        l = j.get("location") or {}
+        remoto = j.get("workplace_type") == "remote"
+        cuerpo = " ".join(j.get(k) or "" for k in ("description", "key_responsibilities", "skills_knowledge_expertise", "benefits"))
+        out.append({
+            "id": str(j["id"]), "titulo": j.get("title"), "url": j.get("url"),
+            "ubicacion": ", ".join(filter(None, [l.get("city"), l.get("province")])) + (" (remote)" if remoto else ""),
+            "remoto": remoto, "publicado": None, "cierre": fecha_iso(j.get("deadline_at")), "descripcion": texto(cuerpo, LARGO),
+        })
+    return out
+
+
+def jobsoid(empresa):
+    out = []
+    for j in bajar_json("https://%s.jobsoid.com/api/v1/jobs" % empresa):
+        l = j.get("location") or {}
+        remoto = "remote" in (j.get("type") or "").lower()
+        out.append({
+            "id": str(j["id"]), "titulo": j.get("title"), "url": j.get("hostedUrl"),
+            "ubicacion": ", ".join(dict.fromkeys(filter(None, [l.get("title"), l.get("country")]))) + (" (remote)" if remoto else ""),
+            "remoto": remoto, "publicado": fecha_iso(j.get("postedDate")), "cierre": fecha_iso(j.get("closingDate")),
+            "descripcion": texto(j.get("description"), LARGO),
+        })
+    return out
+
+
 def ultipro(base):
     """UKG (UltiPro): lee solo las vacantes DESTACADAS, que vienen dentro de la página del tablero (decisión de Lily, 21/12/2026).
     La lista completa está en */JobBoardView, que el robots.txt de recruiting.ultipro.com prohíbe: no usarla. */JobBoard/ sí lo permite.
@@ -349,10 +378,11 @@ def bamboohr(sub):
         loc = j.get("location") or {}
         ats = j.get("atsLocation") or {}
         ubic = ", ".join(filter(None, [loc.get("city"), loc.get("state"), ats.get("city"), ats.get("state"), ats.get("country")]))
+        remoto = bool(j.get("isRemote")) or str(j.get("locationType")) == "1"  # 1 = remoto; isRemote suele venir vacío
         aviso = {
             "id": str(j["id"]), "titulo": j.get("jobOpeningName"),
             "url": "https://%s.bamboohr.com/careers/%s" % (sub, j["id"]),
-            "ubicacion": ubic + (" (remote)" if j.get("isRemote") else ""), "remoto": bool(j.get("isRemote")),
+            "ubicacion": ubic + (" (remote)" if remoto else ""), "remoto": remoto,
             "publicado": None, "cierre": None, "descripcion": "",
         }
         aviso["detalle"] = _bamboo_detalle(sub, j["id"])

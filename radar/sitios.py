@@ -571,6 +571,20 @@ def rss(url):
     return out
 
 
+def gaia():
+    """Su RSS de vacantes trae el lugar aparte. La ID es el número de la entrada: el link cambia de forma."""
+    raiz = ET.fromstring(bajar("https://www.no-burn.org/?feed=job_feed").encode("utf-8"))
+    out = []
+    for it in raiz.iter("item"):
+        num = re.search(r"[?&]p=(\d+)", it.findtext("guid") or "")
+        desc = texto(it.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or it.findtext("description"), LARGO)
+        lugar = texto(it.findtext("{https://www.no-burn.org}location"))
+        out.append({"id": num.group(1) if num else None, "titulo": texto(it.findtext("title")), "url": (it.findtext("link") or "").strip(),
+                    "ubicacion": lugar, "remoto": "remote" in lugar.lower(), "publicado": fecha_iso(it.findtext("pubDate")),
+                    "cierre": None, "descripcion": desc})
+    return out
+
+
 def gupy(sub):
     t = bajar("https://%s.gupy.io/" % sub)
     m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', t, re.S)

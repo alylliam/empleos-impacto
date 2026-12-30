@@ -248,5 +248,38 @@ class EuropeasTest(unittest.TestCase):
             S.proforest()
 
 
+class TandaRemotasTest(unittest.TestCase):
+    def test_bamboohr_reconoce_la_remota_sin_lugar(self):
+        lista = {"result": [{"id": "67", "jobOpeningName": "Senior Manager", "location": {"city": None}, "atsLocation": {"country": None},
+                             "isRemote": None, "locationType": "1"},
+                            {"id": "68", "jobOpeningName": "Analyst", "location": {"city": "Berlin"}, "isRemote": None, "locationType": "0"}]}
+        with mock.patch.object(P, "bajar_json", return_value=lista):
+            a, b = P.bamboohr("witness")
+        self.assertEqual((a["remoto"], radar.ubicar(a)), (True, ([], "remoto")))
+        self.assertEqual((b["remoto"], b["ubicacion"]), (False, "Berlin"))
+
+    def test_pinpoint_remota_figura_en_la_sede(self):
+        d = {"data": [{"id": "6", "title": "Campaigner", "url": "https://x/en/postings/a", "workplace_type": "remote", "benefits": None,
+                       "deadline_at": "2027-01-04T23:59:59-05:00", "description": "<div>Texto</div>", "location": {"city": "Washington", "province": "DC"}}]}
+        with mock.patch.object(P, "bajar_json", return_value=d):
+            a, = P.pinpoint("x")
+        self.assertEqual((a["id"], a["cierre"], a["descripcion"], radar.ubicar(a)[1]), ("6", "2027-01-04", "Texto", "remoto_fuera"))
+
+    def test_jobsoid_lee_lugar_y_fechas(self):
+        d = [{"id": 1, "title": "Program Manager", "hostedUrl": "https://x/j/1", "type": "Full Time, Fully Remote", "description": "Texto",
+              "postedDate": "2026-12-09T07:16:53.453", "closingDate": "2027-01-08T00:00:00", "location": {"title": "Bogotá", "country": "Colombia"}}]
+        with mock.patch.object(P, "bajar_json", return_value=d):
+            a, = P.jobsoid("x")
+        self.assertEqual((a["publicado"], a["cierre"], a["remoto"], radar.ubicar(a)[0]), ("2026-12-09", "2027-01-08", True, ["Colombia"]))
+
+    def test_gaia_usa_el_lugar_del_rss(self):
+        x = """<rss xmlns:job_listing="https://www.no-burn.org"><channel><item><title>Officer</title><link>https://www.no-burn.org/job/officer/</link>
+            <guid>https://www.no-burn.org/?post_type=job_listing&amp;p=150002</guid><pubDate>Thu, 10 Dec 2026 03:42:35 +0000</pubDate>
+            <description>GAIA works in Latin America</description><job_listing:location>Philippines</job_listing:location></item></channel></rss>"""
+        with mock.patch.object(S, "bajar", return_value=x):
+            a, = S.gaia()
+        self.assertEqual((a["id"], a["ubicacion"], radar.ubicar(a)[1]), ("150002", "Philippines", None))
+
+
 if __name__ == "__main__":
     unittest.main()

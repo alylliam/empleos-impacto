@@ -204,6 +204,18 @@ FUENTES = [
     F("Aldeas Infantiles SOS Colombia", "aldeas-co", "Aldeas Infantiles SOS Colombia", ONG, [DS], S.aldeas_colombia, pais="Colombia"),
     F("Aldeas Infantiles SOS México", "aldeas-mx", "Aldeas Infantiles SOS México", ONG, [DS], S.aldeas_mexico, pais="México"),
     F("Aldeas Infantiles SOS Uruguay", "aldeas-uy", "Aldeas Infantiles SOS Uruguay", ONG, [DS], lambda: S.hiringroom("aldeasinfantilesuy", "Uruguay"), pais="Uruguay"),
+    # Organizaciones remotas y con oficinas en LATAM (29/12/2026, tanda con Lily)
+    F("GiveDirectly", "givedirectly", "GiveDirectly", ONG, [DS], lambda: P.greenhouse("givedirectly")),
+    F("WITNESS", "witness", "WITNESS", ONG, [DS], lambda: P.bamboohr("witness")),
+    F("Terraformation", "terraformation", "Terraformation", EMP, [NAT, CLIMA], lambda: P.lever("Terraformation")),
+    F("ClimateWorks Foundation", "climateworks", "ClimateWorks Foundation", FUN, [CLIMA], lambda: S.workable("489687")),
+    F("Co-Impact", "coimpact", "Co-Impact", FUN, [DS], lambda: P.jobsoid("co-impact")),
+    F("HOT (Humanitarian OpenStreetMap Team)", "hotosm", "Humanitarian OpenStreetMap Team (HOT)", ONG, [DS, CLIMA], lambda: P.bamboohr("hotosm")),
+    F("GAIA (Global Alliance for Incinerator Alternatives)", "gaia", "GAIA", ONG, [CLIMA, NAT], S.gaia),
+    F("Rethink Priorities", "rethink", "Rethink Priorities", INV, [DS, AGRO], lambda: P.pinpoint("careers.rethinkpriorities.org")),
+    F("ICCT (International Council on Clean Transportation)", "icct", "ICCT", INV, [CLIMA], lambda: P.bamboohr("icct")),
+    F("Blue Ventures", "blueventures", "Blue Ventures", ONG, [NAT], lambda: P.teamtailor("https://careers.blueventures.org/jobs.json")),
+    F("EarthRights International", "earthrights", "EarthRights International", ONG, [NAT, DS], lambda: P.bamboohr("earthrightsinternational")),
 
     # --- C. ONU (solo en la tarde) ---
     F("ONU (careers.un.org)", "onu", "Naciones Unidas", ONU, [DS], S.onu, onu=True),

@@ -206,6 +206,47 @@ class EuropeasTest(unittest.TestCase):
         with mock.patch.object(S, "bajar_json", return_value={"results": "", "pageCount": 2}), self.assertRaises(FalloFuente):
             S.swisscontact()
 
+    def test_talentclue_no_pide_los_avisos_viejos(self):
+        fila = """<tr class="odd"><td><a href="https://careers.talentclue.com/es/node/%d/4590/modal">Puesto</a></td><td>X</td>
+            <td>Lima</td><td>-</td><td>Perú</td><td>Y</td> </tr>"""
+        pedidos = []
+
+        def bajar(u):
+            if "jsoffers" in u:
+                return "company-jobs-widget-table" + "".join(fila % n for n in (10, 30, 20))
+            pedidos.append(u)
+            return '"datePosted":"%s"' % (S.hoy().isoformat() if "/30/" in u else "2020-01-01")
+        with mock.patch.object(S, "bajar", side_effect=bajar), mock.patch.object(S, "PAUSA_TALENTCLUE", 0):
+            avisos = S.talentclue("abc")
+            for a in avisos:
+                a["detalle"](a)
+        self.assertEqual([(a["id"], a["publicado"]) for a in avisos], [("30", S.hoy().isoformat()), ("20", "2020-01-01"), ("10", "2020-01-01")])
+        self.assertEqual((len(pedidos), avisos[0]["ubicacion"]), (2, "Lima, Perú"))
+
+    def test_pbi_sin_voluntariado(self):
+        fila = """<div class="views-row"><time datetime="2026-12-29T17:04:01+00:00"></time><h4 class="x"><a href="https://peacebrigades.org/en/publications/%s">%s</a></h4>
+            <p>Based in PBI's Office in CDMX</p></div>"""
+        pagina = "view-publications-listing" + fila % ("gso", "Vacancy: Security Officer") + fila % ("v", "Field Volunteering | PBI Guatemala")
+        with mock.patch.object(S, "bajar", return_value=pagina):
+            a, = S.pbi()
+        self.assertEqual((a["titulo"], a["publicado"], radar.ubicar(a)[0]), ("Security Officer", "2026-12-29", ["México"]))
+
+    def test_entreculturas_salta_los_vencidos(self):
+        aviso = """<div class="wp-block-theme-blocks-accordion" data-expiration-date="%s"><h4 class="accordion-toggle">Técnica en Paraguay</h4>
+            <a href="https://entreculturas.factorial.es/job_posting/%d">Inscríbete</a></div>"""
+        with mock.patch.object(S, "bajar", return_value="Ofertas de empleo" + aviso % ("2020-01-01T00:00:00", 1) + aviso % ("2999-01-01T00:00:00", 2)):
+            a, = S.entreculturas()
+        self.assertEqual((a["id"], a["cierre"], radar.ubicar(a)[0]), ("2", "2999-01-01", ["Paraguay"]))
+
+    def test_proforest_lee_el_lugar(self):
+        pagina = """Ofertas de empleo<div class="record"><h3><a href="/es/quienes-somos/unete-a-nuestro-equipo/article/analista/">Analista</a></h3>
+            <strong>Bogotá, Colombia</strong></div>"""
+        with mock.patch.object(S, "bajar", return_value=pagina):
+            a, = S.proforest()
+        self.assertEqual((a["id"], a["ubicacion"]), ("analista", "Bogotá, Colombia"))
+        with mock.patch.object(S, "bajar", return_value="otra"), self.assertRaises(FalloFuente):
+            S.proforest()
+
 
 if __name__ == "__main__":
     unittest.main()

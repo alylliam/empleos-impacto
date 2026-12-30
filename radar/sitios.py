@@ -8,7 +8,7 @@ import urllib.parse
 from datetime import timedelta
 import xml.etree.ElementTree as ET
 
-from util import (LARGO, FalloFuente, bajar, bajar_json, fecha_iso, fecha_texto, texto, paises_en, menciona_region, hoy)
+from util import (DIAS_MAX, LARGO, FalloFuente, bajar, bajar_json, dias_desde, fecha_iso, fecha_texto, texto, paises_en, menciona_region, hoy)
 from plataformas import _json, _sesion, aviso_idealist, cierre_claro, cierre_en_texto
 
 try:
@@ -932,6 +932,102 @@ def swisscontact():
         else:
             a["detalle"] = _detalle_h1
         out.append(a)
+    return out
+
+
+_TALENTCLUE_TURNO = threading.Lock()
+PAUSA_TALENTCLUE = 10  # segundos entre avisos: lo pide su robots.txt y responde 429 si se va más rápido
+
+
+def talentclue(empresa):
+    """Bolsas de Talent Clue. La lista no trae fechas: están dentro de cada aviso, que se lee de a uno y con pausa.
+    Los números de aviso van en orden: cuando uno ya pasó los días del Radar, los de número menor no se piden."""
+    t = bajar("https://careers.talentclue.com/es/company/%s/jsoffers/modal?op=1" % empresa)
+    if "company-jobs-widget-table" not in t:
+        raise FalloFuente("Talent Clue cambió su lista de avisos")
+    corte = {"id": 0, "fecha": None}
+
+    def detalle(a):
+        with _TALENTCLUE_TURNO:
+            if int(a["id"]) < corte["id"]:
+                a["publicado"] = corte["fecha"]
+                return
+            time.sleep(PAUSA_TALENTCLUE)
+            d = bajar(a["url"])
+        m = re.search(r'"datePosted"\s*:\s*"(\d{4}-\d\d-\d\d)', d)
+        a["publicado"] = m.group(1) if m else None
+        i = d.find("Descripción de la oferta")
+        a["descripcion"] = texto(d[max(i, 0):], LARGO)
+        a["cierre"] = cierre_en_texto(a["descripcion"])
+        if not m:
+            a["nota_radar"] = "El aviso no dice cuándo se publicó: revisar en el texto que siga abierto."
+        elif dias_desde(m.group(1)) > DIAS_MAX and int(a["id"]) > corte["id"]:
+            corte.update(id=int(a["id"]), fecha=m.group(1))
+
+    out = []
+    for fila in re.findall(r'<tr class="(?:odd|even)">(.*?)</tr>', t, re.S):
+        c = re.findall(r"<td[^>]*>(.*?)</td>", fila, re.S)
+        m = re.search(r'href="([^"]+/node/(\d+)/[^"]*)"', fila)
+        if m and len(c) > 4:
+            lugar = [x for x in (texto(c[2]), texto(c[4])) if x and x != "-"]
+            out.append({"id": m.group(2), "titulo": texto(c[0]), "url": m.group(1), "ubicacion": ", ".join(lugar),
+                        "publicado": None, "cierre": None, "descripcion": "", "detalle": detalle})
+    return sorted(out, key=lambda a: -int(a["id"]))
+
+
+def proforest():
+    raiz = "https://www.proforest.net"
+    t = bajar(raiz + "/es/quienes-somos/unete-a-nuestro-equipo/")
+    if "unete-a-nuestro-equipo" not in t or "Ofertas de empleo" not in t:
+        raise FalloFuente("Proforest cambió su página de vacantes")
+    out = []
+    for b in t.split('<div class="record">')[1:]:
+        m = re.search(r'<h3><a href="([^"]+/article/([^"/]+)/?)"[^>]*>(.*?)</a>', b, re.S)
+        lugar = re.search(r"<strong>(.*?)</strong>", b, re.S)
+        if m:
+            out.append({"id": m.group(2), "titulo": texto(m.group(3)), "url": raiz + m.group(1), "ubicacion": texto(lugar.group(1)) if lugar else "",
+                        "publicado": None, "cierre": None, "descripcion": "", "sin_fechas": True, "detalle": _detalle_h1})
+    return out
+
+
+def pbi():
+    """Peace Brigades International. El voluntariado y los puestos del consejo (sin sueldo) quedan fuera."""
+    t = bajar("https://peacebrigades.org/en/get-involved/opportunities")
+    if "view-publications-listing" not in t:
+        raise FalloFuente("PBI cambió su página de oportunidades")
+    out = []
+    for b in t.split('<div class="views-row">')[1:]:
+        m = re.search(r'<h4[^>]*><a href="([^"]+/publications/([^"/]+))"[^>]*>(.*?)</a>', b, re.S)
+        if not m or re.search(r"(?i)volunt|international council", texto(m.group(3))):
+            continue
+        fecha = re.search(r'<time datetime="([^"]+)"', b)
+        resumen = texto(b[m.end():])
+        # El lugar solo sale en el resumen: "based in PBI's Office in CDMX"
+        out.append({"id": m.group(2), "titulo": re.sub(r"(?i)^vacancy:\s*", "", texto(m.group(3))), "url": urllib.parse.urljoin("https://peacebrigades.org", m.group(1)),
+                    "ubicacion": resumen.replace("CDMX", "Ciudad de México, México")[:200], "publicado": fecha_iso(fecha.group(1)) if fecha else None,
+                    "cierre": None, "descripcion": resumen, "detalle": _detalle_h1})
+    return out
+
+
+def entreculturas():
+    """Todos los avisos están en la misma página; los que ya vencieron siguen en el código, escondidos."""
+    pagina = "https://www.entreculturas.org/unete-al-equipo/"
+    t = bajar(pagina)
+    if "Ofertas de empleo" not in t:
+        raise FalloFuente("Entreculturas cambió su página de empleo")
+    out = []
+    for b in re.split(r'<div class="wp-block-theme-blocks-accordion"', t)[1:]:
+        titulo = re.search(r'accordion-toggle">(.*?)</h4>', b, re.S)
+        vence = re.search(r'data-expiration-date="(\d{4}-\d\d-\d\d)', b)
+        link = re.search(r'https://entreculturas\.factorial\.es/[^"]+?(\d+)"', b)
+        if not titulo or not link or (vence and vence.group(1) < hoy().isoformat()):
+            continue
+        antes = re.search(r'accordion-pretitle">(.*?)</span>', b, re.S)
+        cuerpo = texto("<div" + b, LARGO)
+        lugar = re.search(r"Lugar de trabajo:\s*([^\n]+)", cuerpo)
+        out.append({"id": link.group(1), "titulo": texto(titulo.group(1)), "url": link.group(0)[:-1],
+                    "ubicacion": lugar.group(1)[:120] if lugar else (texto(antes.group(1)) if antes else ""), "publicado": None,
+                    "cierre": vence.group(1) if vence else None, "descripcion": cuerpo, "sin_fechas": True})
     return out
 
 

@@ -32,6 +32,7 @@ ESPERAS_429 = (30, 60)
 
 # Largo máximo del texto de un aviso al leerlo. El Radar lo revisa completo (modalidad) y después
 # le pasa a Claude solo el comienzo.
+DIAS_MAX = 15  # antigüedad máxima de publicación de una vacante
 LARGO = 20000
 
 

@@ -25,7 +25,7 @@ from datetime import datetime
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 
-from util import (CHILE, FalloFuente, dias_desde, es_remoto, estado_http, hoy, menciona_region, modalidad_sugerida, norm, pistas_modalidad,
+from util import (CHILE, DIAS_MAX, FalloFuente, dias_desde, es_remoto, estado_http, hoy, menciona_region, modalidad_sugerida, norm, pistas_modalidad,
                   paises_en, region_de)
 from fuentes import ALIAS_PREFIJO, FUENTES
 import calidad
@@ -34,7 +34,6 @@ import notion
 import vigilancia
 from bloqueadas import FUENTES_MAC, PAGINAS_MAC
 
-DIAS_MAX = 15            # antigüedad máxima de publicación
 SALIDA = os.path.join(AQUI, "salida")
 
 

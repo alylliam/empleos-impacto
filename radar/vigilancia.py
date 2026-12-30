@@ -82,6 +82,9 @@ PAGINAS = [
     ("Instituto 25A (I25A)", "i25a", "https://i25a.gt/convocatorias/", ONG, ["Desarrollo Social"], "Guatemala"),
     # Marca cada puesto como abierto o cerrado, sin fechas ni links propios (21/12/2026, decisión de Lily)
     ("Aldeas Infantiles SOS Ecuador", "aldeas-ec", "https://aldeasinfantiles.org.ec/aldeas-infantiles-ecuador/contactanos/bolsa-de-empleo/", ONG, ["Desarrollo Social"], "Ecuador"),
+    # ONG europeas (29/12/2026, tanda con Lily)
+    ("Diakonia", "diakonia", "https://www.diakonia.se/en/about-us/job-opportunities/", ONG, ["Desarrollo Social"], None),
+    ("We Effect", "weeffect", "https://www.weeffect.org/jobs-announcements/", ONG, ["Desarrollo Social", "Agro"], None),
 ]
 
 _EMPLEO = re.compile(

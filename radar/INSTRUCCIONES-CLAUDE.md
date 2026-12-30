@@ -79,7 +79,9 @@ En estos casos País queda vacío (no uses "Remoto sin país específico"). Si l
 
 **Antes de cargar, verifica la ubicación real en la `descripcion`**: busca "Location", "Based in", "Duty station", "Lugar", "must be authorized to work in" o similares. Si la descripción dice otro lugar que `paises` (por ejemplo, Estados Unidos), manda la descripción: si queda fuera de LATAM, va a Descartadas con Motivo "Fuera de LATAM".
 
-Pistas que trae cada candidata: `motivo_ubicacion` (latam / region / remoto), `posible_no_empleo` (palabra sospechosa en el título), `alerta`, `publicacion_aproximada`, `modalidad_sugerida` y `modalidad_razon` (ver "Modalidad"), `pistas_modalidad` (frases del aviso **completo** que hablan de remoto, híbrido o presencial; `descripcion` trae solo el comienzo), `descripcion`. Lee la descripción para decidir; no inventes nada que no esté ahí.
+**Remotas que la lista pone en otro país** (Lily, 29/12/2026): si el portal dice, por ejemplo, "Ghana" o "Londres" pero el cargo es remoto, el Radar lee el aviso y solo la trae si el texto deja postular desde LATAM, las Américas o cualquier lugar (`acepta_latam` en `radar/util.py`). Llegan con `motivo_ubicacion` = `remoto_fuera` y la frase del aviso en `nota_radar`. Decide la Región con la tabla de arriba, según esa frase y no según el país de la lista; País queda vacío. Si nombra LATAM junto con otras regiones, la Región es Global. Si al leerla ves que la frase habla de otra cosa y no de quién puede postular, va a Descartadas, "Fuera de LATAM".
+
+Pistas que trae cada candidata: `motivo_ubicacion` (latam / region / remoto / remoto_fuera), `posible_no_empleo` (palabra sospechosa en el título), `alerta`, `publicacion_aproximada`, `modalidad_sugerida` y `modalidad_razon` (ver "Modalidad"), `pistas_modalidad` (frases del aviso **completo** que hablan de remoto, híbrido o presencial; `descripcion` trae solo el comienzo), `descripcion`. Lee la descripción para decidir; no inventes nada que no esté ahí.
 
 ### Modalidad
 

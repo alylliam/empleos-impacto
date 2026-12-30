@@ -25,7 +25,7 @@ from datetime import datetime
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 
-from util import (CHILE, DIAS_MAX, FalloFuente, dias_desde, es_remoto, estado_http, hoy, menciona_region, modalidad_sugerida, norm, pistas_modalidad,
+from util import (CHILE, DIAS_MAX, FalloFuente, acepta_latam, dias_desde, es_remoto, estado_http, hoy, menciona_region, modalidad_sugerida, norm, pistas_modalidad,
                   paises_en, region_de)
 from fuentes import ALIAS_PREFIJO, FUENTES
 import calidad
@@ -156,7 +156,8 @@ def remoto_sin_lugar(ubic):
 
 
 def ubicar(a, fuente=None):
-    """Devuelve (paises, motivo) donde motivo es 'latam', 'remoto', 'region' o None (fuera)."""
+    """Devuelve (paises, motivo) donde motivo es 'latam', 'remoto', 'region', 'revisar' (decide el detalle),
+    'remoto_fuera' (remota que figura en otro país: decide lo que diga el aviso) o None (fuera)."""
     fuente = fuente or {}
     base = " ".join(filter(None, [a.get("ubicacion"), a.get("titulo")]))
     paises = a.get("paises") or paises_en(base)
@@ -173,6 +174,8 @@ def ubicar(a, fuente=None):
         return [], "revisar"  # se decide con el detalle
     if fuente.get("americas"):
         return [], "region"
+    if (a.get("remoto") or es_remoto(base)) and (a.get("detalle") or a.get("descripcion")):
+        return [], "remoto_fuera"
     return [], None
 
 
@@ -335,7 +338,13 @@ def main():
         if re.search(r"HTTP (404|410)", a.get("error_detalle") or ""):
             e["cerradas"] += 1  # el aviso ya no existe
             continue
-        if not a.get("paises"):
+        if a.get("motivo_ubicacion") == "remoto_fuera":  # nunca por países sueltos del texto: solo por quién puede postular
+            frase = acepta_latam(a.get("descripcion"))
+            if not frase:
+                e["fuera"] += 1
+                continue
+            a["nota_radar"] = "Remota: en la lista figura en otro país, pero el aviso dice: " + frase
+        elif not a.get("paises"):
             p2 = paises_en(" ".join(filter(None, [a.get("ubicacion"), a.get("titulo"), (a.get("descripcion") or "")[:1500]])))
             if p2:
                 a["paises"], a["motivo_ubicacion"] = p2, "latam"

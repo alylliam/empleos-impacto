@@ -361,7 +361,7 @@ _ALIAS = {
 }
 _REGION_TXT = ["latin america", "latam", "america latina", "latinoamerica", "lac region", "caribbean", "caribe",
                "central america", "centroamerica", "south america", "sudamerica", "americas", "mesoamerica", "amazon", "amazonia"]
-_REMOTO_TXT = ["remote", "remoto", "remota", "home based", "homebased", "global", "anywhere", "worldwide", "flexible", "virtual"]
+_REMOTO_TXT = ["remote", "remoto", "remota", "home based", "homebased", "anywhere", "worldwide", "telework", "teletrabajo"]
 
 
 def paises_en(texto_libre):
@@ -388,9 +388,37 @@ def menciona_region(texto_libre):
     return any(" " + r + " " in t for r in _REGION_TXT)
 
 
+def _sin_parentesis(s):
+    """norm() borra lo que va entre paréntesis, y ahí suele decir "(Remote)" o desde dónde se postula."""
+    return re.sub(r"[()\[\]]", " ", s or "")
+
+
 def es_remoto(texto_libre):
-    t = " " + norm(texto_libre) + " "
+    t = " " + norm(_sin_parentesis(texto_libre)) + " "
     return any(" " + r + " " in t for r in _REMOTO_TXT)
+
+
+# Desde dónde se puede postular a una remota que en la lista figura en otro país (Lily, 29/12/2026).
+# Solo cuentan frases sobre quién postula o dónde se trabaja: "tenemos oficinas en América Latina" no alcanza.
+_QUIEN_POSTULA = re.compile(
+    r"(?i)\b(?:remote(?:ly)?|remot[oa]|home.?based|telework|teletrabajo|candidat[eo]s|applicants?|postulantes?|eligible|"
+    r"based (?:in|anywhere)|located (?:in|anywhere)|reside\w*|work(?:ing)? from|trabaj\w+ desde|postul\w+ desde|location|ubicaci[oó]n)\b")
+_CUALQUIER_LUGAR = re.compile(
+    r"(?i)\b(?:(?:fully |100% )?remote (?:and|&) global|global(?:ly)?(?: and|,)? (?:fully )?remote|remote[ (,:-]+(?:global|worldwide|anywhere)|"
+    r"(?:from|based|located|reside|live|work) anywhere|anywhere in the world|any (?:country|location)|worldwide|"
+    r"desde cualquier (?:lugar|pa[ií]s)|cualquier parte del mundo)\b"
+    r"(?! (?:in|within|across|en|dentro de) (?!the world|the globe|el mundo))")
+
+
+def acepta_latam(descripcion):
+    """Frase del aviso que deja postular desde LATAM, las Américas o cualquier lugar; None si no hay."""
+    for frase in re.split(r"(?<=[.!?;])\s+|\n+", _sin_parentesis(descripcion)):
+        if not _QUIEN_POSTULA.search(frase) or re.search(r"(?i)\b(?:offices?|oficinas?) (?:in|en)\b", frase):
+            continue
+        if _CUALQUIER_LUGAR.search(frase) or (es_remoto(frase) or re.search(r"(?i)candidat[eo]s|applicant|postulante|eligible|location:", frase)) and (
+                menciona_region(frase) or paises_en(frase)):
+            return " ".join(frase.split())[:300]
+    return None
 
 
 def region_de(paises):

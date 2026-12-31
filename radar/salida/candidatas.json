@@ -1,38 +1,100 @@
 {
  "resumen": {
-  "fecha": "2026-12-31 10:08",
-  "bloque_onu": "omitido (mañana)",
-  "fuentes_revisadas": 160,
-  "fuentes_caidas": 3,
-  "se_leen_desde_la_mac": 4,
-  "conocidas_en_notion": 2333,
-  "candidatas": 1,
+  "fecha": "2026-12-31 16:08",
+  "bloque_onu": "procesado",
+  "fuentes_revisadas": 170,
+  "fuentes_caidas": 2,
+  "se_leen_desde_la_mac": 12,
+  "conocidas_en_notion": 2335,
+  "candidatas": 6,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
   "paginas_con_cambios": 0,
-  "calidad_sospechosas": 0
+  "calidad_sospechosas": 1
  },
  "candidatas": [
   {
-   "id_unica": "stc:18561",
-   "fuente": "Save the Children",
-   "vacante": "Oficial de Transferencias Monetarias (Tumbes)",
-   "empresa": "Save the Children",
-   "tipo_organizacion": "ONG / sin fines de lucro",
+   "id_unica": "onu:291110",
+   "fuente": "ONU (careers.un.org)",
+   "vacante": "TEAM ASSISTANT, G2",
+   "empresa": "Economic Commission for Latin America and the Caribbean",
+   "tipo_organizacion": "ONU",
    "vertical_sugerida": [
     "Desarrollo Social"
    ],
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18561",
+   "link": "https://careers.un.org/jobSearchDescription/291110?language=en",
    "paises": [
-    "Perú"
+    "Chile"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Peru (PE) · Professional · Full time · Peru",
+   "ubicacion_original": "SANTIAGO",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-30",
    "publicacion_aproximada": false,
-   "deadline": "2027-01-15",
+   "deadline": "2027-01-05",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": "General Service and Related Categories · G-2",
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
+   "pistas_modalidad": [
+    "rking hours, compressed work week, scheduled breaks for learning activities and telecommuting (maximum 80.5 Km from the duty station). Please wait until the final stage of the offer to ask more"
+   ],
+   "descripcion": "Org. Setting and Reporting This position is located in the Economic Commission for Latin America and the Caribbean. The incumbent reports to the Chief of Division of Sustainable Development and Human Settlements Division. The Economic Commission for Latin America and the Caribbean is one of the five regional Commissions of the United Nations. It was founded in 1948 with the purpose of contributing to the region's economic and social development. Its mission includes the design, monitoring and evaluation of public policies and the provision of advisory services, expertise and training to Governments, as well as support for regional and international cooperation and coordination activities. Please visit our website at www.eclac.org for further information. \n Responsibilities Under the supervision of the Chief of Division, the Office Assistant will be responsible for the following duties related to the execution of the ECLAC’s activities within the framework of Circular Economy. • Performs a wide range of office support and administrative functions. • Sorts and distributes or processes mail and other documents. • Uses basic keyboard and word processing skills to prepare forms and short documents (e.g. memos, letters, faxes, electronic mail, etc.). • Receives phone calls and visitors and refers them to the appropriate source or reply personally to queries when possible. • Photocopies a variety of documents and other materials. • Delivers urgent mail/messages. • Maintains unit files (paper and electronic). • Operates a variety of office equipment in the performance of basic office functions, e.g. photocopier, facsimile, printer, scanner, etc. • Assists with the collection and analysis of data as well as preparation of data presentations and reports for information sharing, responding to queries, knowledge management, planning and decision making. • Assists with visualizations and updating information material such as web pages or brochures. • Performs other duties as assigned. \n Competencies • PROFESSIONALISM: Knowledge of basic clerical functions. Ability to operate standard office equipment. Shows pride in work and in achievements; demonstrates professional competence and mastery of subject matter; is conscientious and efficient in meeting commitments, observing deadlines and achieving results; is motivated by professional rather than personal concerns; shows persistence when faced with difficult problems or challenges; remains calm in stressful situations. •"
+  },
+  {
+   "id_unica": "pnud:38887",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Analista Desenvolvedor(a) Backend (1 vaga) (Home Based) - [Open to internal and external applicants]",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38887",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Brasilia, Brazil (BR) · National PSA- Regular · Full time · Brasilia, Brazil",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-31",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-14",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Remoto",
+   "modalidad_razon": "el aviso dice remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Tiered Approach \n In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby:\n Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed during 2026.\n Tier 1 : Other UNDP/UNCDF/UNV staff holding permanent (PA) and fixed-term (FTA) appointments\n Tier 2 : UNDP/UNCDF/UNV staff holding temporary appointments (TA), personnel on regular PSA contracts, and Expert and Specialist UN Volunteers\n Tier 3 or no tier indicated : All other contract types from UNDP/UNCDF/UNV and other agencies, and other external candidates\n Please make note of the Tier(s) indicated in the vacancy title, if any, and ensure that you satisfy the eligibility to apply.\n Background \n O Projeto Justiça 4.0 constitui uma das principais iniciativas de transformação digital do Poder Judiciário brasileiro e uma referência internacional em inovação e modernização dos serviços de Justiça. Iniciado em 2020, a partir de acordo de cooperação firmado entre o Conselho Nacional de Justiça (CNJ) e o Programa das Nações Unidas para o Desenvolvimento (PNUD/ONU), o Projeto tem como objetivo desenvolver, aprimorar e disseminar soluções tecnológicas que contribuam para tornar os serviços oferecidos pela Justiça brasileira mais eficientes, eficazes, acessíveis e centrados nas necessidades da população. A iniciativa também busca otimizar a gestão e a prestação jurisdicional, beneficiando magistrados(as), servidores(as), advogados(as) e demais atores do sistema de Justiça. O Projeto está alinhado aos Objetivos de Desenvolvimento Sustentável (ODS) e aos compromissos da Agenda 2030 das Nações Unidas. \n Para mais informações sobre o programa, acesse o site do Justiça 4.0. \n Deveres e responsabilidades \n O(A) Analista Desenvolvedor(a) Backend será responsável por acompanhar o desenho e o desenvolvimento dos artefatos de software (backend) das soluções previstas no âmbito do Programa Justiça 4.0. Atuando com autonomia e sob supervisão geral do(a) Gerente de Projeto e do(a) Gestor de Eixo, o(a) profissional irá definir e aplicar as melhores práticas de engenharia de software, garantindo a qualidade, a performance e a manutenibilidade dos sistemas desenvolvidos, em estreita articulação com os pontos focais do CNJ e do PNUD.\n Para o alcance desse objetivo, o(a) profissional des"
+  },
+  {
+   "id_unica": "pnud:38832",
+   "fuente": "PNUD (UNDP)",
+   "vacante": "Investigations Analyst (Investigator) (Office-Based) (Open to internal and external applicants)",
+   "empresa": "PNUD (UNDP)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38832",
+   "paises": [
+    "Panamá"
+   ],
+   "region_sugerida": "Centroamérica",
+   "ubicacion_original": "Panama City, Panama (PA) · International PSA- Regular · Full time · Panama City, Panama",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-30",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-20",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
@@ -41,10 +103,98 @@
    "extra": null,
    "modalidad_sugerida": "Presencial",
    "modalidad_razon": "el aviso dice presencial",
-   "pistas_modalidad": [
-    "continuación, algunas consideraciones a tomar en cuenta: Modalidad de trabajo: presencial. Lugar de trabajo: Tumbes. La presente convocatoria se realiza en el marco de una propuesta de proy"
+   "pistas_modalidad": [],
+   "descripcion": "Office/Unit/Project Description \n The Office of Audit and Investigations (OAI) reports to the UNDP Administrator and provides internal audit and investigation services to UNDP and its affiliated entities. Its Investigations Section has sole responsibility for the conduct of investigations within UNDP. It addresses allegations of misconduct by UNDP personnel, such as fraud, theft and embezzlement, corruption, abuse of privileges and immunities, sexual exploitation and abuse, workplace harassment, abuse of authority and retaliation, as well as fraud and other financial irregularities by contractors, implementing partners and other third parties. OAI’s capacity includes specialized SEAH, IT forensics, artificial intelligence, data analytics and proactive investigations units and resources.\n As the central custodian of information on possible wrongdoing across UNDP’s operations, OAI also provides data-supported advice to management on risks, controls and lessons learned, and uses this information to develop intelligence-led detection and proactive investigation strategies. OAI conducts investigations in accordance with the Uniform Principles and Guidelines for Investigations, the UNDP Legal Framework for Addressing Non-Compliance with the United Nations Standards of Conduct, and the OAI Investigation Guidelines.\n The Investigations Section is organized into Units, led by Chiefs, Investigations, that combine functionally specialized teams with regionally focused investigation teams. The Investigations Analyst will be based in Panama City and will provide analytical, research, evidentiary and administrative support to assessments and investigations, contributing directly to the timely, rigorous and well-documented handling of cases.\n The work involves highly sensitive and confidential information and requires sound judgement, discretion and strict adherence to due process. The incumbent will regularly work with documentation, correspondence and interviews in both English and Spanish.\n Scope of Work \n Under the supervision of the Chief, Investigations, and/or a designated Investigator, the Investigations Analyst supports the conduct of assessments and investigations into alleged wrongdoing within OAI’s mandate. The role provides analytical, research, evidentiary and administrative support, and helps ensure that documentation, information management and investigative processes meet UNDP standards, including confidentiality and due process requirements. The key res"
+  },
+  {
+   "id_unica": "oim:24826",
+   "fuente": "OIM (IOM)",
+   "vacante": "Junior Human Resources Assistant - (Brasília)",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
    ],
-   "descripcion": "LA OPORTUNIDAD \n El/La Oficial de Transferencias Monetarias (Cash Transfer) será responsable de coordinar, supervisar y dar seguimiento a la implementación de las intervenciones de asistencia monetaria en el marco de proyectos de preparación, acción anticipatoria, respuesta humanitaria y recuperación temprana frente a los impactos del Fenómeno El Niño y otras emergencias. Será responsable de la gestión y análisis de información, el monitoreo de proveedores de servicios financieros, el seguimiento de los procesos de entrega de asistencia monetaria, la atención y resolución de incidencias de los participantes, así como de garantizar la calidad, oportunidad y cumplimiento de los estándares programáticos y humanitarios de Save the Children. \n En caso de una situación de emergencia, se espera flexibilidad del titular del puesto para trabajar fuera de su descripción de trabajo habitual y ser capaz de adaptarse a las tareas y horarios requeridos según la necesidad. \n A continuación, algunas consideraciones a tomar en cuenta: \n Modalidad de trabajo: presencial. \n Lugar de trabajo: Tumbes. \n La presente convocatoria se realiza en el marco de una propuesta de proyecto en proceso de adjudicación. \n Los/las postulantes que resulten preseleccionados(as) podrán ser incluidos(as) en la propuesta técnica que la institución presentará al cliente para la prestación del servicio. Por lo cual se solicita la exclusividad del/la candidato(a). \n La contratación estará sujeta a la confirmación del financiamiento correspondiente. \n Formación y Conocimientos: \n Título profesional universitario en Administración, Economía, Ingeniería Industrial, Ingeniería de Sistemas, Estadística, Ciencias Sociales o carreras afines. \n Estudios de especialización, diplomados o cursos en Transferencias Monetarias (Cash Transfer/CVA), acción humanitaria, gestión de proyectos, monitoreo y evaluación, gestión del riesgo de desastres o áreas relacionadas. \n Sólidos conocimientos en el diseño, implementación, monitoreo y seguimiento de programas de transferencias monetarias en contextos de emergencia y recuperación temprana. \n Conocimiento de mecanismos de asistencia monetaria, procesos de focalización, registro, validación de participantes, gestión de bases de datos, seguimiento de pagos y monitoreo de proveedores de servicios financieros. \n Conocimiento de enfoques de preparación, acción anticipatoria, respuesta humanitaria y recuperación frente a emergencias, incluyendo aquellas asociadas al Fenómeno "
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24826",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Brasilia, Brazil (BR) · General Service · Brasilia, Brazil",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-31",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-09",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Under the overall supervision of the Resources Management Officer and the direct supervision of the Human Resources Coordinator, the Junior Human Resources Assistant will provide administrative and clerical support to the Human Resources Unit, contributing to the efficient and timely delivery of HR services. The position will support recruitment and selection processes, personnel administration, HR data management, recordkeeping, preparation of correspondence and reports, and the organization of HR-related activities. The incumbent will contribute to maintaining accurate and up-to-date HR records and ensuring that administrative processes are carried out in accordance with organizational procedures, with due regard for confidentiality and data accuracy. Provide clerical assistance for the smooth running of the Human Resources processes and activities in the office. \n Provide general assistance in recruitment processes including but not limited to circulation of vacancy announcements, interview arrangements, preparation of materials necessary for the interviews and technical test, support with reference checks, sending out messages to candidates, etc. \n Perform assigned role(s) in the organizational HR system, paying special attention to data consistency and accuracy; input and maintain data based on approvals and supporting documentation; generate reports, and other Human Resources-related documentation. \n Maintain orderly personnel files of staff, instructions, bulletins and other documents in the Human Resources Unit (electronic and/or hard copies). \n Assist in the retrieval, drafting and formatting of reports, letters, notes and other Human Resources-related correspondence as directed. \n Support the organization of meetings, training activities and other Human Resources events by carrying out logistical activities such as arrangement of meeting facilities, equipment, materials, preparation of correspondence and drafting and assembling of documents. \n Perform other related duties as assigned. \n LANGUAGES\n IOM official languages are English, Spanish, and French.\n For this position, fluency in Portuguese and working knowledge of Spanish and/or English are required. \n EDUCATION\n High School diploma with three years of relevant experience; or, \n Bachelor’s degree in Human Resources , Business Administration, Psychology or related field with one year of relevant professional experience \n EXPERIENCE\n Proficient in Microsoft Office applications e.g. Word, Excel"
+  },
+  {
+   "id_unica": "oim:24683",
+   "fuente": "OIM (IOM)",
+   "vacante": "Portuguese Classes consultancy and services – Category A (RONDÔNIA)",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24683",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Porto Velho, Brazil (BR) · Consultant · Porto Velho, Brazil",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-30",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-06",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": null,
+   "modalidad_razon": "consultoría y el aviso no dice dónde se trabaja: decidir por los entregables",
+   "pistas_modalidad": [],
+   "descripcion": "Introduction \n Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of all. It saves lives and protects people on the move, drives solutions to displacement, and facilitates pathways for regular migration, while providing services and advice to governments and migrants. \n IOM is committed to fostering a respectful, inclusive and supportive workplace where all employees can thrive professionally and feel valued. By creating such an environment, IOM aims to better harness the full potential of migration and strengthen its support to people on the move.\n IOM invites candidates from diverse backgrounds to apply and provides reasonable accommodation throughout the recruitment process when required. Learn more about IOM’s workplace culture at IOM workplace culture | International Organization for Migration \n Project Context and Scope \n Venezuela’s social, political, and economic crisis has triggered rapid mass migration. And the north region Brazil is among the main destination countries of this recent wave of migration. Since 2018 the main point of entry for Venezuelans as well as other nationalities into Brazil is in the northern region of Brazil.\nThe International Organization for Migration (IOM) in Brazil is implementing various projects addressing the protection, assistance, and integration needs of migrants, refugees, and other vulnerable populations in Brazil. IOM recognizes the importance of accurate and timely information to foster adequate programming and ensure accountability to affected population, donors, and governments.\nIn this context, different groups with specific needs such as children, women, indigenous peoples, people with mental health conditions and people with disabilities, are facing even more difficulties to access basic services and are exposed to more risks of exploitation, abuse, and violence. Social integration remains a challenge and the language barrier is one of the most important obstacles in this context. In light of this scenario, IOM continue supporting the extremely vulnerable Venezuelan and other relevant nationalities refugees and migrants in Acre, especially those in risk of human trafficking, children and adolescents, and women and girls victims of gender based violence as well as promoting their socioeconomic"
+  },
+  {
+   "id_unica": "oim:24728",
+   "fuente": "OIM (IOM)",
+   "vacante": "ICT Clerk (Pacaraima - RR)",
+   "empresa": "OIM (IOM)",
+   "tipo_organizacion": "ONU",
+   "vertical_sugerida": [
+    "Desarrollo Social"
+   ],
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24728",
+   "paises": [
+    "Brasil"
+   ],
+   "region_sugerida": "Sudamérica",
+   "ubicacion_original": "Pacaraima, Brazil (BR) · General Service · Pacaraima, Brazil",
+   "motivo_ubicacion": "latam",
+   "publicacion": "2026-12-30",
+   "publicacion_aproximada": false,
+   "deadline": "2027-01-10",
+   "posible_no_empleo": null,
+   "sin_link_propio": false,
+   "agregador": false,
+   "alerta": null,
+   "nota_radar": null,
+   "extra": null,
+   "modalidad_sugerida": "Presencial",
+   "modalidad_razon": "tiene lugar de trabajo y el aviso no habla de remoto",
+   "pistas_modalidad": [],
+   "descripcion": "Under the overall supervision of the Resource Management Officer and direct supervision of the Senior ICT Assistant, the ICT Clerk will provide support to the IOM Unit in Pacaraima \n 1.  Support the Information Technology (IT) team with the installation, configuration, upgrade, and maintenance of IT equipment (Computers, Smartphones, Satellite phones, Printers, Scanners, Monitors, Modems and Routers). \n 2.  Monitor physical operation of the IT infrastructure (LAN equipment, wireless equipment, video conferencing equipment) and ISP links, to ensure its continued network services in working spaces of IOM Boa Vista. \n 3.  Provide prompt first level IT support by responding to tickets raised by users with issues. \n 4.  Support Administrative team in keeping an updated inventory of software licenses and IT assets. Keep updated the signed receipt and responsibility forms of IT equipment with staff. \n 5.  Assist the IT team in orientating new users on the use of IOM applications and IT processes. \n 6.  Ensure compliance of IOM’s ICT policies, standards, and guidelines. \n 7.  Provide IT support during IOM events, webinars, and meetings when required. \n 8.  Provide support to other ICT activities. \n 9.  Participate in relevant meetings and capacity building trainings organized by IOM. \n 10.  Perform such other duties as may be assigned. \n EDUCATION \n High School diploma with 02 years of relevant professional experience \n University degree in Computer Science, Information Technology, Information Systems, Computer Networking or any other related field from an accredited academic institution or University on going with at least 1 year of relevant experience."
   }
  ],
  "paginas_con_cambios": [],
@@ -206,10 +356,10 @@
   {
    "fuente": "Pew Charitable Trusts",
    "prefijo": "pew",
-   "total": 25,
-   "error": null,
-   "fuera": 21,
-   "antiguas": 4,
+   "total": 0,
+   "error": "HTTP 429 (https://pewtrusts.wd5.myworkdayjobs.com/wday/cxs/pewtrusts/TrustsExternal/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -371,11 +521,11 @@
   {
    "fuente": "CARDI",
    "prefijo": "cardi",
-   "total": 0,
-   "error": "respuesta no es JSON (https://www.cardi.org/wp-json/wp/v2/posts?categories=3&per_page=20)",
+   "total": 20,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
+   "antiguas": 19,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -448,9 +598,9 @@
   {
    "fuente": "Heifer International",
    "prefijo": "heifer",
-   "total": 16,
+   "total": 17,
    "error": null,
-   "fuera": 15,
+   "fuera": 16,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -547,9 +697,9 @@
   {
    "fuente": "DT Global",
    "prefijo": "dtglobal",
-   "total": 113,
+   "total": 107,
    "error": null,
-   "fuera": 112,
+   "fuera": 106,
    "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
@@ -602,21 +752,21 @@
   {
    "fuente": "Open Society Foundations",
    "prefijo": "osf",
-   "total": 4,
-   "error": null,
+   "total": 0,
+   "error": "HTTP 429 (https://osfglobal.wd5.myworkdayjobs.com/wday/cxs/osfglobal/OSF/jobs)",
    "fuera": 0,
-   "antiguas": 2,
-   "duplicadas": 2,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Ford Foundation",
    "prefijo": "ford",
-   "total": 3,
-   "error": null,
-   "fuera": 2,
-   "antiguas": 1,
+   "total": 0,
+   "error": "HTTP 429 (https://fordfoundation.wd1.myworkdayjobs.com/wday/cxs/fordfoundation/FordFoundationCareerP)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -987,20 +1137,20 @@
   {
    "fuente": "Cosecha Partners",
    "prefijo": "cosecha",
-   "total": 0,
+   "total": 8,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 0,
+   "duplicadas": 8,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Prosper Global (ex Mercy Corps)",
    "prefijo": "prosper",
-   "total": 41,
+   "total": 43,
    "error": null,
-   "fuera": 32,
+   "fuera": 34,
    "antiguas": 3,
    "duplicadas": 6,
    "candidatas": 0,
@@ -1031,11 +1181,11 @@
   {
    "fuente": "CCCCC – Centro de Cambio Climático de la Comunidad del Caribe",
    "prefijo": "ccccc",
-   "total": 0,
-   "error": "error del lector: ParseError: not well-formed (invalid token): line 1, column 171",
+   "total": 1,
+   "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 0,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1053,10 +1203,10 @@
   {
    "fuente": "WWF México",
    "prefijo": "wwf-mx",
-   "total": 5,
-   "error": null,
+   "total": 0,
+   "error": "HTTP 403 (https://www.wwf.org.mx/el_panda/convocatorias_y_bolsa_de_trabajo/)",
    "fuera": 0,
-   "antiguas": 5,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1075,21 +1225,21 @@
   {
    "fuente": "WWF Paraguay",
    "prefijo": "wwf-py",
-   "total": 3,
-   "error": null,
+   "total": 0,
+   "error": "HTTP 403 (https://www.wwf.org.py/informate/convocatorias/)",
    "fuera": 0,
-   "antiguas": 2,
-   "duplicadas": 1,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "WWF Chile",
    "prefijo": "wwf-cl",
-   "total": 10,
-   "error": null,
-   "fuera": 1,
-   "antiguas": 9,
+   "total": 0,
+   "error": "HTTP 403 (https://www.wwf.cl/quienes_somos/trabaja_con_nosotros/)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1108,9 +1258,9 @@
   {
    "fuente": "J-PAL LAC",
    "prefijo": "jpal",
-   "total": 55,
+   "total": 51,
    "error": null,
-   "fuera": 54,
+   "fuera": 50,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -1163,10 +1313,10 @@
   {
    "fuente": "Ipas",
    "prefijo": "ipas",
-   "total": 6,
-   "error": null,
-   "fuera": 4,
-   "antiguas": 2,
+   "total": 0,
+   "error": "HTTP 429 (https://ipas.wd5.myworkdayjobs.com/wday/cxs/ipas/Ipas/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1240,9 +1390,9 @@
   {
    "fuente": "CICR – Comité Internacional de la Cruz Roja",
    "prefijo": "cicr",
-   "total": 83,
+   "total": 80,
    "error": null,
-   "fuera": 78,
+   "fuera": 75,
    "antiguas": 0,
    "duplicadas": 5,
    "candidatas": 0,
@@ -1339,12 +1489,12 @@
   {
    "fuente": "Save the Children",
    "prefijo": "stc",
-   "total": 102,
+   "total": 101,
    "error": null,
    "fuera": 77,
-   "antiguas": 12,
-   "duplicadas": 12,
-   "candidatas": 1,
+   "antiguas": 11,
+   "duplicadas": 13,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1625,9 +1775,9 @@
   {
    "fuente": "Humane World for Animals (ex Humane Society International)",
    "prefijo": "humaneworld",
-   "total": 26,
+   "total": 27,
    "error": null,
-   "fuera": 19,
+   "fuera": 20,
    "antiguas": 7,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1808,23 +1958,150 @@
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
+  },
+  {
+   "fuente": "ONU (careers.un.org)",
+   "prefijo": "onu",
+   "total": 416,
+   "error": null,
+   "fuera": 368,
+   "antiguas": 9,
+   "duplicadas": 38,
+   "candidatas": 1,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNICEF",
+   "prefijo": "unicef",
+   "total": 15,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 15,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UN Women",
+   "prefijo": "unwomen",
+   "total": 38,
+   "error": null,
+   "fuera": 34,
+   "antiguas": 0,
+   "duplicadas": 4,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PNUD (UNDP)",
+   "prefijo": "pnud",
+   "total": 126,
+   "error": null,
+   "fuera": 105,
+   "antiguas": 0,
+   "duplicadas": 19,
+   "candidatas": 2,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNESCO",
+   "prefijo": "unesco",
+   "total": 76,
+   "error": null,
+   "fuera": 54,
+   "antiguas": 0,
+   "duplicadas": 22,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIM (IOM)",
+   "prefijo": "oim",
+   "total": 186,
+   "error": null,
+   "fuera": 162,
+   "antiguas": 1,
+   "duplicadas": 20,
+   "candidatas": 3,
+   "cerradas": 0
+  },
+  {
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "prefijo": "wmo",
+   "total": 3,
+   "error": null,
+   "fuera": 2,
+   "antiguas": 0,
+   "duplicadas": 1,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "FAO",
+   "prefijo": "fao",
+   "total": 0,
+   "error": "respuesta no es JSON (https://jobs.fao.org/careersection/rest/jobboard/searchjobs?lang=en&portal=8105120163)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PMA – Programa Mundial de Alimentos (WFP)",
+   "prefijo": "pma",
+   "total": 0,
+   "error": "HTTP 429 (https://wfp.wd3.myworkdayjobs.com/wday/cxs/wfp/job_openings/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIT – Organización Internacional del Trabajo",
+   "prefijo": "oit",
+   "total": 35,
+   "error": null,
+   "fuera": 35,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
   }
  ],
  "paginas_con_error": [
   {
    "fuente": "Caribbean Biodiversity Fund (CBF)",
    "error": "HTTP 403 (https://caribbeanbiodiversityfund.org/join-our-team/)"
-  },
-  {
-   "fuente": "VOICE Network",
-   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
   }
  ],
  "calidad": {
-  "publicadas": 371,
-  "sospechosas": [],
-  "total_sospechosas": 0,
-  "links_revisados": 161,
+  "publicadas": 356,
+  "sospechosas": [
+   {
+    "id_unica": "unwomen:38736",
+    "vacante": "Consultoría asesoría técnica especializada al área de Gobernanza y Participación Política (ONU Mujeres Guatemala)",
+    "empresa": "ONU Mujeres",
+    "notion": "https://app.notion.com/p/Consultor-a-asesor-a-t-cnica-especializada-al-rea-de-Gobernanza-y-Participaci-n-Pol-tica-ONU-Mujer-43e576618de081c29194ed1c4debd89a",
+    "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38736",
+    "estado": "Cierra en 2 días",
+    "deadline": "2027-01-01",
+    "paises": [
+     "Guatemala"
+    ],
+    "notas": "Consultoría tiempo parcial, principalmente remota, con actividades presenciales puntuales. Calidad OK 2026-12-24: no está en la lista, la página no confirma cierre",
+    "motivos": [
+     "desaparecio"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "UN Women"
+   }
+  ],
+  "total_sospechosas": 1,
+  "links_revisados": 0,
   "fuentes_sin_comparar": [
    "bid"
   ]

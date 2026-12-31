@@ -1,128 +1,38 @@
 {
  "resumen": {
-  "fecha": "2026-12-30 16:08",
-  "bloque_onu": "procesado",
-  "fuentes_revisadas": 170,
-  "fuentes_caidas": 1,
-  "se_leen_desde_la_mac": 12,
-  "conocidas_en_notion": 2329,
-  "candidatas": 4,
+  "fecha": "2026-12-31 10:08",
+  "bloque_onu": "omitido (mañana)",
+  "fuentes_revisadas": 160,
+  "fuentes_caidas": 3,
+  "se_leen_desde_la_mac": 4,
+  "conocidas_en_notion": 2333,
+  "candidatas": 1,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
-  "paginas_con_cambios": 1,
-  "calidad_sospechosas": 14
+  "paginas_con_cambios": 0,
+  "calidad_sospechosas": 0
  },
  "candidatas": [
   {
-   "id_unica": "unicef:00139936",
-   "fuente": "UNICEF",
-   "vacante": "Programme Associate Emergency (G-6), TA (9 months), #00139936, Bogota – Colombia, LACR",
-   "empresa": "UNICEF",
-   "tipo_organizacion": "ONU",
+   "id_unica": "stc:18561",
+   "fuente": "Save the Children",
+   "vacante": "Oficial de Transferencias Monetarias (Tumbes)",
+   "empresa": "Save the Children",
+   "tipo_organizacion": "ONG / sin fines de lucro",
    "vertical_sugerida": [
     "Desarrollo Social"
    ],
-   "link": "https://jobs.unicef.org/jobs/programme-associate-emergency-g-6-ta-9-months-00139936-bogota-colombia-lacr-colombia",
+   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18561",
    "paises": [
-    "Colombia"
+    "Perú"
    ],
    "region_sugerida": "Sudamérica",
-   "ubicacion_original": "programme associate emergency g 6 ta 9 months 00139936 bogota colombia lacr colombia · Colombia, CO",
+   "ubicacion_original": "Peru (PE) · Professional · Full time · Peru",
    "motivo_ubicacion": "latam",
    "publicacion": "2026-12-30",
    "publicacion_aproximada": false,
-   "deadline": "2027-01-07",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to a future \n UNICEF has been working in Colombia for 73 years, supporting the country's most vulnerable children and adolescents. We address their basic needs, provide immediate assistance in emergencies, and work to ensure the protection and fulfilment of their rights through programmes and initiatives across different regions. Our efforts focus primarily on remote rural areas, where children and adolescents are at greater risk of illness, discrimination, inequality, violence and abuse of all kinds.\n UNICEF is one of the world's most widely recognized organizations for its work on behalf of children. One of its key distinguishing features is its commitment to achieving long-term, sustainable impact that brings about meaningful change in the most vulnerable communities. To this end, we adopt a rights-based approach to create positive and lasting improvements in the lives of children and adolescents.\n To learn more about our work, please visit UNICEF Colombia .\n How can you make a difference? \n Are you passionate about humanitarian action and making a difference in vulnerable communities? Join UNICEF Colombia as an Emergency Associate (G-6), where you will support humanitarian interventions, collaborate with teams and partners, and strengthen emergency response efforts across the country. Be part of our mission to protect children's rights and well-being!\n Under the supervision of the Emergency Specialist, the TA will provide technical, operational and coordination support to UNICEF Colombia’s humanitarian preparedness and response activities, with particular emphasis on the implementation of Phase II of the Colombia Humanitarian Fund, support to sudden-"
-  },
-  {
-   "id_unica": "unicef:00139935",
-   "fuente": "UNICEF",
-   "vacante": "Health & Nutrition Officer (NO-1), TA (364 days), #00139935, Bogota, Colombia– LACR",
-   "empresa": "UNICEF",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://jobs.unicef.org/jobs/health-nutrition-officer-no-1-ta-364-days-00139935-bogota-colombia-lacr-colombia",
-   "paises": [
-    "Colombia"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "health nutrition officer no 1 ta 364 days 00139935 bogota colombia lacr colombia · Colombia, CO",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-30",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-10",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice en qué lugar se trabaja y no habla de remoto",
-   "pistas_modalidad": [],
-   "descripcion": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to health. \n UNICEF Colombia operates in a complex, geographically diverse, multicultural middle-income country (MIC) characterized by significant structural disparities. The country programme is implemented within a demanding environment shaped by \"triple affectations\" the overlapping impacts of armed conflict, irregular migration flows, and localized natural disasters exacerbated by climate change.\n To effectively address these challenges, UNICEF Colombia’s Country Programme Management Plan (CPMP) 2025–2028 establishes a comprehensive territorial approach. This strategy decentralizes technical support through two Zone Offices (Norte de Santander and Cauca) and seven outposts (including Riohacha, Quibdó, Arauca, Puerto Carreño, and Pasto) to ensure direct, integrated results for the most vulnerable and excluded children.\n How can you make a difference? \n At UNICEF, we believe that every child deserves a healthy start in life and equal opportunities to thrive. We are looking for a Health & Nutrition Officer who can bring their knowledge and commitment to strengthening programmes, building partnerships, and implementing strategies that improve the well-being of children and their families, especially those facing the greatest challenges. Join UNICEF and help us build a future with more opportunities for every child!\n Key functions, accountabilities and related duties/tasks: \n Accurate information, data analysis, and documentation are timely made available to contribute to situation analysis, sectoral input and reporting. \n Technical assistance are provided in the implementation of integrated Health & Nutrition approaches through participation and collabor"
-  },
-  {
-   "id_unica": "unwomen:38764",
-   "fuente": "UN Women",
-   "vacante": "UNW: Apoyo administrativo, financiero y operativo - Buenos Aires, Argentina, Consultoría Local",
-   "empresa": "ONU Mujeres",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38764",
-   "paises": [
-    "Argentina"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Argentina (AR) · Local Consultancy (IC/SSA) · Full time · Argentina",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-30",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-11",
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": false,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": null,
-   "modalidad_razon": "consultoría y el aviso no dice dónde se trabaja: decidir por los entregables",
-   "pistas_modalidad": [],
-   "descripcion": "Background: \n Contexto organizacional \n ONU Mujeres trabaja para promover los derechos de las mujeres, la igualdad de género y el empoderamiento de todas las mujeres y las niñas.\n Como entidad líder de las Naciones Unidas en materia de igualdad de género y secretaría de la Comisión de la Condición Jurídica y Social de la Mujer, impulsamos cambios en las leyes, las instituciones, las normas sociales y los servicios para cerrar las brechas de género y construir un mundo más igualitario para todas las mujeres y las niñas. A través de nuestras alianzas con gobiernos, movimientos de mujeres y el sector privado, así como de nuestra labor de coordinación dentro del sistema de las Naciones Unidas, promovemos transformaciones sostenibles y duraderas. Nuestro trabajo se centra en cuatro ámbitos prioritarios: liderazgo, empoderamiento económico, erradicación de la violencia y paz, seguridad y acción humanitaria.\n ONU Mujeres sitúa los derechos de las mujeres y las niñas en el centro del progreso mundial, siempre y en todas partes.\n Porque la igualdad de género no es solo lo que hacemos. Es lo que somos. \n ONU-Mujeres aborda integralmente las causas profundas de la desigualdad desde una perspectiva de transformación de los sistemas de reproducción de las desigualdades de género y discriminaciones y con un enfoque de construcción de paz en torno a: \n Voz, liderazgo y autonomías de las mujeres\n Fortalecimiento de marcos normativos multilaterales y regional, y leyes, políticas e instituciones que promuevan la igualdad de género a nivel nacional y subnacional; \n Participación efectiva y protección de las mujeres en todos los ámbitos de la construcción de la Paz, la Seguridad, y la acción humanitaria\n Acceso equitativo de las mujeres a los servicios, bienes y recursos; \n Financiamiento de la igualdad de género y el empoderamiento de las mujeres; \n Normas sociales positivas, incluida la participación de hombres y niños; \n Producción, análisis y utilización de estadísticas de género; y \n Coordinación del sistema de las Naciones Unidas para la igualdad de género y el empoderamiento de las mujeres.\n El Plan Estratégico 2026–2029 tiene como objetivo avanzar hacia la igualdad de género, el empoderamiento de todas las mujeres y las niñas y la realización plena de sus derechos humanos. El Plan está anclado en las obligaciones internacionales en materia de derechos humanos y en compromisos globales como la Convención sobre la Eliminación de Todas las Formas de Discriminación contra"
-  },
-  {
-   "id_unica": "pnud:38861",
-   "fuente": "PNUD (UNDP)",
-   "vacante": "Public Management Project Analyst (1 vaga) (Office Based) [Open to Tier 1 & 2 applicants]",
-   "empresa": "PNUD (UNDP)",
-   "tipo_organizacion": "ONU",
-   "vertical_sugerida": [
-    "Desarrollo Social"
-   ],
-   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38861",
-   "paises": [
-    "Brasil"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Brasilia, Brazil (BR) · National PSA- Regular · Full time · Brasilia, Brazil",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-30",
-   "publicacion_aproximada": false,
-   "deadline": "2027-01-13",
+   "deadline": "2027-01-15",
    "posible_no_empleo": null,
    "sin_link_propio": false,
    "agregador": false,
@@ -131,27 +41,13 @@
    "extra": null,
    "modalidad_sugerida": "Presencial",
    "modalidad_razon": "el aviso dice presencial",
-   "pistas_modalidad": [],
-   "descripcion": "Tiered Approach \n Em linha com o compromisso de preservar a capacidade institucional e apoiar o pessoal já presente na Organização, a maioria das vagas do PNUD/UNCDF/UNV é publicada utilizando um processo de candidatura em camadas, no qual:\n • Tier 0: Funcionários internacionais do PNUD/UNCDF/UNV com contratos permanentes (PA) e de prazo fixo (FTA), cujos postos serão abolidos ou cujos contratos serão encerrados ou não renovados durante 2026. \n • Tier 1: Outros funcionários do PNUD/UNCDF/UNV com contratos permanentes (PA) e de prazo fixo (FTA). \n • Tier 2: Funcionários do PNUD/UNCDF/UNV com contratos temporários (TA), pessoal com contratos PSA regulares, e Voluntários da ONU nas categorias Especialista e Expert. \n • Tier 3 ou sem tier indicado: Todos os demais tipos de contrato do PNUD/UNCDF/UNV e de outras agências, bem como candidatos externos.\n Por favor, observe o(s) Tier(s) indicado(s) no título da vaga, se aplicável, e certifique-se de que atende aos critérios de elegibilidade para candidatura.\n Escritório/Unidade/Descrição do Projeto \n O Cluster de Governança e Justiça para o Desenvolvimento do PNUD Brasil possui algumas Unidades de Gestão de Projetos (UGPs). O Cluster busca uma nova pessoa Analista de Projetos de Gestão Pública para dar suporte aos projetos de sua carteira, com previsão de atuação em uma de suas UGPs, qual seja, a que se dedica às parcerias com o Governo Federal, dentre outras iniciativas.\n O Cluster de Governança e Justiça para o Desenvolvimento trabalha de forma integrada com os demais Clusters do PNUD, e é responsável por impulsionar o portfólio de projetos do Escritório Nacional em suas áreas prioritárias de atuação. As responsabilidades da pessoa Analista de Projetos de Gestão Pública selecionada englobarão atividades em projetos de implementação direta dentro da UGP mencionada.\n Contexto específico da posição: Sob a supervisão da Gerente Sênior de Projetos que lidera a Unidade de Gestão de Projetos (UGP) e em conjunto com assistentes de projeto, a pessoa Analista de Projetos de Gestão Pública será responsável por contribuições técnicas e de gestão para os projetos que compõem o portfólio de atuação da equipe, que tratam de temas de direitos humanos, segurança pública, gestão pública, acesso à Justiça, entre outros. Também espera-se que o/a profissional selecionado apoie atividades administrativas e realize outras ações de apoio ao portfólio de projetos.\n Esta é uma posição que requer sólida experiência em gestão de projetos e"
-  }
- ],
- "paginas_con_cambios": [
-  {
-   "fuente": "OTS – Organization for Tropical Studies",
-   "prefijo": "ots",
-   "pagina": "https://tropicalstudies.org/wp_off/careers.php",
-   "tipo_organizacion": "Investigación / universidad",
-   "vertical_sugerida": [
-    "Naturaleza"
+   "pistas_modalidad": [
+    "continuación, algunas consideraciones a tomar en cuenta: Modalidad de trabajo: presencial. Lugar de trabajo: Tumbes. La presente convocatoria se realiza en el marco de una propuesta de proy"
    ],
-   "pais_sugerido": "Costa Rica",
-   "lineas_nuevas": [
-    "Job Opportunities 4",
-    "Internship",
-    "CBIT2 09-281126\n National Energy Balance Data – fuel profile or electricity profile\n Internship -> javascript: void(0)"
-   ]
+   "descripcion": "LA OPORTUNIDAD \n El/La Oficial de Transferencias Monetarias (Cash Transfer) será responsable de coordinar, supervisar y dar seguimiento a la implementación de las intervenciones de asistencia monetaria en el marco de proyectos de preparación, acción anticipatoria, respuesta humanitaria y recuperación temprana frente a los impactos del Fenómeno El Niño y otras emergencias. Será responsable de la gestión y análisis de información, el monitoreo de proveedores de servicios financieros, el seguimiento de los procesos de entrega de asistencia monetaria, la atención y resolución de incidencias de los participantes, así como de garantizar la calidad, oportunidad y cumplimiento de los estándares programáticos y humanitarios de Save the Children. \n En caso de una situación de emergencia, se espera flexibilidad del titular del puesto para trabajar fuera de su descripción de trabajo habitual y ser capaz de adaptarse a las tareas y horarios requeridos según la necesidad. \n A continuación, algunas consideraciones a tomar en cuenta: \n Modalidad de trabajo: presencial. \n Lugar de trabajo: Tumbes. \n La presente convocatoria se realiza en el marco de una propuesta de proyecto en proceso de adjudicación. \n Los/las postulantes que resulten preseleccionados(as) podrán ser incluidos(as) en la propuesta técnica que la institución presentará al cliente para la prestación del servicio. Por lo cual se solicita la exclusividad del/la candidato(a). \n La contratación estará sujeta a la confirmación del financiamiento correspondiente. \n Formación y Conocimientos: \n Título profesional universitario en Administración, Economía, Ingeniería Industrial, Ingeniería de Sistemas, Estadística, Ciencias Sociales o carreras afines. \n Estudios de especialización, diplomados o cursos en Transferencias Monetarias (Cash Transfer/CVA), acción humanitaria, gestión de proyectos, monitoreo y evaluación, gestión del riesgo de desastres o áreas relacionadas. \n Sólidos conocimientos en el diseño, implementación, monitoreo y seguimiento de programas de transferencias monetarias en contextos de emergencia y recuperación temprana. \n Conocimiento de mecanismos de asistencia monetaria, procesos de focalización, registro, validación de participantes, gestión de bases de datos, seguimiento de pagos y monitoreo de proveedores de servicios financieros. \n Conocimiento de enfoques de preparación, acción anticipatoria, respuesta humanitaria y recuperación frente a emergencias, incluyendo aquellas asociadas al Fenómeno "
   }
  ],
+ "paginas_con_cambios": [],
  "fuentes": [
   {
    "fuente": "Enveritas",
@@ -203,8 +99,8 @@
    "total": 30,
    "error": null,
    "fuera": 4,
-   "antiguas": 24,
-   "duplicadas": 2,
+   "antiguas": 25,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -255,9 +151,9 @@
   {
    "fuente": "EcoVadis",
    "prefijo": "ecovadis",
-   "total": 28,
+   "total": 27,
    "error": null,
-   "fuera": 25,
+   "fuera": 24,
    "antiguas": 3,
    "duplicadas": 0,
    "candidatas": 0,
@@ -277,9 +173,9 @@
   {
    "fuente": "Sedex",
    "prefijo": "sedex",
-   "total": 6,
+   "total": 7,
    "error": null,
-   "fuera": 5,
+   "fuera": 6,
    "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
@@ -299,10 +195,10 @@
   {
    "fuente": "The Nature Conservancy",
    "prefijo": "tnc",
-   "total": 67,
+   "total": 66,
    "error": null,
-   "fuera": 51,
-   "antiguas": 15,
+   "fuera": 49,
+   "antiguas": 16,
    "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
@@ -310,10 +206,10 @@
   {
    "fuente": "Pew Charitable Trusts",
    "prefijo": "pew",
-   "total": 0,
-   "error": "HTTP 429 (https://pewtrusts.wd5.myworkdayjobs.com/wday/cxs/pewtrusts/TrustsExternal/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 25,
+   "error": null,
+   "fuera": 21,
+   "antiguas": 4,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -321,9 +217,9 @@
   {
    "fuente": "GGGI – Global Green Growth Institute",
    "prefijo": "gggi",
-   "total": 31,
+   "total": 30,
    "error": null,
-   "fuera": 23,
+   "fuera": 22,
    "antiguas": 7,
    "duplicadas": 1,
    "candidatas": 0,
@@ -379,8 +275,8 @@
    "total": 18,
    "error": null,
    "fuera": 14,
-   "antiguas": 2,
-   "duplicadas": 2,
+   "antiguas": 3,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -475,20 +371,20 @@
   {
    "fuente": "CARDI",
    "prefijo": "cardi",
-   "total": 20,
-   "error": null,
+   "total": 0,
+   "error": "respuesta no es JSON (https://www.cardi.org/wp-json/wp/v2/posts?categories=3&per_page=20)",
    "fuera": 0,
-   "antiguas": 19,
-   "duplicadas": 1,
+   "antiguas": 0,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "CARE USA",
    "prefijo": "care",
-   "total": 13,
+   "total": 12,
    "error": null,
-   "fuera": 12,
+   "fuera": 11,
    "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
@@ -511,17 +407,17 @@
    "total": 2,
    "error": null,
    "fuera": 0,
-   "antiguas": 1,
-   "duplicadas": 1,
+   "antiguas": 2,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Humanity & Inclusion",
    "prefijo": "hi",
-   "total": 90,
+   "total": 89,
    "error": null,
-   "fuera": 38,
+   "fuera": 37,
    "antiguas": 33,
    "duplicadas": 19,
    "candidatas": 0,
@@ -706,21 +602,21 @@
   {
    "fuente": "Open Society Foundations",
    "prefijo": "osf",
-   "total": 0,
-   "error": "HTTP 429 (https://osfglobal.wd5.myworkdayjobs.com/wday/cxs/osfglobal/OSF/jobs)",
+   "total": 4,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
+   "antiguas": 2,
+   "duplicadas": 2,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "Ford Foundation",
    "prefijo": "ford",
-   "total": 0,
-   "error": "HTTP 429 (https://fordfoundation.wd1.myworkdayjobs.com/wday/cxs/fordfoundation/FordFoundationCareerP)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 3,
+   "error": null,
+   "fuera": 2,
+   "antiguas": 1,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -871,11 +767,11 @@
   {
    "fuente": "ISA – Instituto Socioambiental",
    "prefijo": "isa",
-   "total": 0,
+   "total": 5,
    "error": null,
-   "fuera": 0,
+   "fuera": 1,
    "antiguas": 0,
-   "duplicadas": 0,
+   "duplicadas": 4,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -937,11 +833,11 @@
   {
    "fuente": "Instituto Humboldt",
    "prefijo": "humboldt",
-   "total": 2,
+   "total": 1,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 2,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -973,8 +869,8 @@
    "total": 19,
    "error": null,
    "fuera": 0,
-   "antiguas": 17,
-   "duplicadas": 2,
+   "antiguas": 18,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1036,9 +932,9 @@
   {
    "fuente": "BID (IDB)",
    "prefijo": "bid",
-   "total": 19,
+   "total": 18,
    "error": null,
-   "fuera": 10,
+   "fuera": 9,
    "antiguas": 0,
    "duplicadas": 9,
    "candidatas": 0,
@@ -1091,11 +987,11 @@
   {
    "fuente": "Cosecha Partners",
    "prefijo": "cosecha",
-   "total": 8,
+   "total": 0,
    "error": null,
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 8,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1135,11 +1031,11 @@
   {
    "fuente": "CCCCC – Centro de Cambio Climático de la Comunidad del Caribe",
    "prefijo": "ccccc",
-   "total": 1,
-   "error": null,
+   "total": 0,
+   "error": "error del lector: ParseError: not well-formed (invalid token): line 1, column 171",
    "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 1,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1157,10 +1053,10 @@
   {
    "fuente": "WWF México",
    "prefijo": "wwf-mx",
-   "total": 0,
-   "error": "HTTP 403 (https://www.wwf.org.mx/el_panda/convocatorias_y_bolsa_de_trabajo/)",
+   "total": 5,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
+   "antiguas": 5,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1179,21 +1075,21 @@
   {
    "fuente": "WWF Paraguay",
    "prefijo": "wwf-py",
-   "total": 0,
-   "error": "HTTP 403 (https://www.wwf.org.py/informate/convocatorias/)",
+   "total": 3,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
+   "antiguas": 2,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "WWF Chile",
    "prefijo": "wwf-cl",
-   "total": 0,
-   "error": "HTTP 403 (https://www.wwf.cl/quienes_somos/trabaja_con_nosotros/)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 10,
+   "error": null,
+   "fuera": 1,
+   "antiguas": 9,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1267,10 +1163,10 @@
   {
    "fuente": "Ipas",
    "prefijo": "ipas",
-   "total": 0,
-   "error": "HTTP 429 (https://ipas.wd5.myworkdayjobs.com/wday/cxs/ipas/Ipas/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 6,
+   "error": null,
+   "fuera": 4,
+   "antiguas": 2,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1333,9 +1229,9 @@
   {
    "fuente": "NRC – Consejo Noruego para Refugiados",
    "prefijo": "nrc",
-   "total": 70,
+   "total": 71,
    "error": null,
-   "fuera": 64,
+   "fuera": 65,
    "antiguas": 2,
    "duplicadas": 4,
    "candidatas": 0,
@@ -1344,9 +1240,9 @@
   {
    "fuente": "CICR – Comité Internacional de la Cruz Roja",
    "prefijo": "cicr",
-   "total": 88,
+   "total": 83,
    "error": null,
-   "fuera": 83,
+   "fuera": 78,
    "antiguas": 0,
    "duplicadas": 5,
    "candidatas": 0,
@@ -1443,20 +1339,20 @@
   {
    "fuente": "Save the Children",
    "prefijo": "stc",
-   "total": 100,
+   "total": 102,
    "error": null,
    "fuera": 77,
-   "antiguas": 11,
+   "antiguas": 12,
    "duplicadas": 12,
-   "candidatas": 0,
+   "candidatas": 1,
    "cerradas": 0
   },
   {
    "fuente": "CRS – Catholic Relief Services",
    "prefijo": "crs",
-   "total": 68,
+   "total": 57,
    "error": null,
-   "fuera": 59,
+   "fuera": 48,
    "antiguas": 2,
    "duplicadas": 7,
    "candidatas": 0,
@@ -1468,8 +1364,8 @@
    "total": 12,
    "error": null,
    "fuera": 1,
-   "antiguas": 5,
-   "duplicadas": 6,
+   "antiguas": 6,
+   "duplicadas": 5,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1630,9 +1526,9 @@
   {
    "fuente": "International IDEA",
    "prefijo": "idea",
-   "total": 8,
+   "total": 7,
    "error": null,
-   "fuera": 8,
+   "fuera": 7,
    "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1912,402 +1808,23 @@
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
-  },
-  {
-   "fuente": "ONU (careers.un.org)",
-   "prefijo": "onu",
-   "total": 444,
-   "error": null,
-   "fuera": 395,
-   "antiguas": 4,
-   "duplicadas": 45,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UNICEF",
-   "prefijo": "unicef",
-   "total": 15,
-   "error": null,
-   "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 13,
-   "candidatas": 2,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UN Women",
-   "prefijo": "unwomen",
-   "total": 38,
-   "error": null,
-   "fuera": 34,
-   "antiguas": 0,
-   "duplicadas": 3,
-   "candidatas": 1,
-   "cerradas": 0
-  },
-  {
-   "fuente": "PNUD (UNDP)",
-   "prefijo": "pnud",
-   "total": 129,
-   "error": null,
-   "fuera": 108,
-   "antiguas": 0,
-   "duplicadas": 20,
-   "candidatas": 1,
-   "cerradas": 0
-  },
-  {
-   "fuente": "UNESCO",
-   "prefijo": "unesco",
-   "total": 76,
-   "error": null,
-   "fuera": 54,
-   "antiguas": 0,
-   "duplicadas": 22,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "OIM (IOM)",
-   "prefijo": "oim",
-   "total": 184,
-   "error": null,
-   "fuera": 163,
-   "antiguas": 1,
-   "duplicadas": 20,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "WMO – Organización Meteorológica Mundial",
-   "prefijo": "wmo",
-   "total": 3,
-   "error": null,
-   "fuera": 2,
-   "antiguas": 0,
-   "duplicadas": 1,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "FAO",
-   "prefijo": "fao",
-   "total": 47,
-   "error": null,
-   "fuera": 38,
-   "antiguas": 6,
-   "duplicadas": 3,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "PMA – Programa Mundial de Alimentos (WFP)",
-   "prefijo": "pma",
-   "total": 0,
-   "error": "HTTP 429 (https://wfp.wd3.myworkdayjobs.com/wday/cxs/wfp/job_openings/jobs)",
-   "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 0,
-   "cerradas": 0
-  },
-  {
-   "fuente": "OIT – Organización Internacional del Trabajo",
-   "prefijo": "oit",
-   "total": 35,
-   "error": null,
-   "fuera": 35,
-   "antiguas": 0,
-   "duplicadas": 0,
-   "candidatas": 0,
-   "cerradas": 0
   }
  ],
  "paginas_con_error": [
   {
    "fuente": "Caribbean Biodiversity Fund (CBF)",
    "error": "HTTP 403 (https://caribbeanbiodiversityfund.org/join-our-team/)"
+  },
+  {
+   "fuente": "VOICE Network",
+   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
   }
  ],
  "calidad": {
-  "publicadas": 367,
-  "sospechosas": [
-   {
-    "id_unica": "unicef:00139937",
-    "vacante": "Asociado/a de Programas (Salud y Nutrición), (G-6), Temporal (7 meses), Bogotá",
-    "empresa": "UNICEF",
-    "notion": "https://app.notion.com/p/Asociado-a-de-Programas-Salud-y-Nutrici-n-G-6-Temporal-7-meses-Bogot-445576618de081c9b44bd165c41abc00",
-    "link": "https://jobs.unicef.org/jobs/asociado-a-de-programas-salud-y-nutricion-g-6-temporal-7-meses-00139937-bogota-colombia-lacr-colombia",
-    "estado": "Cierra en 7 días",
-    "deadline": "2027-01-05",
-    "paises": [
-     "Colombia"
-    ],
-    "notas": "",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": "2027-01-05",
-    "dice_cerrada": null,
-    "extracto": "Asociado/a de Programas (Salud y Nutrición), (G-6), Temporal (7 meses), #00139937, Bogotá – Colombia, LACR - Colombia \n Skip to main content \n Explore UNICEF \n Search jobs \n Candidate login \n Kiosk mode \n Asociado/a de Programas (Salud y Nutrición), (G-6), Temporal (7 meses), #00139937, Bogotá – Colombia, LACR\n 597833\n Colombia\n Temporary Appointment\n Closing at: 5 Jan 2027 - 23:55 -05\n G-6\n UNICEF trabaja en más de 190 países y territorios para salvar las vidas de niños y niñas, defender sus derechos y ayudarlos a alcanzar su máximo potencial, desde la primera infancia hasta la adolescencia.\n En UNICEF, somos un equipo comprometido, apasionado y orgulloso de desempeñar nuestra labor, y así seguirá siendo mientras se nos necesite. Promover los derechos de todos los niños y niñas no es solo un trabajo, es una vocación.\n UNICEF es un lugar donde se forjan carreras profesionales. Ofrecemos a nuestro personal diversas oportunidades de desarrollo profesional y personal que les ayudarán a reforzar su motivación, al tiempo que trabajan al servicio de la infancia y las comunidades de todo el mundo. Buscamos a candidatas y candidatos que deseen integrarse y crecer en una cultura diversa y a"
-   },
-   {
-    "id_unica": "onu:290638",
-    "vacante": "Consultor/a nacional para talleres de capacitación sobre sustancias alternativas de bajo PCA y eficiencia energética en el sector RAC (Perú)",
-    "empresa": "PNUMA (UNEP)",
-    "notion": "https://app.notion.com/p/Consultor-a-nacional-para-talleres-de-capacitaci-n-sobre-sustancias-alternativas-de-bajo-PCA-y-efici-43d576618de081559603d7e6fc1f2669",
-    "link": "https://careers.un.org/jobSearchDescription/290638?language=en",
-    "estado": "Cierra en 2 días",
-    "deadline": "2026-12-30",
-    "paises": [
-     "Perú"
-    ],
-    "notas": "Consultoría a tiempo parcial, 10 meses, desde casa.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
-   },
-   {
-    "id_unica": "unicef:00118604",
-    "vacante": "Emergency Specialist, (P-3), Fixed Term, #00118604, Panama City – Panama, LACRO",
-    "empresa": "UNICEF",
-    "notion": "https://app.notion.com/p/Emergency-Specialist-P-3-Fixed-Term-00118604-Panama-City-Panama-LACRO-433576618de081a68e47f6c3e5b4833c",
-    "link": "https://jobs.unicef.org/jobs/emergency-specialist-p-3-fixed-term-00118604-panama-city-panama-lacro-panama-panama",
-    "estado": "Cierra en 7 días",
-    "deadline": "2027-01-04",
-    "paises": [
-     "Panamá"
-    ],
-    "notas": "Calidad OK 2026-12-23: no está en la lista, la página sigue abierta (cierre 2027-01-04)",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": "2027-01-04",
-    "dice_cerrada": null,
-    "extracto": "Emergency Specialist, (P-3), Fixed Term, #00118604, Panama City – Panama, LACRO - Panama, Panamá \n Skip to main content \n Explore UNICEF \n Search jobs \n Candidate login \n Kiosk mode \n Emergency Specialist, (P-3), Fixed Term, #00118604, Panama City – Panama, LACRO\n 597523\n Panama, Panamá\n Fixed Term Appointment\n Closing at: 4 Jan 2027 - 23:55 EST\n P-3\n UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence.\n At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of every child is not just a job – it is a calling.\n UNICEF is a place where careers are built: we offer our staff diverse opportunities for professional and personal development that will help them reinforce a sense of purpose while serving children and communities across the world. We welcome everyone who wants to belong and grow in a diverse and passionate culture, coupled with an attractive compensation and benefits package.\n Visit our website to learn more about what we do at UNICEF.\n For every child, the right to Help \n Latin America and "
-   },
-   {
-    "id_unica": "generation:198",
-    "vacante": "Global C&I Lead, Professions Research and Validation (12-month Fixed-term/Remote)",
-    "empresa": "Generation",
-    "notion": "https://app.notion.com/p/Global-C-I-Lead-Professions-Research-and-Validation-12-month-Fixed-term-Remote-446576618de081118589f21c7929faf7",
-    "link": "https://generation.bamboohr.com/careers/198",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [],
-    "notas": "Remoto con preferencia por candidatos de Norteamérica, LatAm, Sudamérica, Ghana, Kenia e India. Postular con CV en inglés.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "BambooHR"
-   },
-   {
-    "id_unica": "pegas:767784",
-    "vacante": "Director/a Ejecutivo/a Global",
-    "empresa": "Fútbol Más",
-    "notion": "https://app.notion.com/p/Director-a-Ejecutivo-a-Global-446576618de08130af7efa027dc485d9",
-    "link": "https://www.pegasconsentido.cl/ofertas-laborales/767784-director-a-ejecutivo-a-global",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Chile"
-    ],
-    "notas": "Vía Pegas con Sentido.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Director/a Ejecutivo/a Global — Fútbol Más | Pegas con Sentido Saltar al contenido Comunidad \n Servicios \n Ofertas laborales \n Blog \n Quiénes somos \n Ingresar Organizaciones Talentos Contacto Menú Comunidad \n Servicios \n Ofertas laborales \n Blog \n Quiénes somos \n Ingresar Organizaciones Talentos Contacto Inicio / \n Ofertas laborales / \n Director/a Ejecutivo/a Global \n Fútbol Más\n Director/a Ejecutivo/a Global\n Buscamos profesional para liderar la estrategia global de Fundación Fútbol Más garantizando la calidad e impacto de la Metodología Sociodeportiva y la sostenibilidad financiera e institucional.\n Postular a esta vacante Ver todas las vacantes Buscamos profesional para liderar la estrategia global de Fundación Fútbol Más y su red de países, asegurando la calidad e impacto de la Metodología Sociodeportiva, la protección de niños, niñas y jóvenes, y la sostenibilidad financiera e institucional de la organización, para promover su bienestar a través del juego y el deporte, en coherencia con la misión, los valores y los lineamientos del Directorio.\n Entre sus funciones principales está:\n Proponer al Directorio el plan estratégico global y liderar su ejecución, traduciéndolo en meta"
-   },
-   {
-    "id_unica": "generation:199",
-    "vacante": "Global Curriculum Designer (12-month Fixed-term/Remote)",
-    "empresa": "Generation",
-    "notion": "https://app.notion.com/p/Global-Curriculum-Designer-12-month-Fixed-term-Remote-446576618de081539601d6e0ba6eb784",
-    "link": "https://generation.bamboohr.com/careers/199",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [],
-    "notas": "Remoto con preferencia por candidatos de Norteamérica, LatAm, Sudamérica, Ghana, Kenia e India. Postular con CV en inglés.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "BambooHR"
-   },
-   {
-    "id_unica": "ayudaenaccion:131127649",
-    "vacante": "Extensionista de Campo (Convenio AECID “Cacao para La Paz”) – Cordillera, Nariño, Colombia.",
-    "empresa": "Ayuda en Acción",
-    "notion": "https://app.notion.com/p/Extensionista-de-Campo-Convenio-AECID-Cacao-para-La-Paz-Cordillera-Nari-o-Colombia-446576618de08164a6aef856e8972142",
-    "link": "https://careers.talentclue.com/es/node/131127649/4590/modal",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Colombia"
-    ],
-    "notas": "Convenio AECID \"Cacao para La Paz\". Nariño.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Extensionista de Campo (Convenio AECID “Cacao para La Paz”) – Cordillera, Nariño, Colombia. \n Extensionista de Campo (Convenio AECID “Cacao para La Paz”) – Cordillera, Nariño, Colombia.\n Ubicación: Nariño (Colombia) \n Tipo de Contrato: Fijo Discontinuo \n Jornada laboral: Jornada completa \n Vacantes: 1 \n Modalidad de trabajo: Híbrida \n Ayuda en Acción\n Descripción de la oferta\n Objetivo de la posición: \n Realizar acompañamiento y seguimiento técnico, mejorando las técnicas de producción, tratamiento en fases de cosecha y postcosecha, transformación agroindustrial, condiciones de sostenibilidad y competitividad de pequeños y medianos productores de Cacao de la subregional, Cordillera, Nariño.\n Principales responsabilidades: \n Ejecutar el plan operativo de actividades propuesto en el proyecto para el municipio asignado.\n Realizar jornadas de capacitación con los beneficiarios del proyecto, relacionadas con el cultivo de cacao, aplicando diferentes metodologías para la transferencia de conocimiento a los productores.\n Brindar asistencia técnica permanente a los beneficiarios del proyecto en todo lo relacionado con el cultivo de cacao, mediante visitas a finca y días de campo.\n Hacer us"
-   },
-   {
-    "id_unica": "halotrust:2f311a2d5d",
-    "vacante": "Gestor de Casos de Asistencia Integral a Víctimas (AIV)",
-    "empresa": "The HALO Trust",
-    "notion": "https://app.notion.com/p/Gestor-de-Casos-de-Asistencia-Integral-a-V-ctimas-AIV-446576618de0816ab092d83abf8f1912",
-    "link": "https://apply.workable.com/j/2F311A2D5D",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Colombia"
-    ],
-    "notas": "Cúcuta. Contrato indefinido o prestación de servicios.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Gestor de Casos de Asistencia Integral a Víctimas (AIV) - The HALO Trust"
-   },
-   {
-    "id_unica": "halotrust:42d6ff62bf",
-    "vacante": "Oficial Senior de Finanzas",
-    "empresa": "The HALO Trust",
-    "notion": "https://app.notion.com/p/Oficial-Senior-de-Finanzas-446576618de0818a9a4edf1bbcde70d6",
-    "link": "https://apply.workable.com/j/42D6FF62BF",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Colombia"
-    ],
-    "notas": "Bogotá. Permanente, tiempo completo.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Oficial Senior de Finanzas - The HALO Trust"
-   },
-   {
-    "id_unica": "halotrust:e8a6154ce9",
-    "vacante": "Oficial Nacional de Flota",
-    "empresa": "The HALO Trust",
-    "notion": "https://app.notion.com/p/Oficial-Nacional-de-Flota-446576618de081999969e9bdac2e5de5",
-    "link": "https://apply.workable.com/j/E8A6154CE9",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Colombia"
-    ],
-    "notas": "Yarumal. Cargo de gestión y administración de la flota (no es chofer). Disponibilidad para viajar.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Oficial Nacional de Flota - The HALO Trust"
-   },
-   {
-    "id_unica": "generation:191",
-    "vacante": "Due Diligence Senior Associate (18-months Fixed-Term / Remote)",
-    "empresa": "Generation",
-    "notion": "https://app.notion.com/p/Due-Diligence-Senior-Associate-18-months-Fixed-Term-Remote-446576618de081a895d8f85ddd054802",
-    "link": "https://generation.bamboohr.com/careers/191",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [],
-    "notas": "El aviso dice \"fully remote and global\". Contrato de 18 meses con posible extensión.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "BambooHR"
-   },
-   {
-    "id_unica": "ayudaenaccion:131244958",
-    "vacante": "Coordinador/a del Proyecto SAT y Acción Anticipatoria – Especialista en Gestión de Riesgos – Tegucigalpa, Francisco Morazán",
-    "empresa": "Ayuda en Acción",
-    "notion": "https://app.notion.com/p/Coordinador-a-del-Proyecto-SAT-y-Acci-n-Anticipatoria-Especialista-en-Gesti-n-de-Riesgos-Tegucig-446576618de081b983d6c2ed5efcc5fa",
-    "link": "https://careers.talentclue.com/es/node/131244958/4590/modal",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Honduras"
-    ],
-    "notas": "Proyecto con el PMA en Honduras. Tegucigalpa.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Coordinador/a del Proyecto SAT y Acción Anticipatoria – Especialista en Gestión de Riesgos – Tegucigalpa, Francisco Morazán \n Coordinador/a del Proyecto SAT y Acción Anticipatoria – Especialista en Gestión de Riesgos – Tegucigalpa, Francisco Morazán\n Posición: Especialista \n Departamento: P: Impacto \n Ubicación: Distrito Central (Honduras) \n Tipo de Contrato: Temporal \n Jornada laboral: Jornada completa \n Sector: Sector público y ONGs \n Vacantes: 1 \n Disciplina: Otros \n Modalidad de trabajo: Presencial \n Ayuda en Acción\n Descripción de la oferta\n En el marco de la colaboración entre la Fundación Ayuda en Acción y el Programa Mundial de Alimentos (PMA) de las Naciones Unidas en Honduras, se prevé implementar el proyecto Fortalecimiento del Sistema de Alerta Temprana (SAT) y Acción Anticipatoria por Sequía, segunda fase , en los municipios de Alubarén, Curarén y Reitoca, departamento de Francisco Morazán, ubicados en el corredor seco de Honduras.\n Esta iniciativa da continuidad a los esfuerzos orientados a fortalecer la resiliencia de las comunidades frente a los efectos del cambio climático, particularmente la sequía, mediante el fortalecimiento de las capacidades institucionales y "
-   },
-   {
-    "id_unica": "generation:192",
-    "vacante": "Labour Market Analyst (18-months Fixed-Term / Remote)",
-    "empresa": "Generation",
-    "notion": "https://app.notion.com/p/Labour-Market-Analyst-18-months-Fixed-Term-Remote-446576618de081f395b2c36baa23b0d6",
-    "link": "https://generation.bamboohr.com/careers/192",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [],
-    "notas": "El aviso dice \"fully remote and global\". Contrato de 18 meses con posible extensión.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "BambooHR"
-   },
-   {
-    "id_unica": "halotrust:c492bd1f40",
-    "vacante": "Oficial Senior de Recursos Humanos",
-    "empresa": "The HALO Trust",
-    "notion": "https://app.notion.com/p/Oficial-Senior-de-Recursos-Humanos-446576618de081f6865ef616d9cfaae5",
-    "link": "https://apply.workable.com/j/C492BD1F40",
-    "estado": "Nueva",
-    "deadline": null,
-    "paises": [
-     "Colombia"
-    ],
-    "notas": "Bogotá. Permanente, tiempo completo.",
-    "motivos": [
-     "sin_cierre"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": null,
-    "extracto": "Oficial Senior de Recursos Humanos - The HALO Trust"
-   }
-  ],
-  "total_sospechosas": 14,
-  "links_revisados": 0,
+  "publicadas": 371,
+  "sospechosas": [],
+  "total_sospechosas": 0,
+  "links_revisados": 161,
   "fuentes_sin_comparar": [
    "bid"
   ]

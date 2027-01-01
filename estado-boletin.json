@@ -673,15 +673,17 @@
  },
  "ultimoEnvio": "2026-12-31",
  "muestra": {
-  "dia": "2026-12-31",
+  "dia": "2027-01-01",
   "urls": [
-   "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18561",
-   "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38861",
-   "https://jobs.unicef.org/jobs/health-nutrition-officer-no-1-ta-364-days-00139935-bogota-colombia-lacr-colombia",
-   "https://jobs.unicef.org/jobs/programme-associate-emergency-g-6-ta-9-months-00139936-bogota-colombia-lacr-colombia",
-   "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38764"
+   "https://www.pegasconsentido.cl/ofertas-laborales/769055-profesional-de-asistencia-humanitaria",
+   "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24826",
+   "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24728",
+   "https://careers.un.org/jobSearchDescription/291110?language=en",
+   "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38832",
+   "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38887",
+   "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24683",
+   "https://www.abm-intelligence.com/programdirector-globalartivism"
   ],
-  "aviso": 24,
-  "aprobada": true
+  "aviso": 25
  }
 }

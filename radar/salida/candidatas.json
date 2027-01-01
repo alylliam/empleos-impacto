@@ -1,66 +1,20 @@
 {
  "resumen": {
-  "fecha": "2027-01-01 10:08",
-  "bloque_onu": "omitido (mañana)",
-  "fuentes_revisadas": 160,
-  "fuentes_caidas": 1,
-  "se_leen_desde_la_mac": 11,
-  "conocidas_en_notion": 2341,
-  "candidatas": 1,
+  "fecha": "2027-01-01 16:08",
+  "bloque_onu": "procesado",
+  "fuentes_revisadas": 170,
+  "fuentes_caidas": 8,
+  "se_leen_desde_la_mac": 9,
+  "conocidas_en_notion": 2342,
+  "candidatas": 0,
   "aviso_notion": null,
   "aviso_ficha": null,
   "omitidas_por_ficha": [],
-  "paginas_con_cambios": 1,
+  "paginas_con_cambios": 0,
   "calidad_sospechosas": 2
  },
- "candidatas": [
-  {
-   "id_unica": "pegas:769055",
-   "fuente": "Pegas con Sentido",
-   "vacante": "Profesional de Asistencia Humanitaria",
-   "empresa": "Caritas Chile",
-   "tipo_organizacion": null,
-   "vertical_sugerida": [],
-   "link": "https://www.pegasconsentido.cl/ofertas-laborales/769055-profesional-de-asistencia-humanitaria",
-   "paises": [
-    "Chile"
-   ],
-   "region_sugerida": "Sudamérica",
-   "ubicacion_original": "Chile",
-   "motivo_ubicacion": "latam",
-   "publicacion": "2026-12-31",
-   "publicacion_aproximada": false,
-   "deadline": null,
-   "posible_no_empleo": null,
-   "sin_link_propio": false,
-   "agregador": true,
-   "alerta": null,
-   "nota_radar": null,
-   "extra": null,
-   "modalidad_sugerida": "Presencial",
-   "modalidad_razon": "el aviso dice presencial",
-   "pistas_modalidad": [
-    "chile frente a emergencias, crisis o desastres socio naturales tiempo completo presencial"
-   ],
-   "descripcion": "profesional de asistencia humanitaria caritas chile buscamos profesional de asistencia humanitaria para gestionar y articular los procesos de preparacion y respuesta de caritas chile frente a emergencias, crisis o desastres socio naturales  tiempo completo presencial"
-  }
- ],
- "paginas_con_cambios": [
-  {
-   "fuente": "GIZ",
-   "prefijo": "giz",
-   "pagina": "https://www.giz.de/en/es-mx/mexico/jobs",
-   "tipo_organizacion": "Multilateral / Banco de Desarrollo",
-   "vertical_sugerida": [
-    "Desarrollo Social",
-    "Clima"
-   ],
-   "pais_sugerido": "México",
-   "lineas_nuevas": [
-    "Unfortunately, the jobs are only available in other languages. Please use the language selector on the website to switch to another language."
-   ]
-  }
- ],
+ "candidatas": [],
+ "paginas_con_cambios": [],
  "fuentes": [
   {
    "fuente": "Enveritas",
@@ -363,7 +317,7 @@
    "fuente": "Climate Tracker América Latina",
    "prefijo": "climatetracker",
    "total": 0,
-   "error": "HTTP 403 (https://climatetrackerlatam.org/wp-json/wp/v2/oportunidades?per_page=20)",
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable> (https://climatetrackerlatam.org/wp-json/wp/v2/oportunidades?per_page=20)",
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
@@ -560,10 +514,10 @@
   {
    "fuente": "DT Global",
    "prefijo": "dtglobal",
-   "total": 107,
+   "total": 106,
    "error": null,
    "fuera": 106,
-   "antiguas": 1,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -671,7 +625,7 @@
    "fuente": "IDS – Instituto Democracia e Sustentabilidade",
    "prefijo": "idsbrasil",
    "total": 0,
-   "error": null,
+   "error": "HTTP 403 (https://www.idsbrasil.org/wp-json/wp/v2/vagas?per_page=20&_fields=id,date,link,title,conte)",
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
@@ -791,10 +745,10 @@
   {
    "fuente": "ICV – Instituto Centro de Vida",
    "prefijo": "icv",
-   "total": 8,
-   "error": null,
+   "total": 0,
+   "error": "respuesta no es JSON (https://www.icv.org.br/wp-json/wp/v2/posts?categories=1099&per_page=20)",
    "fuera": 0,
-   "antiguas": 8,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -824,10 +778,10 @@
   {
    "fuente": "Fundación Natura Colombia",
    "prefijo": "naturacol",
-   "total": 4,
-   "error": null,
+   "total": 0,
+   "error": "respuesta no es JSON (https://natura.org.co/wp-json/wp/v2/posts?categories=45&per_page=20)",
    "fuera": 0,
-   "antiguas": 4,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -835,10 +789,10 @@
   {
    "fuente": "Fundación ProAves",
    "prefijo": "proaves",
-   "total": 11,
-   "error": null,
+   "total": 0,
+   "error": "respuesta no es JSON (https://www.proaves.org/wp-json/wp/v2/posts?categories=1483&per_page=20)",
    "fuera": 0,
-   "antiguas": 11,
+   "antiguas": 0,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -927,8 +881,8 @@
    "error": null,
    "fuera": 1,
    "antiguas": 15,
-   "duplicadas": 5,
-   "candidatas": 1,
+   "duplicadas": 6,
+   "candidatas": 0,
    "cerradas": 0
   },
   {
@@ -1066,10 +1020,10 @@
   {
    "fuente": "WWF México",
    "prefijo": "wwf-mx",
-   "total": 0,
-   "error": "HTTP 403 (https://www.wwf.org.mx/el_panda/convocatorias_y_bolsa_de_trabajo/)",
+   "total": 5,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
+   "antiguas": 5,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1088,21 +1042,21 @@
   {
    "fuente": "WWF Paraguay",
    "prefijo": "wwf-py",
-   "total": 0,
-   "error": "HTTP 403 (https://www.wwf.org.py/informate/convocatorias/)",
+   "total": 3,
+   "error": null,
    "fuera": 0,
-   "antiguas": 0,
-   "duplicadas": 0,
+   "antiguas": 2,
+   "duplicadas": 1,
    "candidatas": 0,
    "cerradas": 0
   },
   {
    "fuente": "WWF Chile",
    "prefijo": "wwf-cl",
-   "total": 0,
-   "error": "HTTP 403 (https://www.wwf.cl/quienes_somos/trabaja_con_nosotros/)",
-   "fuera": 0,
-   "antiguas": 0,
+   "total": 10,
+   "error": null,
+   "fuera": 1,
+   "antiguas": 9,
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
@@ -1121,9 +1075,9 @@
   {
    "fuente": "J-PAL LAC",
    "prefijo": "jpal",
-   "total": 51,
+   "total": 49,
    "error": null,
-   "fuera": 50,
+   "fuera": 48,
    "antiguas": 0,
    "duplicadas": 1,
    "candidatas": 0,
@@ -1187,9 +1141,9 @@
   {
    "fuente": "WUSC – World University Service of Canada",
    "prefijo": "wusc",
-   "total": 17,
+   "total": 13,
    "error": null,
-   "fuera": 15,
+   "fuera": 11,
    "antiguas": 2,
    "duplicadas": 0,
    "candidatas": 0,
@@ -1199,7 +1153,7 @@
    "fuente": "Cuso International",
    "prefijo": "cuso",
    "total": 0,
-   "error": null,
+   "error": "HTTP 429 (https://apply.workable.com/api/v3/accounts/cuso-international/jobs)",
    "fuera": 0,
    "antiguas": 0,
    "duplicadas": 0,
@@ -1572,11 +1526,11 @@
   {
    "fuente": "Proforest",
    "prefijo": "proforest",
-   "total": 5,
-   "error": null,
-   "fuera": 3,
+   "total": 0,
+   "error": "Proforest cambió su página de vacantes",
+   "fuera": 0,
    "antiguas": 0,
-   "duplicadas": 2,
+   "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
   },
@@ -1821,63 +1775,208 @@
    "duplicadas": 0,
    "candidatas": 0,
    "cerradas": 0
+  },
+  {
+   "fuente": "ONU (careers.un.org)",
+   "prefijo": "onu",
+   "total": 397,
+   "error": null,
+   "fuera": 358,
+   "antiguas": 9,
+   "duplicadas": 30,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNICEF",
+   "prefijo": "unicef",
+   "total": 15,
+   "error": null,
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 15,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UN Women",
+   "prefijo": "unwomen",
+   "total": 33,
+   "error": null,
+   "fuera": 30,
+   "antiguas": 0,
+   "duplicadas": 3,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PNUD (UNDP)",
+   "prefijo": "pnud",
+   "total": 118,
+   "error": null,
+   "fuera": 99,
+   "antiguas": 1,
+   "duplicadas": 18,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "UNESCO",
+   "prefijo": "unesco",
+   "total": 60,
+   "error": null,
+   "fuera": 38,
+   "antiguas": 0,
+   "duplicadas": 22,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIM (IOM)",
+   "prefijo": "oim",
+   "total": 144,
+   "error": null,
+   "fuera": 124,
+   "antiguas": 1,
+   "duplicadas": 19,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "WMO – Organización Meteorológica Mundial",
+   "prefijo": "wmo",
+   "total": 3,
+   "error": null,
+   "fuera": 2,
+   "antiguas": 0,
+   "duplicadas": 1,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "FAO",
+   "prefijo": "fao",
+   "total": 0,
+   "error": "respuesta no es JSON (https://jobs.fao.org/careersection/rest/jobboard/searchjobs?lang=en&portal=8105120163)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "PMA – Programa Mundial de Alimentos (WFP)",
+   "prefijo": "pma",
+   "total": 0,
+   "error": "HTTP 429 (https://wfp.wd3.myworkdayjobs.com/wday/cxs/wfp/job_openings/jobs)",
+   "fuera": 0,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
+  },
+  {
+   "fuente": "OIT – Organización Internacional del Trabajo",
+   "prefijo": "oit",
+   "total": 34,
+   "error": null,
+   "fuera": 34,
+   "antiguas": 0,
+   "duplicadas": 0,
+   "candidatas": 0,
+   "cerradas": 0
   }
  ],
  "paginas_con_error": [
   {
+   "fuente": "BCRC-Caribe (Centro Regional del Convenio de Basilea)",
+   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
+  },
+  {
    "fuente": "Caribbean Biodiversity Fund (CBF)",
    "error": "HTTP 403 (https://caribbeanbiodiversityfund.org/join-our-team/)"
+  },
+  {
+   "fuente": "CCREEE – Centro Caribeño de Energía Renovable y Eficiencia Energética",
+   "error": "URLError: <urlopen error timed out> (https://www.ccreee.org/procurements/tor-me/)"
+  },
+  {
+   "fuente": "SOIL Haití",
+   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
+  },
+  {
+   "fuente": "Ya'axché Conservation Trust",
+   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
+  },
+  {
+   "fuente": "Forest Trends",
+   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
+  },
+  {
+   "fuente": "FONPLATA – Banco de Desarrollo",
+   "error": "TimeoutError: The read operation timed out (https://fonplata.org/en/opportunities/staff-recruitment)"
+  },
+  {
+   "fuente": "Deetken Impact",
+   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
+  },
+  {
+   "fuente": "Aldeas Infantiles SOS Ecuador",
+   "error": "HTTP 403 (https://aldeasinfantiles.org.ec/aldeas-infantiles-ecuador/contactanos/bolsa-de-empleo/)"
+  },
+  {
+   "fuente": "We Effect",
+   "error": "la página no tiene texto de empleo (¿cambió el diseño?)"
   }
  ],
  "calidad": {
-  "publicadas": 362,
+  "publicadas": 312,
   "sospechosas": [
    {
-    "id_unica": "care:8117",
-    "vacante": "ROVING HUMANITARIAN DIRECTOR",
-    "empresa": "CARE USA",
-    "notion": "https://app.notion.com/p/ROVING-HUMANITARIAN-DIRECTOR-440576618de081caa854e58c8fb56117",
-    "link": "https://phg.tbe.taleo.net/phg02/ats/careers/requisition.jsp?org=CAREUSA&cws=52&rid=8117",
+    "id_unica": "onu:289778",
+    "vacante": "Engineer, NOC",
+    "empresa": "Engineering Unit (Misión de Verificación de la ONU en Colombia)",
+    "notion": "https://app.notion.com/p/Engineer-NOC-43a576618de081b1bc19f098c8713382",
+    "link": "https://careers.un.org/jobSearchDescription/289778?language=en",
     "estado": "Abierta",
-    "deadline": null,
-    "paises": [
-     "Ecuador"
-    ],
-    "notas": "Sede Quito; despliegues globales en emergencias. Calidad OK 2026-12-25: página abierta, sin fecha de cierre.",
-    "motivos": [
-     "desaparecio"
-    ],
-    "http": 200,
-    "cierre_en_pagina": null,
-    "dice_cerrada": "no longer available",
-    "extracto": "Career Center \n New Search\n Login Page\n This job has moved or is no longer available. Please search our current job openings ."
-   },
-   {
-    "id_unica": "nrc:22234",
-    "vacante": "Oficial de Finanzas Colombia Bogotá",
-    "empresa": "Consejo Noruego para Refugiados (NRC)",
-    "notion": "https://app.notion.com/p/Oficial-de-Finanzas-Colombia-Bogot-43d576618de081a78443ce9d57011833",
-    "link": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22234",
-    "estado": "Cierra en 2 días",
-    "deadline": "2026-12-31",
+    "deadline": "2027-01-16",
     "paises": [
      "Colombia"
     ],
-    "notas": "",
+    "notas": "Sede Bogotá. Calidad OK 2026-12-25: no está en la lista, la página no confirma cierre",
     "motivos": [
      "desaparecio"
     ],
     "http": 200,
     "cierre_en_pagina": null,
     "dice_cerrada": null,
-    "extracto": "NRC NORCAP Careers"
+    "extracto": "UN Careers \n -->\n -->\n JavaScript is disabled\n This site requires JavaScript to function properly. Please enable JavaScript in your browser settings and\n refresh the page.\n -->\n Welcome to the UN Careers website \n This is the main content of our website."
+   },
+   {
+    "id_unica": "pegas:769055",
+    "vacante": "Profesional de Asistencia Humanitaria",
+    "empresa": "Caritas Chile",
+    "notion": "https://app.notion.com/p/Profesional-de-Asistencia-Humanitaria-448576618de081fab2a2ef7b53ff3899",
+    "link": "https://www.pegasconsentido.cl/ofertas-laborales/769055-profesional-de-asistencia-humanitaria",
+    "estado": "Nueva",
+    "deadline": null,
+    "paises": [
+     "Chile"
+    ],
+    "notas": "",
+    "motivos": [
+     "sin_cierre"
+    ],
+    "http": 200,
+    "cierre_en_pagina": null,
+    "dice_cerrada": null,
+    "extracto": "Profesional de Asistencia Humanitaria — Caritas Chile | Pegas con Sentido Saltar al contenido Comunidad \n Servicios \n Ofertas laborales \n Blog \n Quiénes somos \n Ingresar Organizaciones Talentos Contacto Menú Comunidad \n Servicios \n Ofertas laborales \n Blog \n Quiénes somos \n Ingresar Organizaciones Talentos Contacto Inicio / \n Ofertas laborales / \n Profesional de Asistencia Humanitaria \n Caritas Chile\n Profesional de Asistencia Humanitaria\n Buscamos Profesional de Asistencia Humanitaria para gestionar y articular los procesos de preparación y respuesta de Cáritas Chile frente a emergencias, crisis o desastres socio naturales\n Postular a esta vacante Ver todas las vacantes Las principales funciones a realizar:\n ACTUALIZAR EL PLAN INSTITUCIONAL DE RESPUESTA (PIR): Revisar y mantener vigente el PIR; definir protocolos de activación, niveles de alerta, roles, flujos de información y criterios de priorización; y alinearlo con el sistema público de gestión del riesgo y redes de cooperación.\n FORTALECER CAPACIDADES DE RESPUESTA HUMANITARIA A EQUIPOS TERRTITORIALES: Diseñar e implementar planes de formación, simulacros, talleres y acompañamiento técnico; impulsar planes de contingencia loca"
    }
   ],
   "total_sospechosas": 2,
-  "links_revisados": 169,
+  "links_revisados": 0,
   "fuentes_sin_comparar": [
-   "bid",
-   "stc"
+   "bid"
   ]
  }
 }

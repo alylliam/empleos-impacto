@@ -1,25 +1,40 @@
-# Corrida del Radar 2027-01-01 10:08
+# Corrida del Radar 2027-01-01 16:08
 
-- Fuentes revisadas: 160 · caídas: 1 · bloque ONU: omitido (mañana)
-- Vacantes ya conocidas en Notion: 2341
-- **Candidatas nuevas para revisar: 1**
+- Fuentes revisadas: 170 · caídas: 8 · bloque ONU: procesado
+- Vacantes ya conocidas en Notion: 2342
+- **Candidatas nuevas para revisar: 0**
 
-## Páginas vigiladas con novedades: 1
+## Páginas vigiladas con error
 
-- GIZ (1 líneas nuevas)
+- BCRC-Caribe (Centro Regional del Convenio de Basilea): la página no tiene texto de empleo (¿cambió el diseño?)
+- CCREEE – Centro Caribeño de Energía Renovable y Eficiencia Energética: URLError: <urlopen error timed out> (https://www.ccreee.org/procurements/tor-me/)
+- SOIL Haití: la página no tiene texto de empleo (¿cambió el diseño?)
+- Ya'axché Conservation Trust: la página no tiene texto de empleo (¿cambió el diseño?)
+- Forest Trends: la página no tiene texto de empleo (¿cambió el diseño?)
+- FONPLATA – Banco de Desarrollo: TimeoutError: The read operation timed out (https://fonplata.org/en/opportunities/staff-recruitment)
+- Deetken Impact: la página no tiene texto de empleo (¿cambió el diseño?)
+- Aldeas Infantiles SOS Ecuador: HTTP 403 (https://aldeasinfantiles.org.ec/aldeas-infantiles-ecuador/contactanos/bolsa-de-empleo/)
+- We Effect: la página no tiene texto de empleo (¿cambió el diseño?)
 
-## Revisión de calidad: 2 sospechosas de 362 publicadas
+## Revisión de calidad: 2 sospechosas de 312 publicadas
 
-- ROVING HUMANITARIAN DIRECTOR (CARE USA): desaparecio
-- Oficial de Finanzas Colombia Bogotá (Consejo Noruego para Refugiados (NRC)): desaparecio
+- Engineer, NOC (Engineering Unit (Misión de Verificación de la ONU en Colombia)): desaparecio
+- Profesional de Asistencia Humanitaria (Caritas Chile): sin_cierre
 
 ## Fuentes caídas
 
-- Climate Tracker América Latina: HTTP 403 (https://climatetrackerlatam.org/wp-json/wp/v2/oportunidades?per_page=20)
+- Climate Tracker América Latina: URLError: <urlopen error [Errno 101] Network is unreachable> (https://climatetrackerlatam.org/wp-json/wp/v2/oportunidades?per_page=20)
+- IDS – Instituto Democracia e Sustentabilidade: HTTP 403 (https://www.idsbrasil.org/wp-json/wp/v2/vagas?per_page=20&_fields=id,date,link,title,conte)
+- ICV – Instituto Centro de Vida: respuesta no es JSON (https://www.icv.org.br/wp-json/wp/v2/posts?categories=1099&per_page=20)
+- Fundación Natura Colombia: respuesta no es JSON (https://natura.org.co/wp-json/wp/v2/posts?categories=45&per_page=20)
+- Fundación ProAves: respuesta no es JSON (https://www.proaves.org/wp-json/wp/v2/posts?categories=1483&per_page=20)
+- Cuso International: HTTP 429 (https://apply.workable.com/api/v3/accounts/cuso-international/jobs)
+- Proforest: Proforest cambió su página de vacantes
+- FAO: respuesta no es JSON (https://jobs.fao.org/careersection/rest/jobboard/searchjobs?lang=en&portal=8105120163)
 
 ## Se leen desde la Mac
 
-- 11, normal (GitHub no las puede abrir; la tarea de la Mac las lee lunes y jueves)
+- 9, normal (GitHub no las puede abrir; la tarea de la Mac las lee lunes y jueves)
 
 ## Fuentes con 0 avisos (normal en algunas; revisar si se repite)
 
@@ -30,12 +45,10 @@
 - Access Now
 - Open Contracting Partnership
 - IPAM Amazônia
-- IDS – Instituto Democracia e Sustentabilidade
 - Ecocert
 - Caribbean Climate-Smart Accelerator (CCSA)
 - WWF-Brasil (Gupy)
 - WWF Bolivia
-- Cuso International
 - Rainforest Alliance
 - HOT (Humanitarian OpenStreetMap Team)
 - GAIA (Global Alliance for Incinerator Alternatives)
@@ -45,7 +58,6 @@
 
 | Fuente | Total | Fuera de LATAM | Antiguas | Ya cargadas | Cerradas | Candidatas |
 |---|---|---|---|---|---|---|
-| Pegas con Sentido | 22 | 1 | 15 | 5 | 0 | 1 |
 | Enveritas | 5 | 1 | 3 | 1 | 0 | 0 |
 | FSC International | 1 | 1 | 0 | 0 | 0 | 0 |
 | Preferred by Nature | 3 | 2 | 1 | 0 | 0 | 0 |
@@ -91,7 +103,7 @@
 | GFI – Good Food Institute | 0 | 0 | 0 | 0 | 0 | 0 |
 | Access Now | 0 | 0 | 0 | 0 | 0 | 0 |
 | Open Contracting Partnership | 0 | 0 | 0 | 0 | 0 | 0 |
-| DT Global | 107 | 106 | 1 | 0 | 0 | 0 |
+| DT Global | 106 | 106 | 0 | 0 | 0 | 0 |
 | Instiglio | 2 | 1 | 1 | 0 | 0 | 0 |
 | Chemonics | 1 | 0 | 1 | 0 | 0 | 0 |
 | Fundação Itaú | 4 | 0 | 0 | 4 | 0 | 0 |
@@ -101,7 +113,7 @@
 | Luminate | 5 | 5 | 0 | 0 | 0 | 0 |
 | Fondo Acción | 30 | 0 | 20 | 10 | 0 | 0 |
 | IPAM Amazônia | 0 | 0 | 0 | 0 | 0 | 0 |
-| IDS – Instituto Democracia e Sustentabilidade | 0 | 0 | 0 | 0 | 0 | 0 |
+| IDS – Instituto Democracia e Sustentabilidade | caída | 0 | 0 | 0 | 0 | 0 |
 | re.green | 2 | 1 | 1 | 0 | 0 | 0 |
 | Cumplo | 1 | 0 | 1 | 0 | 0 | 0 |
 | Amazon Watch | 1 | 1 | 0 | 0 | 0 | 0 |
@@ -112,11 +124,11 @@
 | FAS – Fundação Amazônia Sustentável | 2 | 0 | 1 | 1 | 0 | 0 |
 | Idesam | 7 | 4 | 0 | 3 | 0 | 0 |
 | ISA – Instituto Socioambiental | 5 | 1 | 0 | 4 | 0 | 0 |
-| ICV – Instituto Centro de Vida | 8 | 0 | 8 | 0 | 0 | 0 |
+| ICV – Instituto Centro de Vida | caída | 0 | 0 | 0 | 0 | 0 |
 | SPDA – Sociedad Peruana de Derecho Ambiental | 20 | 0 | 20 | 0 | 0 | 0 |
 | FCDS – Fundación para la Conservación y el Desarrollo Sostenible | 20 | 0 | 20 | 0 | 0 | 0 |
-| Fundación Natura Colombia | 4 | 0 | 4 | 0 | 0 | 0 |
-| Fundación ProAves | 11 | 0 | 11 | 0 | 0 | 0 |
+| Fundación Natura Colombia | caída | 0 | 0 | 0 | 0 | 0 |
+| Fundación ProAves | caída | 0 | 0 | 0 | 0 | 0 |
 | Instituto Humboldt | 1 | 0 | 0 | 1 | 0 | 0 |
 | Endeavor | 14 | 10 | 4 | 0 | 0 | 0 |
 | Fundación Ciudad del Saber | 4 | 1 | 1 | 2 | 0 | 0 |
@@ -124,6 +136,7 @@
 | Fairtrade International | 3 | 3 | 0 | 0 | 0 | 0 |
 | Volcafe | 7 | 6 | 1 | 0 | 0 | 0 |
 | Control Union Chile | 1 | 0 | 0 | 1 | 0 | 0 |
+| Pegas con Sentido | 22 | 1 | 15 | 6 | 0 | 0 |
 | Ecocert | 0 | 0 | 0 | 0 | 0 | 0 |
 | BID (IDB) | 18 | 9 | 0 | 9 | 0 | 0 |
 | CIP – Centro Internacional de la Papa (CGIAR) | 17 | 3 | 10 | 4 | 0 | 0 |
@@ -136,19 +149,19 @@
 | Caribbean Climate-Smart Accelerator (CCSA) | 0 | 0 | 0 | 0 | 0 | 0 |
 | CCCCC – Centro de Cambio Climático de la Comunidad del Caribe | 1 | 0 | 0 | 1 | 0 | 0 |
 | WWF-Brasil (Gupy) | 0 | 0 | 0 | 0 | 0 | 0 |
-| WWF México | Mac | 0 | 0 | 0 | 0 | 0 |
+| WWF México | 5 | 0 | 5 | 0 | 0 | 0 |
 | WWF Perú | 3 | 0 | 0 | 3 | 0 | 0 |
-| WWF Paraguay | Mac | 0 | 0 | 0 | 0 | 0 |
-| WWF Chile | Mac | 0 | 0 | 0 | 0 | 0 |
+| WWF Paraguay | 3 | 0 | 2 | 1 | 0 | 0 |
+| WWF Chile | 10 | 1 | 9 | 0 | 0 | 0 |
 | WWF Bolivia | 0 | 0 | 0 | 0 | 0 | 0 |
-| J-PAL LAC | 51 | 50 | 0 | 1 | 0 | 0 |
+| J-PAL LAC | 49 | 48 | 0 | 1 | 0 | 0 |
 | EEAS – Delegaciones de la Unión Europea en LATAM | 2 | 0 | 0 | 2 | 0 | 0 |
 | CATIE – Centro Agronómico Tropical de Investigación y Enseñanza | 20 | 0 | 20 | 0 | 0 | 0 |
 | CIMMYT – Centro Internacional de Mejoramiento de Maíz y Trigo (CGIAR) | 118 | 99 | 18 | 1 | 0 | 0 |
 | FHI 360 | Mac | 0 | 0 | 0 | 0 | 0 |
 | Ipas | Mac | 0 | 0 | 0 | 0 | 0 |
-| WUSC – World University Service of Canada | 17 | 15 | 2 | 0 | 0 | 0 |
-| Cuso International | 0 | 0 | 0 | 0 | 0 | 0 |
+| WUSC – World University Service of Canada | 13 | 11 | 2 | 0 | 0 | 0 |
+| Cuso International | caída | 0 | 0 | 0 | 0 | 0 |
 | Mercy For Animals | 2 | 1 | 1 | 0 | 0 | 0 |
 | IRC – International Rescue Committee | Mac | 0 | 0 | 0 | 0 | 0 |
 | Plan International | 32 | 30 | 0 | 2 | 0 | 0 |
@@ -182,7 +195,7 @@
 | International IDEA | 7 | 7 | 0 | 0 | 0 | 0 |
 | Malteser International | 4 | 4 | 0 | 0 | 0 | 0 |
 | Ayuda en Acción | 33 | 14 | 15 | 4 | 0 | 0 |
-| Proforest | 5 | 3 | 0 | 2 | 0 | 0 |
+| Proforest | caída | 0 | 0 | 0 | 0 | 0 |
 | Peace Brigades International (PBI) | 2 | 1 | 0 | 1 | 0 | 0 |
 | Entreculturas | 1 | 1 | 0 | 0 | 0 | 0 |
 | Trócaire | 5 | 5 | 0 | 0 | 0 | 0 |
@@ -205,3 +218,13 @@
 | ICCT (International Council on Clean Transportation) | 8 | 6 | 2 | 0 | 0 | 0 |
 | Blue Ventures | 1 | 0 | 0 | 1 | 0 | 0 |
 | EarthRights International | 2 | 2 | 0 | 0 | 0 | 0 |
+| ONU (careers.un.org) | 397 | 358 | 9 | 30 | 0 | 0 |
+| UNICEF | 15 | 0 | 0 | 15 | 0 | 0 |
+| UN Women | 33 | 30 | 0 | 3 | 0 | 0 |
+| PNUD (UNDP) | 118 | 99 | 1 | 18 | 0 | 0 |
+| UNESCO | 60 | 38 | 0 | 22 | 0 | 0 |
+| OIM (IOM) | 144 | 124 | 1 | 19 | 0 | 0 |
+| WMO – Organización Meteorológica Mundial | 3 | 2 | 0 | 1 | 0 | 0 |
+| FAO | caída | 0 | 0 | 0 | 0 | 0 |
+| PMA – Programa Mundial de Alimentos (WFP) | Mac | 0 | 0 | 0 | 0 | 0 |
+| OIT – Organización Internacional del Trabajo | 34 | 34 | 0 | 0 | 0 | 0 |
